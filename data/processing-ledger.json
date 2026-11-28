@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-28T21:40:05Z",
+    "checked_at": "2026-11-28T23:25:17Z",
     "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-28T20:15:48.918361+00:00",
-    "queue_age_minutes": 84,
+    "queue_checked_at": "2026-11-28T23:24:47.623806+00:00",
     "feed_errors": [],
-    "assessed": 0,
+    "assessed": 4,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-29T11:00:00+05:00",
-    "notes": "All 115 queued candidates already assessed. Collector report within freshness threshold with no feed errors. Local02:40 precedes first editorial window; no backfill. No new qualifying news or actionable blocker."
+    "notes": "Stale collector refreshed successfully, all feeds healthy. Four new entries are outside MMA scope, speculation or repeated reporting. Local04:25 precedes first editorial window; no backfill."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +345,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-28T20:13:58Z",
+    "observed_at": "2026-11-28T23:25:17Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46185122084",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46201468317",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -1292,5 +1291,45 @@
     "published_links": {
       "x": "https://twitter.com/SpotlightEncoun/status/2126417968850489557"
     }
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjBnYWR3Y0VrcnllcjZxUEY3X2hIdGY4NHRHdHBNUk5neC04UGFFYlliTllRNTExaHF4UF9Dc3FDZzVzRlotY2IxMXJsbFhBb0ZxUzlzamlycUFkUDdWRVhjQ0Itb1JsdU5HQV8zSGhnTVFNc0hGSWVCZTNFcURjTWtZSTJLQnljMjhtYjJWMWdSSFBHYjlXT0Q1WmRRYkY4?oc=5": {
+    "title": "Chris Wojcik Welcomes Andrew Tackett Title Challenge at UFC BJJ 14 - Combat Press",
+    "assessed_at": "2026-11-28T23:25:17Z",
+    "status": "not_selected",
+    "reason": "UFC BJJ grappling title-challenge coverage, outside the MMA fight-news scope; no new MMA booking.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjBnYWR3Y0VrcnllcjZxUEY3X2hIdGY4NHRHdHBNUk5neC04UGFFYlliTllRNTExaHF4UF9Dc3FDZzVzRlotY2IxMXJsbFhBb0ZxUzlzamlycUFkUDdWRVhjQ0Itb1JsdU5HQV8zSGhnTVFNc0hGSWVCZTNFcURjTWtZSTJLQnljMjhtYjJWMWdSSFBHYjlXT0Q1WmRRYkY4?oc=5"
+    ],
+    "published_links": {}
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaFo5SjBmNVAteVM5a3ZXdUx3R0JMV1gyVjVvWGxrb3ctZG80am5vWkNsMjJPX0R0QURxZTRsWUF3eHp4Z3Zsb2hKOGZBa2E1d0x0YUJEWEhKZV9DZ2RuX1gxR1VLTUVVMURPWjcyaFpRZk5iWWxLSDBxVXpIcnFZd3hISnZpTnlobURqb3pNeEJLWHZFM0RrOFVjYUFwUE9TbEFoOTlMejFQNHBvTFR4aE85QU5vOTJJbTNlMXV1M2RBUG1VS01DWmtIbFVBdw?oc=5": {
+    "title": "Ex-champ says UFC will 'throw some killers' at Ian Machado Garry after title loss - MMA Junkie",
+    "assessed_at": "2026-11-28T23:25:17Z",
+    "status": "not_selected",
+    "reason": "Ex-fighter speculation about future matchmaking after an earlier title loss; no confirmed new bout.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaFo5SjBmNVAteVM5a3ZXdUx3R0JMV1gyVjVvWGxrb3ctZG80am5vWkNsMjJPX0R0QURxZTRsWUF3eHp4Z3Zsb2hKOGZBa2E1d0x0YUJEWEhKZV9DZ2RuX1gxR1VLTUVVMURPWjcyaFpRZk5iWWxLSDBxVXpIcnFZd3hISnZpTnlobURqb3pNeEJLWHZFM0RrOFVjYUFwUE9TbEFoOTlMejFQNHBvTFR4aE85QU5vOTJJbTNlMXV1M2RBUG1VS01DWmtIbFVBdw?oc=5"
+    ],
+    "published_links": {}
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTdOazZxLVl2X09IMnZiYlFicC14UHowWmFGU2gwaGJTRy1GMmE0bXBWLXd6akNpVV9BT25qcXF0RnBaY0I4RjhicDFnZDVXYnV5bWVwQ25sX3F6aFZpZnFNYk9VRUh4bm8tei1keXY4dnp1bUc1QklwM090cmdaZ05ZVQ?oc=5": {
+    "title": "UFC announces full fight card for first Vegas event in 2027 - Yahoo",
+    "assessed_at": "2026-11-28T23:25:17Z",
+    "status": "not_selected",
+    "reason": "Syndication of already-assessed card roundup; original story states lineup announced Wednesday, not a fresh announcement.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTdOazZxLVl2X09IMnZiYlFicC14UHowWmFGU2gwaGJTRy1GMmE0bXBWLXd6akNpVV9BT25qcXF0RnBaY0I4RjhicDFnZDVXYnV5bWVwQ25sX3F6aFZpZnFNYk9VRUh4bm8tei1keXY4dnp1bUc1QklwM090cmdaZ05ZVQ?oc=5"
+    ],
+    "published_links": {}
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdDRweXVwelgxNjVtbjlkNlYtc0lmZkhVUDlmcUhEa2VOdmN4ZzNLYktkbFpYM3ZFZmdWUEk0UzcxY2ZWRU8tWFNheUhISFEyb3RwamtPT2JZcnhzRlVqdldrd0dJMGhER19rbm1jSlJlRFJBdW0zMExPTTVYd3BLcnpkanl3UGpzQlpGcnhkTlJQM0o4T0xOZWVoNG05MnhWRGU0b0JsR21ib0VQNlBfREpXLU5JZ3FDUGVXTzBwV240bXlCNmZxdlBJZkY5Yk1JWno2bzFPVGczYnNQbEE?oc=5": {
+    "title": "Arman Tsarukyan rejects Alexander Volkanovski skipping over him for lightweight title: ‘This is only bullsh*t’ - MMA Fighting",
+    "assessed_at": "2026-11-28T23:25:17Z",
+    "status": "not_selected",
+    "reason": "Syndicated Tsarukyan title-shot commentary already assessed; no new confirmed event.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdDRweXVwelgxNjVtbjlkNlYtc0lmZkhVUDlmcUhEa2VOdmN4ZzNLYktkbFpYM3ZFZmdWUEk0UzcxY2ZWRU8tWFNheUhISFEyb3RwamtPT2JZcnhzRlVqdldrd0dJMGhER19rbm1jSlJlRFJBdW0zMExPTTVYd3BLcnpkanl3UGpzQlpGcnhkTlJQM0o4T0xOZWVoNG05MnhWRGU0b0JsR21ib0VQNlBfREpXLU5JZ3FDUGVXTzBwV240bXlCNmZxdlBJZkY5Yk1JWno2bzFPVGczYnNQbEE?oc=5"
+    ],
+    "published_links": {}
   }
 }
