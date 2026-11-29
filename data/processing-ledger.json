@@ -243,17 +243,11 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T16:55:43Z",
+    "checked_at": "2026-11-29T17:33:29.934Z",
     "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-29T15:19:41.492973+00:00",
-    "queue_age_minutes": 96,
-    "feed_errors": [],
-    "queue_count": 162,
-    "assessed": 0,
-    "published": 0,
-    "editorial_slot_due": false,
-    "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
-    "notes": "All162 queued candidates assessed; collector report within two-hour threshold, no feed errors. Two sent MMA news posts today. Local21:55 precedes final22:00 window; no post due or new actionable blocker. Next run in/after22:00 should assess news then research a cleared-photo editorial fallback if still needed."
+    "published": 1,
+    "scheduled_slot": "22:00",
+    "notes": "User explicitly requested immediate overdue22:00 post. Published licensed real-photo MMA HISTORY Rousey UFC184 result; verified sent and live X link. Three total MMA posts today: two morning additional news and one scheduled editorial slot; previous11:00/17:00 misses preserved, no catch-up burst."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1392,10 +1386,13 @@
         },
         {
           "story_id": "rousey-zingano-ufc184-2015-02-28",
-          "status": "reserved",
+          "status": "sent",
           "scheduled_slot": "22:00",
           "source_key": "editorial:rousey-zingano-ufc184-14seconds",
-          "content_type": "mma_history"
+          "content_type": "mma_history",
+          "buffer_post_id": "6b0c61e8ccd886702815c685",
+          "published_at": "2026-11-29T17:33:29.934Z",
+          "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127093605068104006"
         }
       ],
       "policy_correction": {
@@ -1404,7 +1401,7 @@
         "scheduled_slots": {
           "11:00": "missed_under_previous_counting_policy",
           "17:00": "missed_under_previous_counting_policy",
-          "22:00": "not_published_as_of_policy_correction"
+          "22:00": "sent_late_at_22:33"
         },
         "notes": "Do not backfill missed slots in a burst. Check current due slot for safe content and cleared-photo assets; report actual blocker if blocked."
       }
@@ -1931,7 +1928,7 @@
     "story": "MMA HISTORY: Rousey submits Zingano in 14 seconds at UFC184",
     "story_id": "rousey-zingano-ufc184-2015-02-28",
     "content_type": "mma_history",
-    "status": "publishing_reserved",
+    "status": "x_published",
     "local_publication_date": "2026-11-29",
     "scheduled_slot": "22:00",
     "sources": [
@@ -1960,6 +1957,25 @@
       "disclosure": "twitter.isAiGenerated false; actual photograph with ordinary non-generative edits, no reconstructed face/body"
     },
     "inspection": "Text, date, finish time, real likeness, credit legibility and exact original publisher logo verified. 1600x900 spacious single-fighter layout.",
-    "published_links": {}
+    "published_links": {
+      "x": "https://twitter.com/SpotlightEncoun/status/2127093605068104006"
+    },
+    "buffer_post_id": "6b0c61e8ccd886702815c685",
+    "published_at": "2026-11-29T17:33:29.934Z",
+    "publishing_route": "Buffer shareNow; get_post verified status sent and externalLink"
+  },
+  "_photo_asset_inventory": {
+    "rousey_ccby2": {
+      "source": "https://commons.wikimedia.org/wiki/File:Ronda_Rousey_retouch.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ronda_Rousey_retouch.jpg",
+      "creators": [
+        "PedroGaytan",
+        "Jdcollins13"
+      ],
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit_required": true,
+      "notes": "Photo reusable with credit, license link and modifications notice. Do not imply endorsement."
+    }
   }
 }
