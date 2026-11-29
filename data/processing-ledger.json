@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T15:20:30Z",
+    "checked_at": "2026-11-29T16:11:10Z",
     "local_date": "2026-11-29",
     "queue_checked_at": "2026-11-29T15:19:41.492973+00:00",
-    "queue_age_minutes": 1,
+    "queue_age_minutes": 51,
     "feed_errors": [],
     "queue_count": 162,
-    "assessed": 5,
+    "assessed": 0,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
-    "notes": "Successful manual collector refresh for unchanged schedule issue. Five new candidates assessed: boxing/wrestling outside scope, title predictions/callout, Sterling style/judging reflection. Two sent MMA posts today; third editorial slot22:00 PKT. No qualifying news or new actionable blocker."
+    "notes": "All162 candidates already assessed. Collector within two-hour freshness threshold, no feed errors. Two sent MMA news posts fill first two daily slots. Local21:11 precedes final22:00 editorial window; no new qualifying news, post due or actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
