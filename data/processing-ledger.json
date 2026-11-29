@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T09:52:30Z",
+    "checked_at": "2026-11-29T11:27:09Z",
     "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-29T09:51:55.626258+00:00",
-    "queue_age_minutes": 1,
+    "queue_checked_at": "2026-11-29T10:36:26.213675+00:00",
+    "queue_age_minutes": 51,
     "feed_errors": [],
-    "queue_count": 146,
-    "assessed": 5,
+    "queue_count": 148,
+    "assessed": 2,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
-    "notes": "Recovered stale collector via successful manual workflow; known schedule issue unchanged. Five new items: three already-published Susurkaev duplicates, wrestling result/retirement recap and team-path opinion. Two daily MMA news posts sent; remaining third editorial window22:00 PKT. No qualifying fresh news or new actionable blocker."
+    "notes": "Fresh collector report without feed errors; two new candidates are wrestling/recycled UFC334 recap. Two MMA posts already fill first two daily slots; no third editorial post due before22:00 PKT. Photo-only workflow now applies; no new publication or actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1736,5 +1736,25 @@
     ],
     "published_links": {},
     "reason": "Wrestling result outside MMA fight-news scope; earlier UFC retirement plans already published. No fresh MMA booking."
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW5IeFQ2WVJfNVhqZ01hcU1TVkFGYXZfNi1KN3Utdnh3dFNRbFRGNWhBTFhZOU01WkZnN3FOYVZ0UHFmaW1PSVFNZTZiel9rWFR1QnhhZnN5M2FkOUFUcUF0aUxOSllCV2NYNnRJNkZwZ2hhQkVzNzYyVjc5U0VPRVlkU2VhUDRKaHNMT0RhTlFzeUw3UXZBN1JoaGFoU3QwcGh3VVU3cktUemdpZ1hqWnJ2ZEhmeFh4SVhhX2UwMnQtUQ?oc=5": {
+    "title": "Arman Tsarukyan Adds Another Former UFC Champion to His RAF Resume With Quick Anthony Pettis Win - LowKickMMA.com",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T11:27:09Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW5IeFQ2WVJfNVhqZ01hcU1TVkFGYXZfNi1KN3Utdnh3dFNRbFRGNWhBTFhZOU01WkZnN3FOYVZ0UHFmaW1PSVFNZTZiel9rWFR1QnhhZnN5M2FkOUFUcUF0aUxOSllCV2NYNnRJNkZwZ2hhQkVzNzYyVjc5U0VPRVlkU2VhUDRKaHNMT0RhTlFzeUw3UXZBN1JoaGFoU3QwcGh3VVU3cktUemdpZ1hqWnJ2ZEhmeFh4SVhhX2UwMnQtUQ?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling recap outside MMA fight-news scope; same Tsarukyan–Pettis result already assessed."
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1RGSFNCUTRVdm5pQVp3cVVReElDWUZJRHViVk8xUVIzeFVkRi04UGdDQVh0VnZWUGMwMzdBWDJBb3NIYTVsUFpyanpSc2p6S1luSUktZ0lYNVJPZXlxZWVYZ3g0c29LZmc2LU1nSFA0aWRyNUoyXzlfMC1KZmZHYWJyTklQZlFycERpOWFZRDN2dFdsT2FibHoxblk2SmhHRmJfRA?oc=5": {
+    "title": "UFC 334: Gane Defends Heavyweight Title Against Hokit - The Hype Magazine",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T11:27:09Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1RGSFNCUTRVdm5pQVp3cVVReElDWUZJRHViVk8xUVIzeFVkRi04UGdDQVh0VnZWUGMwMzdBWDJBb3NIYTVsUFpyanpSc2p6S1luSUktZ0lYNVJPZXlxZWVYZ3g0c29LZmc2LU1nSFA0aWRyNUoyXzlfMC1KZmZHYWJyTklQZlFycERpOWFZRDN2dFdsT2FibHoxblk2SmhHRmJfRA?oc=5"
+    ],
+    "published_links": {},
+    "reason": "UFC334 Gane–Hokit recap concerns already-completed November14 event, not a new booking. Discovery report also older than two hours; skip recycled coverage."
   }
 }
