@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T14:18:03Z",
+    "checked_at": "2026-11-29T15:20:30Z",
     "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-29T13:10:35.217799+00:00",
-    "queue_age_minutes": 67,
+    "queue_checked_at": "2026-11-29T15:19:41.492973+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 157,
-    "assessed": 0,
+    "queue_count": 162,
+    "assessed": 5,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
-    "notes": "All157 queued candidates already assessed; collector report within two hours, no feed errors. Two MMA news posts sent today consume first two daily slots. Local19:18 precedes remaining22:00 editorial window; no post due, qualifying fresh news or new actionable blocker."
+    "notes": "Successful manual collector refresh for unchanged schedule issue. Five new candidates assessed: boxing/wrestling outside scope, title predictions/callout, Sterling style/judging reflection. Two sent MMA posts today; third editorial slot22:00 PKT. No qualifying news or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -347,10 +347,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-29T13:11:00Z",
+    "observed_at": "2026-11-29T15:20:30Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46266050305",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46277766748",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -1851,5 +1851,56 @@
     ],
     "published_links": {},
     "reason": "Syndicated book/career retrospective already assessed, no fresh meaningful fight development."
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWZBVjNnTGlhejZkNUtTczhqV1VlZG9LTmVPeHJVMUNlTDNxdXFUZ0R0RG9fZC14WVpFLXFKR0xXYkI1VTAxdG5feGpxSlhndlBGQmVKYzkyTHN3N2RJNkZUbUhNbjlvWkdRTDE5eUF2RWU3ZlllSzhkU212TTRQeHhmOEVwbWxqelFDeXFETlozM0tlZDBGWU1OcVZaLUNfTGVSN3BrWXhRcDJmdHdUNXNDSEF2Tkk?oc=5": {
+    "title": "Jon Anik believes in his heart that Josh Hokit will become UFC champion - MMA Junkie",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T15:20:30Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWZBVjNnTGlhejZkNUtTczhqV1VlZG9LTmVPeHJVMUNlTDNxdXFUZ0R0RG9fZC14WVpFLXFKR0xXYkI1VTAxdG5feGpxSlhndlBGQmVKYzkyTHN3N2RJNkZUbUhNbjlvWkdRTDE5eUF2RWU3ZlllSzhkU212TTRQeHhmOEVwbWxqelFDeXFETlozM0tlZDBGWU1OcVZaLUNfTGVSN3BrWXhRcDJmdHdUNXNDSEF2Tkk?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Fighter/analyst title prediction or callout around existing plans; no confirmed new event change."
+  },
+  "https://www.mmamania.com/boxing/489090/timber-bernard-gardner-delivers-filthy-knockout-of-the-year-contender-video": {
+    "title": "Timber! Bernard Gardner delivers filthy knockout of the year contender | Video",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T15:20:30Z",
+    "sources": [
+      "https://www.mmamania.com/boxing/489090/timber-bernard-gardner-delivers-filthy-knockout-of-the-year-contender-video"
+    ],
+    "published_links": {},
+    "reason": "Boxing result outside MMA/UFC scope."
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZHVYeU9jRGhESmxONUU4RktTY0pKcTVmZ3Vka29ISHhOOTd6YnVVNGk1MnhOcVZRUGRyVzJFcjB3enhRa1g4Y3ZjRGdhc1hJbWdnRHpTdnJTY2NpMUxBeURpRjdEUVVYU2JIekpZV1JOOEFaNTBLMnNBQ0xEajdNNUVoelB4TXZ1bXliR21jd1I3RnVwT1I1YVloUi1sdEIyVHBPelJHOFB6MGMwbDBlc2ZGNFhtN1FWelRBSGQwT2ZEbUIxVmZzVnB4ZmZfX1Rwc25BYjR4TWR0aFZhRl9LVFRqVVJFOW0tMzRhUw?oc=5": {
+    "title": "Arman Tsarukyan Set for Showdown With Former UFC Champion Henry Cejudo – Fans Won’t Want to Miss This! - Yardbarker",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T15:20:30Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZHVYeU9jRGhESmxONUU4RktTY0pKcTVmZ3Vka29ISHhOOTd6YnVVNGk1MnhOcVZRUGRyVzJFcjB3enhRa1g4Y3ZjRGdhc1hJbWdnRHpTdnJTY2NpMUxBeURpRjdEUVVYU2JIekpZV1JOOEFaNTBLMnNBQ0xEajdNNUVoelB4TXZ1bXliR21jd1I3RnVwT1I1YVloUi1sdEIyVHBPelJHOFB6MGMwbDBlc2ZGNFhtN1FWelRBSGQwT2ZEbUIxVmZzVnB4ZmZfX1Rwc25BYjR4TWR0aFZhRl9LVFRqVVJFOW0tMzRhUw?oc=5"
+    ],
+    "published_links": {},
+    "reason": "RAF freestyle wrestling matchup already assessed; outside MMA fight-news scope."
+  },
+  "https://www.mmafighting.com/ufc/520385/carlos-prates-islam-makhachev-has-no-way-to-run-or-hide-after-i-beat-michael-morales": {
+    "title": "Carlos Prates: Islam Makhachev has ‘no way to run or hide’ after I beat Michael Morales",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T15:20:30Z",
+    "sources": [
+      "https://www.mmafighting.com/ufc/520385/carlos-prates-islam-makhachev-has-no-way-to-run-or-hide-after-i-beat-michael-morales"
+    ],
+    "published_links": {},
+    "reason": "Fighter/analyst title prediction or callout around existing plans; no confirmed new event change."
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDhQa1QzdmhLMkNfTVNLVlY5NlRQUW9Fc0xCOFZsanlCaWRpSEJRWldjQ2p3U1Fhb3ZZM1NTZ0ZLVTdIUF9lWGlHNWtkbUpQVW9zaG5FcEJVdUtRNk9wcVhRZkFtb3FPSnEwb3dJNlNKbHZUNVNoV1NkM1h5UEZteFd0NE9WWWR5LVM3V25LVVROVTZHMnhGdTFyUjBXeS1YdVZGZDJqQlVvRHVOaVhXcmF1b0I?oc=5": {
+    "title": "Ex-UFC Champion Aljamain Sterling Proposes Major Change After UFC Qatar Loss - Sports Illustrated",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T15:20:30Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDhQa1QzdmhLMkNfTVNLVlY5NlRQUW9Fc0xCOFZsanlCaWRpSEJRWldjQ2p3U1Fhb3ZZM1NTZ0ZLVTdIUF9lWGlHNWtkbUpQVW9zaG5FcEJVdUtRNk9wcVhRZkFtb3FPSnEwb3dJNlNKbHZUNVNoV1NkM1h5UEZteFd0NE9WWWR5LVM3V25LVVROVTZHMnhGdTFyUjBXeS1YdVZGZDJqQlVvRHVOaVhXcmF1b0I?oc=5",
+      "https://www.si.com/fannation/mma/news/ex-ufc-champion-aljamain-sterling-proposes-major-change-after-ufc-qatar-loss"
+    ],
+    "published_links": {},
+    "reason": "Read original SI report: reflection on judging/style after Nov21 loss and hoped-for February/March return. No confirmed booking, rule change or division change."
   }
 }
