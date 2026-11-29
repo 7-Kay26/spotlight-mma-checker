@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T22:37:25Z",
+    "checked_at": "2026-11-29T23:26:00Z",
     "local_date": "2026-11-30",
     "queue_checked_at": "2026-11-29T21:34:10.847820+00:00",
-    "queue_age_minutes": 63,
+    "queue_age_minutes": 112,
     "feed_errors": [],
     "queue_count": 178,
     "assessed": 0,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
-    "notes": "Queue unchanged and fully assessed; collector under two hours old, no feed errors. No publication due now. Advanced typography comparison with licensed Roboto Condensed Black Italic versus master and Anton candidate; Roboto appears materially wider and is not a match. Silva history remains fact-verified draft, not scheduled or counted. Known typography and reply capability blockers unchanged; no repeated alert."
+    "notes": "No unprocessed candidates, no uncertain/reserved submissions to reconcile, collector under two hours old with no feed errors. No post currently due. Next-slot Silva draft remains fact/photo-verified but typography match unresolved and already reported; not scheduled or counted as filled. No repeated blocker alert or unsupported reply activity."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
