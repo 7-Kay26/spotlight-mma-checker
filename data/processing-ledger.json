@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T18:44:16Z",
-    "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-29T17:53:40.849439+00:00",
-    "queue_age_minutes": 51,
+    "checked_at": "2026-11-29T19:49:00Z",
+    "local_date": "2026-11-30",
+    "queue_checked_at": "2026-11-29T19:24:04.705194+00:00",
+    "queue_age_minutes": 25,
     "feed_errors": [],
-    "queue_count": 163,
-    "assessed": 0,
+    "queue_count": 171,
+    "assessed": 8,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
-    "notes": "Queue fully assessed and fresh, no feed errors. Tonight22:00 history post already sent. No news or further post due. Reviewed approved typography reference and rendered Anton oblique candidate for advance template work; exact font/template remains unresolved as already disclosed. No next-day poster or Buffer schedule claimed, no new actionable blocker reported."
+    "notes": "Eight new candidates assessed as duplicate withdrawal/results, signing demand, routine training or commentary; no fresh meaningful news. Advanced next11:00 editorial research: Silva UFC126 facts verified against two primary UFC pages, licensed real-photo candidate inspected and caption drafted. Artwork/font unresolved, not scheduled or counted. No repeated font/reply blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -2009,5 +2009,116 @@
       "result": "Heavy condensed visual candidate rendered and compared with Vucenic; not established as exact source font. No approval/locked-font claim or publication.",
       "local_preview": "/tmp/font-candidate.png"
     }
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkRfcS1VTXY3ZWVqeUl2WkZFWnZJV0hudjQ1dUlpTlZLSGN4VU1QcERHTG1DSFJvcEZoUFgzcDdqbnZ0elUxUEVmcXlxZ284a1BMUW5lc3BBNjJEenR3UjRqQzV5RE96N1A4c0xtYnoxcE1RLVFlOEs1clZQOGNPUmZQVEt0MW16aE5XQTl2MFVkcnU1ZDZhd0JvNGhQUVk?oc=5": {
+    "title": "Baisangur Susurkaev Withdraws from UFC 335 Due to Injury - MMA Sucka",
+    "status": "duplicate_published",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkRfcS1VTXY3ZWVqeUl2WkZFWnZJV0hudjQ1dUlpTlZLSGN4VU1QcERHTG1DSFJvcEZoUFgzcDdqbnZ0elUxUEVmcXlxZ284a1BMUW5lc3BBNjJEenR3UjRqQzV5RE96N1A4c0xtYnoxcE1RLVFlOEs1clZQOGNPUmZQVEt0MW16aE5XQTl2MFVkcnU1ZDZhd0JvNGhQUVk?oc=5"
+    ],
+    "published_links": {
+      "x": "https://twitter.com/SpotlightEncoun/status/2126864481510629613"
+    },
+    "reason": "Same UFC335 injury withdrawal already verified and published; no new development."
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVpHallSNktqQ3BjNEI5bDIzQkh4elg0VG5MeFNNdTVLZ2M5N0NDaHhST29SUDdLYVhVWGdqMlhxRGZLMTJkMGRBQ0ZxTjJtU2xTUnJacGp1dENRenFTaUswZVFoQVI3REhyVHE1T0tLTXJvQ3BaZ09pdjBJZS0tVVRyMkdlMURTdENDS0FQMkVqVjJKZGFPNFJaVGhZYlBIcENFRDVqcEtfU3h3?oc=5": {
+    "title": "UFC Champion Islam Makhachev Gets Harsh Warning From Unlikely Ex-Champ - Sports Illustrated",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVpHallSNktqQ3BjNEI5bDIzQkh4elg0VG5MeFNNdTVLZ2M5N0NDaHhST29SUDdLYVhVWGdqMlhxRGZLMTJkMGRBQ0ZxTjJtU2xTUnJacGp1dENRenFTaUswZVFoQVI3REhyVHE1T0tLTXJvQ3BaZ09pdjBJZS0tVVRyMkdlMURTdENDS0FQMkVqVjJKZGFPNFJaVGhZYlBIcENFRDVqcEtfU3h3?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Fighter/analyst advice, warning or old-incident recollection; no meaningful confirmed new fight development."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1BJMXh3U2l1bXFIQmxTSVNpbk5SU0NlWVVlcTJjYzNQUFNJTTdGYlNzaXEwQ21JRm5lV0tfY1Q3UzM2cl8xcktlYXVNY0M3STdQVHdWbE9aSDF5akU0TUF2UnpPcHE5akYwTDNmWE93MTktOWJMZ2tIaUk0eFNmSHlkbE1OZlh1djBndWNoaXJfQm5GVTQtY2lMbU8?oc=5": {
+    "title": "Jordan Vucenic Demands UFC Signing After Cage Warriors Win - MMA Sucka",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1BJMXh3U2l1bXFIQmxTSVNpbk5SU0NlWVVlcTJjYzNQUFNJTTdGYlNzaXEwQ21JRm5lV0tfY1Q3UzM2cl8xcktlYXVNY0M3STdQVHdWbE9aSDF5akU0TUF2UnpPcHE5akYwTDNmWE93MTktOWJMZ2tIaUk0eFNmSHlkbE1OZlh1djBndWNoaXJfQm5GVTQtY2lMbU8?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Signing demand after already-published result, not a confirmed UFC contract."
+  },
+  "https://www.mmafighting.com/ufc/523781/video-alex-pereira-spars-with-former-opponent-sean-strickland-to-get-ready-for-ufc-335": {
+    "title": "Video: Alex Pereira spars with former opponent Sean Strickland to get ready for UFC 335",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://www.mmafighting.com/ufc/523781/video-alex-pereira-spars-with-former-opponent-sean-strickland-to-get-ready-for-ufc-335"
+    ],
+    "published_links": {},
+    "reason": "Routine sparring/training footage ahead of known bout, no new booking or injury."
+  },
+  "https://www.mmafighting.com/ufc/523365/matt-brown-offers-advice-to-navajo-stirling-amid-calls-for-him-to-fight-carlos-ulberg-next": {
+    "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://www.mmafighting.com/ufc/523365/matt-brown-offers-advice-to-navajo-stirling-amid-calls-for-him-to-fight-carlos-ulberg-next"
+    ],
+    "published_links": {},
+    "reason": "Fighter/analyst advice, warning or old-incident recollection; no meaningful confirmed new fight development."
+  },
+  "https://www.mmafighting.com/ufc/523880/artem-lobov-blames-khabib-nurmagomedov-for-escalating-infamous-confrontation-he-came-back-with-10-people": {
+    "title": "Artem Lobov blames Khabib Nurmagomedov for escalating infamous confrontation: ‘He came back with 10 people’",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://www.mmafighting.com/ufc/523880/artem-lobov-blames-khabib-nurmagomedov-for-escalating-infamous-confrontation-he-came-back-with-10-people"
+    ],
+    "published_links": {},
+    "reason": "Fighter/analyst advice, warning or old-incident recollection; no meaningful confirmed new fight development."
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2czTm9CbTA3TnNvVXZXNER5eGliNjY2QmpsVGZjcEU3UFBsU19XTHNhZjFyRlJEa2FCcHFZSTFzRlhNYTVsQzJCQnNENFBCZ3RpSWQ2aU9oZVhqdmJVSWNHSGI5U01HaVY1OXpOajJvYjUtRlU5WGdoOGtFQlhpdWV0VS1XcDF2M3ZIdU1XRQ?oc=5": {
+    "title": "Ex-UFC Champion Aljamain Sterling Proposes Major Change After UFC Qatar Loss - Yahoo Sports",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2czTm9CbTA3TnNvVXZXNER5eGliNjY2QmpsVGZjcEU3UFBsU19XTHNhZjFyRlJEa2FCcHFZSTFzRlhNYTVsQzJCQnNENFBCZ3RpSWQ2aU9oZVhqdmJVSWNHSGI5U01HaVY1OXpOajJvYjUtRlU5WGdoOGtFQlhpdWV0VS1XcDF2M3ZIdU1XRQ?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Syndicated style/judging reflection already read and assessed, no confirmed event change."
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJTUREZWcyWXh2ZUJkLXJiYmZ5UEhaOGFhdDhiZVlBcFBwYnA5NHY0a2N6UHhuYWpkT1lDOWU1NXBoNFRBYmFmT2lIRlc4QnZGbDJGa002NnBtV3BTWmZyTGtFdHd4TWRhZHRENFBOcw?oc=5": {
+    "title": "UFC Qatar Results – Prochazka vs. Stirling - MyMMANews",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T19:46:58Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJTUREZWcyWXh2ZUJkLXJiYmZ5UEhaOGFhdDhiZVlBcFBwYnA5NHY0a2N6UHhuYWpkT1lDOWU1NXBoNFRBYmFmT2lIRlc4QnZGbDJGa002NnBtV3BTWmZyTGtFdHd4TWRhZHRENFBOcw?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Recap of completed Nov21 UFCQatar event, not new news; discovery timestamp is not event date."
+  },
+  "editorial:silva-belfort-ufc126-frontkick": {
+    "story": "MMA HISTORY: Anderson Silva front-kick finish of Vitor Belfort",
+    "story_id": "silva-belfort-ufc126-2011-02-05",
+    "status": "draft_facts_verified_artwork_pending",
+    "content_type": "mma_history",
+    "intended_local_date": "2026-11-30",
+    "intended_slot": "11:00",
+    "sources": [
+      "https://www.ufc.com/event/ufc-126",
+      "https://www.ufc.com/news/spider-bites-back-anderson-silva-kos-belfort"
+    ],
+    "verification": "UFC official result R1 3:25 KO/TKO; contemporary UFC Thomas Gerbasi report Feb5 2011 explicitly describes front kick followed by ground punches. Do not imply stoppage occurred at instant of kick or claim a changing record.",
+    "x_caption_draft": "🥋 MMA HISTORY: Anderson Silva’s front kick dropped Vitor Belfort at UFC 126. The finish came at 3:25 of round one on Feb. 5, 2011. 🔥\nhttps://www.ufc.com/event/ufc-126\n#UFC #MMAHistory\nSilva’s front kick or his Forrest Griffin finish—which was better?",
+    "photo_candidate": {
+      "source": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_with_Anderson_Silva.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Dilma_Rousseff_with_Anderson_Silva.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "Dilma Rousseff account; EXIF photographer Roberto Stuckert Filho",
+      "local_path": "/workspace/mma-production/anderson-silva-cc-by-sa.jpg",
+      "inspection": "Correct UFC fighter Silva at2011 awards ceremony, profile view. Can crop only real head/shoulders and remove background; avoid implied endorsement/political context or portraying as fight photograph. Keep photo adaptation under compatible license with credit/source/change notice. Original3506x2337.",
+      "rejected_candidates": [
+        "Anderson-Silva.jpg depicts kickboxer namesake, NEVER use",
+        "Anderson_Silva.png only300x351, insufficient for desired large face crop"
+      ]
+    },
+    "poster_status": "Not built; typography match remains unresolved, as already disclosed. No Buffer reservation or publication.",
+    "published_links": {}
   }
 }
