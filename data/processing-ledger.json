@@ -243,11 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T17:33:29.934Z",
+    "checked_at": "2026-11-29T17:54:00Z",
     "local_date": "2026-11-29",
-    "published": 1,
-    "scheduled_slot": "22:00",
-    "notes": "User explicitly requested immediate overdue22:00 post. Published licensed real-photo MMA HISTORY Rousey UFC184 result; verified sent and live X link. Three total MMA posts today: two morning additional news and one scheduled editorial slot; previous11:00/17:00 misses preserved, no catch-up burst."
+    "queue_checked_at": "2026-11-29T17:53:40.849439+00:00",
+    "queue_age_minutes": 1,
+    "feed_errors": [],
+    "queue_count": 163,
+    "assessed": 1,
+    "published": 0,
+    "editorial_slot_due": false,
+    "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
+    "notes": "Recovered stale collector via manual workflow; one duplicate analyst-commentary candidate assessed. Tonight22:00 Rousey history post verified sent in ledger. No additional post due or fresh qualifying news. Typography match pending as already disclosed to user; do not claim next-day poster prepared or scheduled. Replies remain blocked by previously reported unsupported capability; no reply discovery performed."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -341,10 +347,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-29T15:20:30Z",
+    "observed_at": "2026-11-29T17:54:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46277766748",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46292119771",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -1977,5 +1983,23 @@
       "credit_required": true,
       "notes": "Photo reusable with credit, license link and modifications notice. Do not imply endorsement."
     }
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
+    "title": "Jon Anik believes in his heart that Josh Hokit will become UFC champion - Yahoo Sports",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T17:54:00Z",
+    "reason": "Yahoo syndication of already-assessed Jon Anik title prediction; minor commentary, no confirmed booking or result.",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5"
+    ],
+    "published_links": {}
+  },
+  "_production_typography": {
+    "status": "reference_selected_font_match_pending",
+    "visual_master": "assets/posters/vucenic-cw215-title.png",
+    "rejected_font": "Barlow Condensed used in Rousey poster",
+    "exact_font_file_verified": false,
+    "reported_in_chat": true,
+    "notes": "User already informed exact font not verified. No substitute or new-font claim permitted. Next poster requires side-by-side visual match and tighter head crop/rightward text column; logos unchanged."
   }
 }
