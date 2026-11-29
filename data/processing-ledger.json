@@ -1332,5 +1332,40 @@
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdDRweXVwelgxNjVtbjlkNlYtc0lmZkhVUDlmcUhEa2VOdmN4ZzNLYktkbFpYM3ZFZmdWUEk0UzcxY2ZWRU8tWFNheUhISFEyb3RwamtPT2JZcnhzRlVqdldrd0dJMGhER19rbm1jSlJlRFJBdW0zMExPTTVYd3BLcnpkanl3UGpzQlpGcnhkTlJQM0o4T0xOZWVoNG05MnhWRGU0b0JsR21ib0VQNlBfREpXLU5JZ3FDUGVXTzBwV240bXlCNmZxdlBJZkY5Yk1JWno2bzFPVGczYnNQbEE?oc=5"
     ],
     "published_links": {}
+  },
+  "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy": {
+    "story": "Baisangur Susurkaev injury withdrawal from UFC 335",
+    "story_id": "susurkaev-pinas-ufc335-injury-2026-11-28",
+    "status": "publishing_reserved",
+    "content_type": "confirmed_news",
+    "assessed_at": "2026-11-29T02:22:32.013Z",
+    "local_publication_date": "2026-11-29",
+    "consumed_daily_slot": 1,
+    "sources": [
+      "https://www.instagram.com/p/DgTRCpRNFQF/",
+      "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy",
+      "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event",
+      "https://athlonsports.com/mma/baisangur-susurkaev-withdraws-damian-pinas-fight-ufc-335"
+    ],
+    "verification": "Fighter's Nov28 Instagram statement confirms injury setback/apology to UFC and opponent. Original MMA Fighting report Nov28 23:30Z, SI Nov29 00:36Z and Athlon Nov28 23:55Z corroborate withdrawal from Damian Pinas bout at UFC335 Dec12 Las Vegas. No replacement or Pinas staying on card confirmed; not labelled promotion announcement.",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/9234206a2fe62d01a03a2f59f9b6b8b6b3cdba12/assets/posters/susurkaev-ufc335-withdrawal.png",
+    "poster_path": "assets/posters/susurkaev-ufc335-withdrawal.png",
+    "x_caption": "🚨 Susurkaev is out of UFC 335 through injury. His planned bout with Damian Pinas is off. 🥊\nhttps://www.instagram.com/p/DgTRCpRNFQF/\n#UFC335 #MMA\nWho should step in for Pinas?",
+    "inspection": "1600x900, spelling and likeness checked against UFC portrait. Authentic original logo SHA256 verified and composited unchanged; spacious single-fighter layout.",
+    "published_links": {}
+  },
+  "_daily_publications": {
+    "2026-11-29": {
+      "timezone": "Asia/Karachi",
+      "target": 3,
+      "posts": [
+        {
+          "story_id": "susurkaev-pinas-ufc335-injury-2026-11-28",
+          "status": "reserved",
+          "slot": 1,
+          "source_key": "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy"
+        }
+      ]
+    }
   }
 }
