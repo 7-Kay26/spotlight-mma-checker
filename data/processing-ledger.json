@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T11:27:09Z",
+    "checked_at": "2026-11-29T12:11:41Z",
     "local_date": "2026-11-29",
     "queue_checked_at": "2026-11-29T10:36:26.213675+00:00",
-    "queue_age_minutes": 51,
+    "queue_age_minutes": 95,
     "feed_errors": [],
     "queue_count": 148,
-    "assessed": 2,
+    "assessed": 0,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
-    "notes": "Fresh collector report without feed errors; two new candidates are wrestling/recycled UFC334 recap. Two MMA posts already fill first two daily slots; no third editorial post due before22:00 PKT. Photo-only workflow now applies; no new publication or actionable blocker."
+    "notes": "All148 queued candidates already assessed; collector within two-hour freshness threshold, no feed errors. Two sent news posts fill the first two daily slots including17:00; remaining third editorial slot22:00 PKT. No new qualifying news, post due or actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
