@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T12:11:41Z",
+    "checked_at": "2026-11-29T13:11:00Z",
     "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-29T10:36:26.213675+00:00",
-    "queue_age_minutes": 95,
+    "queue_checked_at": "2026-11-29T13:10:35.217799+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 148,
-    "assessed": 0,
+    "queue_count": 157,
+    "assessed": 9,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
-    "notes": "All148 queued candidates already assessed; collector within two-hour freshness threshold, no feed errors. Two sent news posts fill the first two daily slots including17:00; remaining third editorial slot22:00 PKT. No new qualifying news, post due or actionable blocker."
+    "notes": "Successful manual collector refresh after two-hour staleness, existing known issue unchanged. Nine new candidates assessed as wrestling, duplicates, opinion/retrospective or older ambiguous injury headline. Two sent MMA posts fill first two daily slots; third editorial slot22:00 PKT. No qualifying fresh news or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -347,10 +347,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-29T09:52:30Z",
+    "observed_at": "2026-11-29T13:11:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46249471828",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46266050305",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -1756,5 +1756,100 @@
     ],
     "published_links": {},
     "reason": "UFC334 Gane–Hokit recap concerns already-completed November14 event, not a new booking. Discovery report also older than two hours; skip recycled coverage."
+  },
+  "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489088/arman-tsarukyan-vs-henry-cejudo-headlines-rafs-first-2027-show-on-jan-23": {
+    "title": "Arman Tsarukyan vs. Henry Cejudo headlines RAF’s first 2027 show on Jan. 23",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489088/arman-tsarukyan-vs-henry-cejudo-headlines-rafs-first-2027-show-on-jan-23"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling booking/result coverage outside MMA fight-news scope; no MMA booking inferred."
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSmZBMXZVZE5aNHEtZExqZndydXhEa3BJaVVXSXJsc3hVd1RrbHExd05wQ3dOTEZyMTJDRG0zUzY5amVPTHNDMnRSTXlDX2p4b3FjcVdXQ0dyakczQTdjZXFLNFpEV3NwZWRLNDVuM1p1c01JYkUydmpPTzVNcGxlM2RRUVcwZw?oc=5": {
+    "title": "Sarnavskiy: Volkov Deserves UFC Title Shot - Telecom Asia Sport",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSmZBMXZVZE5aNHEtZExqZndydXhEa3BJaVVXSXJsc3hVd1RrbHExd05wQ3dOTEZyMTJDRG0zUzY5amVPTHNDMnRSTXlDX2p4b3FjcVdXQ0dyakczQTdjZXFLNFpEV3NwZWRLNDVuM1p1c01JYkUydmpPTzVNcGxlM2RRUVcwZw?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Opinion about title-shot worthiness or teammate/coach policy; no confirmed new booking or team departure."
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMElpWjNXdEpuUHZESEdVYVpYS1UtWVR0cDk5T0JEQUJ4cW1XdnRQVU9GeV9GZk8zZTlUXzhaOHk5ZkN6RE1HcG9zTlExaVNsOTJxZm9reWxKWXkyczBna3ZQY3liNXJHeHFzMzAwbVFiZ3ZmdlRQZGxGSkFPVGNBZ1N6Zl92cV9ydHhZdXlhQjF2WGxXUlpjcldlLVlTRmZ2ZDFzSjM2cHNrTUwxUVVhbm4xU1VHSVFlNU4yMWVXdjNCTnNORGxoRkV3?oc=5": {
+    "title": "UFC Urged to Sign Ex-Kickboxing Champion After 78-Second TKO Win in MMA - EssentiallySports",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMElpWjNXdEpuUHZESEdVYVpYS1UtWVR0cDk5T0JEQUJ4cW1XdnRQVU9GeV9GZk8zZTlUXzhaOHk5ZkN6RE1HcG9zTlExaVNsOTJxZm9reWxKWXkyczBna3ZQY3liNXJHeHFzMzAwbVFiZ3ZmdlRQZGxGSkFPVGNBZ1N6Zl92cV9ydHhZdXlhQjF2WGxXUlpjcldlLVlTRmZ2ZDFzSjM2cHNrTUwxUVVhbm4xU1VHSVFlNU4yMWVXdjNCTnNORGxoRkV3?oc=5"
+    ],
+    "published_links": {},
+    "reason": "UFC signing advocacy around already-assessed 78-second regional finish; no confirmed contract. Original result remains held for conflicting event dates; no fresh corroboration in candidate."
+  },
+  "https://www.mmamania.com/ufc-news/489083/bummer-baisangur-susurkaev-out-ufc-335-damian-pinas-broken-foot": {
+    "title": "Bummer! UFC 335 loses bad-blood banger fight",
+    "status": "duplicate_published",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://www.mmamania.com/ufc-news/489083/bummer-baisangur-susurkaev-out-ufc-335-damian-pinas-broken-foot"
+    ],
+    "published_links": {
+      "x": "https://twitter.com/SpotlightEncoun/status/2126864481510629613"
+    },
+    "reason": "Same verified Susurkaev UFC335 withdrawal already published today.",
+    "story_id": "susurkaev-pinas-ufc335-injury-2026-11-28"
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUhOc3Y0ckhLWGExaVFSVXNqSGJOTjdpNkdlVGxQeEl0eVBIc2NaMnVLdkdONmNjdVVuWjVRamhEWkxUb2haLVVObzlCaU9VVjFsWDdPVGJjRVZBeWV4d2Z3WjM0OE5qdGU3a01jSnJXYUNfcmJKR01wTXJNVmxoUGowWE4wWTJfb01ORkdDdGk1Ri1KcVdFN1gyRGJ6WFNhdUhQZmZIUzVOUTU1QlZoMlVqOVZvYlZpbDhDNG5uY1h4aUN4akJ6VGF3?oc=5": {
+    "title": "Arman Tsarukyan Adds Another Former UFC Champion to His RAF Resume With Quick Anthony Pettis Win - BVM Sports",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUhOc3Y0ckhLWGExaVFSVXNqSGJOTjdpNkdlVGxQeEl0eVBIc2NaMnVLdkdONmNjdVVuWjVRamhEWkxUb2haLVVObzlCaU9VVjFsWDdPVGJjRVZBeWV4d2Z3WjM0OE5qdGU3a01jSnJXYUNfcmJKR01wTXJNVmxoUGowWE4wWTJfb01ORkdDdGk1Ri1KcVdFN1gyRGJ6WFNhdUhQZmZIUzVOUTU1QlZoMlVqOVZvYlZpbDhDNG5uY1h4aUN4akJ6VGF3?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling booking/result coverage outside MMA fight-news scope; no MMA booking inferred."
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEctanl2cFRvT2FibE13MFE2TVdqcE51TEwtMHMyNmpZQ1hiUGxBMGgzRFI4VDZvRjVfSjNiT1hvTUlPNzV6bGFsMk9kelBoZEI1SkZwb1A3UUxXZjNUQTM4NGd5c2puOVBraXhvTUtxeldISEhSUlF1TmI0N0s4NXQteGZndFY3d0txN0w3eFQwVjlPTXllNDRHa1ZTVjU4SVVfcG90Mms4Z3hNd3hJMkh6WEg1S0tjZXpCQkFickhSdy1yV0dsag?oc=5": {
+    "title": "“My farewell from the UFC” - Ex-champion Cody Garbrandt says one fight remains, targets February in Cleveland - Sportskeeda",
+    "status": "duplicate_published",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEctanl2cFRvT2FibE13MFE2TVdqcE51TEwtMHMyNmpZQ1hiUGxBMGgzRFI4VDZvRjVfSjNiT1hvTUlPNzV6bGFsMk9kelBoZEI1SkZwb1A3UUxXZjNUQTM4NGd5c2puOVBraXhvTUtxeldISEhSUlF1TmI0N0s4NXQteGZndFY3d0txN0w3eFQwVjlPTXllNDRHa1ZTVjU4SVVfcG90Mms4Z3hNd3hJMkh6WEg1S0tjZXpCQkFickhSdy1yV0dsag?oc=5"
+    ],
+    "published_links": {
+      "x": "https://twitter.com/SpotlightEncoun/status/2126417968850489557"
+    },
+    "reason": "Same February Cleveland farewell plans already published; no new confirmed booking."
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWM4eXVieXl5OVItUlZ2aHpxT3hoSmNLQUhuUnRhRTBhbnFicXQzbUR6d05ZSG54cHZWWUc2NDFNTDMzV1JncjVWUDAxQ2cwVjZqZTJURHkxQjMzQTFhRFlvdmpfemdZdkVpZldsRmRPcVpVN1YtY1hTSDdHTEliR2wwMVF5eTloYnFGVEloR3RmU2xIVXlwaDVrTllSMGtLb3pJaV9OQnplLVplMm04NTNuN1FQNzQ?oc=5": {
+    "title": "UFC 335 Main Card Suffers Setback as Fighter Pulls Out Due to Injury - EssentiallySports",
+    "status": "awaiting_primary_verification",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWM4eXVieXl5OVItUlZ2aHpxT3hoSmNLQUhuUnRhRTBhbnFicXQzbUR6d05ZSG54cHZWWUc2NDFNTDMzV1JncjVWUDAxQ2cwVjZqZTJURHkxQjMzQTFhRFlvdmpfemdZdkVpZldsRmRPcVpVN1YtY1hTSDdHTEliR2wwMVF5eTloYnFGVEloR3RmU2xIVXlwaDVrTllSMGtLb3pJaV9OQnplLVplMm04NTNuN1FQNzQ?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Older generic injury headline; no distinct new withdrawal identified. Related aggregator alias already held for insufficient article-body verification; no republication of known Susurkaev story."
+  },
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUVIOHk0R0pjbE9HUmxUUkNBWHRBTlVSdDlZWndST3lVbmRHVFpfWUZIbC1WTGlLcDBqbHNfbjF3QVZlU2V3WW5VODJYeHRRaTdWcm9ScFBBY2lfSDFLT2hkXzdDVGtaZS1QRS1HazBMdHdGNTlRbmVBUk82X1U4OUx1YThXTkh3aG9fa3Faa2NlajB5LVpaeUt2N1dleGVYbW1yWVEzTUh1VkEzZm5yTmktQ3duTVQtVG9VbGJFTDBfVkgyLXdrQjRSQ29xY00?oc=5": {
+    "title": "Ex-UFC champion says Eugene Bareman is \"going to steal this kid's dream\" by blocking Navajo Stirling's title shot - Sportskeeda",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUVIOHk0R0pjbE9HUmxUUkNBWHRBTlVSdDlZWndST3lVbmRHVFpfWUZIbC1WTGlLcDBqbHNfbjF3QVZlU2V3WW5VODJYeHRRaTdWcm9ScFBBY2lfSDFLT2hkXzdDVGtaZS1QRS1HazBMdHdGNTlRbmVBUk82X1U4OUx1YThXTkh3aG9fa3Faa2NlajB5LVpaeUt2N1dleGVYbW1yWVEzTUh1VkEzZm5yTmktQ3duTVQtVG9VbGJFTDBfVkgyLXdrQjRSQ29xY00?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Opinion about title-shot worthiness or teammate/coach policy; no confirmed new booking or team departure."
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHBQWkJGWGVYR1NvOEs5WmRuRkg2ek5nTm9lYkZtaXdWa2ItT3FVSk9HQndaN0FaQ1N6ejNZNS1UdzBQMmpGWWdqMHlGRUhDLTZQblhpTW9HU3N6Q1YzaHBYZG5neDFLZnllZUdwZFFDbHN5bzlZd3Rval9TRTR6X1l6TS10ZHZRQ3VpbnNQZ2JpNmhId1BsNTZQUFVVbzVKR2ZQRWE3U194SHFu?oc=5": {
+    "title": "Glover Teixeira Reflects On UFC Career In New Book - Yardbarker",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T13:11:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHBQWkJGWGVYR1NvOEs5WmRuRkg2ek5nTm9lYkZtaXdWa2ItT3FVSk9HQndaN0FaQ1N6ejNZNS1UdzBQMmpGWWdqMHlGRUhDLTZQblhpTW9HU3N6Q1YzaHBYZG5neDFLZnllZUdwZFFDbHN5bzlZd3Rval9TRTR6X1l6TS10ZHZRQ3VpbnNQZ2JpNmhId1BsNTZQUFVVbzVKR2ZQRWE3U194SHFu?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Syndicated book/career retrospective already assessed, no fresh meaningful fight development."
   }
 }
