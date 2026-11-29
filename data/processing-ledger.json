@@ -1156,7 +1156,7 @@
       "17:00",
       "22:00"
     ],
-    "counting": "News and editorial fallback combined; count this workflow only, including scheduled reservations. Unrelated gaming posts excluded.",
+    "counting": "Three independent scheduled slots plus additional confirmed news. Off-slot breaking news does not consume or suppress scheduled slots. Replies tracked separately.",
     "fallback_formats": [
       "verified MMA history/stat",
       "technical fighter analysis",
@@ -1165,7 +1165,14 @@
     "same_topic_cooldown_days": 30,
     "minimum_filler_spacing_hours": 3,
     "no_backfill": true,
-    "notes": "Existing recurring task checks publishing windows; exact execution timing is not guaranteed. Verified news takes priority. Preserve all prior publication links."
+    "notes": "User corrected capped combined model. Preserve historical publications; no catch-up burst. Required factual, duplicate, photo-rights and disclosure checks unchanged.",
+    "scheduled_daily_slots": [
+      "11:00",
+      "17:00",
+      "22:00"
+    ],
+    "confirmed_news_daily_cap": null,
+    "advance_preparation": "Prepare before slots and reserve through Buffer customScheduled/dueAt; verify sent afterward."
   },
   "https://www.mmafighting.com/ufc/523190/anything-but-fighting-glover-teixeira-wrote-his-first-book-reflects-on-career-highs-and-lows": {
     "title": "Anything but fighting: Glover Teixeira wrote his first book, reflects on career highs and lows",
@@ -1383,7 +1390,17 @@
           "published_at": "2026-11-29T02:25:53.610Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2126865198724079875"
         }
-      ]
+      ],
+      "policy_correction": {
+        "at": "2026-11-29T17:27:38Z",
+        "historical_morning_news": "Two morning news posts remain sent historical records, now classified as additional news rather than fulfilled11:00/17:00 slots.",
+        "scheduled_slots": {
+          "11:00": "missed_under_previous_counting_policy",
+          "17:00": "missed_under_previous_counting_policy",
+          "22:00": "not_published_as_of_policy_correction"
+        },
+        "notes": "Do not backfill missed slots in a burst. Check current due slot for safe content and cleared-photo assets; report actual blocker if blocked."
+      }
     }
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjlOQk56bUdLS0tmcl9NNWs1d2w1R3JJMzZHTElmQjg4eTVCbXl5WnIyWGdqS3F3dFRlWVl5NlhpSERjT09uVGRPSDJ2WU9DVzF4dmNSa1lnNFRrcjA1aHMwWmRxc1NlZlUydmVnQnRZX25xbC1tdjBWTGJOQ0ozcnJfME43OFpiTHpDVEtyYlByVnhTY1o1T1lOLWhrQQ?oc=5": {
