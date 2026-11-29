@@ -1372,6 +1372,12 @@
           "buffer_post_id": "6b0b8c855d4376bde3f817bb",
           "published_at": "2026-11-29T02:23:02.576Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2126864481510629613"
+        },
+        {
+          "story_id": "vucenic-davies-cw215-title-2026-11-28",
+          "status": "reserved",
+          "slot": 2,
+          "source_key": "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/"
         }
       ]
     }
@@ -1402,5 +1408,25 @@
     "published_at": "2026-11-29T02:23:02.576Z",
     "publishing_route": "Buffer; get_post verified status sent and externalLink",
     "reason": "Same verified Susurkaev withdrawal, published once using original source identity."
+  },
+  "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/": {
+    "story": "Jordan Vucenic wins Cage Warriors lightweight title",
+    "story_id": "vucenic-davies-cw215-title-2026-11-28",
+    "status": "publishing_reserved",
+    "content_type": "confirmed_news",
+    "local_publication_date": "2026-11-29",
+    "consumed_daily_slot": 2,
+    "assessed_at": "2026-11-29T02:25:21.967Z",
+    "sources": [
+      "https://x.com/CageWarriors/status/2126803677377896484",
+      "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/",
+      "https://cagewarriors.com/cw-215-manchester-final-card-broadcast-times/"
+    ],
+    "verification": "Promotion X post Nov28 22:21Z confirms Vucenic two-weight champion. Official fight-week card confirms lightweight title vs Ieuan Davies, Saturday Manchester; original MMA Junkie Matthew Wells report Nov29 01:30Z confirms Nov28 CW215, 53-second TKO. Historical featherweight title then new lightweight title; no concurrent-title or UFC re-signing claim.",
+    "poster_path": "assets/posters/vucenic-cw215-title.png",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/8b719d3b222979f03662707aaecb4140164dab83/assets/posters/vucenic-cw215-title.png",
+    "x_caption": "🏆 53 seconds! Jordan Vucenic stops Ieuan Davies to win the Cage Warriors lightweight title—adding to his past featherweight crown. 🔥\nhttps://x.com/CageWarriors/status/2126803677377896484\n#CW215 #MMA\nShould he defend the belt or chase a UFC return?",
+    "inspection": "1600x900, names/result/date and likeness inspected against official UFC headshot; exact publisher logo composited; Cage Warriors identification, no UFC logo.",
+    "published_links": {}
   }
 }
