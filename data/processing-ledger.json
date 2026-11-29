@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T05:54:10Z",
+    "checked_at": "2026-11-29T07:15:00Z",
     "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-29T04:43:38.233162+00:00",
-    "queue_age_minutes": 71,
+    "queue_checked_at": "2026-11-29T07:14:29.722152+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 134,
-    "assessed": 0,
+    "queue_count": 141,
+    "assessed": 7,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
-    "notes": "All 134 candidates assessed; collector report within two hours and no feed errors. Two MMA posts sent today consume first two daily slots; no filler due at local10:54. No new qualifying news or actionable blocker."
+    "notes": "Recovered stale collector via successful manual workflow; known schedule limitation unchanged. Seven unprocessed candidates assessed: wrestling/out-of-scope or old commentary; aggregator injury headline not corroborated as distinct new development. Two news posts already consume first two daily slots. No filler due at local12:15, no new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -347,10 +347,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-29T04:44:00Z",
+    "observed_at": "2026-11-29T07:15:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46226045548",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46237066829",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -1606,5 +1606,76 @@
     ],
     "published_links": {},
     "reason": "Speculative opponent suggestion, no confirmed booking; also older than two hours."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OWVJ2NlBIeWw4VXIwQW5TdmduNkZuN2pvZzlmRVdLWlNXOGRDTkk4aVA5d19QcjVpcnVRSElocDlmb3hHR0F5Yk9oZ2RtVVRSMjZJ?oc=5": {
+    "title": "UFC 335 Main Card Suffers Setback as Fighter Pulls Out Due to Injury - شبكة تواصل الإخبارية",
+    "assessed_at": "2026-11-29T07:15:00Z",
+    "status": "awaiting_primary_verification",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OWVJ2NlBIeWw4VXIwQW5TdmduNkZuN2pvZzlmRVdLWlNXOGRDTkk4aVA5d19QcjVpcnVRSElocDlmb3hHR0F5Yk9oZ2RtVVRSMjZJ?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Generic aggregator injury headline: targeted title lookup returned unrelated pages with navigation mention, not article body or named fighter. No distinct new withdrawal verified; do not publish or assume a second injury. Susurkaev withdrawal already published separately.",
+    "related_published_story": "susurkaev-pinas-ufc335-injury-2026-11-28"
+  },
+  "https://www.mmafighting.com/raf-wrestling/523815/henry-cejudo-vs-arman-tsarukyan-headlines-raf-17": {
+    "title": "Henry Cejudo vs. Arman Tsarukyan headlines RAF 17",
+    "assessed_at": "2026-11-29T07:15:00Z",
+    "status": "not_selected",
+    "sources": [
+      "https://www.mmafighting.com/raf-wrestling/523815/henry-cejudo-vs-arman-tsarukyan-headlines-raf-17"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling result, live coverage or wrestling booking outside MMA fight-news scope; no MMA booking inferred."
+  },
+  "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489076/highlights-henry-cejudo-exacts-revenge-smokes-song-yadong-11-0-at-raf-15": {
+    "title": "Highlights! Henry Cejudo exacts revenge, smokes Song Yadong 11-0 at RAF 15",
+    "assessed_at": "2026-11-29T07:15:00Z",
+    "status": "not_selected",
+    "sources": [
+      "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489076/highlights-henry-cejudo-exacts-revenge-smokes-song-yadong-11-0-at-raf-15"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling result, live coverage or wrestling booking outside MMA fight-news scope; no MMA booking inferred."
+  },
+  "https://www.mmamania.com/latest-news/488849/highlights-arman-tsarukyan-destroys-former-ufc-champion-anthony-pettis-with-42-second-pin-raf-15-video-results": {
+    "title": "Highlights! Arman Tsarukyan destroys former UFC champion Anthony Pettis with 42-second pin | RAF 15",
+    "assessed_at": "2026-11-29T07:15:00Z",
+    "status": "not_selected",
+    "sources": [
+      "https://www.mmamania.com/latest-news/488849/highlights-arman-tsarukyan-destroys-former-ufc-champion-anthony-pettis-with-42-second-pin-raf-15-video-results"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling result, live coverage or wrestling booking outside MMA fight-news scope; no MMA booking inferred."
+  },
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWmFlUTlwSjMyZGpvellmNU83RHVvNFpxVjZ6NGZWMHRTbzNhS0d1dUtoX1R6eC1XcnNoTlcyOHpYSkx6YlRlYVBuLWl2WU12TWZtSHpfU0dJZEIzeFZWTFlxaXMxVEpucmkzSy0ycFRod1l0QVFvQ0VvZmE1Uk1uTmZ4ZHFMdllFRVplOERFRTdkcWp3SnN4dnNzNjh3dmsyWjFpOWNfWG1lSThjMGZOY2d5MUN1OWtJbTl6X3V5M2RGTjRRQTh3VDJ0dU40aHl0Y1lVMFV6ZFFUejdzdGRIMg?oc=5": {
+    "title": "RAF 15 live stream results, discussion and video highlights | Cejudo vs. Song - MMA Mania",
+    "assessed_at": "2026-11-29T07:15:00Z",
+    "status": "not_selected",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWmFlUTlwSjMyZGpvellmNU83RHVvNFpxVjZ6NGZWMHRTbzNhS0d1dUtoX1R6eC1XcnNoTlcyOHpYSkx6YlRlYVBuLWl2WU12TWZtSHpfU0dJZEIzeFZWTFlxaXMxVEpucmkzSy0ycFRod1l0QVFvQ0VvZmE1Uk1uTmZ4ZHFMdllFRVplOERFRTdkcWp3SnN4dnNzNjh3dmsyWjFpOWNfWG1lSThjMGZOY2d5MUN1OWtJbTl6X3V5M2RGTjRRQTh3VDJ0dU40aHl0Y1lVMFV6ZFFUejdzdGRIMg?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling result, live coverage or wrestling booking outside MMA fight-news scope; no MMA booking inferred."
+  },
+  "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489041/highlights-cody-garbrandt-blanks-sergio-pettis-at-raf-15-set-to-collide-with-merabs-viral-buddy": {
+    "title": "Highlights! Cody Garbrandt blanks Sergio Pettis at RAF 15, set to collide with Merab’s viral buddy",
+    "assessed_at": "2026-11-29T07:15:00Z",
+    "status": "not_selected",
+    "sources": [
+      "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489041/highlights-cody-garbrandt-blanks-sergio-pettis-at-raf-15-set-to-collide-with-merabs-viral-buddy"
+    ],
+    "published_links": {},
+    "reason": "Freestyle wrestling result, live coverage or wrestling booking outside MMA fight-news scope; no MMA booking inferred."
+  },
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeU5BdUM4cDE1Y0FlN01FaFNyZDZQdkZUaDNmUUhOQ0stSzJ6M0VmZkpxbGFHTDhKanltT3J6VlZ6NlNRWUc0TDlNR3BkMndaUzJsR0otX0ZHQ0NrTVlER09JeE82cmlVLW8yLUs4WU1ic0xORzl1WDJQYTNBSXlmdWxyVzJQRmpHcThrb2R5aUQ5UVp1Tmd4Mi0xZnhmVGtQVndTeXNsVnVfZUFmUTJZVzlZMHlxZUExX0xJZVZfUVZKSzBHbFU0MWVSZTdnRmh1SHFrUkY0MDBDdkxTcklz?oc=5": {
+    "title": "Joe Rogan Points to a Major Reason 13x Jiu-Jitsu World Champion Failed in UFC - NewsBreak: Local News & Alerts",
+    "assessed_at": "2026-11-29T07:15:00Z",
+    "status": "not_selected",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeU5BdUM4cDE1Y0FlN01FaFNyZDZQdkZUaDNmUUhOQ0stSzJ6M0VmZkpxbGFHTDhKanltT3J6VlZ6NlNRWUc0TDlNR3BkMndaUzJsR0otX0ZHQ0NrTVlER09JeE82cmlVLW8yLUs4WU1ic0xORzl1WDJQYTNBSXlmdWxyVzJQRmpHcThrb2R5aUQ5UVp1Tmd4Mi0xZnhmVGtQVndTeXNsVnVfZUFmUTJZVzlZMHlxZUExX0xJZVZfUVZKSzBHbFU0MWVSZTdnRmh1SHFrUkY0MDBDdkxTcklz?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Retrospective technical commentary from older reporting; not a fresh meaningful announcement."
   }
 }
