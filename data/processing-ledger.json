@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T19:49:00Z",
+    "checked_at": "2026-11-29T21:37:00Z",
     "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-29T19:24:04.705194+00:00",
-    "queue_age_minutes": 25,
+    "queue_checked_at": "2026-11-29T21:34:10.847820+00:00",
+    "queue_age_minutes": 3,
     "feed_errors": [],
-    "queue_count": 171,
-    "assessed": 8,
+    "queue_count": 178,
+    "assessed": 7,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
-    "notes": "Eight new candidates assessed as duplicate withdrawal/results, signing demand, routine training or commentary; no fresh meaningful news. Advanced next11:00 editorial research: Silva UFC126 facts verified against two primary UFC pages, licensed real-photo candidate inspected and caption drafted. Artwork/font unresolved, not scheduled or counted. No repeated font/reply blocker alert."
+    "notes": "Seven newly collected candidates assessed as opinion, speculative rematch commentary or syndication of already-published news. No fresh meaningful qualifying news. Existing Silva history draft remains facts/photo verified, artwork pending typography match. Adobe font searches returned off-target candidates; no exact font or locked template claimed. Known typography and reply capability blockers unchanged; no repeated alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -347,10 +347,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-29T17:54:00Z",
+    "observed_at": "2026-11-29T21:37:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46292119771",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46312860656",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -2008,6 +2008,11 @@
       "treatment": "Fixed rightward oblique about12.4 degrees",
       "result": "Heavy condensed visual candidate rendered and compared with Vucenic; not established as exact source font. No approval/locked-font claim or publication.",
       "local_preview": "/tmp/font-candidate.png"
+    },
+    "last_search": {
+      "checked_at": "2026-11-29T21:37:00Z",
+      "provider": "Adobe Fonts",
+      "result": "Heavy condensed italic search and Impact-name search returned off-target catalog results; not established as approved reference match. No replacement selected."
     }
   },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkRfcS1VTXY3ZWVqeUl2WkZFWnZJV0hudjQ1dUlpTlZLSGN4VU1QcERHTG1DSFJvcEZoUFgzcDdqbnZ0elUxUEVmcXlxZ284a1BMUW5lc3BBNjJEenR3UjRqQzV5RE96N1A4c0xtYnoxcE1RLVFlOEs1clZQOGNPUmZQVEt0MW16aE5XQTl2MFVkcnU1ZDZhd0JvNGhQUVk?oc=5": {
@@ -2104,7 +2109,7 @@
       "https://www.ufc.com/news/spider-bites-back-anderson-silva-kos-belfort"
     ],
     "verification": "UFC official result R1 3:25 KO/TKO; contemporary UFC Thomas Gerbasi report Feb5 2011 explicitly describes front kick followed by ground punches. Do not imply stoppage occurred at instant of kick or claim a changing record.",
-    "x_caption_draft": "🥋 MMA HISTORY: Anderson Silva’s front kick dropped Vitor Belfort at UFC 126. The finish came at 3:25 of round one on Feb. 5, 2011. 🔥\nhttps://www.ufc.com/event/ufc-126\n#UFC #MMAHistory\nSilva’s front kick or his Forrest Griffin finish—which was better?",
+    "x_caption_draft": "🥋 MMA HISTORY: Anderson Silva’s front kick dropped Vitor Belfort at UFC 126. The finish came at 3:25 of round one on Feb. 5, 2011. 🔥\nhttps://www.ufc.com/event/ufc-126\n#UFC #MMAHistory\nWhat made Silva’s front kick so hard to read?",
     "photo_candidate": {
       "source": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_with_Anderson_Silva.jpg",
       "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Dilma_Rousseff_with_Anderson_Silva.jpg",
@@ -2120,5 +2125,75 @@
     },
     "poster_status": "Not built; typography match remains unresolved, as already disclosed. No Buffer reservation or publication.",
     "published_links": {}
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFhfRnNPZlhkcWZEcTIzeFNKbk9qeHhsOTdqejVFVkVCcTFnd0l2T3N0TW40d2RUanZYeDNMV1RpT1RMU1R5WkxnYTNwRFh1NnVMWDZUUDhwajhnTy1aSEFMWG5FU3l2Y3djOFpVTEVxb0FFdVQ3NnRKc0xXRGZpZWVaRUFWbEV4U21jSVo5NXFkQmZ4b0laamhvdU9wdUJEanM5b0FKMnRySDNaYm4tZXp4Y0tWQXM?oc=5": {
+    "title": "Navajo Stirling must fight Carlos Ulberg for the title - MMA Sucka",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T21:37:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFhfRnNPZlhkcWZEcTIzeFNKbk9qeHhsOTdqejVFVkVCcTFnd0l2T3N0TW40d2RUanZYeDNMV1RpT1RMU1R5WkxnYTNwRFh1NnVMWDZUUDhwajhnTy1aSEFMWG5FU3l2Y3djOFpVTEVxb0FFdVQ3NnRKc0xXRGZpZWVaRUFWbEV4U21jSVo5NXFkQmZ4b0laamhvdU9wdUJEanM5b0FKMnRySDNaYm4tZXp4Y0tWQXM?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Opinion advocating a title matchup; no confirmed booking."
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTAtYnlsVDZjYzVpdVBtOTB1S0pDX09Sd1Z3Z1ZQTEItQjItN0tyYVBKZmdaMkpzX1lvOGtndV9UOGg0ME1oWWFvLTM3MUJyNC1mUmRVU2wyam9hbnVmSkxLblJzRjhZNHYtcmFFY1RzT1NJNEhkYTNGeDR3cElOUm5sSHZ4R21CaGk4YnBTdkZNUXNZWGZBTEgwSlM5MFNpbmNWOWwxMmt4Q3RF0gGyAUFVX3lxTE8yeC1kaWtGeWZLbXU3WDBXenBwRTY4aldZaWd0LUtDZzViUHRhNk9QRDRwT3Z5NWFMRTNfR1FhbzJxU01yTFg0NzI3aVd1bVBJbDNQUnhwRUp3anptMFYxZ0xWWGgwTjl0c3dJLUZveTZfbEd5LXJFWk1PR3duUlBzWElSQlVBUExoTDk0OVdJNWhvbmZPMmllOGo1RTJINFhEeUpDREV6R0hwSG0yeUhtMnc?oc=5": {
+    "title": "Damian Pinas unloads on Baisangur Susurkaev over UFC 335 withdrawal - Sherdog",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T21:37:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTAtYnlsVDZjYzVpdVBtOTB1S0pDX09Sd1Z3Z1ZQTEItQjItN0tyYVBKZmdaMkpzX1lvOGtndV9UOGg0ME1oWWFvLTM3MUJyNC1mUmRVU2wyam9hbnVmSkxLblJzRjhZNHYtcmFFY1RzT1NJNEhkYTNGeDR3cElOUm5sSHZ4R21CaGk4YnBTdkZNUXNZWGZBTEgwSlM5MFNpbmNWOWwxMmt4Q3RF0gGyAUFVX3lxTE8yeC1kaWtGeWZLbXU3WDBXenBwRTY4aldZaWd0LUtDZzViUHRhNk9QRDRwT3Z5NWFMRTNfR1FhbzJxU01yTFg0NzI3aVd1bVBJbDNQUnhwRUp3anptMFYxZ0xWWGgwTjl0c3dJLUZveTZfbEd5LXJFWk1PR3duUlBzWElSQlVBUExoTDk0OVdJNWhvbmZPMmllOGo1RTJINFhEeUpDREV6R0hwSG0yeUhtMnc?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Reaction to already-published Susurkaev withdrawal; unchanged story and minor commentary."
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVJ2QzNXM21uZUF0b1BLSURpU3E0aUVLOGYtSmJDdjBXSEtKakJVTzk0amgtR2hmOVYzWS00RC0tQmdzbWhRRmYtckxzcF96UWxxTS00TXpQM0gtcFpBZWZfSEdqSkwzUTQ3VDZMQ1RhY2FtSENaNEJIUWlMb1lKMzU5TUxmLXdFa0R4eE9TRktPMGZLQW90anJsbzAxNXVWbWtnX0hmWmtEZ3FxMk1r0gG0AUFVX3lxTE55bDlxWHpRTDI2aVVaOTdTcHNyUDBMeDhHbm1mR2xQS2hsVUlnaUV3TVFSNTZLX3dzN3hLeVgwellpZ19HeWhYZkoxa3NBaFZlVGFhZnpEYWF0bDNpNmpULUdnUGZlLTRkM0VyakRSdWpQU3ZyNkViX3BucWNBUlhSbWIwazBrUWc2aDdIcUxZdEFuOUtIR0xYVzZEdjFzYWd4OXY4QXJJXzVYMlJxQ2djRTVXYQ?oc=5": {
+    "title": "Cody Garbrandt plans to retire after one final UFC fight in Cleveland - Sherdog",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T21:37:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVJ2QzNXM21uZUF0b1BLSURpU3E0aUVLOGYtSmJDdjBXSEtKakJVTzk0amgtR2hmOVYzWS00RC0tQmdzbWhRRmYtckxzcF96UWxxTS00TXpQM0gtcFpBZWZfSEdqSkwzUTQ3VDZMQ1RhY2FtSENaNEJIUWlMb1lKMzU5TUxmLXdFa0R4eE9TRktPMGZLQW90anJsbzAxNXVWbWtnX0hmWmtEZ3FxMk1r0gG0AUFVX3lxTE55bDlxWHpRTDI2aVVaOTdTcHNyUDBMeDhHbm1mR2xQS2hsVUlnaUV3TVFSNTZLX3dzN3hLeVgwellpZ19HeWhYZkoxa3NBaFZlVGFhZnpEYWF0bDNpNmpULUdnUGZlLTRkM0VyakRSdWpQU3ZyNkViX3BucWNBUlhSbWIwazBrUWc2aDdIcUxZdEFuOUtIR0xYVzZEdjFzYWd4OXY4QXJJXzVYMlJxQ2djRTVXYQ?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Syndication of already-published retirement plans; no new confirmed booking."
+  },
+  "https://www.mmafighting.com/ufc/523921/justin-gaethje-ilia-topuria-has-no-chance-of-getting-ufc-championship-rematch-next": {
+    "title": "Justin Gaethje: Ilia Topuria ‘has no chance’ of getting UFC championship rematch next",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T21:37:00Z",
+    "sources": [
+      "https://www.mmafighting.com/ufc/523921/justin-gaethje-ilia-topuria-has-no-chance-of-getting-ufc-championship-rematch-next"
+    ],
+    "published_links": {},
+    "reason": "Fighter's opinion on a possible rematch; not a confirmed booking or event change."
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzNWX29COHRlZkFsNFd2QUxFZV9mQnhUanotVVhJQmhqektzamFUT3J3R0Z2UldfOFZrWlFhNC1JOWY3dV92SWN6VFBQR2N0UGxPdW5tQ2pvMjJTU3l1OGxyY0VvTERtbTVqdTBHZEZwR2RsaDY3RWtubWpRZWRkYnM4cV90M1RQVEtBaFhuZEk5X2szMUg1RXJJR3NRYmx4RkNHVXBic3RRN0V4UkxiYzRfYkJoVlJXSzZPZmZB?oc=5": {
+    "title": "Justin Gaethje: Ilia Topuria ‘has no chance’ of getting UFC championship rematch next - MMA Fighting",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T21:37:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzNWX29COHRlZkFsNFd2QUxFZV9mQnhUanotVVhJQmhqektzamFUT3J3R0Z2UldfOFZrWlFhNC1JOWY3dV92SWN6VFBQR2N0UGxPdW5tQ2pvMjJTU3l1OGxyY0VvTERtbTVqdTBHZEZwR2RsaDY3RWtubWpRZWRkYnM4cV90M1RQVEtBaFhuZEk5X2szMUg1RXJJR3NRYmx4RkNHVXBic3RRN0V4UkxiYzRfYkJoVlJXSzZPZmZB?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Fighter's opinion on a possible rematch; not a confirmed booking or event change."
+  },
+  "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489120/real-american-freestyle-has-become-purgatory-for-inactive-ufc-fighters": {
+    "title": "Real American Freestyle has become Purgatory for inactive UFC fighters",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T21:37:00Z",
+    "sources": [
+      "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489120/real-american-freestyle-has-become-purgatory-for-inactive-ufc-fighters"
+    ],
+    "published_links": {},
+    "reason": "Opinion about UFC inactivity and wrestling participation; no selected meaningful confirmed MMA development."
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemtfNDg3Tm1oYnQ1Z2xWMFRJY2lPOVQ3TzhMQkRONDdYX0dnRGVNZkZCMDhaWkQ0bEp4YnZrQng4S2l6S2FCRzFISXpiSlBXMGFPUVBCQV82OVFEXzJ2N2VwbWFBVWszRU9LTURHa0lxaGF1SEFKcUNidDYwUTAycXhZdE5nclFF?oc=5": {
+    "title": "Video: UFC vet Jordan Vucenic scores vicious TKO to win second Cage Warriors title - Yahoo Sports",
+    "status": "not_selected",
+    "assessed_at": "2026-11-29T21:37:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemtfNDg3Tm1oYnQ1Z2xWMFRJY2lPOVQ3TzhMQkRONDdYX0dnRGVNZkZCMDhaWkQ0bEp4YnZrQng4S2l6S2FCRzFISXpiSlBXMGFPUVBCQV82OVFEXzJ2N2VwbWFBVWszRU9LTURHa0lxaGF1SEFKcUNidDYwUTAycXhZdE5nclFF?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Syndication of already-published Vucenic CW215 result; duplicate story."
   }
 }
