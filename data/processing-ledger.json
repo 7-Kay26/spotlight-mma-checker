@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T21:37:00Z",
+    "checked_at": "2026-11-29T22:37:25Z",
     "local_date": "2026-11-30",
     "queue_checked_at": "2026-11-29T21:34:10.847820+00:00",
-    "queue_age_minutes": 3,
+    "queue_age_minutes": 63,
     "feed_errors": [],
     "queue_count": 178,
-    "assessed": 7,
+    "assessed": 0,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
-    "notes": "Seven newly collected candidates assessed as opinion, speculative rematch commentary or syndication of already-published news. No fresh meaningful qualifying news. Existing Silva history draft remains facts/photo verified, artwork pending typography match. Adobe font searches returned off-target candidates; no exact font or locked template claimed. Known typography and reply capability blockers unchanged; no repeated alert."
+    "notes": "Queue unchanged and fully assessed; collector under two hours old, no feed errors. No publication due now. Advanced typography comparison with licensed Roboto Condensed Black Italic versus master and Anton candidate; Roboto appears materially wider and is not a match. Silva history remains fact-verified draft, not scheduled or counted. Known typography and reply capability blockers unchanged; no repeated alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -2001,7 +2001,7 @@
     "exact_font_file_verified": false,
     "reported_in_chat": true,
     "notes": "Continue comparison of letter widths/stroke weight and secondary type against Vucenic raster. Do not substitute rejected Barlow or claim original editable font identified. No new user action requested; known typography status unchanged.",
-    "reviewed_at": "2026-11-29T18:44:16Z",
+    "reviewed_at": "2026-11-29T22:37:25Z",
     "candidate_review": {
       "family": "Anton Regular",
       "source": "https://github.com/google/fonts/tree/main/ofl/anton",
@@ -2013,6 +2013,13 @@
       "checked_at": "2026-11-29T21:37:00Z",
       "provider": "Adobe Fonts",
       "result": "Heavy condensed italic search and Impact-name search returned off-target catalog results; not established as approved reference match. No replacement selected."
+    },
+    "additional_candidate_review": {
+      "family": "Roboto Condensed",
+      "weight_style": "Black Italic (wght 900)",
+      "source": "https://github.com/google/fonts/tree/main/ofl/robotocondensed",
+      "result": "Rendered beside equal-height master lettering; materially wider, does not meet matching letter-shape/proportion requirement. Rejected for house-font lock.",
+      "local_preview": "/tmp/compare-new.png"
     }
   },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkRfcS1VTXY3ZWVqeUl2WkZFWnZJV0hudjQ1dUlpTlZLSGN4VU1QcERHTG1DSFJvcEZoUFgzcDdqbnZ0elUxUEVmcXlxZ284a1BMUW5lc3BBNjJEenR3UjRqQzV5RE96N1A4c0xtYnoxcE1RLVFlOEs1clZQOGNPUmZQVEt0MW16aE5XQTl2MFVkcnU1ZDZhd0JvNGhQUVk?oc=5": {
