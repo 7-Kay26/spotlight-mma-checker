@@ -1,75 +1,75 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-11-29T04:43:38.233162+00:00
+Checked: 2026-11-29T07:14:29.722152+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## RAF 15 Highlights! Arman Cancels ‘Showtime’ With 42-Second Pin - MMA Mania
+## UFC 335 Main Card Suffers Setback as Fighter Pulls Out Due to Injury - شبكة تواصل الإخبارية
 
-Source: Google News MMA discovery | Published: 2026-11-29T04:40:00+00:00
+Source: Google News MMA discovery | Published: 2026-11-29T06:07:47+00:00
 
-https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM0gwQ2tmUzFGNndhU3p1QWRQMlpBTWd3akd6OVJMNmJCXzl3M2RmYzdnTWJOdFJmeWVteWpwNjBfX2lvYWJZVERHbFVuM0d2NFgwNVY0SC14TVFGN2dVUXpPajhMYkhEVzA0QVo5NThRRld4S2VpZHMyNEhlcFkxMWdZczg2SVdlUnhnZ0RrREJENG82X1JDMTc2Y0lpWWprbFZwZWlzdVNoMDdRMHNlMURNNklMTnVPS2I1aEhkMm9Zcy1pV3Nzd3ppTkFHVzI3VDdmajkyR3JIOXViTGVRdEFidHpyZFNZa1E?oc=5
+https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OWVJ2NlBIeWw4VXIwQW5TdmduNkZuN2pvZzlmRVdLWlNXOGRDTkk4aVA5d19QcjVpcnVRSElocDlmb3hHR0F5Yk9oZ2RtVVRSMjZJ?oc=5
 
-> RAF 15 Highlights! Arman Cancels ‘Showtime’ With 42-Second Pin MMA Mania
-
-Status: needs verification
-
-## RAF 15 live blog: Henry Cejudo vs. Song Yadong
-
-Source: MMA Fighting | Published: 2026-11-29T04:25:26+00:00
-
-https://www.mmafighting.com/raf-wrestling/523684/raf-15-live-blog-henry-cejudo-vs-song-yadong
-
-> This is the live blog for Henry Cejudo vs. Song Yadong, the lightweight crossover title match on Saturday night at NOW Arena in Chicago. This is Cejudo’s fourth RAF match and the first defense of the lightweight crossover championship that he won by pinning Merab Dvalishvili at RAF 12 in August. The former Olympic champion […]
+> UFC 335 Main Card Suffers Setback as Fighter Pulls Out Due to Injury شبكة تواصل الإخبارية
 
 Status: needs verification
 
-## RAF 15 results: Arman Tsarukyan pins Anthony Pettis just 45 seconds into opening round
+## Henry Cejudo vs. Arman Tsarukyan headlines RAF 17
 
-Source: MMA Fighting | Published: 2026-11-29T04:19:06+00:00
+Source: MMA Fighting | Published: 2026-11-29T05:12:23+00:00
 
-https://www.mmafighting.com/raf-wrestling/523816/raf-15-results-arman-tsarukyan-pins-anthony-pettis-just-45-seconds-into-opening-round
+https://www.mmafighting.com/raf-wrestling/523815/henry-cejudo-vs-arman-tsarukyan-headlines-raf-17
 
-> Arman Tsarukyan needed just 45 seconds to score a takedown and a pin to dispatch former UFC champion Anthony Pettis at RAF 15 on Saturday. It was a rapid fire sequence with Tsarukyan scoring a takedown and then putting Pettis’ shoulders the mat, which the referee immediately called to end the match. Afterwards, Tsarukyan acknowledged […]
-
-Status: needs verification
-
-## RAF 15 live blog: Arman Tsarukyan vs. Anthony Pettis
-
-Source: MMA Fighting | Published: 2026-11-29T04:12:14+00:00
-
-https://www.mmafighting.com/raf-wrestling/523689/raf-15-live-blog-arman-tsarukyan-vs-anthony-pettis
-
-> This is the live blog for Arman Tsarukyan vs. Anthony Pettis, the middleweight crossover title match on Saturday night at NOW Arena in Chicago. Considered by many to be the face of RAF, this is Tsarukyan’s eleventh match in RAF this year. The only setback Tsarukyan has suffered in his RAF career is a points […]
+> Arman Tsarukyan is still waiting for the call to fight for a UFC title, but he’ll get his chance to tangle with a two-time UFC champion on the RAF mats soon. On Saturday, following RAF 15, MMA Fighting’s Mike Heck confirmed with RAF co-founder Chad Bronstein that Tsarukyan is set to wrestle former UFC bantamweight […]
 
 Status: needs verification
 
-## UFC 335 Loses Main Card Fight to Injury 2 Weeks Before the Year's Last UFC Event - Yahoo Sports
+## Highlights! Henry Cejudo exacts revenge, smokes Song Yadong 11-0 at RAF 15
 
-Source: Google News MMA discovery | Published: 2026-11-29T00:36:00+00:00
+Source: MMA Mania | Published: 2026-11-29T05:11:44+00:00
 
-https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmtfZWtXNFBCV2VpSmpmMzRGZm1LcXNmRi00VHlYZzg2RjNIT1pUdXlwWXY1WVNWY0NqdWFjTDV1bFYwN2Y2b1MwdGFraWRfZ2RhV2YwZ2hXdGJJZmpYczA1VmxnbDdOcEdrUmNjTEtwYkZtc1pxbDdiaVU5NnVPTGFn?oc=5
+https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489076/highlights-henry-cejudo-exacts-revenge-smokes-song-yadong-11-0-at-raf-15
 
-> UFC 335 Loses Main Card Fight to Injury 2 Weeks Before the Year's Last UFC Event Yahoo Sports
-
-Status: needs verification
-
-## Full Video! Leben Outlasts Akiyama In Double Retirement Fight - MMA Mania
-
-Source: Google News MMA discovery | Published: 2026-11-28T08:00:00+00:00
-
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM0syWjNyWG9uUldEUDBlV3dLR2RSRHUwSXdWWnlSUjdlclE2WDAxUWtqNVVYMUtXQW1FVlFPb08xVVVNNWNRWlBJN1E2QVB1SE5IM0pXQ2FEaUVkUDR1NmJjZ0V0a0ZULV9JZjVUbVZCMGFwbUd6UHhabXlvMTl0S0xQR2hhTW81T0hpN0drWk5kUk1VTTVqLWItaUFSb281bWFkYzdUZUdkanFlVTktVG5QLWRKLUU5NVdEYWJvSktNNXVGc3ByMVBFdFZSeGNua1E1SXF3REhfdFF4bzhIMjdiajlib3M?oc=5
-
-> Full Video! Leben Outlasts Akiyama In Double Retirement Fight MMA Mania
+> Henry Cejudo got his revenge, and it was not remotely competitive. The former Ultimate Fighting Championship (UFC) two-division champion defended his Real American Freestyle (RAF) Lightweight crossover title last night (Sat., Nov. 28, 2026), steamrolling Song Yadong in the RAF 15 main event inside NOW Arena in Chicago, Illinois. Cejudo pitched a complete shutout, scoring […]
 
 Status: needs verification
 
-## Ex-UFC Champion Makes Bold Suggestion for Conor McGregor’s Next Opponent - Yahoo Sports
+## Highlights! Arman Tsarukyan destroys former UFC champion Anthony Pettis with 42-second pin | RAF 15
 
-Source: Google News MMA discovery | Published: 2026-11-28T06:14:00+00:00
+Source: MMA Mania | Published: 2026-11-29T04:40:22+00:00
 
-https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3Y4eHZvMXFxMnNMalZ5ZC1ielhYRDhpdnVCU1dZQ3JrRS1HRmZOM3FnbHBiVmdOd0RoWWpKWUlyVU9yUTlvNXVHN2htZndzUER1UE96Z0FRSXQxQnJuOE9nckJSTXVhZXhlV09MX3hiZ3FvSzVMcHo4cDBCSFRvejUzOEJBdw?oc=5
+https://www.mmamania.com/latest-news/488849/highlights-arman-tsarukyan-destroys-former-ufc-champion-anthony-pettis-with-42-second-pin-raf-15-video-results
 
-> Ex-UFC Champion Makes Bold Suggestion for Conor McGregor’s Next Opponent Yahoo Sports
+> Arman Tsarukyan captured another win on the wrestling mats last night (Sat., Nov. 28, 2026) at RAF 15 live on FOX Nation from Chicago, Illinois, pinning former UFC lightweight champion Anthony Pettis under a minute into their co-main event clash. Considering Tsarukyan’s wrestling pedigree and track record, most thought the UFC lightweight contender would be […]
+
+Status: needs verification
+
+## RAF 15 live stream results, discussion and video highlights | Cejudo vs. Song - MMA Mania
+
+Source: Google News MMA discovery | Published: 2026-11-29T04:24:00+00:00
+
+https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWmFlUTlwSjMyZGpvellmNU83RHVvNFpxVjZ6NGZWMHRTbzNhS0d1dUtoX1R6eC1XcnNoTlcyOHpYSkx6YlRlYVBuLWl2WU12TWZtSHpfU0dJZEIzeFZWTFlxaXMxVEpucmkzSy0ycFRod1l0QVFvQ0VvZmE1Uk1uTmZ4ZHFMdllFRVplOERFRTdkcWp3SnN4dnNzNjh3dmsyWjFpOWNfWG1lSThjMGZOY2d5MUN1OWtJbTl6X3V5M2RGTjRRQTh3VDJ0dU40aHl0Y1lVMFV6ZFFUejdzdGRIMg?oc=5
+
+> RAF 15 live stream results, discussion and video highlights | Cejudo vs. Song MMA Mania
+
+Status: needs verification
+
+## Highlights! Cody Garbrandt blanks Sergio Pettis at RAF 15, set to collide with Merab’s viral buddy
+
+Source: MMA Mania | Published: 2026-11-29T03:55:19+00:00
+
+https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489041/highlights-cody-garbrandt-blanks-sergio-pettis-at-raf-15-set-to-collide-with-merabs-viral-buddy
+
+> Cody Garbrandt still has some serious wrestling chops. The former Ultimate Fighting Championship (UFC) Bantamweight champion made his Real American Freestyle (RAF) debut tonight (Sat., Nov. 28, 2026), dominating former Bellator champion Sergio Pettis at RAF 15 inside NOW Arena in Chicago, Illinois. Garbrandt completely blanked Pettis, racing to an 11-0 technical fall at 1:28 […]
+
+Status: needs verification
+
+## Joe Rogan Points to a Major Reason 13x Jiu-Jitsu World Champion Failed in UFC - NewsBreak: Local News & Alerts
+
+Source: Google News MMA discovery | Published: 2026-11-28T07:34:35+00:00
+
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeU5BdUM4cDE1Y0FlN01FaFNyZDZQdkZUaDNmUUhOQ0stSzJ6M0VmZkpxbGFHTDhKanltT3J6VlZ6NlNRWUc0TDlNR3BkMndaUzJsR0otX0ZHQ0NrTVlER09JeE82cmlVLW8yLUs4WU1ic0xORzl1WDJQYTNBSXlmdWxyVzJQRmpHcThrb2R5aUQ5UVp1Tmd4Mi0xZnhmVGtQVndTeXNsVnVfZUFmUTJZVzlZMHlxZUExX0xJZVZfUVZKSzBHbFU0MWVSZTdnRmh1SHFrUkY0MDBDdkxTcklz?oc=5
+
+> Joe Rogan Points to a Major Reason 13x Jiu-Jitsu World Champion Failed in UFC NewsBreak: Local News & Alerts
 
 Status: needs verification
