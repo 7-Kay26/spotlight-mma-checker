@@ -1389,6 +1389,13 @@
           "buffer_post_id": "6b0b8d306deb644351fa2165",
           "published_at": "2026-11-29T02:25:53.610Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2126865198724079875"
+        },
+        {
+          "story_id": "rousey-zingano-ufc184-2015-02-28",
+          "status": "reserved",
+          "scheduled_slot": "22:00",
+          "source_key": "editorial:rousey-zingano-ufc184-14seconds",
+          "content_type": "mma_history"
         }
       ],
       "policy_correction": {
@@ -1919,5 +1926,40 @@
     ],
     "published_links": {},
     "reason": "Read original SI report: reflection on judging/style after Nov21 loss and hoped-for February/March return. No confirmed booking, rule change or division change."
+  },
+  "editorial:rousey-zingano-ufc184-14seconds": {
+    "story": "MMA HISTORY: Rousey submits Zingano in 14 seconds at UFC184",
+    "story_id": "rousey-zingano-ufc184-2015-02-28",
+    "content_type": "mma_history",
+    "status": "publishing_reserved",
+    "local_publication_date": "2026-11-29",
+    "scheduled_slot": "22:00",
+    "sources": [
+      "https://www.ufc.com/event/ufc-184"
+    ],
+    "verification": "Official UFC184 event record: Rousey winner over Zingano, R1 0:14 submission, Feb28 at Staples Center. UFC gallery captions identify Feb28 2015. Historical item explicitly labelled MMA HISTORY, no on-this-day or current-record superlative.",
+    "x_caption": "🥋 MMA HISTORY: Ronda Rousey submitted Cat Zingano in just 14 seconds at UFC 184 on Feb. 28, 2015. A title defense over in a flash. ⚡\nhttps://www.ufc.com/event/ufc-184\n#UFC #MMAHistory\nWhich Rousey submission was her most impressive?",
+    "poster_path": "assets/posters/rousey-ufc184-history.png",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/3067791201f74e4582e4398e74b00118336b0d79/assets/posters/rousey-ufc184-history.png",
+    "image_origin": {
+      "type": "real_photograph",
+      "source": "https://commons.wikimedia.org/wiki/File:Ronda_Rousey_retouch.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ronda_Rousey_retouch.jpg",
+      "creators": [
+        "PedroGaytan",
+        "Jdcollins13"
+      ],
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "edits": [
+        "Adobe subject cutout onto white",
+        "Adobe saturation -100 and contrast +15",
+        "uniform resize and editorial composition"
+      ],
+      "credit": "Creator names, source page, license URL and changes printed on poster",
+      "disclosure": "twitter.isAiGenerated false; actual photograph with ordinary non-generative edits, no reconstructed face/body"
+    },
+    "inspection": "Text, date, finish time, real likeness, credit legibility and exact original publisher logo verified. 1600x900 spacious single-fighter layout.",
+    "published_links": {}
   }
 }
