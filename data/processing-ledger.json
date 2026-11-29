@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T01:12:31Z",
+    "checked_at": "2026-11-29T02:26:22.317Z",
     "local_date": "2026-11-29",
-    "queue_checked_at": "2026-11-28T23:24:47.623806+00:00",
-    "queue_age_minutes": 108,
+    "queue_checked_at": "2026-11-29T02:17:51.095398+00:00",
     "feed_errors": [],
-    "assessed": 0,
-    "published": 0,
+    "queue_count": 127,
+    "assessed": 8,
+    "published": 2,
     "editorial_slot_due": false,
-    "next_editorial_window_local": "2026-11-29T11:00:00+05:00",
-    "notes": "All 119 queued candidates already assessed. Collector report within freshness threshold, no feed errors. Local06:12 precedes first editorial window; no backfill. No new qualifying news or actionable blocker."
+    "next_editorial_window_local": "2026-11-29T22:00:00+05:00",
+    "notes": "Two fresh meaningful news stories verified using primary statements and original reports, published via Buffer; 2/3 daily MMA slots consumed. No filler catch-up. Remaining queue opinion, wrestling/lifestyle or recycled article. All current candidates assessed."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +346,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-28T23:25:17Z",
+    "observed_at": "2026-11-29T02:26:22.317Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46201468317",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46215102490",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -1375,9 +1375,12 @@
         },
         {
           "story_id": "vucenic-davies-cw215-title-2026-11-28",
-          "status": "reserved",
+          "status": "sent",
           "slot": 2,
-          "source_key": "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/"
+          "source_key": "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/",
+          "buffer_post_id": "6b0b8d306deb644351fa2165",
+          "published_at": "2026-11-29T02:25:53.610Z",
+          "live_x_link": "https://twitter.com/SpotlightEncoun/status/2126865198724079875"
         }
       ]
     }
@@ -1412,7 +1415,7 @@
   "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/": {
     "story": "Jordan Vucenic wins Cage Warriors lightweight title",
     "story_id": "vucenic-davies-cw215-title-2026-11-28",
-    "status": "publishing_reserved",
+    "status": "x_published",
     "content_type": "confirmed_news",
     "local_publication_date": "2026-11-29",
     "consumed_daily_slot": 2,
@@ -1427,6 +1430,106 @@
     "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/8b719d3b222979f03662707aaecb4140164dab83/assets/posters/vucenic-cw215-title.png",
     "x_caption": "🏆 53 seconds! Jordan Vucenic stops Ieuan Davies to win the Cage Warriors lightweight title—adding to his past featherweight crown. 🔥\nhttps://x.com/CageWarriors/status/2126803677377896484\n#CW215 #MMA\nShould he defend the belt or chase a UFC return?",
     "inspection": "1600x900, names/result/date and likeness inspected against official UFC headshot; exact publisher logo composited; Cage Warriors identification, no UFC logo.",
-    "published_links": {}
+    "published_links": {
+      "x": "https://twitter.com/SpotlightEncoun/status/2126865198724079875"
+    },
+    "buffer_post_id": "6b0b8d306deb644351fa2165",
+    "published_at": "2026-11-29T02:25:53.610Z",
+    "publishing_route": "Buffer; get_post verified status sent and externalLink"
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFNod00zZmRMbmdBcnpsazduZm5TYTI5c1otOHpTbHNaZlNIM2ljbnptUGNXRC13dkN0SVZEUWpCdV9SbVFvVTVkdVQ4bG5VZkhNWTBlRlN3MFNmUzhjVVVGdUNLN3hFTGtVUHA4dm94aG9EVmM4Wm96SlpmNjJJM0FILVJCc096WjJIb0tnVHNJUkdjOFcwTVBRVmF2M3dtc1g5RWxhQXVFTVcxbFNna25VZ3FJcm0zU3hnSnU1TFZpTjFWS2VONQ?oc=5": {
+    "story": "Jordan Vucenic wins Cage Warriors lightweight title",
+    "story_id": "vucenic-davies-cw215-title-2026-11-28",
+    "status": "duplicate_published",
+    "content_type": "confirmed_news",
+    "local_publication_date": "2026-11-29",
+    "consumed_daily_slot": 2,
+    "assessed_at": "2026-11-29T02:25:21.967Z",
+    "sources": [
+      "https://x.com/CageWarriors/status/2126803677377896484",
+      "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/",
+      "https://cagewarriors.com/cw-215-manchester-final-card-broadcast-times/"
+    ],
+    "verification": "Promotion X post Nov28 22:21Z confirms Vucenic two-weight champion. Official fight-week card confirms lightweight title vs Ieuan Davies, Saturday Manchester; original MMA Junkie Matthew Wells report Nov29 01:30Z confirms Nov28 CW215, 53-second TKO. Historical featherweight title then new lightweight title; no concurrent-title or UFC re-signing claim.",
+    "poster_path": "assets/posters/vucenic-cw215-title.png",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/8b719d3b222979f03662707aaecb4140164dab83/assets/posters/vucenic-cw215-title.png",
+    "x_caption": "🏆 53 seconds! Jordan Vucenic stops Ieuan Davies to win the Cage Warriors lightweight title—adding to his past featherweight crown. 🔥\nhttps://x.com/CageWarriors/status/2126803677377896484\n#CW215 #MMA\nShould he defend the belt or chase a UFC return?",
+    "inspection": "1600x900, names/result/date and likeness inspected against official UFC headshot; exact publisher logo composited; Cage Warriors identification, no UFC logo.",
+    "published_links": {
+      "x": "https://twitter.com/SpotlightEncoun/status/2126865198724079875"
+    },
+    "buffer_post_id": "6b0b8d306deb644351fa2165",
+    "published_at": "2026-11-29T02:25:53.610Z",
+    "publishing_route": "Buffer; get_post verified status sent and externalLink",
+    "title": "Video: UFC vet Jordan Vucenic scores vicious TKO to win second Cage Warriors title - MMA Junkie",
+    "reason": "Syndication/discovery alias for same confirmed CW215 result; published once."
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RWW01d09EN0ZXN3BMQ1MtaExUaURGNS1hdG1FQ2pEM1ludURTc2U1Z2R1cGF6Rms0QmNpaDk0Sk9aS013bTBnWl95bS1KSDdjUVQ1dnhDRlBDRjhOcFFvQzhWbEFILThPckpORUh4LTF2T3VmeGxka0tSblM?oc=5": {
+    "story": "Jordan Vucenic wins Cage Warriors lightweight title",
+    "story_id": "vucenic-davies-cw215-title-2026-11-28",
+    "status": "duplicate_published",
+    "content_type": "confirmed_news",
+    "local_publication_date": "2026-11-29",
+    "consumed_daily_slot": 2,
+    "assessed_at": "2026-11-29T02:25:21.967Z",
+    "sources": [
+      "https://x.com/CageWarriors/status/2126803677377896484",
+      "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/28/ufc-veteran-jordan-vucenic-tko-second-cage-warriors-title/93000004007/",
+      "https://cagewarriors.com/cw-215-manchester-final-card-broadcast-times/"
+    ],
+    "verification": "Promotion X post Nov28 22:21Z confirms Vucenic two-weight champion. Official fight-week card confirms lightweight title vs Ieuan Davies, Saturday Manchester; original MMA Junkie Matthew Wells report Nov29 01:30Z confirms Nov28 CW215, 53-second TKO. Historical featherweight title then new lightweight title; no concurrent-title or UFC re-signing claim.",
+    "poster_path": "assets/posters/vucenic-cw215-title.png",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/8b719d3b222979f03662707aaecb4140164dab83/assets/posters/vucenic-cw215-title.png",
+    "x_caption": "🏆 53 seconds! Jordan Vucenic stops Ieuan Davies to win the Cage Warriors lightweight title—adding to his past featherweight crown. 🔥\nhttps://x.com/CageWarriors/status/2126803677377896484\n#CW215 #MMA\nShould he defend the belt or chase a UFC return?",
+    "inspection": "1600x900, names/result/date and likeness inspected against official UFC headshot; exact publisher logo composited; Cage Warriors identification, no UFC logo.",
+    "published_links": {
+      "x": "https://twitter.com/SpotlightEncoun/status/2126865198724079875"
+    },
+    "buffer_post_id": "6b0b8d306deb644351fa2165",
+    "published_at": "2026-11-29T02:25:53.610Z",
+    "publishing_route": "Buffer; get_post verified status sent and externalLink",
+    "title": "Video: UFC vet Jordan Vucenic scores vicious TKO to win second Cage Warriors title - AOL.com",
+    "reason": "Syndication/discovery alias for same confirmed CW215 result; published once."
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWJwQXlobnlOZlNXdFhYUXQxd0RxV1RIcFdZSUN0ZXVEemJMZlJsZFFNek1UQVpWYVJ4Q0todExNWEZIYVphaVBpNU1UVjZYRWhDdFFQMWtGd0tKMS1ZbUtJaDVFc3ZfSHNFSHRUSnhwVFJHRkJsLTJENnhIQU16cWVWSWZCc0hBMHVQTC1ycUE5Q0hEQ2h5dXZOQl9nZw?oc=5": {
+    "title": "Dan Hooker's hope for a BMF title fight is a pipe dream - MMA Sucka",
+    "assessed_at": "2026-11-29T02:26:22.317Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWJwQXlobnlOZlNXdFhYUXQxd0RxV1RIcFdZSUN0ZXVEemJMZlJsZFFNek1UQVpWYVJ4Q0todExNWEZIYVphaVBpNU1UVjZYRWhDdFFQMWtGd0tKMS1ZbUtJaDVFc3ZfSHNFSHRUSnhwVFJHRkJsLTJENnhIQU16cWVWSWZCc0hBMHVQTC1ycUE5Q0hEQ2h5dXZOQl9nZw?oc=5"
+    ],
+    "published_links": {},
+    "status": "not_selected",
+    "reason": "Speculative BMF matchmaking opinion, no confirmed new bout."
+  },
+  "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489009/raf-15-live-stream-results-discussion-and-video-highlights-cejudo-vs-song": {
+    "title": "RAF 15 live stream results, discussion and video highlights | Cejudo vs. Song",
+    "assessed_at": "2026-11-29T02:26:22.317Z",
+    "sources": [
+      "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489009/raf-15-live-stream-results-discussion-and-video-highlights-cejudo-vs-song"
+    ],
+    "published_links": {},
+    "status": "not_selected",
+    "reason": "Freestyle wrestling live stream/results, outside MMA fight-news scope; no new MMA booking."
+  },
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzRwMnNpZDUwbzNfU2FVTlF4bk9Va3J5aE12NjBnSTJHN0JJM2JiZnNtZUdlVEY0MzNDNzZlYkoxYmNyeDhuYnI3ODhtbE54V29sV2RmTFp6N25DUTV4QllMR2pSUnpkZ0RjZk9DRVhxVkE1MlU4YmxBQTNVOWp3a0FvRHViTUhwUHU3d01WUU1vY0xveVlkal95bEU5a25fMEx0SnVQRUJtX1FLbmY5eGlRMnlJblFUMzZfVHhmcEc5d3ZrcXByQ3NzYw?oc=5": {
+    "title": "Anything but fighting: Glover Teixeira wrote his first book, reflects on career highs and lows - MMA Fighting",
+    "assessed_at": "2026-11-29T02:26:22.317Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzRwMnNpZDUwbzNfU2FVTlF4bk9Va3J5aE12NjBnSTJHN0JJM2JiZnNtZUdlVEY0MzNDNzZlYkoxYmNyeDhuYnI3ODhtbE54V29sV2RmTFp6N25DUTV4QllMR2pSUnpkZ0RjZk9DRVhxVkE1MlU4YmxBQTNVOWp3a0FvRHViTUhwUHU3d01WUU1vY0xveVlkal95bEU5a25fMEx0SnVQRUJtX1FLbmY5eGlRMnlJblFUMzZfVHhmcEc5d3ZrcXByQ3NzYw?oc=5"
+    ],
+    "published_links": {},
+    "status": "not_selected",
+    "reason": "Lifestyle/book retrospective syndicated feature already assessed, no substantive new fight development."
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDlTLTB0a0RpSzU2UFJodHMxVVJwcl9CMzBlNGZPXzhIT2JvOHo4eGtIaGl1c3BTOWp1dFZlV1lfR0VHODMzcThTckFRUEtaWW9OeHkzY0lkUFVDdVQ2S0U2blFFdVFoc1pxNnpQNTBjTHlmZkhSQTZLcmVkcmZmRHE5Q0JOV2NWdV8wNlFQeGtJa0xjZHRNRw?oc=5": {
+    "title": "UFC Qatar weigh-in results and video: Jiri Prochazka vs. Navajo Stirling - MyMMANews",
+    "assessed_at": "2026-11-29T02:26:22.317Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDlTLTB0a0RpSzU2UFJodHMxVVJwcl9CMzBlNGZPXzhIT2JvOHo4eGtIaGl1c3BTOWp1dFZlV1lfR0VHODMzcThTckFRUEtaWW9OeHkzY0lkUFVDdVQ2S0U2blFFdVFoc1pxNnpQNTBjTHlmZkhSQTZLcmVkcmZmRHE5Q0JOV2NWdV8wNlFQeGtJa0xjZHRNRw?oc=5",
+      "https://mymmanews.com/ufc-qatar-weigh-in-results-and-video-jiri-prochazka-vs-navajo-stirling/"
+    ],
+    "published_links": {},
+    "status": "not_selected",
+    "reason": "Recycled weigh-in article. Original metadata published/modified Nov20 2026 13:42Z, despite discovery Nov28 timestamp; not new news."
   }
 }
