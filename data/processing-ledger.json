@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T00:36:00Z",
+    "checked_at": "2026-11-30T02:18:00Z",
     "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-30T00:35:23.348913+00:00",
-    "queue_age_minutes": 1,
+    "queue_checked_at": "2026-11-30T01:59:33.768692+00:00",
+    "queue_age_minutes": 18,
     "feed_errors": [],
-    "queue_count": 187,
-    "assessed": 9,
+    "queue_count": 189,
+    "assessed": 2,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
-    "notes": "Recovered stale collector through existing workflow; run succeeded with no feed errors. Nine new entries screened: speculative fighter/commentator preferences, pay commentary, movie review or boxing-only card. None selected for factual verification/publication. No pending submissions. Silva editorial draft still awaiting the previously reported typography match, not scheduled or counted; no repeated blocker alert."
+    "notes": "Two new discovery entries screened as recycled commentator prediction and generic schedule index; no qualifying new candidate. Collection fresh, no feed errors or pending submissions. Existing editorial draft remains held by already-reported typography match requirement; no slot counted or publication claimed."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -347,7 +347,7 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-30T00:36:00Z",
+    "observed_at": "2026-11-30T02:18:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
     "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46329780392",
@@ -361,7 +361,8 @@
       "status": 200,
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
-    }
+    },
+    "latest_collector_checked_at": "2026-11-30T01:59:33.768692+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -2292,5 +2293,25 @@
     ],
     "published_links": {},
     "reason": "Third-party opinion about UFC reaction to a fighter; no meaningful confirmed event development."
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxORm1xWDJ4V0VLanpkQkNmNGhLbHI1SFhFbnU4ZHpuNVJSX0puSFFEcEtPbzdZRUZTRXlEVUtiakR2VXR5ZkxlcThLdEc1b0dvRE9vRC1iZFBfSWNlYTVWb1F3d3JWLTVsUjFCamd6RjNmRXYzSnlNRzY5OTBqQ0NhUGtpeE5weVZuU05xMElqYTN3c2VuSTFkdTJSV3RieEhYVEVHOGo2aVZsMUtUa1BEMEM3NkZMTnZsOE1JWkZB?oc=5": {
+    "title": "“He will be the undisputed champion”: Jon Anik makes bold prediction about Josh Hokit’s UFC future - MMA Sucka",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T02:18:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxORm1xWDJ4V0VLanpkQkNmNGhLbHI1SFhFbnU4ZHpuNVJSX0puSFFEcEtPbzdZRUZTRXlEVUtiakR2VXR5ZkxlcThLdEc1b0dvRE9vRC1iZFBfSWNlYTVWb1F3d3JWLTVsUjFCamd6RjNmRXYzSnlNRzY5OTBqQ0NhUGtpeE5weVZuU05xMElqYTN3c2VuSTFkdTJSV3RieEhYVEVHOGo2aVZsMUtUa1BEMEM3NkZMTnZsOE1JWkZB?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Syndication of already-assessed commentator prediction about a future champion; no confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE91VWY1cGlZRFk0dGhidy1zWGxManRYNzk3R1l5cXVaVk1MN2J3bUh6UkVTcVhNYzdmNzdHcUJiMGtqVDVyVXlKQktJdVI2eGdmT2hUcUM4N0x6REFOdWthNW0tZTdTaUU3TmF4ZUJYaGx3WlN5SE9WajRlVXR2Zw?oc=5": {
+    "title": "MMA schedule and results 2026 - Yahoo",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T02:18:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE91VWY1cGlZRFk0dGhidy1zWGxManRYNzk3R1l5cXVaVk1MN2J3bUh6UkVTcVhNYzdmNzdHcUJiMGtqVDVyVXlKQktJdVI2eGdmT2hUcUM4N0x6REFOdWthNW0tZTdTaUU3TmF4ZUJYaGx3WlN5SE9WajRlVXR2Zw?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Generic rolling schedule/results index, not a distinct newly confirmed news story."
   }
 }
