@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T09:38:00Z",
+    "checked_at": "2026-11-30T10:54:00Z",
     "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-30T08:14:38.119042+00:00",
-    "queue_age_minutes": 83,
+    "queue_checked_at": "2026-11-30T10:53:52.269229+00:00",
+    "queue_age_minutes": 0,
     "feed_errors": [],
     "queue_count": 196,
     "assessed": 0,
     "published": 0,
-    "scheduled": 1,
-    "notes": "Collection fresh with no unprocessed candidates or feed errors. GSP17:00 remains scheduled. Advanced22:00 editorial: Johnson UFC216 history, primary/original corroboration and public-domain real portrait; get_post confirms scheduled for22:00PKT, not sent. All three named daily slots now sent or reserved; Silva manual revision does not consume another slot. Reply sending remains unavailable; no repeated blocker alert."
+    "editorial_slot_due": false,
+    "notes": "Recovered stale collector via existing workflow; success, no errors or new candidates. Buffer get_post confirms GSP17:00 and Johnson22:00 are scheduled, not sent; neither resubmitted.11:00 already sent, user-directed Silva revision preserved separately and not counted as another slot. No actionable new blocker or reply activity."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +346,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-30T08:22:00Z",
+    "observed_at": "2026-11-30T10:54:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46379983073",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46404215698",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-11-30T08:14:38.119042+00:00"
+    "latest_collector_checked_at": "2026-11-30T10:53:52.269229+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
