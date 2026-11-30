@@ -243,14 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T19:42:43Z",
+    "checked_at": "2026-11-30 19:46:11 UTC",
     "local_date": "2026-12-01",
     "queue_checked_at": "2026-11-30T19:33:57.332600+00:00",
     "feed_errors": [],
     "queue_count": 215,
     "assessed": 10,
     "published": 1,
-    "notes": "Manual collector refresh succeeded run46496575072; two meaningful news stories assessed; Pinto cancellation reserved, Pinas replacement held for cleared photo assets. No scheduled slot consumed."
+    "notes": "Manual collector refresh succeeded run46496575072; two meaningful news stories assessed; Pinto cancellation reserved, Pinas replacement held for cleared photo assets. No scheduled slot consumed. Franklin Dec1 11:00 slot advance preparation reserved; no prior-day backfill."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1516,7 +1516,16 @@
           "source_key": "https://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card"
         }
       ],
-      "scheduled_slots": {}
+      "scheduled_slots": {
+        "11:00": {
+          "status": "reserved",
+          "source_key": "editorial:franklin-silva-ufc147-survive-reset",
+          "story_id": "franklin-silva-ufc147-survive-reset-2012",
+          "due_at": "2026-12-01T06:00:00.000Z",
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/58b94cd4e06c26b25416b9b42a7f535f56ccce91/assets/posters/franklin-ufc147-history.png",
+          "consumes_slot": true
+        }
+      }
     }
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjlOQk56bUdLS0tmcl9NNWs1d2w1R3JJMzZHTElmQjg4eTVCbXl5WnIyWGdqS3F3dFRlWVl5NlhpSERjT09uVGRPSDJ2WU9DVzF4dmNSa1lnNFRrcjA1aHMwWmRxc1NlZlUydmVnQnRZX25xbC1tdjBWTGJOQ0ozcnJfME43OFpiTHpDVEtyYlByVnhTY1o1T1lOLWhrQQ?oc=5": {
@@ -2111,7 +2120,16 @@
       "author": "Laurencedotcomputer",
       "rights": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "verified_at": "2026-11-30T19:46:00Z"
+      "verified_at": "2026-11-30T19:46:00Z",
+      "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/40bdc14451d6e3ee9f2c17443c81400f288927f4/assets/photos/pinto-interview-cutout-bw.png"
+    },
+    "franklin_charleston_2022": {
+      "source": "https://commons.wikimedia.org/wiki/File:MMA_Fighters_Visit_Charleston_(6).jpg",
+      "original_source": "https://www.dvidshub.net/image/7385360/mma-fighters-visit-charleston",
+      "author": "Brandon Parker / U.S. Navy",
+      "rights": "Public-domain official U.S. Navy work",
+      "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a7798d03d32f4d9955a668137dbedaa0275b552f/assets/photos/franklin-charleston-cutout-bw.png",
+      "verified_at": "2026-11-30 19:46:11 UTC"
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -2874,9 +2892,9 @@
       "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335",
       "https://www.ufc.com/event/ufc-335"
     ],
-    "caption": "🥊 MMA Fighting reports Christopher Ewert replaces Susurkaev against Damian Pinas at light heavyweight at UFC 335 on Dec. 12.\nhttps://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335\n#UFC #MMA\nWho benefits from the move to 205?",
+    "caption": "🥊 MMA Fighting reports Pinas vs Ewert at light heavyweight for UFC 335, Dec. 12.\nhttps://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335\n#UFC #MMA\nWho benefits from the move to 205?",
     "blocker": "Cleared real photographs of Pinas/Ewert unavailable; article/Getty and UFC portraits not licensed for reuse.",
-    "blocker_reported_at": "2026-11-30T19:46:00Z",
+    "blocker_reported_at": "2026-11-30 19:46:11 UTC",
     "alert_reported": true
   },
   "https://www.mmamania.com/ufc-news/489205/will-israel-adesanya-retire-ufc-saudi-arabia-stylebender-book-one-more-win-or-lose": {
@@ -2896,5 +2914,32 @@
     "status": "skipped",
     "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Regional viral highlight; no meaningful new promotion-level development selected."
+  },
+  "editorial:franklin-silva-ufc147-survive-reset": {
+    "story_id": "franklin-silva-ufc147-survive-reset-2012",
+    "content_type": "mma_history_style_study",
+    "status": "reserved",
+    "local_publication_date": "2026-12-01",
+    "scheduled_slot": "11:00",
+    "due_at": "2026-12-01T06:00:00.000Z",
+    "caption": "🥊 MMA HISTORY: Rich Franklin survived a second-round knockdown to beat Wanderlei Silva by unanimous decision at UFC 147 on June 23, 2012.\nhttps://www.ufc.com/event/ufc-147\n#UFC #MMAHistory\nWhen a rival is hurt: stay measured or chase the finish?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/58b94cd4e06c26b25416b9b42a7f535f56ccce91/assets/posters/franklin-ufc147-history.png",
+    "sources": [
+      "https://www.ufc.com/event/ufc-147",
+      "https://www.ufc.com/news/franklin-survives-second-round-storm-decisions-wandy-again-ufc-147-main-event-results"
+    ],
+    "photo_source": "https://www.dvidshub.net/image/7385360/mma-fighters-visit-charleston",
+    "image_rights": "Public-domain official U.S. Navy work by Brandon Parker; DVIDS page identifies Franklin, second from left; no DoD endorsement",
+    "image_edits": [
+      "head and shoulders crop",
+      "non-generative background removal",
+      "grayscale",
+      "contrast",
+      "ordinary resize",
+      "text/logo composite"
+    ],
+    "is_ai_generated": false,
+    "inspection": "Full head and chin retained, likeness matches source. Right portrait faces left inward. Spotlight/divider/UFC aligned left. Approved practical Anton oblique template; no claim exact raster master font.",
+    "reserved_at": "2026-11-30 19:46:11 UTC"
   }
 }
