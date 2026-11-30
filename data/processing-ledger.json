@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T10:54:00Z",
+    "checked_at": "2026-11-30T12:37:00Z",
     "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-30T10:53:52.269229+00:00",
-    "queue_age_minutes": 0,
+    "queue_checked_at": "2026-11-30T11:49:16.296651+00:00",
+    "queue_age_minutes": 48,
     "feed_errors": [],
     "queue_count": 196,
     "assessed": 0,
-    "published": 0,
-    "editorial_slot_due": false,
-    "notes": "Recovered stale collector via existing workflow; success, no errors or new candidates. Buffer get_post confirms GSP17:00 and Johnson22:00 are scheduled, not sent; neither resubmitted.11:00 already sent, user-directed Silva revision preserved separately and not counted as another slot. No actionable new blocker or reply activity."
+    "published": 1,
+    "notes": "No new unprocessed candidates. Buffer get_post confirms GSP17:00 sent with live X link; persisted sent status and source/asset history. Johnson22:00 remains scheduled, not sent. No retries or duplicate submissions."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1437,12 +1436,14 @@
         },
         {
           "story_id": "gsp-bisping-ufc217-technique-study-2017",
-          "status": "scheduled",
+          "status": "sent",
           "scheduled_slot": "17:00",
           "content_type": "technique_analysis",
           "source_key": "editorial:gsp-ufc217-knockdown-to-choke",
           "buffer_post_id": "6b0d31f05f81e331a98df91a",
-          "due_at": "2026-11-30T12:00:00.000Z"
+          "due_at": "2026-11-30T12:00:00.000Z",
+          "published_at": "2026-11-30T12:00:43.986Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127372249208426620"
         },
         {
           "story_id": "johnson-borg-ufc216-suplex-armbar-2017",
@@ -1476,13 +1477,15 @@
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127299258994844045"
         },
         "17:00": {
-          "status": "scheduled",
+          "status": "sent",
           "story_id": "gsp-bisping-ufc217-technique-study-2017",
           "source_key": "editorial:gsp-ufc217-knockdown-to-choke",
           "due_at": "2026-11-30T12:00:00.000Z",
           "consumes_slot": true,
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/861f31a52d3aaaf85c925c65bdb7dcd537767bca/assets/posters/gsp-ufc217-style-study.png",
-          "buffer_post_id": "6b0d31f05f81e331a98df91a"
+          "buffer_post_id": "6b0d31f05f81e331a98df91a",
+          "published_at": "2026-11-30T12:00:43.986Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127372249208426620"
         },
         "22:00": {
           "status": "scheduled",
@@ -2589,7 +2592,7 @@
     "story": "GSP UFC217 knockdown-to-choke style study",
     "story_id": "gsp-bisping-ufc217-technique-study-2017",
     "content_type": "technique_analysis",
-    "status": "scheduled",
+    "status": "sent",
     "local_date": "2026-11-30",
     "scheduled_slot": "17:00",
     "due_at": "2026-11-30T12:00:00.000Z",
@@ -2622,9 +2625,14 @@
       }
     },
     "typography": "Archived Anton Regular oblique; same as latest user-directed Silva reference; no exact Vucenic source-font claim.",
-    "published_links": {},
+    "published_links": {
+      "x": "https://x.com/1686041620247199744/status/2127372249208426620"
+    },
     "buffer_post_id": "6b0d31f05f81e331a98df91a",
-    "verification_status": "get_post confirmed scheduled, not sent; reconcile after12:00UTC"
+    "verification_status": "get_post confirmed sent and externalLink after due time",
+    "published_at": "2026-11-30T12:00:43.986Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2127372249208426620",
+    "reported_at": "2026-11-30T12:37:00Z"
   },
   "editorial:johnson-borg-ufc216-suplex-armbar": {
     "story": "Demetrious Johnson suplex-to-armbar finish at UFC216",
