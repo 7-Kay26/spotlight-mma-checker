@@ -1473,6 +1473,14 @@
           "consumes_slot": true,
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/861f31a52d3aaaf85c925c65bdb7dcd537767bca/assets/posters/gsp-ufc217-style-study.png",
           "buffer_post_id": "6b0d31f05f81e331a98df91a"
+        },
+        "22:00": {
+          "status": "reserved",
+          "story_id": "johnson-borg-ufc216-suplex-armbar-2017",
+          "source_key": "editorial:johnson-borg-ufc216-suplex-armbar",
+          "due_at": "2026-11-30T17:00:00Z",
+          "consumes_slot": true,
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/c4d0932e0091c1d6474aae2ce5e9cf08b8c30724/assets/posters/johnson-ufc216-history.png"
         }
       }
     }
@@ -2054,6 +2062,15 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/b36cba0bcf168ddcd3477bb63d04b8327eddefd4/assets/photos/gsp-websummit-cutout-bw.png",
       "verified_at": "2026-11-30T08:22:00Z"
+    },
+    "johnson_charleston_2022": {
+      "source": "https://commons.wikimedia.org/wiki/File:MMA_Fighters_Visit_Charleston_(6).jpg",
+      "original_source": "https://www.dvidshub.net/image/7385360/mma-fighters-visit-charleston",
+      "author": "Brandon Parker / U.S. Navy",
+      "rights": "Public-domain official U.S.Navy work",
+      "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/b5fb5f94cbd35bb160fd76b3ed4c522adf192708/assets/photos/johnson-charleston-cutout-bw.png",
+      "verified_at": "2026-11-30T09:37:00Z",
+      "limitations": "Modest face resolution; real head remains identifiable; no generative enhancement."
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -2597,5 +2614,45 @@
     "published_links": {},
     "buffer_post_id": "6b0d31f05f81e331a98df91a",
     "verification_status": "get_post confirmed scheduled, not sent; reconcile after12:00UTC"
+  },
+  "editorial:johnson-borg-ufc216-suplex-armbar": {
+    "story": "Demetrious Johnson suplex-to-armbar finish at UFC216",
+    "story_id": "johnson-borg-ufc216-suplex-armbar-2017",
+    "content_type": "mma_history",
+    "status": "reserved",
+    "local_date": "2026-11-30",
+    "scheduled_slot": "22:00",
+    "due_at": "2026-11-30T17:00:00Z",
+    "caption": "🤯 MMA HISTORY: On Oct. 7, 2017, Demetrious Johnson turned a suplex into an armbar to submit Ray Borg at UFC 216—3:15 of round five. 🔒\nhttps://www.ufc.com/event/ufc-216\n#UFC #MMAHistory\nIs this the best submission transition in UFC history?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/c4d0932e0091c1d6474aae2ce5e9cf08b8c30724/assets/posters/johnson-ufc216-history.png",
+    "sources": [
+      "https://www.ufc.com/event/ufc-216",
+      "https://www.ufc.com/news/ufc-216-ferguson-vs-lee-final-results?language_content_entity=en",
+      "https://boxing.nv.gov/uploadedFiles/boxingnvgov/content/results/2017_Results/10-07-17MMA.pdf",
+      "https://www.mmafighting.com/2017/10/8/16442926/ufc-216-results-demetrious-johnson-sets-ufc-record-in-win-over-ray-borg"
+    ],
+    "verification": "UFC contemporary results and original MMAFighting report corroborate suplex-to-armbar against Borg, R5 3:15, Oct7 2017. Commission indexed result corroborates time/method; direct PDF web fetch unavailable.",
+    "image_origin": {
+      "type": "real_photo",
+      "author": "Brandon Parker / U.S. Navy",
+      "source": "https://commons.wikimedia.org/wiki/File:MMA_Fighters_Visit_Charleston_(6).jpg",
+      "original_source": "https://www.dvidshub.net/image/7385360/mma-fighters-visit-charleston",
+      "rights": "Public-domain official U.S.Navy work",
+      "photo_date": "2022-08-22",
+      "edits": [
+        "head/shoulder crop",
+        "background removal",
+        "grayscale",
+        "contrast+15",
+        "proportional resize",
+        "text and original-logo composition"
+      ],
+      "disclosure": {
+        "twitter_isAiGenerated": false,
+        "reason": "Authentic photograph with ordinary edits; no generated/reconstructed imagery."
+      }
+    },
+    "published_links": {},
+    "reserved_at": "2026-11-30T09:37:00Z"
   }
 }
