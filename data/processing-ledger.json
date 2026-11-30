@@ -2447,6 +2447,48 @@
   "_single_fighter_direction_policy": {
     "updated_at": "2026-11-30T07:12:00Z",
     "user_instruction": "Place the portrait on the side that makes its gaze face inward. If looking right to left, portrait on RIGHT, text and logo row on LEFT. Preserve real photo orientation and all lettering/logo proportions. Keep all story text left aligned. User specifically requested this correction for Silva.",
-    "historical_post_handling": "Silva was already sent when correction arrived; prepare revised artwork without duplicate/repost."
+    "historical_post_handling": "Silva was already sent when correction arrived; prepare revised artwork without duplicate/repost.",
+    "logo_alignment": "Align the complete logo row to the text column's left edge when it is on the left."
+  },
+  "manual_revision:silva-ufc126-zoom35-leftlogos": {
+    "status": "reserved",
+    "content_type": "user_requested_design_revision",
+    "story_id": "silva-belfort-ufc126-2011-02-05",
+    "local_date": "2026-11-30",
+    "scheduled_slot": null,
+    "consumes_additional_slot": false,
+    "user_authorization": "User explicitly requested right-side Silva with portrait enlarged30–40%, left text/logos, post now; then directed left-align logos.",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/516a36b91e1fd8338a5197974774909a9e3e20a1/assets/posters/silva-ufc126-history-final.png",
+    "caption": "🥋 MMA HISTORY\nSilva vs Belfort, UFC 126—Feb. 5, 2011.\nA front kick dropped Belfort; follow-up punches finished it at 3:25 of round one. 🔥\nhttps://www.ufc.com/event/ufc-126\n#UFC #MMAHistory\nWhat made that front kick so hard to read?",
+    "sources": [
+      "https://www.ufc.com/event/ufc-126",
+      "https://www.ufc.com/news/spider-bites-back-anderson-silva-kos-belfort"
+    ],
+    "image_origin": {
+      "type": "real_photograph",
+      "source": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_with_Anderson_Silva.jpg",
+      "rights": "CC BY-SA 2.0",
+      "author": "Dilma Rousseff account; EXIF photographer Roberto Stuckert Filho",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "edits": [
+        "crop",
+        "background removal",
+        "grayscale",
+        "contrast +15",
+        "proportional resize",
+        "text and original-logo compositing"
+      ],
+      "disclosure": {
+        "twitter_isAiGenerated": false,
+        "reason": "Ordinary edits to authentic photo; no synthetic fighter imagery."
+      }
+    },
+    "changes": [
+      "Silva portrait on right, enlarged35% proportionally",
+      "text column on left",
+      "logo row aligned to left text edge"
+    ],
+    "prior_live_x_link": "https://twitter.com/SpotlightEncoun/status/2127299258994844045",
+    "reserved_at": "2026-11-30T07:16:00Z"
   }
 }
