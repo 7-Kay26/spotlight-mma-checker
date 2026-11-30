@@ -243,15 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T20:35:45Z",
+    "checked_at": "2026-11-30T21:25:50Z",
     "local_date": "2026-12-01",
     "queue_checked_at": "2026-11-30T19:33:57.332600+00:00",
-    "queue_age_minutes": 61,
+    "queue_age_minutes": 112,
     "feed_errors": [],
     "queue_count": 215,
     "assessed": 0,
     "published": 0,
-    "notes": "All candidates already assessed, collector fresh. Franklin11slot remains scheduled in Buffer. Scheduled distinct Liddell17 and GSP22 editorials; both get_post statuses verified scheduled; no same fighter in consecutive filler. Prior held Pinas photo blocker unchanged, not re-researched or repeated. Adobe preview/adjustment internal errors bypassed using downloaded export inspection and non-generative local grayscale."
+    "editorial_slot_due": false,
+    "notes": "No unprocessed candidates. Collector remains within two-hour freshness threshold. Buffer get_post reconfirms all three Dec1 slots scheduled on authorized X channel: Franklin11, Liddell17, GSP22. No due or uncertain submissions, no duplicate posting, no repeated unchanged blockers."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
