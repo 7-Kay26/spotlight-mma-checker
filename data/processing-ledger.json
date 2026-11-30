@@ -348,10 +348,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-30T05:34:00Z",
+    "observed_at": "2026-11-30T08:22:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46360373137",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46379983073",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -363,7 +363,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-11-30T05:33:29.304511+00:00"
+    "latest_collector_checked_at": "2026-11-30T08:14:38.119042+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -1458,6 +1458,14 @@
           "buffer_post_id": "6b0d217029c771e720199167",
           "published_at": "2026-11-30T07:10:41.599Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127299258994844045"
+        },
+        "17:00": {
+          "status": "reserved",
+          "story_id": "gsp-bisping-ufc217-technique-study-2017",
+          "source_key": "editorial:gsp-ufc217-knockdown-to-choke",
+          "due_at": "2026-11-30T12:00:00Z",
+          "consumes_slot": true,
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/861f31a52d3aaaf85c925c65bdb7dcd537767bca/assets/posters/gsp-ufc217-style-study.png"
         }
       }
     }
@@ -2031,6 +2039,14 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "credit_required": true,
       "notes": "Photo reusable with credit, license link and modifications notice. Do not imply endorsement."
+    },
+    "gsp_websummit_2021": {
+      "source": "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_DG4_5599_(51654081676).jpg",
+      "author": "Diarmuid Greene / Web Summit via Sportsfile",
+      "rights": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/b36cba0bcf168ddcd3477bb63d04b8327eddefd4/assets/photos/gsp-websummit-cutout-bw.png",
+      "verified_at": "2026-11-30T08:22:00Z"
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -2513,5 +2529,64 @@
     "published_at": "2026-11-30T07:17:24.187Z",
     "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127300947420340446",
     "verification_status": "get_post confirmed sent, externalLink and exact Spotlight-first final asset"
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qc2NYNm5Ic0xmRWlITmVhQ3BON252TmRudnFYTUwtbGlSSV9JZkMwMktkSG44YVlOSDM1Xy1wcV81NFRSMWloVmo0MUZNQjd4U184?oc=5": {
+    "title": "Navajo Stirling Reveals Why He Left a Trusted Gym for City Kickboxing Despite UFC Title Shot Restriction - شبكة تواصل الإخبارية",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T08:22:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qc2NYNm5Ic0xmRWlITmVhQ3BON252TmRudnFYTUwtbGlSSV9JZkMwMktkSG44YVlOSDM1Xy1wcV81NFRSMWloVmo0MUZNQjd4U184?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Gym-move recollection/title-shot speculation; no meaningful new confirmed event development."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rcUxFLUt5UXJRQjRCTXpWMEVwQnhobV9JZDRHTzdoUEpSRzRvVnp4dVJCS1hxbTBRQWR4bGpUMmV3UG5iRXY2RHIxVDM4ZXpkS0s4?oc=5": {
+    "title": "Charles Oliveira Positions Himself in LW Title Situation and Names Two Likely Opponents After UFC 335 - شبكة تواصل الإخبارية",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T08:22:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rcUxFLUt5UXJRQjRCTXpWMEVwQnhobV9JZDRHTzdoUEpSRzRvVnp4dVJCS1hxbTBRQWR4bGpUMmV3UG5iRXY2RHIxVDM4ZXpkS0s4?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Fighter's possible-opponent/title-position speculation, not a verified booking or announcement."
+  },
+  "editorial:gsp-ufc217-knockdown-to-choke": {
+    "story": "GSP UFC217 knockdown-to-choke style study",
+    "story_id": "gsp-bisping-ufc217-technique-study-2017",
+    "content_type": "technique_analysis",
+    "status": "reserved",
+    "local_date": "2026-11-30",
+    "scheduled_slot": "17:00",
+    "due_at": "2026-11-30T12:00:00Z",
+    "caption": "🥋 STYLE STUDY: UFC 217 (2017).\nGSP’s left hook led to ground strikes, a back take and a rear-naked choke. 🔒\nhttps://www.ufc.com/event/ufc-217\n#UFC #MMA\nAfter a knockdown: chase punches or secure the back?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/861f31a52d3aaaf85c925c65bdb7dcd537767bca/assets/posters/gsp-ufc217-style-study.png",
+    "sources": [
+      "https://www.ufc.com/news/ufc-217-talking-points-gsp-goat-dillashaw-namajunas-become-champs",
+      "https://www.ufc.com/news/ufc-217-bisping-vs-st-pierre-final-results",
+      "https://www.ufc.com/event/ufc-217"
+    ],
+    "verification": "Primary UFC recap confirms left-hook knockdown, ground strikes, back take and rear-naked choke vs Bisping. Official result R3 4:23, Nov4 2017. Technique question is analysis, not a new booking or manufactured quote.",
+    "image_origin": {
+      "type": "real_photo",
+      "author": "Diarmuid Greene / Web Summit via Sportsfile",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_DG4_5599_(51654081676).jpg",
+      "original_source": "https://www.flickr.com/photos/74711243@N06/51654081676/",
+      "rights": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "edits": [
+        "head-and-shoulders crop",
+        "background removal",
+        "grayscale",
+        "contrast+15",
+        "proportional resize",
+        "original-logo/text composition"
+      ],
+      "disclosure": {
+        "twitter_isAiGenerated": false,
+        "reason": "Authentic photo with ordinary edits; no generated fighter content."
+      }
+    },
+    "typography": "Archived Anton Regular oblique; same as latest user-directed Silva reference; no exact Vucenic source-font claim.",
+    "published_links": {}
   }
 }
