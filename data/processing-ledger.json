@@ -243,17 +243,18 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T05:34:00Z",
+    "checked_at": "2026-11-30T06:11:00Z",
     "local_date": "2026-11-30",
     "queue_checked_at": "2026-11-30T05:33:29.304511+00:00",
-    "queue_age_minutes": 1,
+    "queue_age_minutes": 38,
     "feed_errors": [],
     "queue_count": 194,
-    "assessed": 5,
+    "assessed": 0,
     "published": 0,
-    "editorial_slot_due": false,
-    "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
-    "notes": "Recovered stale collector through existing workflow; success and no feed errors. Five new candidates screened as fighter advice/speculation, general opinion or boxing-only result. No pending submission or fresh qualifying MMA news. Next11:00 editorial facts/caption/photo source remain prepared but poster held by unchanged, previously reported font-match requirement; no slot reservation or publication claimed."
+    "editorial_slot_due": true,
+    "due_slot": "11:00",
+    "slot_status": "blocked_typography",
+    "notes": "11:00 slot now due, no new unprocessed news or pending submissions. Saved facts, caption and cleared photo source for Silva editorial. No compliant inspected finished poster because approved reference typography remains unresolved. Slot recorded blocked, not filled/reserved/sent. First due-slot impact reported once; later runs must not repeat unchanged blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1411,6 +1412,27 @@
           "22:00": "sent_late_at_22:33"
         },
         "notes": "Do not backfill missed slots in a burst. Check current due slot for safe content and cleared-photo assets; report actual blocker if blocked."
+      }
+    },
+    "2026-11-30": {
+      "timezone": "Asia/Karachi",
+      "posts": [],
+      "scheduled_slots": {
+        "11:00": {
+          "status": "blocked",
+          "checked_at": "2026-11-30T06:11:00Z",
+          "story_id": "silva-belfort-ufc126-2011-02-05",
+          "source_key": "editorial:silva-belfort-ufc126-frontkick",
+          "blocker": "Approved Vucenic typography master has no verified matching reusable font/template; inspected candidates differ. Finished inspected poster unavailable. No Buffer submission.",
+          "caption": "🥋 MMA HISTORY: Anderson Silva’s front kick dropped Vitor Belfort at UFC 126. The finish came at 3:25 of round one on Feb. 5, 2011. 🔥\nhttps://www.ufc.com/event/ufc-126\n#UFC #MMAHistory\nWhat made Silva’s front kick so hard to read?",
+          "sources": [
+            "https://www.ufc.com/event/ufc-126",
+            "https://www.ufc.com/news/spider-bites-back-anderson-silva-kos-belfort"
+          ],
+          "photo_source": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_with_Anderson_Silva.jpg",
+          "consumes_slot": false,
+          "alert_reported": true
+        }
       }
     }
   },
