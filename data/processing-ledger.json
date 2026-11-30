@@ -1419,7 +1419,7 @@
       "posts": [],
       "scheduled_slots": {
         "11:00": {
-          "status": "blocked",
+          "status": "reserved",
           "checked_at": "2026-11-30T06:11:00Z",
           "story_id": "silva-belfort-ufc126-2011-02-05",
           "source_key": "editorial:silva-belfort-ufc126-frontkick",
@@ -1430,8 +1430,10 @@
             "https://www.ufc.com/news/spider-bites-back-anderson-silva-kos-belfort"
           ],
           "photo_source": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_with_Anderson_Silva.jpg",
-          "consumes_slot": false,
-          "alert_reported": true
+          "consumes_slot": true,
+          "alert_reported": true,
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/761c3427da5a303f6af00923d6692062fd3291d7/assets/posters/silva-ufc126-history.png",
+          "blocker_resolved_by": "User directed creation and publication with closest available matching type"
         }
       }
     }
@@ -2130,7 +2132,7 @@
   "editorial:silva-belfort-ufc126-frontkick": {
     "story": "MMA HISTORY: Anderson Silva front-kick finish of Vitor Belfort",
     "story_id": "silva-belfort-ufc126-2011-02-05",
-    "status": "draft_facts_verified_artwork_pending",
+    "status": "reserved",
     "content_type": "mma_history",
     "intended_local_date": "2026-11-30",
     "intended_slot": "11:00",
@@ -2153,8 +2155,37 @@
         "Anderson_Silva.png only300x351, insufficient for desired large face crop"
       ]
     },
-    "poster_status": "Not built; typography match remains unresolved, as already disclosed. No Buffer reservation or publication.",
-    "published_links": {}
+    "poster_status": "Finished and visually inspected; user directed creation/publication after typography blocker disclosure.",
+    "published_links": {},
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/761c3427da5a303f6af00923d6692062fd3291d7/assets/posters/silva-ufc126-history.png",
+    "reserved_at": "2026-11-30T07:10:00Z",
+    "image_origin": {
+      "type": "real_photograph",
+      "source": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_with_Anderson_Silva.jpg",
+      "rights": "CC BY-SA 2.0",
+      "author": "Dilma Rousseff account; EXIF photographer Roberto Stuckert Filho",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "edits": [
+        "crop",
+        "background removal",
+        "grayscale",
+        "contrast +15",
+        "proportional resize",
+        "text and original-logo compositing"
+      ],
+      "disclosure": {
+        "twitter_isAiGenerated": false,
+        "reason": "Ordinary edits to authentic photo; no synthetic fighter imagery."
+      }
+    },
+    "typography": {
+      "family": "Anton",
+      "style": "Regular with fixed 12.4-degree oblique",
+      "file": "assets/fonts/Anton-Regular.ttf",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "exact_master_font": false,
+      "user_override": "Create and upload after disclosed matching-font blocker; closest match used for this poster."
+    }
   },
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFhfRnNPZlhkcWZEcTIzeFNKbk9qeHhsOTdqejVFVkVCcTFnd0l2T3N0TW40d2RUanZYeDNMV1RpT1RMU1R5WkxnYTNwRFh1NnVMWDZUUDhwajhnTy1aSEFMWG5FU3l2Y3djOFpVTEVxb0FFdVQ3NnRKc0xXRGZpZWVaRUFWbEV4U21jSVo5NXFkQmZ4b0laamhvdU9wdUJEanM5b0FKMnRySDNaYm4tZXp4Y0tWQXM?oc=5": {
     "title": "Navajo Stirling must fight Carlos Ulberg for the title - MMA Sucka",
