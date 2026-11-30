@@ -243,16 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T18:29:00Z",
-    "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-30T16:30:05.927716+00:00",
-    "queue_age_minutes": 119,
+    "checked_at": "2026-11-30T19:46:00Z",
+    "local_date": "2026-12-01",
+    "queue_checked_at": "2026-11-30T19:33:57.332600+00:00",
     "feed_errors": [],
-    "queue_count": 205,
-    "assessed": 0,
-    "published": 1,
-    "editorial_slot_due": false,
-    "notes": "No new unprocessed candidates; collection under two hours old and no feed errors. Buffer get_post confirms Johnson22:00 sent with live X link; persisted status and publication history. All three named Nov30 daily slots now sent, user-requested Silva revision excluded from slot count. No duplicate submission or repeated blocker alert."
+    "queue_count": 215,
+    "assessed": 10,
+    "published": 0,
+    "notes": "Manual collector refresh succeeded run46496575072; two meaningful news stories assessed; Pinto cancellation reserved, Pinas replacement held for cleared photo assets. No scheduled slot consumed."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -2090,6 +2088,13 @@
       "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/b5fb5f94cbd35bb160fd76b3ed4c522adf192708/assets/photos/johnson-charleston-cutout-bw.png",
       "verified_at": "2026-11-30T09:37:00Z",
       "limitations": "Modest face resolution; real head remains identifiable; no generative enhancement."
+    },
+    "pinto_cc0": {
+      "source": "https://commons.wikimedia.org/wiki/File:Mario_Pinto_Interview.png",
+      "author": "Laurencedotcomputer",
+      "rights": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verified_at": "2026-11-30T19:46:00Z"
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -2775,5 +2780,100 @@
     ],
     "published_links": {},
     "reason": "Generic champions-history reference index, not a new distinct news development."
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWl3UDA1S2NvVFREMDY5X2YtRm9idUFqTVlBb1FzTC1JWDlqdDNlOUpGMFdGajNacXR6VmNKN3R6cVBwRHdHcTBDbUNZVXNMS0hfMTdBN2hpdUpLV0tzYkxOUHc1OTY4azdtckp1ei05VkFyQV9IYThHNXRWaEtOWm9PWjF1cDNjeERnWVhwLVoyZ1AyWFc2WTB5a0wtT0pPbi1fNkVmdlRybXlOWXhwN18yNzdYTUFUZ3JNRjdR?oc=5": {
+    "title": "Ex-UFC Champ-Turned-RAF Star Cody Garbrandt Makes Announcement Before UFC Cleveland - Sports Illustrated",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Recycled November27 retirement/farewell plan already published; no new confirmed opponent."
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWdPMnBQbGhuaFFzY0c0cHlZRlg0U09tQ0Z3RzFmWUlWZUNuMDYtaU5LNXVYTUR5ZmpoYjAwa1ZnYUtUMmhMSWVRNGxaSlU3UEJ4bW5ocTJNbUpCRUQyVGJQZEVkemQ2Z3dGdkZad1JZTWV2UFRoZVpBR3g0cThib2g1ZVFmQW9TTHQ2bjFDUXlabUpVYkE?oc=5": {
+    "title": "Justin Gaethje was Forced to Self-Reflect After UFC 300 Knockout - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Minor retrospective/commentary; no distinct qualifying confirmed news."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaE82UmVfaG9DXzhHWFdNT1BrdURxVGhTaEV0ZlJMRXN2a3NQSFNpU2IxZFlycDIyakJzOHFMQlJKbzQ0NEZHd05UVWNFY0VGdm9fQTJFQ0E3UkVObTE2Z1ZGckgyUkFXZWJxRTBxdjB6NkFuSFI3ZXM0QVphdFh1X21HYlIwVFo1M2xHR09JaUJCakxRNUVyQnZaeG4?oc=5": {
+    "title": "Cris Cyborg has done what so many ex-UFC champions couldn't - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Minor retrospective/commentary; no distinct qualifying confirmed news."
+  },
+  "https://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card": {
+    "title": "Late injury leaves ‘Polar Bear’ on ice, shakes up UFC Saudi Arabia fight card",
+    "status": "reserved",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Cancellation corroborated by Sherdog original report and UFC event date. MMA Mania quotes Pinto saying no replacement in time. Attribution retained; no diagnosis inferred.",
+    "story_id": "spivac-pinto-canceled-saudi-2026-11-30",
+    "content_type": "confirmed_news",
+    "scheduled_slot": null,
+    "consumes_scheduled_slot": false,
+    "caption": "🚨 Spivac–Pinto is off UFC Saudi Arabia on Dec. 5, per MMA Mania. Pinto says no replacement was found.\nhttps://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card\n#UFC #MMA\nRebook this matchup?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/3ec5353a8859a408d634cfed25bbd0917354012f/assets/posters/pinto-spivac-canceled.png",
+    "sources": [
+      "https://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card",
+      "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-loses-heavyweight-clash-featuring-unbeaten-prospect-203790",
+      "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
+    ],
+    "published_source_at": "2026-11-30T19:21:10Z",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Mario_Pinto_Interview.png",
+    "image_rights": "Own work by Laurencedotcomputer, CC0 1.0, Commons file metadata verified",
+    "image_edits": [
+      "head and shoulders crop",
+      "background removal",
+      "grayscale",
+      "contrast",
+      "ordinary resize",
+      "text/logo composite"
+    ],
+    "is_ai_generated": false,
+    "reservation_at": "2026-11-30T19:46:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnhULXNCeGV2OWJfNHkxR1ZQNUJZVmRqekxhQUZqUTVDa1ZVOVJUUU5fVkdRNjNzWEdnRWJtQzlMVDN6N0hvcV83b1JVUTFReHVVek5CbG9EOTFUMUpYNGZRUVZJd1ZGTXN3alBFZndCekMwSXdBdzR5ZzNPTjVDTGFnblk3c0xfajBPMVgyVGUxejZCOWdoemloaVFnRC0xekhrRm5uNjYyVEZ2NEMw?oc=5": {
+    "title": "Late injury leaves ‘Polar Bear’ on ice, shakes up UFC Saudi Arabia fight card - MMA Mania",
+    "status": "duplicate",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Cancellation corroborated by Sherdog original report and UFC event date. MMA Mania quotes Pinto saying no replacement in time. Attribution retained; no diagnosis inferred.",
+    "story_id": "spivac-pinto-canceled-saudi-2026-11-30"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFJEUG5QbFMyVDlfME0tTkFGM3g4QVpmY1hQV0puX1UyZURmbE5fWVhkNG93aHJKbXBEMmtnc3NIcTNkQkFCNTgxMXJ0U0h2ZGtsc2daQ0g1MTNJQTBMMmRvVFBiaXQ0dFFMZkVjR1gxM3dEV1Q1RnQxVFVqN3E2aS1vcEZQTlp4NldLS292TmFUMUk?oc=5": {
+    "title": "Damian Pinas gets replacement opponent for UFC 335 - MMA Fighting",
+    "status": "duplicate",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "MMA Fighting original reporting Nov30 18:30UTC confirms Christopher Ewert replaces Susurkaev at light heavyweight, Dec12 UFC335. Event date/Las Vegas corroborated with UFC. No cleared Pinas/Ewert photo found.",
+    "story_id": "pinas-ewert-ufc335-replacement-2026-11-30"
+  },
+  "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335": {
+    "title": "Damian Pinas gets replacement opponent for UFC 335",
+    "status": "verified_held",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "MMA Fighting original reporting Nov30 18:30UTC confirms Christopher Ewert replaces Susurkaev at light heavyweight, Dec12 UFC335. Event date/Las Vegas corroborated with UFC. No cleared Pinas/Ewert photo found.",
+    "story_id": "pinas-ewert-ufc335-replacement-2026-11-30",
+    "sources": [
+      "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335",
+      "https://www.ufc.com/event/ufc-335"
+    ],
+    "caption": "🥊 MMA Fighting reports Christopher Ewert replaces Susurkaev against Damian Pinas at light heavyweight at UFC 335 on Dec. 12.\nhttps://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335\n#UFC #MMA\nWho benefits from the move to 205?",
+    "blocker": "Cleared real photographs of Pinas/Ewert unavailable; article/Getty and UFC portraits not licensed for reuse.",
+    "blocker_reported_at": "2026-11-30T19:46:00Z",
+    "alert_reported": true
+  },
+  "https://www.mmamania.com/ufc-news/489205/will-israel-adesanya-retire-ufc-saudi-arabia-stylebender-book-one-more-win-or-lose": {
+    "title": "Will Israel Adesanya retire at UFC Saudi Arabia? Here’s why ‘Stylebender’ may ‘book one more’ (win or lose)",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Speculative retirement discussion; no confirmed retirement announcement."
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0p6UFVfcVBBQ0NWTWJxM3BUT25SdXZvUUlIWllwZmVzMnlsaWQ1dTNMNDJqNzVnbGJaRlY2di1jNkM1ck5yemV0Qmh0eHdWLVl3VUJiQTU1VXpZYkJvUHNwSWxaZkl3a0pqd2RrRy1nTHhIRDMtVWUtMWozQjFIWXJERVpoQ0lMblBSVnZR?oc=5": {
+    "title": "Will Israel Adesanya retire at UFC Saudi Arabia? Here’s why ‘Stylebender’ may ‘book one more’ (win or lose) - Yahoo Sports",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Speculative retirement discussion; no confirmed retirement announcement."
+  },
+  "https://www.mmafighting.com/videos/523937/video-fighter-smiles-for-camera-seconds-before-being-destroyed-by-slam-knockout": {
+    "title": "Video: Fighter smiles for camera seconds before being destroyed by slam knockout",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T19:46:00Z",
+    "reason": "Regional viral highlight; no meaningful new promotion-level development selected."
   }
 }
