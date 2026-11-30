@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T14:06:00Z",
+    "checked_at": "2026-11-30T16:31:00Z",
     "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-30T14:05:13.520014+00:00",
+    "queue_checked_at": "2026-11-30T16:30:05.927716+00:00",
     "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 199,
-    "assessed": 3,
+    "queue_count": 205,
+    "assessed": 6,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "Recovered stale collection using existing workflow; success, no errors. Three new entries screened as personal retrospective/boxing context or fighter/analyst matchmaking commentary. No meaningful unprocessed news selected. Johnson22:00 get_post remains scheduled; no duplicate submission. Existing sent posts preserved; reply capability blocker unchanged and not repeated."
+    "notes": "Recovered stale collector via existing workflow; success, no feed errors. Six new discovery items screened as callout, teaser, repeated commentary, generic history index or boxing-only item. None establishes new confirmed MMA news. Johnson22:00 remains scheduled, no duplicate submission; reconcile after17:00UTC. Known reply blocker unchanged."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +346,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-30T14:06:00Z",
+    "observed_at": "2026-11-30T16:31:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46435029921",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46462547362",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-11-30T14:05:13.520014+00:00"
+    "latest_collector_checked_at": "2026-11-30T16:30:05.927716+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -2706,5 +2706,65 @@
     ],
     "published_links": {},
     "reason": "Analyst endorsement of a proposed quick return; not proof of a confirmed booking or commission clearance."
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNlhaUmJLa0xaM052d0p3SVpnV3dGTklhY2s4SC1YOTRjRURzSG5BaFdyVWxqZHFyd2hyN3hVOHFZOEV2RmZkRGRoMGFvaEtPbk9Oek50Uk5QZE0yakxfQ3NwREg1dzJaQmxkb0RHVlR0dVgtQzY1OV9rUTdJVjdrV2diVUNWZVdmSEVZYVlUMjBuSnJtNnd2TGR3RlFSRzRQTW5sRXpYSk9jeHF3emFVSGNwcUJlYjl4OTFyTlNsdkt3czJBdGw1X0phRWhXd3VMdTEwU1BpNDU?oc=5": {
+    "title": "Rising UFC prospect throws name in to be Cody Garbrandt's retirement fight - MMA Junkie",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T16:31:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNlhaUmJLa0xaM052d0p3SVpnV3dGTklhY2s4SC1YOTRjRURzSG5BaFdyVWxqZHFyd2hyN3hVOHFZOEV2RmZkRGRoMGFvaEtPbk9Oek50Uk5QZE0yakxfQ3NwREg1dzJaQmxkb0RHVlR0dVgtQzY1OV9rUTdJVjdrV2diVUNWZVdmSEVZYVlUMjBuSnJtNnd2TGR3RlFSRzRQTW5sRXpYSk9jeHF3emFVSGNwcUJlYjl4OTFyTlNsdkt3czJBdGw1X0phRWhXd3VMdTEwU1BpNDU?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Prospect callout for already-reported retirement plans; not a confirmed booking."
+  },
+  "https://www.mmamania.com/boxing/489194/tyson-fury-vs-anthony-joshua-walkouts-decided-punch-machine-highest-score-walks-second": {
+    "title": "Tyson Fury vs. Anthony Joshua walkouts to be decided by punch machine — ‘Highest score walks second’",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T16:31:00Z",
+    "sources": [
+      "https://www.mmamania.com/boxing/489194/tyson-fury-vs-anthony-joshua-walkouts-decided-punch-machine-highest-score-walks-second"
+    ],
+    "published_links": {},
+    "reason": "Boxing-only walkout gimmick; outside MMA scope."
+  },
+  "https://www.mmafighting.com/ufc/523902/santiago-luna-calls-bullsht-on-ilia-topuria-claiming-his-brother-was-injured-in-their-fight-youre-just-lying": {
+    "title": "Santiago Luna calls ‘bullsh*t’ on Ilia Topuria claiming his brother was injured in their fight: ‘You’re just lying’",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T16:31:00Z",
+    "sources": [
+      "https://www.mmafighting.com/ufc/523902/santiago-luna-calls-bullsht-on-ilia-topuria-claiming-his-brother-was-injured-in-their-fight-youre-just-lying"
+    ],
+    "published_links": {},
+    "reason": "Dispute about an opponent's injury explanation after an existing result; minor commentary, uncorroborated medical claim omitted."
+  },
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYklOU3RUQXBRdERlWkpJTWl5ckt3eWI0TS1BaEwzMGhPa2wwWU9xcEJZTzMyZE12QTNUX0pmR3R4Y0k3NlFGa0ZFalJRV3VkYnVjWVpQaFJjRnQyRXhWOFpLQUtKcU9kd2NBVHdEMWU1YlMtcTJNSjNVT1ZJNW5fdDNtOWUtN1VNQUp3YVpPSU41X1dfWFlVeGZ1WmRGTnh5c2FXMUtsU0c3aGdGX2cycC05bmhyR0daOE4zQkJXQVVBSXVwdU1wN0pOSUE5S04tbkJ1YXE2cHBWNjJ3U0doSXFhV2VNWUptbWhWZ2xJZFU2MUgyZWc?oc=5": {
+    "title": "Michael Bisping: Navajo Stirling should forget Carlos Ulberg, put UFC title dreams first - MMA Junkie",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T16:31:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYklOU3RUQXBRdERlWkpJTWl5ckt3eWI0TS1BaEwzMGhPa2wwWU9xcEJZTzMyZE12QTNUX0pmR3R4Y0k3NlFGa0ZFalJRV3VkYnVjWVpQaFJjRnQyRXhWOFpLQUtKcU9kd2NBVHdEMWU1YlMtcTJNSjNVT1ZJNW5fdDNtOWUtN1VNQUp3YVpPSU41X1dfWFlVeGZ1WmRGTnh5c2FXMUtsU0c3aGdGX2cycC05bmhyR0daOE4zQkJXQVVBSXVwdU1wN0pOSUE5S04tbkJ1YXE2cHBWNjJ3U0doSXFhV2VNWUptbWhWZ2xJZFU2MUgyZWc?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Recycled analyst advice about speculative title ambitions; unchanged assessed topic."
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2pPVFhhUWdZN0V6cS1KYkdXY0tWSUU0VkRJcDNlMnZSVjdQR2FCZXVfcDRIV2lNTFp2SUFKeVdrQ2xHVGdvdjRtR0FsYWt0WkFqMC1GNFpJLXlkSWJiSmM2MUYxWWtkSDllN25aUzlhcWdxcjZRY3Z3NFB0NDA3dWl1d0R0OEFlZElNYTV4UHgyOXg5TlBGLTRnejZwLWwwZ0JLd1VRUGU2X1VZTWRtN282MA?oc=5": {
+    "title": "UFC Knockout Artist Teases New UFC 335 Fight After Undefeated Opponent Pulled Out - Sports Illustrated",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T16:31:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2pPVFhhUWdZN0V6cS1KYkdXY0tWSUU0VkRJcDNlMnZSVjdQR2FCZXVfcDRIV2lNTFp2SUFKeVdrQ2xHVGdvdjRtR0FsYWt0WkFqMC1GNFpJLXlkSWJiSmM2MUYxWWtkSDllN25aUzlhcWdxcjZRY3Z3NFB0NDA3dWl1d0R0OEFlZElNYTV4UHgyOXg5TlBGLTRnejZwLWwwZ0JLd1VRUGU2X1VZTWRtN282MA?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Fight-news teaser following already-published UFC335 withdrawal; does not establish a named, confirmed replacement booking."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWZka3F1Y3NKd2g0ekhWUTQtcERReWdPY241WmtFSG52MHVvRXdvdmJvR2paV2RqNi1vU3NaYmpaOXBwN0xtREVUWHJuR3hPWkR0d3JncnUwOG9jYzVaeC1ieTdNd0JQczhzd3dib250ZzBjNnRyalJzdmVwd1paTHd0c2VtZUplSTViZUZWMEU4NldVNjg3X2tWaU8?oc=5": {
+    "title": "UFC champions history: Champions in multiple weight divisions - Newsday",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T16:31:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWZka3F1Y3NKd2g0ekhWUTQtcERReWdPY241WmtFSG52MHVvRXdvdmJvR2paV2RqNi1vU3NaYmpaOXBwN0xtREVUWHJuR3hPWkR0d3JncnUwOG9jYzVaeC1ieTdNd0JQczhzd3dib250ZzBjNnRyalJzdmVwd1paTHd0c2VtZUplSTViZUZWMEU4NldVNjg3X2tWaU8?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Generic champions-history reference index, not a new distinct news development."
   }
 }
