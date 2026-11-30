@@ -250,7 +250,7 @@
     "queue_count": 215,
     "assessed": 10,
     "published": 1,
-    "notes": "Manual collector refresh succeeded run46496575072; two meaningful news stories assessed; Pinto cancellation reserved, Pinas replacement held for cleared photo assets. No scheduled slot consumed. Franklin Dec1 11:00 slot advance preparation reserved; no prior-day backfill."
+    "notes": "Manual collector refresh succeeded run46496575072; two meaningful news stories assessed; Pinto cancellation reserved, Pinas replacement held for cleared photo assets. No scheduled slot consumed. Franklin Dec1 11:00 slot scheduled in Buffer and get_post verified; no prior-day backfill."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1514,16 +1514,26 @@
           "live_x_link": "https://x.com/1686041620247199744/status/2127488463645601920",
           "consumes_scheduled_slot": false,
           "source_key": "https://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card"
+        },
+        {
+          "story_id": "franklin-silva-ufc147-survive-reset-2012",
+          "status": "scheduled",
+          "scheduled_slot": "11:00",
+          "content_type": "mma_history_style_study",
+          "source_key": "editorial:franklin-silva-ufc147-survive-reset",
+          "buffer_post_id": "6b0dd2a5fc91ebcfead868f6",
+          "due_at": "2026-12-01T06:00:00.000Z"
         }
       ],
       "scheduled_slots": {
         "11:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "source_key": "editorial:franklin-silva-ufc147-survive-reset",
           "story_id": "franklin-silva-ufc147-survive-reset-2012",
           "due_at": "2026-12-01T06:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/58b94cd4e06c26b25416b9b42a7f535f56ccce91/assets/posters/franklin-ufc147-history.png",
-          "consumes_slot": true
+          "consumes_slot": true,
+          "buffer_post_id": "6b0dd2a5fc91ebcfead868f6"
         }
       }
     }
@@ -2918,7 +2928,7 @@
   "editorial:franklin-silva-ufc147-survive-reset": {
     "story_id": "franklin-silva-ufc147-survive-reset-2012",
     "content_type": "mma_history_style_study",
-    "status": "reserved",
+    "status": "scheduled",
     "local_publication_date": "2026-12-01",
     "scheduled_slot": "11:00",
     "due_at": "2026-12-01T06:00:00.000Z",
@@ -2940,6 +2950,7 @@
     ],
     "is_ai_generated": false,
     "inspection": "Full head and chin retained, likeness matches source. Right portrait faces left inward. Spotlight/divider/UFC aligned left. Approved practical Anton oblique template; no claim exact raster master font.",
-    "reserved_at": "2026-11-30 19:46:11 UTC"
+    "reserved_at": "2026-11-30 19:46:11 UTC",
+    "buffer_post_id": "6b0dd2a5fc91ebcfead868f6"
   }
 }
