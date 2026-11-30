@@ -243,13 +243,13 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T19:46:00Z",
+    "checked_at": "2026-11-30T19:42:43Z",
     "local_date": "2026-12-01",
     "queue_checked_at": "2026-11-30T19:33:57.332600+00:00",
     "feed_errors": [],
     "queue_count": 215,
     "assessed": 10,
-    "published": 0,
+    "published": 1,
     "notes": "Manual collector refresh succeeded run46496575072; two meaningful news stories assessed; Pinto cancellation reserved, Pinas replacement held for cleared photo assets. No scheduled slot consumed."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
@@ -1500,6 +1500,23 @@
           "live_x_link": "https://x.com/1686041620247199744/status/2127448316992471336"
         }
       }
+    },
+    "2026-12-01": {
+      "timezone": "Asia/Karachi",
+      "posts": [
+        {
+          "story_id": "spivac-pinto-canceled-saudi-2026-11-30",
+          "content_type": "confirmed_news",
+          "scheduled_slot": null,
+          "status": "sent",
+          "buffer_post_id": "6b0dd1a6fc91ebcfead7e769",
+          "published_at": "2026-11-30T19:42:31.496Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127488463645601920",
+          "consumes_scheduled_slot": false,
+          "source_key": "https://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card"
+        }
+      ],
+      "scheduled_slots": {}
     }
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjlOQk56bUdLS0tmcl9NNWs1d2w1R3JJMzZHTElmQjg4eTVCbXl5WnIyWGdqS3F3dFRlWVl5NlhpSERjT09uVGRPSDJ2WU9DVzF4dmNSa1lnNFRrcjA1aHMwWmRxc1NlZlUydmVnQnRZX25xbC1tdjBWTGJOQ0ozcnJfME43OFpiTHpDVEtyYlByVnhTY1o1T1lOLWhrQQ?oc=5": {
@@ -2784,25 +2801,25 @@
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWl3UDA1S2NvVFREMDY5X2YtRm9idUFqTVlBb1FzTC1JWDlqdDNlOUpGMFdGajNacXR6VmNKN3R6cVBwRHdHcTBDbUNZVXNMS0hfMTdBN2hpdUpLV0tzYkxOUHc1OTY4azdtckp1ei05VkFyQV9IYThHNXRWaEtOWm9PWjF1cDNjeERnWVhwLVoyZ1AyWFc2WTB5a0wtT0pPbi1fNkVmdlRybXlOWXhwN18yNzdYTUFUZ3JNRjdR?oc=5": {
     "title": "Ex-UFC Champ-Turned-RAF Star Cody Garbrandt Makes Announcement Before UFC Cleveland - Sports Illustrated",
     "status": "skipped",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Recycled November27 retirement/farewell plan already published; no new confirmed opponent."
   },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWdPMnBQbGhuaFFzY0c0cHlZRlg0U09tQ0Z3RzFmWUlWZUNuMDYtaU5LNXVYTUR5ZmpoYjAwa1ZnYUtUMmhMSWVRNGxaSlU3UEJ4bW5ocTJNbUpCRUQyVGJQZEVkemQ2Z3dGdkZad1JZTWV2UFRoZVpBR3g0cThib2g1ZVFmQW9TTHQ2bjFDUXlabUpVYkE?oc=5": {
     "title": "Justin Gaethje was Forced to Self-Reflect After UFC 300 Knockout - MMA Sucka",
     "status": "skipped",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Minor retrospective/commentary; no distinct qualifying confirmed news."
   },
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaE82UmVfaG9DXzhHWFdNT1BrdURxVGhTaEV0ZlJMRXN2a3NQSFNpU2IxZFlycDIyakJzOHFMQlJKbzQ0NEZHd05UVWNFY0VGdm9fQTJFQ0E3UkVObTE2Z1ZGckgyUkFXZWJxRTBxdjB6NkFuSFI3ZXM0QVphdFh1X21HYlIwVFo1M2xHR09JaUJCakxRNUVyQnZaeG4?oc=5": {
     "title": "Cris Cyborg has done what so many ex-UFC champions couldn't - MMA Sucka",
     "status": "skipped",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Minor retrospective/commentary; no distinct qualifying confirmed news."
   },
   "https://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card": {
     "title": "Late injury leaves ‘Polar Bear’ on ice, shakes up UFC Saudi Arabia fight card",
-    "status": "reserved",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "status": "sent",
+    "assessed_at": "2026-11-30T19:42:43Z",
     "reason": "Cancellation corroborated by Sherdog original report and UFC event date. MMA Mania quotes Pinto saying no replacement in time. Attribution retained; no diagnosis inferred.",
     "story_id": "spivac-pinto-canceled-saudi-2026-11-30",
     "content_type": "confirmed_news",
@@ -2827,26 +2844,30 @@
       "text/logo composite"
     ],
     "is_ai_generated": false,
-    "reservation_at": "2026-11-30T19:46:00Z"
+    "reservation_at": "2026-11-30T19:42:00Z",
+    "buffer_post_id": "6b0dd1a6fc91ebcfead7e769",
+    "published_at": "2026-11-30T19:42:31.496Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2127488463645601920",
+    "local_publication_date": "2026-12-01"
   },
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnhULXNCeGV2OWJfNHkxR1ZQNUJZVmRqekxhQUZqUTVDa1ZVOVJUUU5fVkdRNjNzWEdnRWJtQzlMVDN6N0hvcV83b1JVUTFReHVVek5CbG9EOTFUMUpYNGZRUVZJd1ZGTXN3alBFZndCekMwSXdBdzR5ZzNPTjVDTGFnblk3c0xfajBPMVgyVGUxejZCOWdoemloaVFnRC0xekhrRm5uNjYyVEZ2NEMw?oc=5": {
     "title": "Late injury leaves ‘Polar Bear’ on ice, shakes up UFC Saudi Arabia fight card - MMA Mania",
     "status": "duplicate",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Cancellation corroborated by Sherdog original report and UFC event date. MMA Mania quotes Pinto saying no replacement in time. Attribution retained; no diagnosis inferred.",
     "story_id": "spivac-pinto-canceled-saudi-2026-11-30"
   },
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFJEUG5QbFMyVDlfME0tTkFGM3g4QVpmY1hQV0puX1UyZURmbE5fWVhkNG93aHJKbXBEMmtnc3NIcTNkQkFCNTgxMXJ0U0h2ZGtsc2daQ0g1MTNJQTBMMmRvVFBiaXQ0dFFMZkVjR1gxM3dEV1Q1RnQxVFVqN3E2aS1vcEZQTlp4NldLS292TmFUMUk?oc=5": {
     "title": "Damian Pinas gets replacement opponent for UFC 335 - MMA Fighting",
     "status": "duplicate",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "MMA Fighting original reporting Nov30 18:30UTC confirms Christopher Ewert replaces Susurkaev at light heavyweight, Dec12 UFC335. Event date/Las Vegas corroborated with UFC. No cleared Pinas/Ewert photo found.",
     "story_id": "pinas-ewert-ufc335-replacement-2026-11-30"
   },
   "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335": {
     "title": "Damian Pinas gets replacement opponent for UFC 335",
     "status": "verified_held",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "MMA Fighting original reporting Nov30 18:30UTC confirms Christopher Ewert replaces Susurkaev at light heavyweight, Dec12 UFC335. Event date/Las Vegas corroborated with UFC. No cleared Pinas/Ewert photo found.",
     "story_id": "pinas-ewert-ufc335-replacement-2026-11-30",
     "sources": [
@@ -2861,19 +2882,19 @@
   "https://www.mmamania.com/ufc-news/489205/will-israel-adesanya-retire-ufc-saudi-arabia-stylebender-book-one-more-win-or-lose": {
     "title": "Will Israel Adesanya retire at UFC Saudi Arabia? Here’s why ‘Stylebender’ may ‘book one more’ (win or lose)",
     "status": "skipped",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Speculative retirement discussion; no confirmed retirement announcement."
   },
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0p6UFVfcVBBQ0NWTWJxM3BUT25SdXZvUUlIWllwZmVzMnlsaWQ1dTNMNDJqNzVnbGJaRlY2di1jNkM1ck5yemV0Qmh0eHdWLVl3VUJiQTU1VXpZYkJvUHNwSWxaZkl3a0pqd2RrRy1nTHhIRDMtVWUtMWozQjFIWXJERVpoQ0lMblBSVnZR?oc=5": {
     "title": "Will Israel Adesanya retire at UFC Saudi Arabia? Here’s why ‘Stylebender’ may ‘book one more’ (win or lose) - Yahoo Sports",
     "status": "skipped",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Speculative retirement discussion; no confirmed retirement announcement."
   },
   "https://www.mmafighting.com/videos/523937/video-fighter-smiles-for-camera-seconds-before-being-destroyed-by-slam-knockout": {
     "title": "Video: Fighter smiles for camera seconds before being destroyed by slam knockout",
     "status": "skipped",
-    "assessed_at": "2026-11-30T19:46:00Z",
+    "assessed_at": "2026-11-30T19:42:00Z",
     "reason": "Regional viral highlight; no meaningful new promotion-level development selected."
   }
 }
