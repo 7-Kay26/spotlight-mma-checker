@@ -2458,7 +2458,7 @@
     "scheduled_slot": null,
     "consumes_additional_slot": false,
     "user_authorization": "User explicitly requested right-side Silva with portrait enlarged30–40%, left text/logos, post now; then directed left-align logos.",
-    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/516a36b91e1fd8338a5197974774909a9e3e20a1/assets/posters/silva-ufc126-history-final.png",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/0a557d09db0ac6829254a7b64ad71a6d038c456e/assets/posters/silva-ufc126-history-spotlight-first.png",
     "caption": "🥋 MMA HISTORY\nSilva vs Belfort, UFC 126—Feb. 5, 2011.\nA front kick dropped Belfort; follow-up punches finished it at 3:25 of round one. 🔥\nhttps://www.ufc.com/event/ufc-126\n#UFC #MMAHistory\nWhat made that front kick so hard to read?",
     "sources": [
       "https://www.ufc.com/event/ufc-126",
@@ -2486,9 +2486,15 @@
     "changes": [
       "Silva portrait on right, enlarged35% proportionally",
       "text column on left",
-      "logo row aligned to left text edge"
+      "logo row aligned to left text edge",
+      "Logo order explicitly changed to Spotlight, divider, UFC"
     ],
     "prior_live_x_link": "https://twitter.com/SpotlightEncoun/status/2127299258994844045",
-    "reserved_at": "2026-11-30T07:16:00Z"
+    "reserved_at": "2026-11-30T07:16:00Z",
+    "previous_submission": {
+      "status": "rejected_before_submission",
+      "reason": "Auto-review blocked previous logo order after latest user correction",
+      "buffer_post_id": null
+    }
   }
 }
