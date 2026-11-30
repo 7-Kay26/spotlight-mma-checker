@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T21:25:50Z",
+    "checked_at": "2026-11-30T22:23:00Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-11-30T19:33:57.332600+00:00",
-    "queue_age_minutes": 112,
+    "queue_checked_at": "2026-11-30T22:22:20.684971+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 215,
-    "assessed": 0,
+    "queue_count": 224,
+    "assessed": 9,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "No unprocessed candidates. Collector remains within two-hour freshness threshold. Buffer get_post reconfirms all three Dec1 slots scheduled on authorized X channel: Franklin11, Liddell17, GSP22. No due or uncertain submissions, no duplicate posting, no repeated unchanged blockers."
+    "notes": "Manual collector recovery succeeded after stale snapshot; known intermittent schedule issue unchanged, no repeated alert. Nine new queue candidates screened; replacement duplicate, speculative medical concern and minor commentary skipped. All Dec1 named slots remain scheduled without errors in Buffer. No new qualifying publication, no new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +346,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-30T16:31:00Z",
+    "observed_at": "2026-11-30T22:23:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46462547362",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46526357248",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-11-30T16:30:05.927716+00:00"
+    "latest_collector_checked_at": "2026-11-30T22:22:20.684971+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3052,5 +3052,59 @@
     "is_ai_generated": false,
     "inspection": "Full face/chin/hair retained, original orientation, fan debate and MMA history labels conspicuous, date2010 on historical result. No booking implied. Consistent practical Anton oblique template; no exact Vucenic font claim.",
     "buffer_post_id": "6b0dde11fad90e59d854232f"
+  },
+  "https://www.mmamania.com/latest-news/489224/chris-ewert-cut-for-weight-miss-who-also-lost-on-contender-series-swoops-in-to-save-ufc-335": {
+    "title": "All’s forgiven! Fighter cut for weight miss (who also lost on Contender Series) swoops in to save UFC 335",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Minor commentary or speculative discussion; no distinct meaningful confirmed news."
+  },
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTJzRWxSMkFvQmlsVkZZOWxOQWlWcTNRUFFUSXFDLU9TSVN4U1phNmRNVGZQdUxpMzJWS2lMZUIwdER4SFJ3U1ozVllycXJvM2lWYmVUSVNrYnRmZ2x2TXlsa1JOWFpZM1F4dU9WMldYeThlVXZCLS1ka3cxQkxuUDc2ZWJGQllHd21NdFZZZnlYTFdEdUJvSFR1cWpxc1g2ZnhRQnZuRnBJRFlrT1l5Z2tRa1BuczYxeEl3dnFUcmtNbHpIQjFKdVhISFdUZGQwVUtycm0xTTBPeldYT3JjSUhfeXlQbll3?oc=5": {
+    "title": "Navajo Stirling says he'd fight Carlos Ulberg for UFC title, but loyalty lies with coach Eugene Bareman - Yahoo Sports",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Hypothetical opponent/title willingness or speculative callout; not a confirmed booking."
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0N6ZWIteV8xeThIeWdJbjhGY0VndTdCRE9LbjJ2TXFfcUFzVHNJbHpCNWhrT3VvaTB6bDdpU29oVmEyMGdrZlNwU2FHV19FYlM4WURMa2hOUEVKQU1ORGk4Y0NDUzFyODVYN0ZlZ3pjVnNpT2JTMC1wUFNJc3FNY3VhLUZsRHkxMUVVV2Y4REx3SGp1R0ZzR0lVUHUxTFRzNzVrU0s3MjE2QnoxNVlwaUxDVW01UQ?oc=5": {
+    "title": "Mohammad Siasarani Expects To Knock Out Former K-1 Champion - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Kickboxing prediction/commentary, not a new confirmed MMA development."
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDZIWVljd2I0LW1waFNWMGZmSjFlb2Vsc3o3QmduQTdIdmI5alpMTkxXZE0tSDFtZVQtMWpXZG1rYkFnS0NaUUszZGNXTkh4Vk5FMzQ3b2s4UGRqSnZ6Y2diNXkzVzRkcjN5a3FuUTRld2VlSVFZX2lIZU9ha18wQ0hGRm9SZ05mRDVaaHMwbW9BVHJfX2JzRTdicHF4b0VQUWRMb216OUhuUGdlaDhEQlJUSQ?oc=5": {
+    "title": "UFC's Song Yadong Gives Surprising Answer Regarding UFC Title Fight Chances - Sports Illustrated",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Opinion about title chances; no confirmed title booking or actionable event change."
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakpzN3JTbmJwSFlTLVVRdDh2dl9CWG9RYkNVZDUtSzV4bHlVMTVkLWZDVnFiMTd2VjY5OHFNY1lKR25uTHN3R0tGZEo2clItMTNMRHNBVERkVVNmZHpGVFNCOV96RHI2NG5zNDFiR2NyU3UtRnVHbHJQYjE3OTQ0THlYUERBb0h3VnJZcEVPN280QTVEbTRJel9jRkJ6VGthNDVIWU1UNmVyQ2hZR3NWQXhWWGd0dl9JejhER2U1cGlxUQ?oc=5": {
+    "title": "Conor McGregor Praises ONE Championship's Irish Fighter Tom Keogh for Spinning Back Elbow Knockout - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Praise/reaction to a previously completed highlight, not distinct meaningful confirmed MMA news."
+  },
+  "https://www.mmamania.com/ufc-news/489217/charles-oliveira-cut-ufc-335-headliner-against-diego-lopes": {
+    "title": "Time to panic? Charles Oliveira sliced open (again) ahead of UFC 335 headliner against Diego Lopes",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Original article inspected: infers severity from bandages and fan concern; no verified diagnosis, withdrawal or event change. Article explicitly says Oliveira remains on Dec12 UFC335. Do not infer cancellation from appearance or comparison with2023."
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3ZvYmkzUVpyU2tTczd0VHpGazVtaDRVdDQ4dkpDdkRCLXR0dFRMLUVsQkNqWXZodXdOTmluLU1wOXYtQnFpSjRQSFhWTnF6SUhPY2Rxb05mZVkzX0c5ZUNoeVlyYThPYWg0bjJHQ0ppMHhpXzZXYTdVOFIxb19lSXRGRmVQRHpFME1LenhYTnV0dF91OXBHdmx4MXBrelpfUXkyRGJ3cFdOeFVfRHRyLWZINXFxQ1VUMmZUN0FOWURIMy1Kanc?oc=5": {
+    "title": "“It’s all bullshit”: Santiago Luna fires back at Ilia Topuria over Aleksandre’s injury claim after UFC Qatar defeat - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Post-fight dispute/commentary about an injury claim; no independently confirmed new event change."
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0xUcjBPX2JFOFNsSU5uclNYcjZXdDlkZHIzWUtfbzh3bzhyNVh2eGlyTlU2SzVCaV9sd3JwbmFKUVZ4VnQzMWVmQWp4bHhhZFpYOXQwcXVWRnlaa0c3LWVBb25tb2lXUmUxZWg0X0pIdTRPZXlnWUxMMllheTZFcjNkRjlBQ1M5ZzU1RXE4QlhMWlN6RmI4SC1nUlIyaWQ1dzVPU2p6Yk1hSHY1T2NlSTNQYw?oc=5": {
+    "title": "Navajo Stirling Targets Former UFC Champion Magomed Ankalaev for a Massive Career Leap - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Hypothetical opponent/title willingness or speculative callout; not a confirmed booking."
+  },
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOalBLZDlZQlVOTTFUWFZZMkZwaWtXTlhhc2l3cUtSUVQ5VGE3LW54V3pkX1lmYkVydVdoLWRsUGVHNkoxTmpSVC1HZjZHdHhsdTg0dnRRSXNxTTF1VDFzSk5SeTNlb0JrOERuSk9ienNqUmo4QV93TS1GclRXTXNLQTB6UHZrZHZ0dndBUXhSQlp6NmdueU01TkhGV2ZEeG1Nb05JbEZ0WUZGUFl1dl9YM1M0WmdvUjZOenJZLXFLWkthVElpNENRb3MwLVZfWEJPNnF5bndpSVExTDhNY1FDVQ?oc=5": {
+    "title": "Santiago Luna calls ‘bullsh*t’ on Ilia Topuria claiming his brother was injured in their fight: ‘You’re just lying’ - MMA Fighting",
+    "status": "skipped",
+    "assessed_at": "2026-11-30T22:23:00Z",
+    "reason": "Post-fight dispute/commentary about an injury claim; no independently confirmed new event change."
   }
 }
