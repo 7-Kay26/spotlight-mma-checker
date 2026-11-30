@@ -243,18 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-30T06:11:00Z",
+    "checked_at": "2026-11-30T08:21:30Z",
     "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-30T05:33:29.304511+00:00",
-    "queue_age_minutes": 38,
+    "queue_checked_at": "2026-11-30T08:14:38.119042+00:00",
+    "queue_count": 196,
     "feed_errors": [],
-    "queue_count": 194,
-    "assessed": 0,
+    "assessed": 2,
     "published": 0,
-    "editorial_slot_due": true,
-    "due_slot": "11:00",
-    "slot_status": "blocked_typography",
-    "notes": "11:00 slot now due, no new unprocessed news or pending submissions. Saved facts, caption and cleared photo source for Silva editorial. No compliant inspected finished poster because approved reference typography remains unresolved. Slot recorded blocked, not filled/reserved/sent. First due-slot impact reported once; later runs must not repeat unchanged blocker."
+    "scheduled": 1,
+    "notes": "Recovered collector; two new speculation/commentary entries excluded.11:00 already sent; manual Silva revision is not another slot. Verified GSP technique post created and get_post confirmed scheduled for17:00PKT. No sent/live link claim for scheduled post. Reply blocker unchanged."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1436,6 +1433,15 @@
           "buffer_post_id": "6b0d2303f3fb620256a9fd8e",
           "published_at": "2026-11-30T07:17:24.187Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127300947420340446"
+        },
+        {
+          "story_id": "gsp-bisping-ufc217-technique-study-2017",
+          "status": "scheduled",
+          "scheduled_slot": "17:00",
+          "content_type": "technique_analysis",
+          "source_key": "editorial:gsp-ufc217-knockdown-to-choke",
+          "buffer_post_id": "6b0d31f05f81e331a98df91a",
+          "due_at": "2026-11-30T12:00:00.000Z"
         }
       ],
       "scheduled_slots": {
@@ -1460,12 +1466,13 @@
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127299258994844045"
         },
         "17:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "story_id": "gsp-bisping-ufc217-technique-study-2017",
           "source_key": "editorial:gsp-ufc217-knockdown-to-choke",
-          "due_at": "2026-11-30T12:00:00Z",
+          "due_at": "2026-11-30T12:00:00.000Z",
           "consumes_slot": true,
-          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/861f31a52d3aaaf85c925c65bdb7dcd537767bca/assets/posters/gsp-ufc217-style-study.png"
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/861f31a52d3aaaf85c925c65bdb7dcd537767bca/assets/posters/gsp-ufc217-style-study.png",
+          "buffer_post_id": "6b0d31f05f81e331a98df91a"
         }
       }
     }
@@ -2554,10 +2561,10 @@
     "story": "GSP UFC217 knockdown-to-choke style study",
     "story_id": "gsp-bisping-ufc217-technique-study-2017",
     "content_type": "technique_analysis",
-    "status": "reserved",
+    "status": "scheduled",
     "local_date": "2026-11-30",
     "scheduled_slot": "17:00",
-    "due_at": "2026-11-30T12:00:00Z",
+    "due_at": "2026-11-30T12:00:00.000Z",
     "caption": "🥋 STYLE STUDY: UFC 217 (2017).\nGSP’s left hook led to ground strikes, a back take and a rear-naked choke. 🔒\nhttps://www.ufc.com/event/ufc-217\n#UFC #MMA\nAfter a knockdown: chase punches or secure the back?",
     "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/861f31a52d3aaaf85c925c65bdb7dcd537767bca/assets/posters/gsp-ufc217-style-study.png",
     "sources": [
@@ -2587,6 +2594,8 @@
       }
     },
     "typography": "Archived Anton Regular oblique; same as latest user-directed Silva reference; no exact Vucenic source-font claim.",
-    "published_links": {}
+    "published_links": {},
+    "buffer_post_id": "6b0d31f05f81e331a98df91a",
+    "verification_status": "get_post confirmed scheduled, not sent; reconcile after12:00UTC"
   }
 }
