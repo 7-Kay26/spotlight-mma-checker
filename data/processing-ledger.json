@@ -243,17 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-11-29T23:26:00Z",
+    "checked_at": "2026-11-30T00:36:00Z",
     "local_date": "2026-11-30",
-    "queue_checked_at": "2026-11-29T21:34:10.847820+00:00",
-    "queue_age_minutes": 112,
+    "queue_checked_at": "2026-11-30T00:35:23.348913+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 178,
-    "assessed": 0,
+    "queue_count": 187,
+    "assessed": 9,
     "published": 0,
     "editorial_slot_due": false,
     "next_editorial_window_local": "2026-11-30T11:00:00+05:00",
-    "notes": "No unprocessed candidates, no uncertain/reserved submissions to reconcile, collector under two hours old with no feed errors. No post currently due. Next-slot Silva draft remains fact/photo-verified but typography match unresolved and already reported; not scheduled or counted as filled. No repeated blocker alert or unsupported reply activity."
+    "notes": "Recovered stale collector through existing workflow; run succeeded with no feed errors. Nine new entries screened: speculative fighter/commentator preferences, pay commentary, movie review or boxing-only card. None selected for factual verification/publication. No pending submissions. Silva editorial draft still awaiting the previously reported typography match, not scheduled or counted; no repeated blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -347,10 +347,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-11-29T21:37:00Z",
+    "observed_at": "2026-11-30T00:36:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46312860656",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46329780392",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -2202,5 +2202,95 @@
     ],
     "published_links": {},
     "reason": "Syndication of already-published Vucenic CW215 result; duplicate story."
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHNMZUNabjh5TWw0dGtPMWw1WnkzRXA2T2FZa0JfRnNudXRxOWJQMWx3c0ZZaU1PYUlWODBfQy1HNTIxbmY3azQtanM1Y0lqbFpUN3IyNVU3cnhSdzV5ZkNwUWVGeF9taGV5a284dkpyc0xaRnZPbjF0TnpIczJRXzhCaw?oc=5": {
+    "title": "Jon Anik Says Josh Hokit Will Become UFC Champion - Yahoo Sports",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHNMZUNabjh5TWw0dGtPMWw1WnkzRXA2T2FZa0JfRnNudXRxOWJQMWx3c0ZZaU1PYUlWODBfQy1HNTIxbmY3azQtanM1Y0lqbFpUN3IyNVU3cnhSdzV5ZkNwUWVGeF9taGV5a284dkpyc0xaRnZPbjF0TnpIczJRXzhCaw?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Commentator prediction about a future champion; speculative opinion."
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeV9adi1FcWQteVFKVEdxdncwNE5rTV9hWkVYaGFOVnlNYnU0a1UtT25fQWd2NmJLR2I4UjB0ZnlMcUtzX1N1Ui1yMVZhN3JpMEUtYmI3NmotV1o3TkRSVFdlbE1Rc3VYaGg4VVA0NndrdzV3c3JwZDhsZzVabEFHMC1FV25qdzdDTEtabW93OHlNNGM0eHNOQ2FZQ1RwbWkxT3dsbmoxbDlubERHcWlLc3NQSVgxTU9EWllKSThkekdZLUlPb3c?oc=5": {
+    "title": "“If he loses, it’s over”: Justin Gaethje names the fight Ilia Topuria must win to get back into title contention - MMA Sucka",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeV9adi1FcWQteVFKVEdxdncwNE5rTV9hWkVYaGFOVnlNYnU0a1UtT25fQWd2NmJLR2I4UjB0ZnlMcUtzX1N1Ui1yMVZhN3JpMEUtYmI3NmotV1o3TkRSVFdlbE1Rc3VYaGg4VVA0NndrdzV3c3JwZDhsZzVabEFHMC1FV25qdzdDTEtabW93OHlNNGM0eHNOQ2FZQ1RwbWkxT3dsbmoxbDlubERHcWlLc3NQSVgxTU9EWllKSThkekdZLUlPb3c?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Preferred opponent/rematch/title-path opinion; no verified booking or event announcement."
+  },
+  "https://www.mmafighting.com/boxing/523802/tyson-fury-vs-anthony-joshua-full-fight-card-announced": {
+    "title": "Tyson Fury vs. Anthony Joshua full fight card announced",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://www.mmafighting.com/boxing/523802/tyson-fury-vs-anthony-joshua-full-fight-card-announced"
+    ],
+    "published_links": {},
+    "reason": "Boxing-only card, outside this MMA publishing scope."
+  },
+  "https://www.mmamania.com/latest-news/489093/onslaught-2026-review-alex-pereira-goes-full-terminator-in-bloody-80s-throwback": {
+    "title": "Onslaught (2026) review: Alex Pereira goes full Terminator in bloody ’80s throwback",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://www.mmamania.com/latest-news/489093/onslaught-2026-review-alex-pereira-goes-full-terminator-in-bloody-80s-throwback"
+    ],
+    "published_links": {},
+    "reason": "Film review, not a meaningful confirmed MMA sporting development."
+  },
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSWZRQU4yeHMxeGlWSG84VTZUU0N0LVNaQW5IT0V1UUhVd3NYem9wNElEQ0d5RW4xc2VBNWtJeWtBcVRoTDlVeU5nWmhQTi1tTUEwT1dBVC1yQlN2U2lMUHRYbzJUNzhPUGFZalZXVGMzTlJQRFFlcHBZbXF2YURQclBsN3RrT2ltY2dfaTdPaThlRFB2Yy05NTFneFVGbTBUUUY3M0tUR203MXRxZWdmTVVEQnpMdkJMSHBVc1BmMzRjVW03VmdyZWM2ZzY?oc=5": {
+    "title": "UFC Champion Justin Gaethje Picks Between Arman Tsarukyan and Alexander Volkanovski for Next Title Fight - LowKickMMA.com",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSWZRQU4yeHMxeGlWSG84VTZUU0N0LVNaQW5IT0V1UUhVd3NYem9wNElEQ0d5RW4xc2VBNWtJeWtBcVRoTDlVeU5nWmhQTi1tTUEwT1dBVC1yQlN2U2lMUHRYbzJUNzhPUGFZalZXVGMzTlJQRFFlcHBZbXF2YURQclBsN3RrT2ltY2dfaTdPaThlRFB2Yy05NTFneFVGbTBUUUY3M0tUR203MXRxZWdmTVVEQnpMdkJMSHBVc1BmMzRjVW03VmdyZWM2ZzY?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Preferred opponent/rematch/title-path opinion; no verified booking or event announcement."
+  },
+  "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZTdpMXNrRnlCSjVOWVZZUFRuVTl0M0dkc1dDUFBpSW9FVXY0akVxcFMxVzNwTGVmUXJMMWxLbHBmdU4tMjNLWnRvX29sUndHcmwydDQxbnZlR09CTmF1SU9RR1lfUjlwbWFGcmVaUlNfUWNXWUpJNWkyV05MNU5ad0tXRVFvS0JWTFIyN2VGZllES2dfUzlDdXRjV0xiLU9vRHVaSV91SUIySFNnYTh1VS1fenBxMDNtcl9XZGZhaEIzUUJpNXlTanhIakV4cGdDX3RqWWp5TTQ0SE56Z0dXNkFnZ21oTXhQQTlEMTZ1WWJtdUZrbUgtbzc0aFcwZzQ?oc=5": {
+    "title": "Justin Gaethje: Alexander Volkanovski the best 'business decision' for UFC title fight - MMA Junkie",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZTdpMXNrRnlCSjVOWVZZUFRuVTl0M0dkc1dDUFBpSW9FVXY0akVxcFMxVzNwTGVmUXJMMWxLbHBmdU4tMjNLWnRvX29sUndHcmwydDQxbnZlR09CTmF1SU9RR1lfUjlwbWFGcmVaUlNfUWNXWUpJNWkyV05MNU5ad0tXRVFvS0JWTFIyN2VGZllES2dfUzlDdXRjV0xiLU9vRHVaSV91SUIySFNnYTh1VS1fenBxMDNtcl9XZGZhaEIzUUJpNXlTanhIakV4cGdDX3RqWWp5TTQ0SE56Z0dXNkFnZ21oTXhQQTlEMTZ1WWJtdUZrbUgtbzc0aFcwZzQ?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Preferred opponent/rematch/title-path opinion; no verified booking or event announcement."
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGVJdjVmY0dxWWxsU20wVEg2VXp0Nk1oX1JfY3BfMkpPUmUyaFIxQzBvUXNKZzlUbXNjajBlUDZkcjV5Rl9uLTJHS3l2eUJmZzJ4dVk1eWUzbm5kOVV6Zi1JQ3ZYLXhYOTkzazBMZzZ2ektiUkgwTUhLTHpBd2FtNzMwRHJQZUlpYlA1X3hReG5xQVhDaURSbUdn?oc=5": {
+    "title": "Money over Glory? Michael Bisping Gets Honest About UFC Champion Pay - MMA Sucka",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGVJdjVmY0dxWWxsU20wVEg2VXp0Nk1oX1JfY3BfMkpPUmUyaFIxQzBvUXNKZzlUbXNjajBlUDZkcjV5Rl9uLTJHS3l2eUJmZzJ4dVk1eWUzbm5kOVV6Zi1JQ3ZYLXhYOTkzazBMZzZ2ektiUkgwTUhLTHpBd2FtNzMwRHJQZUlpYlA1X3hReG5xQVhDaURSbUdn?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Minor pay commentary, no confirmed substantive event development."
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3JsOTNDeXJrNFdUYTZRZGVkZVRWYzBRTEczcVZvUjRCSFA4bko3VTBNaW1URktlN0tLd1RZZ3U1dk5MWkJyY0haR0JBaUp1M1NXb3FySEF6cm1qMmRKOVdOVmhaeTlyQUw2ME9wSnlkWlBZampiSmFIQldFY1ltQjdyZTZsRVNYeUwweVhoYmdFXzNtZHBjU0ZsakwxaVduX3FEc3VEX3FTZU5Z0gGyAUFVX3lxTE14NENnNWNBZUVHM19ZMHZ2LU5wbl84akZYZ2gzWGdhTjdGRmNsVE5IQ283d0UtYzQ1eENPaUVjcjNYMVpVZUtqdVVXbGtfWnpsMzJUODNPT3paWnNtb091U0FJd1FrUmRycXI0d2NmUHY5emI2U2lFck1IYWNSRVFLalJ1R3o1UFZWZVpRcXk5NzRodXUtNkc1SnpoTXEzRTBwUGVucEJvZG8zc2llNGN6OWc?oc=5": {
+    "title": "Dricus du Plessis says Ian Garry angered UFC brass with title fight - Sherdog",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3JsOTNDeXJrNFdUYTZRZGVkZVRWYzBRTEczcVZvUjRCSFA4bko3VTBNaW1URktlN0tLd1RZZ3U1dk5MWkJyY0haR0JBaUp1M1NXb3FySEF6cm1qMmRKOVdOVmhaeTlyQUw2ME9wSnlkWlBZampiSmFIQldFY1ltQjdyZTZsRVNYeUwweVhoYmdFXzNtZHBjU0ZsakwxaVduX3FEc3VEX3FTZU5Z0gGyAUFVX3lxTE14NENnNWNBZUVHM19ZMHZ2LU5wbl84akZYZ2gzWGdhTjdGRmNsVE5IQ283d0UtYzQ1eENPaUVjcjNYMVpVZUtqdVVXbGtfWnpsMzJUODNPT3paWnNtb091U0FJd1FrUmRycXI0d2NmUHY5emI2U2lFck1IYWNSRVFLalJ1R3o1UFZWZVpRcXk5NzRodXUtNkc1SnpoTXEzRTBwUGVucEJvZG8zc2llNGN6OWc?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Third-party opinion about UFC reaction to a fighter; no meaningful confirmed event development."
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTh3QldXQWloVUV0ODd1aXRsNTM1UXc2b3ZDWWlZVU9LTmNCM3dad0syalBRV0x5Qkt6ejB1OFdaYWlUSGtWV3pJNHBCVTcwbzhFYTR1UFMzYjRlUlFoa3c3bnZraHAyZWNXTUhjN0tPZEFGM1BiLUNOdEhjdW8yY0J5LTlmUQ?oc=5": {
+    "title": "Dricus du Plessis says Ian Garry angered UFC brass with title fight - Yahoo Sports",
+    "status": "not_selected",
+    "assessed_at": "2026-11-30T00:36:00Z",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTh3QldXQWloVUV0ODd1aXRsNTM1UXc2b3ZDWWlZVU9LTmNCM3dad0syalBRV0x5Qkt6ejB1OFdaYWlUSGtWV3pJNHBCVTcwbzhFYTR1UFMzYjRlUlFoa3c3bnZraHAyZWNXTUhjN0tPZEFGM1BiLUNOdEhjdW8yY0J5LTlmUQ?oc=5"
+    ],
+    "published_links": {},
+    "reason": "Third-party opinion about UFC reaction to a fighter; no meaningful confirmed event development."
   }
 }
