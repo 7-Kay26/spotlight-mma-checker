@@ -1426,6 +1426,16 @@
           "buffer_post_id": "6b0d217029c771e720199167",
           "published_at": "2026-11-30T07:10:41.599Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127299258994844045"
+        },
+        {
+          "story_id": "silva-belfort-ufc126-2011-02-05",
+          "status": "sent",
+          "content_type": "user_requested_design_revision",
+          "source_key": "manual_revision:silva-ufc126-zoom35-leftlogos",
+          "consumes_additional_slot": false,
+          "buffer_post_id": "6b0d2303f3fb620256a9fd8e",
+          "published_at": "2026-11-30T07:17:24.187Z",
+          "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127300947420340446"
         }
       ],
       "scheduled_slots": {
@@ -2448,10 +2458,13 @@
     "updated_at": "2026-11-30T07:12:00Z",
     "user_instruction": "Place the portrait on the side that makes its gaze face inward. If looking right to left, portrait on RIGHT, text and logo row on LEFT. Preserve real photo orientation and all lettering/logo proportions. Keep all story text left aligned. User specifically requested this correction for Silva.",
     "historical_post_handling": "Silva was already sent when correction arrived; prepare revised artwork without duplicate/repost.",
-    "logo_alignment": "Align the complete logo row to the text column's left edge when it is on the left."
+    "logo_alignment": "Align the complete logo row to the text column's left edge when it is on the left.",
+    "logo_order": "Spotlight Encounters first, thin neutral divider, then promotion identification (UFC only when accurate); row aligned with text column left edge.",
+    "current_reference": "assets/posters/silva-ufc126-history-spotlight-first.png",
+    "zoom_reference": "Silva portrait enlarged35% relative to preceding right-side revision; preserve full face and chin."
   },
   "manual_revision:silva-ufc126-zoom35-leftlogos": {
-    "status": "reserved",
+    "status": "sent",
     "content_type": "user_requested_design_revision",
     "story_id": "silva-belfort-ufc126-2011-02-05",
     "local_date": "2026-11-30",
@@ -2495,6 +2508,10 @@
       "status": "rejected_before_submission",
       "reason": "Auto-review blocked previous logo order after latest user correction",
       "buffer_post_id": null
-    }
+    },
+    "buffer_post_id": "6b0d2303f3fb620256a9fd8e",
+    "published_at": "2026-11-30T07:17:24.187Z",
+    "live_x_link": "https://twitter.com/SpotlightEncoun/status/2127300947420340446",
+    "verification_status": "get_post confirmed sent, externalLink and exact Spotlight-first final asset"
   }
 }
