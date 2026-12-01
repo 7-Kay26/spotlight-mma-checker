@@ -243,16 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T16:42:14Z",
+    "checked_at": "2026-12-01T17:58:00Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-12-01T15:35:10.896546+00:00",
-    "queue_age_minutes": 67,
-    "queue_count": 253,
-    "assessed": 0,
-    "published": 0,
+    "queue_checked_at": "2026-12-01T17:55:25.150137+00:00",
+    "queue_count": 261,
+    "assessed": 8,
+    "published": 1,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "No unprocessed candidates. Verified via get_post Dec1 22 GSP, Dec2 11 Hughes and17 Aldo remain scheduled to authorized X channel without error. Dec2 22 still >24h away. Known held-news photo blockers unchanged; no repeated research or alert."
+    "notes": "Collector manual recovery46708731000 success. Reconciled GSP22sent; Dec2 22history reserved before submission. Held-news blockers unchanged."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +347,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46680803419",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46708731000",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +359,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T15:35:10.896546+00:00"
+    "latest_collector_checked_at": "2026-12-01T17:55:25.150137+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -1541,12 +1539,14 @@
         },
         {
           "story_id": "gsp-jab-wrestling-ufc124-fan-debate-2010",
-          "status": "scheduled",
+          "status": "sent",
           "scheduled_slot": "22:00",
           "content_type": "fan_debate_technique",
           "source_key": "editorial:gsp-jab-wrestling-ufc124-fan-debate",
           "buffer_post_id": "6b0dde11fad90e59d854232f",
-          "due_at": "2026-12-01T17:00:00.000Z"
+          "due_at": "2026-12-01T17:00:00.000Z",
+          "published_at": "2026-12-01T17:04:55.777Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127811191078596716"
         }
       ],
       "scheduled_slots": {
@@ -1573,13 +1573,15 @@
           "live_x_link": "https://x.com/1686041620247199744/status/2127734935024812284"
         },
         "22:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:gsp-jab-wrestling-ufc124-fan-debate",
           "story_id": "gsp-jab-wrestling-ufc124-fan-debate-2010",
           "due_at": "2026-12-01T17:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/82f4b18d93abfec83194ad4a47f66f81be1c6af4/assets/posters/gsp-jab-wrestling-fan-debate.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b0dde11fad90e59d854232f"
+          "buffer_post_id": "6b0dde11fad90e59d854232f",
+          "published_at": "2026-12-01T17:04:55.777Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127811191078596716"
         }
       }
     },
@@ -1623,6 +1625,14 @@
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/fea1857b3a216fe760303cf5729e8c298e9b919d/assets/posters/aldo-wec48-style-study.png",
           "consumes_slot": true,
           "buffer_post_id": "6b0eca88fa2dd432f15045e8"
+        },
+        "22:00": {
+          "status": "reserved",
+          "source_key": "editorial:crocop-pride2006-two-wins",
+          "story_id": "crocop-pride2006-two-wins-one-night",
+          "due_at": "2026-12-02T17:00:00.000Z",
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a81901d894272e1d5a8ab65cdd686edbe8f1b84e/assets/posters/crocop-pride2006-history.png",
+          "consumes_slot": true
         }
       }
     }
@@ -3110,7 +3120,7 @@
     "story_id": "gsp-jab-wrestling-ufc124-fan-debate-2010",
     "content_type": "fan_debate_technique",
     "topic": "Jab opening takedowns versus wrestling threat opening jab; different from UFC217 knockdown to choke post",
-    "status": "scheduled",
+    "status": "sent",
     "scheduled_slot": "22:00",
     "local_publication_date": "2026-12-01",
     "due_at": "2026-12-01T17:00:00.000Z",
@@ -3131,7 +3141,10 @@
     ],
     "is_ai_generated": false,
     "inspection": "Full face/chin/hair retained, original orientation, fan debate and MMA history labels conspicuous, date2010 on historical result. No booking implied. Consistent practical Anton oblique template; no exact Vucenic font claim.",
-    "buffer_post_id": "6b0dde11fad90e59d854232f"
+    "buffer_post_id": "6b0dde11fad90e59d854232f",
+    "published_at": "2026-12-01T17:04:55.777Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2127811191078596716",
+    "reconciled_at": "2026-12-01T17:58:00Z"
   },
   "https://www.mmamania.com/latest-news/489224/chris-ewert-cut-for-weight-miss-who-also-lost-on-contender-series-swoops-in-to-save-ufc-335": {
     "title": "All’s forgiven! Fighter cut for weight miss (who also lost on Contender Series) swoops in to save UFC 335",
@@ -3499,5 +3512,90 @@
     "sources": [
       "https://jp.rizinff.com/_ct/17879487"
     ]
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxOeF9QVHRyVk4xTmJ5N01qZ0dXTzJFTUdaUml3TFl2UDhjSjc0S1J0MEw4LWJiLUJScVdWTmJjc2lNTmVKcGViUDl3Xy05cGtBOUFwalo1NnhNS0lwNG9FXzgtTnliOHZFZnJET2E3cklhVmhacE5RbERKN0tpUkJmeVRmS0xPaHpzS2J1Y2dKbUhzdzFEb3k5NE9sZVh2Zw?oc=5": {
+    "title": "Yousri Belgaroui Doesn't Think Baisangur Susurkaev Injured - MMA Sucka",
+    "published_at": "2026-12-01T17:49:03+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "skipped",
+    "reason": "Speculative injury allegation or Garry matchup complaint/commentary; no new independently confirmed event change."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUW5qV0VwVFlhSFdxazI4Y25uUUdtM3dGczFlaVNRc0hPSmxubTNJTno0NWp3UnlBU3NCNkVOVGFiWjhyOVpSTGJ2Ym1qMjdBUVZUNjR6VWZCQ2xwNUtIVEZncHZyQ0ZIczVXU3JpdVZCV3JUaGxSa19jYmpZZVdWVEp4YmJaQzNIWjZaOTBQM1VuU2NZX2NhcDdWX18?oc=5": {
+    "title": "Mariya Agapova On Recovering From Her Injuries After UFC Run - MMA Sucka",
+    "published_at": "2026-12-01T17:38:55+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "skipped",
+    "reason": "Retrospective recovery interview; no newly confirmed booking or result identified."
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUo2b3dpMWpIUHFmdVdoQ1d6bS1DcjF3TkJucWVDZ09Jd0txY2g1TUViTXdKdDNNeTFhVEtacmVJWjh5U3NGZUxfd1hFWktvZzRfT3o2Q0VvcjdpaXNobV9jWjFtTWlIRUJuMGFxR2VPZVhWT0EtSUo4RXowbV9LMGZFTnYtTGxm?oc=5": {
+    "title": "Zuffa Boxing 14 Results + Scorecards - UFC.com",
+    "published_at": "2026-12-01T17:19:05+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "skipped",
+    "reason": "Boxing results outside MMA scope."
+  },
+  "https://www.mmamania.com/international-mma-news-results/489288/cro-cop-returns-watch-mirko-filipovic-stare-down-puffy-coat-guy-feb-6-comeback": {
+    "title": "Cro Cop returns! Watch Mirko Filipovic stare down Puffy Coat Guy ahead of Feb. 6 comeback",
+    "published_at": "2026-12-01T17:07:00+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "duplicate",
+    "reason": "Same already primary-verified Cro Cop–Moeil FNC37 return. Cleared Moeil portrait blocker unchanged; no duplicate or inferred change.",
+    "story_id": "crocop-moeil-fnc37-2027-02-06"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOEdRM2lhU0RLV3JvTkdhWFd4QjlDeWgteUpxak9yTDhjUmNiOWRZSXlnNHJfOUgtNkI0dFA5ZnVhNEc1NUxIMnp5OWw5ZU9tQVU1NkNkb0U1ZnZ2TVFCZVNsZnA1MlNkLTg1dDRvZzFxdmo0QTgzS3RONUlsRnZBVlJUZ0Z6cGdUTG9GTXZkZE9sS25RVmNaTTI1dkdKRWs?oc=5": {
+    "title": "MMA legend Mirko Cro Cop ends retirement for Feb. 6 fight - theScore",
+    "published_at": "2026-12-01T16:45:06+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "duplicate",
+    "reason": "Same already primary-verified Cro Cop–Moeil FNC37 return. Cleared Moeil portrait blocker unchanged; no duplicate or inferred change.",
+    "story_id": "crocop-moeil-fnc37-2027-02-06"
+  },
+  "https://www.mmafighting.com/latest-news/524069/52-year-old-mirko-cro-cop-books-mma-return-after-suffering-stroke-in-2019": {
+    "title": "52-year-old Mirko Cro Cop books MMA return after suffering stroke in 2019",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "duplicate",
+    "reason": "Same already primary-verified Cro Cop–Moeil FNC37 return. Cleared Moeil portrait blocker unchanged; no duplicate or inferred change.",
+    "story_id": "crocop-moeil-fnc37-2027-02-06"
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DaWZXZGstSmhxTEJYd25lWWU3Ql9LbTk3Um5LVzc4VXFtR1FCT0Vsbm5VZjFYRW8yWE4ySnFfUDlQSDBxYlN3eEZBdVVTczkzV1RlU0JOc2F6cGwyOEZHeFlJSmJOQU9lalVtRVA2Nm5pMnhMLVo1RA?oc=5": {
+    "title": "‘Tell him to stop’ – Fans concerned as 52-year-old UFC legend Mirko Cro Cop announces MMA return - Yahoo News Singapore",
+    "published_at": "2026-12-01T15:42:22+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "duplicate",
+    "reason": "Same already primary-verified Cro Cop–Moeil FNC37 return. Cleared Moeil portrait blocker unchanged; no duplicate or inferred change.",
+    "story_id": "crocop-moeil-fnc37-2027-02-06"
+  },
+  "https://www.mmamania.com/upcoming-ufc-events/489282/ian-garry-ufc-blocked-michael-morales-fight-mocks-fairy-princess-wins-interim-strap": {
+    "title": "Ian Garry claims UFC blocked Michael Morales fight, mocks ‘fairy princess’ who wins interim strap",
+    "published_at": "2026-12-01T15:30:27+00:00",
+    "assessed_at": "2026-12-01T17:58:00Z",
+    "status": "skipped",
+    "reason": "Speculative injury allegation or Garry matchup complaint/commentary; no new independently confirmed event change."
+  },
+  "editorial:crocop-pride2006-two-wins": {
+    "story_id": "crocop-pride2006-two-wins-one-night",
+    "content_type": "mma_history",
+    "topic": "Two same-night wins over Silva and Barnett to win2006 PRIDE Openweight Grand Prix",
+    "status": "reserved",
+    "scheduled_slot": "22:00",
+    "due_at": "2026-12-02T17:00:00.000Z",
+    "local_publication_date": "2026-12-02",
+    "caption": "🥊 MMA HISTORY: Cro Cop beat Wanderlei Silva and Josh Barnett on the same night to win the 2006 PRIDE Openweight Grand Prix.\nhttps://www.ufc.com/news/saitama-super-seven\n#MMA #PRIDE\nWhich tested him more: Silva’s pressure or Barnett’s grappling?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a81901d894272e1d5a8ab65cdd686edbe8f1b84e/assets/posters/crocop-pride2006-history.png",
+    "sources": [
+      "https://www.ufc.com/news/saitama-super-seven",
+      "https://www.sherdog.com/news/articles/1/PRIDE-OpenWeight-Grand-Prix-Champion-Crowned-5546"
+    ],
+    "image_source": "https://commons.wikimedia.org/wiki/File:Mirko_Cro_Cop.png",
+    "image_rights": "KRK.TV; CC BY3.0 https://creativecommons.org/licenses/by/3.0/ . Interview archive Apr10,2015; not event photo. Author/source/license/modifications credited on poster.",
+    "image_edits": [
+      "rembg u2netp non-generative segmentation and manual correction of residual background mask",
+      "ordinary crop/proportional resize, grayscale/contrast15",
+      "exact archived original logo and editorial text composition"
+    ],
+    "is_ai_generated": false,
+    "inspection": "Final1600x900 inspected. Real face, chin and original orientation preserved; portrait looks inward fromleft. Exact logo checksum rechecked. PRIDE typographic identifier accurately labels historical promotion, not recreated official wordmark. Practical licensed Anton oblique template, no exact original raster font claim.",
+    "reserved_at": "2026-12-01T17:58:00Z"
   }
 }
