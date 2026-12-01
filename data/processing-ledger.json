@@ -252,7 +252,7 @@
     "assessed": 0,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "No unprocessed candidates; collector fresh. Dec1 11/17 already sent and reconciled,22reserved; Dec2 11scheduled. Prepared and reserved distinct Aldo technique editorial for Dec2 17, within24hour window, cleared real photo and WEC context. No new blocker or duplicate."
+    "notes": "No unprocessed candidates; collector fresh. Dec1 11/17 already sent and reconciled,22reserved; Dec2 11scheduled. Scheduled and get_post verified distinct Aldo technique editorial for Dec2 17, within24hour window, cleared real photo and WEC context. No new blocker or duplicate."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1594,6 +1594,15 @@
           "source_key": "editorial:hughes-trigg-ufc52-comeback",
           "buffer_post_id": "6b0ebe41c5b42f2b218e121b",
           "due_at": "2026-12-02T06:00:00.000Z"
+        },
+        {
+          "story_id": "aldo-faber-wec48-legkick-style-study-2010",
+          "status": "scheduled",
+          "scheduled_slot": "17:00",
+          "content_type": "technique_analysis",
+          "source_key": "editorial:aldo-faber-wec48-legkick-style-study",
+          "buffer_post_id": "6b0eca88fa2dd432f15045e8",
+          "due_at": "2026-12-02T12:00:00.000Z"
         }
       ],
       "scheduled_slots": {
@@ -1607,12 +1616,13 @@
           "buffer_post_id": "6b0ebe41c5b42f2b218e121b"
         },
         "17:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "source_key": "editorial:aldo-faber-wec48-legkick-style-study",
           "story_id": "aldo-faber-wec48-legkick-style-study-2010",
           "due_at": "2026-12-02T12:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/fea1857b3a216fe760303cf5729e8c298e9b919d/assets/posters/aldo-wec48-style-study.png",
-          "consumes_slot": true
+          "consumes_slot": true,
+          "buffer_post_id": "6b0eca88fa2dd432f15045e8"
         }
       }
     }
@@ -3314,7 +3324,7 @@
     "story_id": "aldo-faber-wec48-legkick-style-study-2010",
     "content_type": "technique_analysis",
     "topic": "Leg kicks to limit lead-leg mobility; switch stance versus close distance tradeoff",
-    "status": "reserved",
+    "status": "scheduled",
     "scheduled_slot": "17:00",
     "due_at": "2026-12-02T12:00:00.000Z",
     "local_publication_date": "2026-12-02",
@@ -3335,6 +3345,7 @@
     "promotion_identification": "WEC in typographic identification; not a recreated official WEC wordmark. Actual historical promotion accurate. No UFC masthead implying UFC event.",
     "is_ai_generated": false,
     "inspection": "Actual face details and original orientation preserved, full head/chin within canvas; mask inspected; one-line accented name reflowed to avoid overlap. Practical licensed Anton oblique template, not asserted exact unidentified raster master.",
-    "reserved_at": "2026-12-01T13:23:30Z"
+    "reserved_at": "2026-12-01T13:23:30Z",
+    "buffer_post_id": "6b0eca88fa2dd432f15045e8"
   }
 }
