@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T05:50:00Z",
+    "checked_at": "2026-12-01T07:10:30Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-12-01T04:33:17.359502+00:00",
-    "queue_age_minutes": 77,
+    "queue_checked_at": "2026-12-01T07:10:06.911945+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
     "queue_count": 234,
     "assessed": 0,
-    "published": 0,
+    "published": 1,
     "editorial_slot_due": false,
-    "notes": "Collector fresh with no unprocessed candidates. Franklin11 get_post confirms scheduled for06UTC without error, not yet due; no premature shareNow or duplicate. Later17/22slots already reserved. No new actionable blocker or repeated alert."
+    "notes": "Collector refreshed successfully after stale snapshot; no new candidates. Buffer get_post confirms Franklin11 sent06:00:32UTC with live X link; reconciled story, named slot and publication history. Later17/22scheduled reservations preserved, additional news independent. No duplicate submission or repeated unchanged blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +346,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-12-01T04:34:00Z",
+    "observed_at": "2026-12-01T07:10:30Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46576549796",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46596142134",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T04:33:17.359502+00:00"
+    "latest_collector_checked_at": "2026-12-01T07:10:06.911945+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -1519,12 +1519,14 @@
         },
         {
           "story_id": "franklin-silva-ufc147-survive-reset-2012",
-          "status": "scheduled",
+          "status": "sent",
           "scheduled_slot": "11:00",
           "content_type": "mma_history_style_study",
           "source_key": "editorial:franklin-silva-ufc147-survive-reset",
           "buffer_post_id": "6b0dd2a5fc91ebcfead868f6",
-          "due_at": "2026-12-01T06:00:00.000Z"
+          "due_at": "2026-12-01T06:00:00.000Z",
+          "published_at": "2026-12-01T06:00:32.818Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127643993961877980"
         },
         {
           "story_id": "liddell-couture-ufc52-counterpunch-2005",
@@ -1547,13 +1549,15 @@
       ],
       "scheduled_slots": {
         "11:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:franklin-silva-ufc147-survive-reset",
           "story_id": "franklin-silva-ufc147-survive-reset-2012",
           "due_at": "2026-12-01T06:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/58b94cd4e06c26b25416b9b42a7f535f56ccce91/assets/posters/franklin-ufc147-history.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b0dd2a5fc91ebcfead868f6"
+          "buffer_post_id": "6b0dd2a5fc91ebcfead868f6",
+          "published_at": "2026-12-01T06:00:32.818Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127643993961877980"
         },
         "17:00": {
           "status": "scheduled",
@@ -2973,7 +2977,7 @@
   "editorial:franklin-silva-ufc147-survive-reset": {
     "story_id": "franklin-silva-ufc147-survive-reset-2012",
     "content_type": "mma_history_style_study",
-    "status": "scheduled",
+    "status": "sent",
     "local_publication_date": "2026-12-01",
     "scheduled_slot": "11:00",
     "due_at": "2026-12-01T06:00:00.000Z",
@@ -2996,7 +3000,9 @@
     "is_ai_generated": false,
     "inspection": "Full head and chin retained, likeness matches source. Right portrait faces left inward. Spotlight/divider/UFC aligned left. Approved practical Anton oblique template; no claim exact raster master font.",
     "reserved_at": "2026-11-30 19:46:11 UTC",
-    "buffer_post_id": "6b0dd2a5fc91ebcfead868f6"
+    "buffer_post_id": "6b0dd2a5fc91ebcfead868f6",
+    "published_at": "2026-12-01T06:00:32.818Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2127643993961877980"
   },
   "editorial:liddell-couture-ufc52-draw-plant-counter": {
     "story_id": "liddell-couture-ufc52-counterpunch-2005",
