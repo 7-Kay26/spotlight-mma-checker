@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T08:57:39Z",
+    "checked_at": "2026-12-01T09:57:30Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-12-01T07:10:06.911945+00:00",
-    "queue_age_minutes": 108,
+    "queue_checked_at": "2026-12-01T09:56:30.421963+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 234,
-    "assessed": 0,
+    "queue_count": 238,
+    "assessed": 4,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "Collector remains within two-hour freshness threshold, no unprocessed candidates. Franklin11 already sent and reconciled; Dec1 17/22 reservations remain, none due before12UTC. No new publication, broad research, repeated unchanged blocker alert or duplicate submission."
+    "notes": "Stale collector refreshed via known manual fallback, success. Four new entries duplicate or speculative commentary, no new qualifying news. Buffer confirms remaining17/22slots scheduled without errors; Franklin11 already reconciled. No repeat blocker alerts, replies discovery or duplicate submission."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +346,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-12-01T07:10:30Z",
+    "observed_at": "2026-12-01T09:57:30Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46596142134",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46621537728",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T07:10:06.911945+00:00"
+    "latest_collector_checked_at": "2026-12-01T09:56:30.421963+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3176,5 +3176,31 @@
     "status": "duplicate",
     "assessed_at": "2026-12-01T04:34:00Z",
     "reason": "Syndicated duplicate of already-published Cody Garbrandt farewell plans; no newly verified opponent or event change."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tWVQwVXktUXM3THJHT2pHRHNLVUhrVjlnRERHNDZJakg0RTdvcDItc0Znb0FGYjkta2Z2NExKellPZEkyLVVXZnBmTFpPZzc5WnA0?oc=5": {
+    "title": "UFC 335 Secures Late Replacement to Save Main Card Fight From Falling Apart - شبكة تواصل الإخبارية",
+    "status": "duplicate",
+    "assessed_at": "2026-12-01T09:57:30Z",
+    "reason": "Queued page read and identified as Pinas–Chris Ewert at205, same verified-held replacement story; no distinct new booking. Source is syndicated EssentiallySports recap. Cleared photo blocker unchanged.",
+    "story_id": "pinas-ewert-ufc335-replacement-2026-11-30",
+    "resolved_url": "https://twaslnews1.twaslnews.com/8597802/"
+  },
+  "https://www.mmamania.com/latest-news/489243/song-yadong-answers-merab-dvalishvilis-callout-i-will-get-another-knockout": {
+    "title": "Song Yadong answers Merab Dvalishvili’s callout: ‘I will get another knockout’",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T09:57:30Z",
+    "reason": "Response to a callout and knockout prediction; not a confirmed booking or title announcement."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yV00tRFZ1UDRRR3cybmpnRFlDWGxMdHRfNmpWNGhlazQ1UmdXUEdvSjl4Wl95TDM2U1RPUGtHZTVNMWlaV1pyYnAyamdIYXpkZmRz?oc=5": {
+    "title": "Navajo Stirling Hints at Alternate UFC Title Path Plan Without Facing Teammate Carlos Ulberg - شبكة تواصل الإخبارية",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T09:57:30Z",
+    "reason": "Speculative title-path/teammate discussion, no confirmed event change."
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMUdrR0xtNG9kaXdkU1h6VzBOZ19VMkJfMDduaWdodlh2SG9fd1llYTAzaTd0ZkhuMy1OTEhVWTk2R2FqbmZ2NkJLbE40dzc2Vk1uREJvSjRlenllN2hQQnBnSGROWU5qcDVwZDVFVFhHTXBKWXYwYTlOQ0ppbjRMaGgtUmpmWFZNTGtkcmxUQW91QQ?oc=5": {
+    "title": "MMA Junkie's Knockout of the Month for November: Navajo Stirling breaks through - Yahoo Sports",
+    "status": "duplicate",
+    "assessed_at": "2026-12-01T09:57:30Z",
+    "reason": "Speculative title-path/teammate discussion, no confirmed event change."
   }
 }
