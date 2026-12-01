@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T07:49:16Z",
+    "checked_at": "2026-12-01T08:57:39Z",
     "local_date": "2026-12-01",
     "queue_checked_at": "2026-12-01T07:10:06.911945+00:00",
-    "queue_age_minutes": 39,
+    "queue_age_minutes": 108,
     "feed_errors": [],
     "queue_count": 234,
     "assessed": 0,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "Fresh collector and no unprocessed candidates. Franklin11 already verified sent and recorded on previous run; no repeat publication alert. Dec1 17/22 reserved and none due or uncertain. No broad research, duplicate submission or unchanged blocker alert."
+    "notes": "Collector remains within two-hour freshness threshold, no unprocessed candidates. Franklin11 already sent and reconciled; Dec1 17/22 reservations remain, none due before12UTC. No new publication, broad research, repeated unchanged blocker alert or duplicate submission."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
