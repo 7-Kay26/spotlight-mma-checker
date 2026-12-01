@@ -243,14 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T12:32:15Z",
+    "checked_at": "2026-12-01T13:23:30Z",
     "local_date": "2026-12-01",
     "queue_checked_at": "2026-12-01T12:27:00.612588+00:00",
-    "queue_count": 242,
+    "queue_age_minutes": 57,
     "feed_errors": [],
-    "assessed": 4,
-    "published": 1,
-    "notes": "Liddell17 verified sent with live X link, daily slot reconciled. Collector manual refresh succeeded; four new candidates opinion/speculation, no qualifying news. Preparing Dec2 morning editorial in advance; GSP22 reservation remains independent. Hughes Dec2 11slot scheduled and get_post verified with cleared real photo; Adobe upload outage recovered through local non-generative cutout workflow."
+    "queue_count": 242,
+    "assessed": 0,
+    "published": 0,
+    "editorial_slot_due": false,
+    "notes": "No unprocessed candidates; collector fresh. Dec1 11/17 already sent and reconciled,22reserved; Dec2 11scheduled. Prepared and reserved distinct Aldo technique editorial for Dec2 17, within24hour window, cleared real photo and WEC context. No new blocker or duplicate."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1603,6 +1605,14 @@
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/b43455ae1fb6ce73eb7fae26dc724fde8c52f8ba/assets/posters/hughes-trigg-ufc52-history.png",
           "consumes_slot": true,
           "buffer_post_id": "6b0ebe41c5b42f2b218e121b"
+        },
+        "17:00": {
+          "status": "reserved",
+          "source_key": "editorial:aldo-faber-wec48-legkick-style-study",
+          "story_id": "aldo-faber-wec48-legkick-style-study-2010",
+          "due_at": "2026-12-02T12:00:00.000Z",
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/fea1857b3a216fe760303cf5729e8c298e9b919d/assets/posters/aldo-wec48-style-study.png",
+          "consumes_slot": true
         }
       }
     }
@@ -2224,6 +2234,14 @@
       "rights": "Public-domain official U.S. federal work",
       "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/0cc18acbdd5412c599dce8a3f41660df55311eb2/assets/photos/hughes-usmc2009-cutout.png",
       "verified_at": "2026-12-01T12:31:05Z"
+    },
+    "aldo_dec2010_ccby3": {
+      "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Aldo_(30_de_dezembro_de_2010)_(cropped).jpg",
+      "author": "Maddox / crop by Beastpack",
+      "rights": "CC BY3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/9f83bb68ac4690c7532ad017d59fe3a66e5621c7/assets/photos/aldo-2010-ccby3-cutout.png",
+      "verified_at": "2026-12-01T13:23:30Z"
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -3291,5 +3309,32 @@
     "inspection": "Full head/ears/chin retained, no generative reconstruction, no mirrored image. Left portrait, text and Spotlight/divider/UFC row aligned right column left edge. Anton regular with fixed oblique consistent practical template, no claim exact Vucenic source font locked.",
     "reserved_at": "2026-12-01T12:31:05Z",
     "buffer_post_id": "6b0ebe41c5b42f2b218e121b"
+  },
+  "editorial:aldo-faber-wec48-legkick-style-study": {
+    "story_id": "aldo-faber-wec48-legkick-style-study-2010",
+    "content_type": "technique_analysis",
+    "topic": "Leg kicks to limit lead-leg mobility; switch stance versus close distance tradeoff",
+    "status": "reserved",
+    "scheduled_slot": "17:00",
+    "due_at": "2026-12-02T12:00:00.000Z",
+    "local_publication_date": "2026-12-02",
+    "caption": "🦵 MMA HISTORY • STYLE STUDY\nAldo’s leg kicks helped him control Faber at WEC 48 (Apr. 24, 2010).\nhttps://www.ufc.com/news/aldo-and-henderson-dominate-retain-titles\n#MMA #JoseAldo\nWhen your lead leg is under attack: switch stance or close the distance?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/fea1857b3a216fe760303cf5729e8c298e9b919d/assets/posters/aldo-wec48-style-study.png",
+    "sources": [
+      "https://www.ufc.com/news/aldo-and-henderson-dominate-retain-titles",
+      "https://www.ufc.com/news/jose-aldo-career-ufc-career-highlights"
+    ],
+    "image_source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Aldo_(30_de_dezembro_de_2010)_(cropped).jpg",
+    "image_rights": "Maddox, original; Beastpack, crop; CC BY3.0 https://creativecommons.org/licenses/by/3.0 . Date Dec30,2010. Author, license and modifications credited on poster. Archive portrait not event photo.",
+    "image_edits": [
+      "rembg2.0.88 u2netp non-generative background removal",
+      "grayscale/contrast15 with ImageMagick",
+      "ordinary proportional resizing and tight head/shoulder crop",
+      "exact archived Spotlight logo and text composite"
+    ],
+    "promotion_identification": "WEC in typographic identification; not a recreated official WEC wordmark. Actual historical promotion accurate. No UFC masthead implying UFC event.",
+    "is_ai_generated": false,
+    "inspection": "Actual face details and original orientation preserved, full head/chin within canvas; mask inspected; one-line accented name reflowed to avoid overlap. Practical licensed Anton oblique template, not asserted exact unidentified raster master.",
+    "reserved_at": "2026-12-01T13:23:30Z"
   }
 }
