@@ -243,14 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T12:31:05Z",
+    "checked_at": "2026-12-01T12:32:15Z",
     "local_date": "2026-12-01",
     "queue_checked_at": "2026-12-01T12:27:00.612588+00:00",
     "queue_count": 242,
     "feed_errors": [],
     "assessed": 4,
     "published": 1,
-    "notes": "Liddell17 verified sent with live X link, daily slot reconciled. Collector manual refresh succeeded; four new candidates opinion/speculation, no qualifying news. Preparing Dec2 morning editorial in advance; GSP22 reservation remains independent. Hughes Dec2 11slot prepared and reserved with cleared real photo; Adobe upload outage recovered through local non-generative cutout workflow."
+    "notes": "Liddell17 verified sent with live X link, daily slot reconciled. Collector manual refresh succeeded; four new candidates opinion/speculation, no qualifying news. Preparing Dec2 morning editorial in advance; GSP22 reservation remains independent. Hughes Dec2 11slot scheduled and get_post verified with cleared real photo; Adobe upload outage recovered through local non-generative cutout workflow."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1583,15 +1583,26 @@
     },
     "2026-12-02": {
       "timezone": "Asia/Karachi",
-      "posts": [],
+      "posts": [
+        {
+          "story_id": "hughes-trigg-ufc52-comeback-2005",
+          "status": "scheduled",
+          "scheduled_slot": "11:00",
+          "content_type": "mma_history",
+          "source_key": "editorial:hughes-trigg-ufc52-comeback",
+          "buffer_post_id": "6b0ebe41c5b42f2b218e121b",
+          "due_at": "2026-12-02T06:00:00.000Z"
+        }
+      ],
       "scheduled_slots": {
         "11:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "story_id": "hughes-trigg-ufc52-comeback-2005",
           "source_key": "editorial:hughes-trigg-ufc52-comeback",
           "due_at": "2026-12-02T06:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/b43455ae1fb6ce73eb7fae26dc724fde8c52f8ba/assets/posters/hughes-trigg-ufc52-history.png",
-          "consumes_slot": true
+          "consumes_slot": true,
+          "buffer_post_id": "6b0ebe41c5b42f2b218e121b"
         }
       }
     }
@@ -3257,7 +3268,7 @@
     "story_id": "hughes-trigg-ufc52-comeback-2005",
     "content_type": "mma_history",
     "topic": "Hughes escaping Trigg back control, cross-cage carry, submission comeback",
-    "status": "reserved",
+    "status": "scheduled",
     "local_publication_date": "2026-12-02",
     "scheduled_slot": "11:00",
     "due_at": "2026-12-02T06:00:00.000Z",
@@ -3278,6 +3289,7 @@
     ],
     "is_ai_generated": false,
     "inspection": "Full head/ears/chin retained, no generative reconstruction, no mirrored image. Left portrait, text and Spotlight/divider/UFC row aligned right column left edge. Anton regular with fixed oblique consistent practical template, no claim exact Vucenic source font locked.",
-    "reserved_at": "2026-12-01T12:31:05Z"
+    "reserved_at": "2026-12-01T12:31:05Z",
+    "buffer_post_id": "6b0ebe41c5b42f2b218e121b"
   }
 }
