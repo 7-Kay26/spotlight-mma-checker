@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T13:23:30Z",
+    "checked_at": "2026-12-01T13:40:32Z",
     "local_date": "2026-12-01",
     "queue_checked_at": "2026-12-01T12:27:00.612588+00:00",
-    "queue_age_minutes": 57,
+    "queue_age_minutes": 74,
     "feed_errors": [],
     "queue_count": 242,
     "assessed": 0,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "No unprocessed candidates; collector fresh. Dec1 11/17 already sent and reconciled,22reserved; Dec2 11scheduled. Scheduled and get_post verified distinct Aldo technique editorial for Dec2 17, within24hour window, cleared real photo and WEC context. No new blocker or duplicate."
+    "notes": "Fresh collector, no unprocessed candidates. Dec1 morning/afternoon sent and reconciled;22scheduled. Dec2 11Hughes and17Aldo already get_post verified scheduled, no duplicate preparation. No due or uncertain submission, new blocker, broad search or repeated alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
