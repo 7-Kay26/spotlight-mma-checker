@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T21:06:38Z",
+    "checked_at": "2026-12-01T21:45:30Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-01T20:13:53.861579+00:00",
-    "queue_age_minutes": 53,
-    "queue_count": 268,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-01T21:27:41.008439+00:00",
+    "queue_age_minutes": 18,
+    "queue_count": 273,
+    "assessed": 5,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector, no unprocessed candidates. Dec2 11/17/22 all already reserved and recently reconciled as scheduled; none due or uncertain. No new preparation within24h, repeated held-story research, blocker alert or reply discovery."
+    "notes": "Collector fresh. Five unprocessed items screened; two ambiguous headlines read and resolved as known Sekihara/Pinto-Spivac duplicates. No qualifying new MMA news. Dec2 all three reservations independently get_post verified scheduled on authorized channel, no errors; no repeated blockers."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -3659,5 +3659,37 @@
     "assessed_at": "2026-12-01T20:14:30Z",
     "status": "skipped",
     "reason": "Syndicated duplicate of already assessed Garry criticism of UFC336 title fight, minor commentary."
+  },
+  "https://www.mmamania.com/boxing/489309/broadcast-commentary-team-revealed-fury-joshua-netflix-fight-pair-ufc-regulars": {
+    "title": "Broadcast, commentary team revealed for Fury-Joshua Netflix card — featuring a pair of UFC regulars",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T21:45:30Z",
+    "reason": "Boxing broadcast staffing announcement outside MMA publishing scope."
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXlON3g2NnVGOWM1UVlWU0I3aVc1eE5HdmRtNFBEVkoxdXJ4aUdycHU3SHdDNnJBTkw1TUliVlpnS1ZtX2JNX0dTbVNtcG5ucWtVQVV6OWVZV1pOUmdZdEYyQ19RMXRVeW1iS0dQR2RBLWIzT1RUOGxvUGFkSnFHeTViMk1lRjA0WkZ4NFYxZU4?oc=5": {
+    "title": "Five Lightweight Prospects the UFC Should Sign in 2027 - Combat Press",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T21:45:30Z",
+    "reason": "Editorial scouting/signing wish list, not actual UFC signings."
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzd1YVp4M3Z1aXh0TW5qVDNId25JT0VBYkR2eVdpdWFERzlXTWlkeVE2blM5SGUwRGd2MGJUTmNEV1JxR1Fjb3Y4T0U1THltNkpkMVUteHptd1NRcXVpSGR3dEtPdHp4WVNINThsdW91NlVZQ3dHWHFscFR5QXdSbEFHMVo0aTNhSm5HLUFZWG9XcGVheVA1YVpNOGFNSTZ3aEFZ?oc=5": {
+    "title": "Mixed martial arts champion dies after knockout blow - Goal.com",
+    "status": "duplicate",
+    "assessed_at": "2026-12-01T21:45:30Z",
+    "reason": "Queued article read: Sho Sekihara death already primary-verified and held. No new outcome. Do not copy article's incorrect generalization about UFC head strikes; use original RIZIN statement.",
+    "resolved_url": "https://www.goal.com/en/news/mixed-martial-arts-champion-dies-after-knockout-blow/blt8329bff85d60bc32"
+  },
+  "https://news.google.com/rss/articles/CBMi8AFBVV95cUxON1pXTGFQUzBuazFBT0dfUkFwTmM5TktmUWVvcWhDS2VrSS03ZGxOWHlsUGF3UV9QSmRDUEZBQ1NOcHBKSUo1MW0wa0xycVJlTVBQeHFxTUhYcUZBYng1bkRlazlhTnlYQ0NKMzFVdjFsOTF3bGhjVmVhVVdqcVkxT3VrS3NSQ0NLVTc4WmRTcm9BX3hNNENNMDY1ZXFRZWJRd1ptOTM4bjYwUzhHc09XNkYyTGdJVmd4V084Q0F0TC1KdHBKVmpOWURhTXJhMmVoalVwNWVMY2tvRnYyOWRUY2tNVUNIeldkSDA2LUdjRUc?oc=5": {
+    "title": "Champion In Our Corner: UFC Hall Of Famer Rashad “Suga” Evans Joins War Labs As Brand Ambassador - Bluefield Daily Telegraph",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T21:45:30Z",
+    "reason": "Commercial brand-ambassador press release, not meaningful MMA competition news."
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxONkFSR1B2a0tqWFRBSHVCcnU2NWdlYTB4V25hQnozc0c5bTVKUGFIRzg5YzRhOEg0X3lrS2t1ZVRjOV8xZHFUam1Hel84bHJYemk1clZOemlYSVVyVHVMTFQ5UEc1RTd1Tjl3NXEzeW94RXJJX3JXaTlPbmNKTFgyT0FlYmJZNVBkMTA4OWFlbmtzRngwMGc?oc=5": {
+    "title": "UFC Saudi Arabia fight canceled - NewsBreak: Local News & Alerts",
+    "status": "duplicate",
+    "assessed_at": "2026-12-01T21:45:30Z",
+    "reason": "Queued page read: Pinto–Spivac cancellation, already published. No distinct new withdrawal.",
+    "resolved_url": "https://www.newsbreak.com/f4wonline-360490534/5040365796439-ufc-saudi-arabia-fight-canceled"
   }
 }
