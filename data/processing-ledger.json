@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T13:40:32Z",
+    "checked_at": "2026-12-01T15:43:00Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-12-01T12:27:00.612588+00:00",
-    "queue_age_minutes": 74,
-    "feed_errors": [],
-    "queue_count": 242,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-01T15:35:10.896546+00:00",
+    "queue_count": 253,
+    "assessed": 11,
     "published": 0,
+    "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector, no unprocessed candidates. Dec1 morning/afternoon sent and reconciled;22scheduled. Dec2 11Hughes and17Aldo already get_post verified scheduled, no duplicate preparation. No due or uncertain submission, new blocker, broad search or repeated alert."
+    "notes": "Collector manually refreshed after stale interval (known intermittent scheduling blocker, no repeated alert). Two meaningful stories primary-verified, held for new cleared-photo/quality blockers; captions saved. Dec1 22 GSP get_post remains scheduled17UTC. Dec2 11/17 reserved;22 outside24h preparation window. No slot consumed by held news; no browser or reply research."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +348,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46646213896",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46680803419",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T12:27:00.612588+00:00"
+    "latest_collector_checked_at": "2026-12-01T15:35:10.896546+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -2252,6 +2251,15 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/9f83bb68ac4690c7532ad017d59fe3a66e5621c7/assets/photos/aldo-2010-ccby3-cutout.png",
       "verified_at": "2026-12-01T13:23:30Z"
+    },
+    "crocop_krktv_ccby3": {
+      "source": "https://commons.wikimedia.org/wiki/File:Mirko_Cro_Cop.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mirko_Cro_Cop.png",
+      "author": "KRK.TV",
+      "rights": "CC BY3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "inspection": "Authentic interview portrait, looks right, suitable left-side photo subject to ordinary segmentation and full poster inspection.",
+      "verified_at": "2026-12-01T15:43:00Z"
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -3347,5 +3355,148 @@
     "inspection": "Actual face details and original orientation preserved, full head/chin within canvas; mask inspected; one-line accented name reflowed to avoid overlap. Practical licensed Anton oblique template, not asserted exact unidentified raster master.",
     "reserved_at": "2026-12-01T13:23:30Z",
     "buffer_post_id": "6b0eca88fa2dd432f15045e8"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDNaRDhiUW05ZlMyeDZuUWxwZE5PRlpiZGxFNDhISzhHbk5zY0xPSno1YlBMRmVmNHRjOTFVcTNXT1NGaV81cXJ3dGNpZXMtRE0yaUtlOExRYVVSN09NdFpuZjdTcV9WMDN4anJMcHpKNkpUeEpBanQ1UnJpaXI4QWpoYXc0QVFDWHFRdTA5YVUzeDg4cWc1ME9NU0ljYlQ1aktya1pDNWhYMmRpNGc?oc=5": {
+    "title": "MMA Legend Booked to Return Eight Years After Retiring on 10-Fight Win Streak - Sports Illustrated",
+    "published_at": "2026-12-01T15:20:37+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "verified_held",
+    "story_id": "crocop-moeil-fnc37-2027-02-06",
+    "content_type": "confirmed_news",
+    "scheduled_slot": null,
+    "caption": "🥊 Cro Cop is returning! FNC confirms Mirko Filipović vs Hatef Moeil at FNC 37, Feb. 6, 2027 in Munich.\nhttps://www.fnc.hr/hr/novosti/cro-cop-is-back-mirko-u-munchenu-protiv-hatefa\n#MMA #FNC37\nWho wins: Cro Cop or Moeil?",
+    "sources": [
+      "https://www.fnc.hr/hr/novosti/cro-cop-is-back-mirko-u-munchenu-protiv-hatefa",
+      "https://www.fnc.hr/",
+      "https://www.si.com/fannation/mma/news/mma-legend-booked-return-eight-years-after-retiring-10-fight-win-streak"
+    ],
+    "verified_facts": {
+      "fighters": [
+        "Mirko Filipović",
+        "Hatef Moeil"
+      ],
+      "promotion": "FNC",
+      "event": "FNC 37",
+      "event_date": "2027-02-06",
+      "venue": "SAP Garden",
+      "city": "Munich"
+    },
+    "date_resolution": "Primary FNC announcement and homepage control: Feb6,2027,FNC37. HITC's Feb27/FNC27 wording conflicts and is excluded.",
+    "blocker": "No suitable cleared portrait of Hatef Moeil found. Commons CC BY-SA4.0 still is a distant full-stage view; face too small for approved two-fighter 1600x900 poster. Public promotion artwork has no documented reuse permission. No poster/submission.",
+    "asset_candidates": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Mirko_Cro_Cop.png",
+        "author": "KRK.TV",
+        "license": "CC BY3.0",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mirko_Cro_Cop.png",
+        "inspection": "Usable authentic head/shoulders portrait looking right; unchanged orientation."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Hatef_Moeil.png",
+        "author": "MMA Flashback",
+        "license": "CC BY-SA4.0",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hatef_Moeil.png",
+        "inspection": "Rejected for poster quality: face occupies too few original pixels, full-stage image. No reconstruction permitted."
+      }
+    ],
+    "blocker_reported_at": "2026-12-01T15:43:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmFfTUt6WU41VURROEQ0TUt0OERfT2w3VndtRTZMbWNraVBoZmViWFRZRk5uVDNfWlhldUZrTThuT294STZtMWZqZWF6YXpnczZCODFzREVuTTQ1aDlsTHIxbnV2QzdMbWpvZ1J0eVRQVnk2RjZldG1BdmZ5MGE4ZXFtcEdneWJCMlBHbkJWOUdSN0lwTUIzSDlMbjc5Z0hFZDFySFY0YTRmMFRacEtnUjE3UFU?oc=5": {
+    "title": "'Tell him to stop' - Fans concerned as 52-year-old UFC legend Mirko Cro Cop announces MMA return - HITC",
+    "published_at": "2026-12-01T15:12:22+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "duplicate",
+    "story_id": "crocop-moeil-fnc37-2027-02-06",
+    "reason": "Same verified-held Cro Cop–Moeil announcement; HITC date/event numbering conflict resolved against official FNC37 Feb6,2027. No duplicate publication.",
+    "sources": [
+      "https://www.fnc.hr/hr/novosti/cro-cop-is-back-mirko-u-munchenu-protiv-hatefa"
+    ]
+  },
+  "https://www.mmafighting.com/rizin/524057/sho-sekihara-dies-from-injuries-suffered-in-slam-knockout-loss-at-rizin-55": {
+    "title": "Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55",
+    "published_at": "2026-12-01T14:30:00+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "verified_held",
+    "story_id": "sho-sekihara-death-2026-11-29",
+    "content_type": "confirmed_news",
+    "scheduled_slot": null,
+    "caption": "🕯️ RIZIN says Sho Sekihara died Nov. 29 after injuries in his Nov. 8 bout. It will form a third-party review committee.\nhttps://jp.rizinff.com/_ct/17879487\n#MMA #RIZIN\nWhich ringside safeguards should the review examine first?",
+    "sources": [
+      "https://jp.rizinff.com/_ct/17879487",
+      "https://www.mmafighting.com/rizin/524057/sho-sekihara-dies-from-injuries-suffered-in-slam-knockout-loss-at-rizin-55"
+    ],
+    "verified_facts": {
+      "announcement_date": "2026-12-01",
+      "death_date_japan": "2026-11-29",
+      "bout_date_japan": "2026-11-08",
+      "event": "RIZIN55",
+      "review": "RIZIN says it will establish a third-party incident review committee"
+    },
+    "blocker": "No cleared authentic Sho Sekihara portrait located. Exact-name Commons searches in English/Japanese returned no suitable licensed photograph; RIZIN/MMAFighting public images have no documented reuse rights. No poster/submission.",
+    "blocker_reported_at": "2026-12-01T15:43:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzRRdVoza3FraGdzV2V4UjJQZ2RYNy0yZlRGR3VNQlVNWFFFMTRqZi1yTjhUVVdjNG01TGI3VnkwWHVxN3NKREZ3eVFGQzRVZm81UWJISG00bWN2cWlEOU8xQkxkdmlIbWVhLVBRTnYwTmlmaUJvcE1Bc2ZsSFdOXzZDQkY5VmhWVGVWR2g5NFlEOFAwdnNCdEs1eUZlLW5KR1E0LUVpQlFCQzVaQUVpZnUtUQ?oc=5": {
+    "title": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight - Sports Illustrated",
+    "published_at": "2026-12-01T14:09:41+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "skipped",
+    "reason": "Opinion, prediction, speculative matchmaking/retirement discussion or routine camp update; no distinct qualifying confirmed announcement or result."
+  },
+  "https://www.mmafighting.com/ufc/524017/matt-brown-admits-its-definitely-a-possibility-ufc-is-punishing-ian-machado-garry-with-his-fight-at-ufc-saudi-arabia": {
+    "title": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia",
+    "published_at": "2026-12-01T14:00:00+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "skipped",
+    "reason": "Opinion, prediction, speculative matchmaking/retirement discussion or routine camp update; no distinct qualifying confirmed announcement or result."
+  },
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdG9Jb2RkZXlOX2d1REJtRmRfU2QzSGFnY0tERV9ydnl4cnRfQ2FCX2V0RzFtNkdqM3FCV3N5QjRfcG1PN3c4Z2R2MmxtSkMxS1AwNlNoTDYyMFVfcFBqajdEa3pBMFBuWUpRUnNuQlNLZGdNZm82YTFGSElleS1FQ0hqblNzbW1ZU3dUYklfblRkN2tMeHZIRkoxeTZUQ0ZtYm5YeTZJWDNxMWI4RzhaS01YVmlob2cxVC1TWXh4ZWRmNHlpWkZ2WGhETmd0TWZGcG01Rk51MF9uLUZFV25j?oc=5": {
+    "title": "Stipe Miocic backs Alex Pereira to win at UFC 335 and tips him to become three-weight champion - DAZN",
+    "published_at": "2026-12-01T13:44:33+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "skipped",
+    "reason": "Opinion, prediction, speculative matchmaking/retirement discussion or routine camp update; no distinct qualifying confirmed announcement or result."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3VaQWppdkwxaFlZek1ERmUySHN4QkVFWVZCNG5wc2hhdU01UEJCVUZJUmZiMFI5cWFjaTJfQzNQV3lHOTVLa1E1bDZHT0o5Y212cl83X2oyZDJDZm9GLWNtTjI1SVJ4Sm5xcmcyaFdiTl9iakpHY2Q0Zk5TTHhlOVRRRHJpOHlzU21kOWdaSnkzdjhGZk1RN3Y3b28?oc=5": {
+    "title": "UFC Newcomer Booked to Save UFC 335 Fight on Less Than Two Weeks' Notice - Sports Illustrated",
+    "published_at": "2026-12-01T13:29:13+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "duplicate",
+    "story_id": "pinas-ewert-ufc335-replacement-2026-11-30",
+    "reason": "Original SI article read. Same Pinas–Chris Ewert replacement at205 already verified-held. Known photo-rights blocker unchanged."
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2NjcEpqcGhNRTFZejFxbGtJTG10ZFo5S1FtV1A2eE1KbXlTVnJKS1VsdEFBT190SDF0VEsybGJUbHRxa2NoYWxMVXNibkxLc2pFeFZJbHl0ZWRZZGNZMy1jT2lHNGlTanU4U3J2VHI0NWVyYThESkE1NTFUS3RLdXQzSjZPSVFqLS16LV96aFhUczNMcG5VVjdET2w2UUYzQUFZdnBoN09xbjd4REFBXzhRcWpqaUk5Ti1leUg0SjVoYWxP?oc=5": {
+    "title": "Alex Pereira Opens Up About Injuries After His Last Fight - MMA Sucka",
+    "published_at": "2026-12-01T13:04:06+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "skipped",
+    "reason": "Original article read: retrospective three-month injury recovery after Gane fight and return to training for already-known Pavlovich fight. No new withdrawal, booking or event change.",
+    "sources": [
+      "https://mmasucka.com/news/alex-pereira-reveals-he-spent-nearly-three-months-recovering-before-the-sergei-pavlovich-fight-camp/"
+    ]
+  },
+  "https://www.mmafighting.com/ufc/523085/morning-report-daniel-cormier-cautions-justin-gaethje-about-risking-his-fairytale-ending": {
+    "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’",
+    "published_at": "2026-12-01T13:00:00+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "skipped",
+    "reason": "Opinion, prediction, speculative matchmaking/retirement discussion or routine camp update; no distinct qualifying confirmed announcement or result."
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjdfYUFSV201S3hVNThlYkNTNl8zemRzQVVnR2ZSdnBLeEl0QWNIckY4NWR2Z1pQN0NYN3pHVGhHVm0wczZzZXdGZjNuQk9GQ0cxa0JFWVlxZ1A4eWFwX1Z4cTJjYTV1WGxCWkthLVpPaks0a2RoM3E2bnQtZk1NWkw4S2p2U3hhOEhzZmJlWThQVkFQNE1OMlVJQQ?oc=5": {
+    "title": "Alex Pereira welcomes heavyweight knockout artist to training camp for UFC 335 - talkSPORT",
+    "published_at": "2026-12-01T12:57:48+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "skipped",
+    "reason": "Opinion, prediction, speculative matchmaking/retirement discussion or routine camp update; no distinct qualifying confirmed announcement or result."
+  },
+  "https://www.mmamania.com/international-mma-news-results/489258/japanese-mma-fighter-sho-sekihara-has-died-following-bad-rizin-55-slam-ko": {
+    "title": "Japanese MMA fighter Sho Sekihara has died following bad RIZIN 55 slam KO",
+    "published_at": "2026-12-01T12:39:21+00:00",
+    "assessed_at": "2026-12-01T15:43:00Z",
+    "status": "duplicate",
+    "story_id": "sho-sekihara-death-2026-11-29",
+    "reason": "Same primary-confirmed death; article summary says Nov7 bout, but official Japanese statement and MMAFighting say Nov8. Use Nov8JST, no duplicate post.",
+    "sources": [
+      "https://jp.rizinff.com/_ct/17879487"
+    ]
   }
 }
