@@ -243,16 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T11:09:00Z",
+    "checked_at": "2026-12-01T12:28:00Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-12-01T09:56:30.421963+00:00",
-    "queue_age_minutes": 73,
+    "queue_checked_at": "2026-12-01T12:27:00.612588+00:00",
+    "queue_count": 242,
     "feed_errors": [],
-    "queue_count": 238,
-    "assessed": 0,
-    "published": 0,
-    "editorial_slot_due": false,
-    "notes": "Collector fresh and no unprocessed candidates. Liddell17 get_post confirms scheduled for12UTC without errors; not yet due. GSP22 reserved and Franklin11 already reconciled. No duplicate or premature submission, broad searches or repeated unchanged blocker alert."
+    "assessed": 4,
+    "published": 1,
+    "notes": "Liddell17 verified sent with live X link, daily slot reconciled. Collector manual refresh succeeded; four new candidates opinion/speculation, no qualifying news. Preparing Dec2 morning editorial in advance; GSP22 reservation remains independent."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +344,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-12-01T09:57:30Z",
+    "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46621537728",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46646213896",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +359,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T09:56:30.421963+00:00"
+    "latest_collector_checked_at": "2026-12-01T12:27:00.612588+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -1530,12 +1528,14 @@
         },
         {
           "story_id": "liddell-couture-ufc52-counterpunch-2005",
-          "status": "scheduled",
+          "status": "sent",
           "scheduled_slot": "17:00",
           "content_type": "technique_analysis",
           "source_key": "editorial:liddell-couture-ufc52-draw-plant-counter",
           "buffer_post_id": "6b0dde0745874ff0ee027ae7",
-          "due_at": "2026-12-01T12:00:00.000Z"
+          "due_at": "2026-12-01T12:00:00.000Z",
+          "published_at": "2026-12-01T12:01:54.877Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127734935024812284"
         },
         {
           "story_id": "gsp-jab-wrestling-ufc124-fan-debate-2010",
@@ -1560,13 +1560,15 @@
           "live_x_link": "https://x.com/1686041620247199744/status/2127643993961877980"
         },
         "17:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:liddell-couture-ufc52-draw-plant-counter",
           "story_id": "liddell-couture-ufc52-counterpunch-2005",
           "due_at": "2026-12-01T12:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a881a458e35f468efaf5b752d591ab99c345d82c/assets/posters/liddell-ufc52-style-study.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b0dde0745874ff0ee027ae7"
+          "buffer_post_id": "6b0dde0745874ff0ee027ae7",
+          "published_at": "2026-12-01T12:01:54.877Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2127734935024812284"
         },
         "22:00": {
           "status": "scheduled",
@@ -3008,7 +3010,7 @@
     "story_id": "liddell-couture-ufc52-counterpunch-2005",
     "content_type": "technique_analysis",
     "topic": "Lateral retreat vs planting a counter right; pressure and feints tradeoff",
-    "status": "scheduled",
+    "status": "sent",
     "scheduled_slot": "17:00",
     "local_publication_date": "2026-12-01",
     "due_at": "2026-12-01T12:00:00.000Z",
@@ -3030,7 +3032,9 @@
     "is_ai_generated": false,
     "reserved_at": "2026-11-30 20:34:32 UTC",
     "inspection": "Direct downloaded export inspected. Entire head/chin and likeness preserved, left portrait faces right; exact original logo checksum verified. Approved practical Anton oblique template, not asserted exact Vucenic source font.",
-    "buffer_post_id": "6b0dde0745874ff0ee027ae7"
+    "buffer_post_id": "6b0dde0745874ff0ee027ae7",
+    "published_at": "2026-12-01T12:01:54.877Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2127734935024812284"
   },
   "editorial:gsp-jab-wrestling-ufc124-fan-debate": {
     "story_id": "gsp-jab-wrestling-ufc124-fan-debate-2010",
@@ -3202,5 +3206,29 @@
     "status": "duplicate",
     "assessed_at": "2026-12-01T09:57:30Z",
     "reason": "Speculative title-path/teammate discussion, no confirmed event change."
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHhlRkRDWWFaT1prMjBDRG9Sck5XVjdNcXhNT3hNX25Pa3p1SHdadkJZSHducjE3TG1vSGRtN3JkWERJVS03YWRFb1FXMmxQZnFjb1Z1czM1ZmVfV1RJTktDUWVZSkF5Ykw2bVJvVEx0S0tuY3RMS0pEcExxZHRPRGFUSjBjcDdDcWtvODVkdjcwbVlUTmUxTHJ0QVNVd3VFenhSUXY4NXdXOVgzS2lpMjBlQllMY3hO?oc=5": {
+    "title": "“Definitely”: Alex Pereira Predicts Jon Jones’ Comeback if He Becomes UFC Heavyweight Champion - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T12:28:00Z",
+    "reason": "Conditional Jones comeback prediction; no verified comeback or booking."
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWTlVYWF5N2VLV3F6Z2pGdHN1Y2pCbC1jQWFuQ0RLbUlEVWxhV1RmZnFwTkdWYkFueFp1ajZqeXBCT3VFZ1gxVEhrcERmVjNPMG5qTnh2UzRpTnpnekhOZnJvZVRWZnJDeTFlYmNfNzkydEh0cUFQTEZNWk1hc2FLd1NOQkxPODBEYlBrdDAwd1JHTTVtNmhUTzhFTTVheVhYNndSQWZpNzlIS0pWMWh5TGs3ZWc5aWk1UXZrbHpweXJxWUs4?oc=5": {
+    "title": "Demetrious Johnson Flips His Defensive Stance About Ciryl Gane's Eye-Pokes With ONE Championship Reference - MMA Sucka",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T12:28:00Z",
+    "reason": "Analyst opinion about eye-pokes; no new confirmed event change."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82X2h3Sk1IeHNiR2d1TnhrZDFsMVpUenNDLS1UYkFkN0xkLVVrQjNmNzhFQ2JxYkRhLUl3cnZjWUFycWFvOHVsUnJDbUlYRy1zM2Fr?oc=5": {
+    "title": "Santiago Luna Calls Ilia Topuria a Liar Over Brother’s Injury Claims After UFC Qatar Win - شبكة تواصل الإخبارية",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T12:28:00Z",
+    "reason": "Recycled disputed injury commentary following completed fight; no independently verified new outcome."
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSDYyYlVqTlpWaXA1dTNBV0ZhdFp1TU5vTTQ2NlBYMWh5TGFNSG5vTWNVeVRsempDZXFwQ0VVQ0NRRjFub2stenlGUWN6X2I0Y0drdWw1REpaVURfcUh6aHVITktuNGRiM0lzSUI4dEhHY0ZDanZzblJrMkpTb1M2bkNhRmlCLWZVc19GMlRR?oc=5": {
+    "title": "Justin Gaethje snubs Ilia Topuria rematch again as UFC champion makes decision on next fight - talkSPORT",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T12:28:00Z",
+    "reason": "Original talkSPORT report read: Gaethje's preference for Volkanovski and business/stylistic reasoning. No confirmed booking; Topuria/Pimblett also described as frontrunner, not booked."
   }
 }
