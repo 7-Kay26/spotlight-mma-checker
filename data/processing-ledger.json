@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T01:59:41Z",
+    "checked_at": "2026-12-01T03:33:15Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-12-01T00:51:54.021477+00:00",
-    "queue_age_minutes": 68,
+    "queue_checked_at": "2026-12-01T02:30:02.794444+00:00",
+    "queue_age_minutes": 63,
     "feed_errors": [],
-    "queue_count": 227,
-    "assessed": 0,
+    "queue_count": 231,
+    "assessed": 4,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "Collector fresh with no unprocessed candidates. Dec1 11/17/22 slots reserved and scheduled; earliest due06:00UTC, no post due or uncertain submission. Held blockers unchanged, no repeated alert. No broad searches or publication needed."
+    "notes": "Fresh collector; four new candidates screened, no qualifying fresh confirmed news. Smith dismissal traced to Nov25; current article follow-up allegations/commentary. Buffer lists all Dec1 slots scheduled without errors; none due before06:00UTC. No repeated blockers or duplicate publication."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,7 +346,7 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-12-01T00:52:15Z",
+    "observed_at": "2026-12-01T03:33:15Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
     "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46548660388",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T00:51:54.021477+00:00"
+    "latest_collector_checked_at": "2026-12-01T02:30:02.794444+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3124,5 +3124,29 @@
     "status": "skipped",
     "assessed_at": "2026-12-01T00:52:15Z",
     "reason": "Duplicate speculative Adesanya retirement commentary already assessed; no retirement announcement."
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYWxyTENDd0FZQk1ENjdQblNFTVd4U1A3NDYwWlprRE1hQ0laN0c1eG9BdVZWODBKR05jNG5qUVZFYVFraFhWQm40aFdMNDBDTlVqR0ZQOENxcFhxV0lNb3VQdkVJdmc1aWJSMGg1aVI0bzB2bDE4clc1aTRQNmM2bVE4bjVHc1ZLWDBxZFRMV18zejlOaGJvU3JkQ1h5TVNEN3dzaTc5WUo4VkpWQklEWFp5R0dKcXNLMWwwVlFMb19nQjhZTE1hTEdkNHJWWjlLQXZDbmlwUHc?oc=5": {
+    "title": "Knockout of the Month, November 2026: Navajo Stirling def. Jiri Prochazka - MMA Junkie",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T03:33:15Z",
+    "reason": "Publisher monthly award/retrospective for already completed fight; not a distinct meaningful new result or promotion announcement."
+  },
+  "https://www.mmamania.com/latest-news/489235/anthony-smith-alleges-police-vendetta-shaped-felony-arrest-they-had-nothing-nice-to-say-about-me": {
+    "title": "Vindicated (and irritated) Anthony Smith alleges police ‘vendetta’ shaped felony arrest — ‘Nothing nice to say about me … or my wife’",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T03:33:15Z",
+    "reason": "Original article read. Legal dismissal occurred Nov25 and is already in assessed queue; new material is Smith's allegations/opinion about police conduct during Helwani interview, not new independently verified legal outcome. No allegation presented as established fact."
+  },
+  "https://www.mmamania.com/boxing/489231/video-tyson-furys-15-year-old-son-wins-amateur-boxing-debut": {
+    "title": "Video: Tyson Fury’s 15-year-old son wins amateur boxing debut",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T03:33:15Z",
+    "reason": "Amateur boxing result, outside MMA publishing scope."
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFpyZ3J3eF84dVhBcmtZd0tLWExZbjlnNF9PTnRDWklxVHVET091U3VldTBueXp6TDJKeWFhZzJCb0VCaVFlVFJUaTh1Z0xucUplcnFyN1ZsZjVWeE1LSEx6SnoycU1Fc0FjNW1TRi1xaG5OZjh1Z01rYkVWWXd5eVhUMGdlaGxURTZhVHhCVQ?oc=5": {
+    "title": "UFC's Song Yadong Gives Surprising Answer Regarding UFC Title Fight Chances - Yahoo Sports",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T03:33:15Z",
+    "reason": "Syndicated duplicate of previously assessed Song Yadong title-chances commentary; no confirmed booking."
   }
 }
