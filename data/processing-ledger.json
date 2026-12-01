@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T21:45:30Z",
+    "checked_at": "2026-12-01T23:03:36Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-01T21:27:41.008439+00:00",
-    "queue_age_minutes": 18,
+    "queue_age_minutes": 96,
     "queue_count": 273,
-    "assessed": 5,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh. Five unprocessed items screened; two ambiguous headlines read and resolved as known Sekihara/Pinto-Spivac duplicates. No qualifying new MMA news. Dec2 all three reservations independently get_post verified scheduled on authorized channel, no errors; no repeated blockers."
+    "notes": "Collector under2h with no feed errors or unprocessed candidates. Dec2 three slots already reserved and reconciled scheduled; none due or uncertain, next due06UTC. Dec3 earliest slot outside24h preparation window. No repeated held-story assessment or blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
