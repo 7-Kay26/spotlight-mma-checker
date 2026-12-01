@@ -1,115 +1,85 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-01T15:35:10.896546+00:00
+Checked: 2026-12-01T17:55:25.150137+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## MMA Legend Booked to Return Eight Years After Retiring on 10-Fight Win Streak - Sports Illustrated
+## Yousri Belgaroui Doesn't Think Baisangur Susurkaev Injured - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-01T15:20:37+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T17:49:03+00:00
 
-https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDNaRDhiUW05ZlMyeDZuUWxwZE5PRlpiZGxFNDhISzhHbk5zY0xPSno1YlBMRmVmNHRjOTFVcTNXT1NGaV81cXJ3dGNpZXMtRE0yaUtlOExRYVVSN09NdFpuZjdTcV9WMDN4anJMcHpKNkpUeEpBanQ1UnJpaXI4QWpoYXc0QVFDWHFRdTA5YVUzeDg4cWc1ME9NU0ljYlQ1aktya1pDNWhYMmRpNGc?oc=5
+https://news.google.com/rss/articles/CBMingFBVV95cUxOeF9QVHRyVk4xTmJ5N01qZ0dXTzJFTUdaUml3TFl2UDhjSjc0S1J0MEw4LWJiLUJScVdWTmJjc2lNTmVKcGViUDl3Xy05cGtBOUFwalo1NnhNS0lwNG9FXzgtTnliOHZFZnJET2E3cklhVmhacE5RbERKN0tpUkJmeVRmS0xPaHpzS2J1Y2dKbUhzdzFEb3k5NE9sZVh2Zw?oc=5
 
-> MMA Legend Booked to Return Eight Years After Retiring on 10-Fight Win Streak Sports Illustrated
-
-Status: needs verification
-
-## 'Tell him to stop' - Fans concerned as 52-year-old UFC legend Mirko Cro Cop announces MMA return - HITC
-
-Source: Google News MMA discovery | Published: 2026-12-01T15:12:22+00:00
-
-https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmFfTUt6WU41VURROEQ0TUt0OERfT2w3VndtRTZMbWNraVBoZmViWFRZRk5uVDNfWlhldUZrTThuT294STZtMWZqZWF6YXpnczZCODFzREVuTTQ1aDlsTHIxbnV2QzdMbWpvZ1J0eVRQVnk2RjZldG1BdmZ5MGE4ZXFtcEdneWJCMlBHbkJWOUdSN0lwTUIzSDlMbjc5Z0hFZDFySFY0YTRmMFRacEtnUjE3UFU?oc=5
-
-> 'Tell him to stop' - Fans concerned as 52-year-old UFC legend Mirko Cro Cop announces MMA return HITC
+> Yousri Belgaroui Doesn't Think Baisangur Susurkaev Injured MMA Sucka
 
 Status: needs verification
 
-## Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55
+## Mariya Agapova On Recovering From Her Injuries After UFC Run - MMA Sucka
 
-Source: MMA Fighting | Published: 2026-12-01T14:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T17:38:55+00:00
 
-https://www.mmafighting.com/rizin/524057/sho-sekihara-dies-from-injuries-suffered-in-slam-knockout-loss-at-rizin-55
+https://news.google.com/rss/articles/CBMinAFBVV95cUxPUW5qV0VwVFlhSFdxazI4Y25uUUdtM3dGczFlaVNRc0hPSmxubTNJTno0NWp3UnlBU3NCNkVOVGFiWjhyOVpSTGJ2Ym1qMjdBUVZUNjR6VWZCQ2xwNUtIVEZncHZyQ0ZIczVXU3JpdVZCV3JUaGxSa19jYmpZZVdWVEp4YmJaQzNIWjZaOTBQM1VuU2NZX2NhcDdWX18?oc=5
 
-> Japanese flyweight Sho Sekihara died Sunday in Japan, three weeks after suffering a brutal slam knockout in his RIZIN 55 clash with Takumi Hamada on Nov. 8. RIZIN announced his death Tuesday. RIZIN CEO Nobuyuki Sakakibara released a statement revealing that the 35-year-old fell into a coma due to injuries sustained during the fight and […]
-
-Status: needs verification
-
-## UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight - Sports Illustrated
-
-Source: Google News MMA discovery | Published: 2026-12-01T14:09:41+00:00
-
-https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzRRdVoza3FraGdzV2V4UjJQZ2RYNy0yZlRGR3VNQlVNWFFFMTRqZi1yTjhUVVdjNG01TGI3VnkwWHVxN3NKREZ3eVFGQzRVZm81UWJISG00bWN2cWlEOU8xQkxkdmlIbWVhLVBRTnYwTmlmaUJvcE1Bc2ZsSFdOXzZDQkY5VmhWVGVWR2g5NFlEOFAwdnNCdEs1eUZlLW5KR1E0LUVpQlFCQzVaQUVpZnUtUQ?oc=5
-
-> UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight Sports Illustrated
+> Mariya Agapova On Recovering From Her Injuries After UFC Run MMA Sucka
 
 Status: needs verification
 
-## Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia
+## Zuffa Boxing 14 Results + Scorecards - UFC.com
 
-Source: MMA Fighting | Published: 2026-12-01T14:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T17:19:05+00:00
 
-https://www.mmafighting.com/ufc/524017/matt-brown-admits-its-definitely-a-possibility-ufc-is-punishing-ian-machado-garry-with-his-fight-at-ufc-saudi-arabia
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUo2b3dpMWpIUHFmdVdoQ1d6bS1DcjF3TkJucWVDZ09Jd0txY2g1TUViTXdKdDNNeTFhVEtacmVJWjh5U3NGZUxfd1hFWktvZzRfT3o2Q0VvcjdpaXNobV9jWjFtTWlIRUJuMGFxR2VPZVhWT0EtSUo4RXowbV9LMGZFTnYtTGxm?oc=5
 
-> Ian Machado Garry is just one fight removed from battling for the UFC welterweight title, but his next opponent left more than a few people trying to figure out what the matchmakers have planned. On Saturday at UFC Saudi Arabia, Garry is scheduled to face former Bellator champion Yaroslav Amosov, who comes into the fight […]
-
-Status: needs verification
-
-## Stipe Miocic backs Alex Pereira to win at UFC 335 and tips him to become three-weight champion - DAZN
-
-Source: Google News MMA discovery | Published: 2026-12-01T13:44:33+00:00
-
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdG9Jb2RkZXlOX2d1REJtRmRfU2QzSGFnY0tERV9ydnl4cnRfQ2FCX2V0RzFtNkdqM3FCV3N5QjRfcG1PN3c4Z2R2MmxtSkMxS1AwNlNoTDYyMFVfcFBqajdEa3pBMFBuWUpRUnNuQlNLZGdNZm82YTFGSElleS1FQ0hqblNzbW1ZU3dUYklfblRkN2tMeHZIRkoxeTZUQ0ZtYm5YeTZJWDNxMWI4RzhaS01YVmlob2cxVC1TWXh4ZWRmNHlpWkZ2WGhETmd0TWZGcG01Rk51MF9uLUZFV25j?oc=5
-
-> Stipe Miocic backs Alex Pereira to win at UFC 335 and tips him to become three-weight champion DAZN
+> Zuffa Boxing 14 Results + Scorecards UFC.com
 
 Status: needs verification
 
-## UFC Newcomer Booked to Save UFC 335 Fight on Less Than Two Weeks' Notice - Sports Illustrated
+## Cro Cop returns! Watch Mirko Filipovic stare down Puffy Coat Guy ahead of Feb. 6 comeback
 
-Source: Google News MMA discovery | Published: 2026-12-01T13:29:13+00:00
+Source: MMA Mania | Published: 2026-12-01T17:07:00+00:00
 
-https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3VaQWppdkwxaFlZek1ERmUySHN4QkVFWVZCNG5wc2hhdU01UEJCVUZJUmZiMFI5cWFjaTJfQzNQV3lHOTVLa1E1bDZHT0o5Y212cl83X2oyZDJDZm9GLWNtTjI1SVJ4Sm5xcmcyaFdiTl9iakpHY2Q0Zk5TTHhlOVRRRHJpOHlzU21kOWdaSnkzdjhGZk1RN3Y3b28?oc=5
+https://www.mmamania.com/international-mma-news-results/489288/cro-cop-returns-watch-mirko-filipovic-stare-down-puffy-coat-guy-feb-6-comeback
 
-> UFC Newcomer Booked to Save UFC 335 Fight on Less Than Two Weeks' Notice Sports Illustrated
-
-Status: needs verification
-
-## Alex Pereira Opens Up About Injuries After His Last Fight - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-01T13:04:06+00:00
-
-https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2NjcEpqcGhNRTFZejFxbGtJTG10ZFo5S1FtV1A2eE1KbXlTVnJKS1VsdEFBT190SDF0VEsybGJUbHRxa2NoYWxMVXNibkxLc2pFeFZJbHl0ZWRZZGNZMy1jT2lHNGlTanU4U3J2VHI0NWVyYThESkE1NTFUS3RLdXQzSjZPSVFqLS16LV96aFhUczNMcG5VVjdET2w2UUYzQUFZdnBoN09xbjd4REFBXzhRcWpqaUk5Ti1leUg0SjVoYWxP?oc=5
-
-> Alex Pereira Opens Up About Injuries After His Last Fight MMA Sucka
+> Remember when Mirko Filipovic “definitely” retired back in 2017? Then vowed to “never enter the ring” after 2019? And that doesn’t even count his temporary retirements in 2011 and 2015. I guess we can add “Cro Cop” to the not-so-illustrious list of former champions who blame medical maladies for their fake retirements. He must have […]
 
 Status: needs verification
 
-## Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’
+## MMA legend Mirko Cro Cop ends retirement for Feb. 6 fight - theScore
 
-Source: MMA Fighting | Published: 2026-12-01T13:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T16:45:06+00:00
 
-https://www.mmafighting.com/ufc/523085/morning-report-daniel-cormier-cautions-justin-gaethje-about-risking-his-fairytale-ending
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNOEdRM2lhU0RLV3JvTkdhWFd4QjlDeWgteUpxak9yTDhjUmNiOWRZSXlnNHJfOUgtNkI0dFA5ZnVhNEc1NUxIMnp5OWw5ZU9tQVU1NkNkb0U1ZnZ2TVFCZVNsZnA1MlNkLTg1dDRvZzFxdmo0QTgzS3RONUlsRnZBVlJUZ0Z6cGdUTG9GTXZkZE9sS25RVmNaTTI1dkdKRWs?oc=5
 
-> Daniel Cormier was once in exactly the same spot that Justin Gaethje is in. At UFC White House, Gaethje put the crown jewel in his Hall of Fame career, winning the undisputed lightweight title by stopping Ilia Topuria on the stool in their lightweight unification bout. Since then, Gaethje has been out recovering from injuries […]
-
-Status: needs verification
-
-## Alex Pereira welcomes heavyweight knockout artist to training camp for UFC 335 - talkSPORT
-
-Source: Google News MMA discovery | Published: 2026-12-01T12:57:48+00:00
-
-https://news.google.com/rss/articles/CBMimwFBVV95cUxNRjdfYUFSV201S3hVNThlYkNTNl8zemRzQVVnR2ZSdnBLeEl0QWNIckY4NWR2Z1pQN0NYN3pHVGhHVm0wczZzZXdGZjNuQk9GQ0cxa0JFWVlxZ1A4eWFwX1Z4cTJjYTV1WGxCWkthLVpPaks0a2RoM3E2bnQtZk1NWkw4S2p2U3hhOEhzZmJlWThQVkFQNE1OMlVJQQ?oc=5
-
-> Alex Pereira welcomes heavyweight knockout artist to training camp for UFC 335 talkSPORT
+> MMA legend Mirko Cro Cop ends retirement for Feb. 6 fight theScore
 
 Status: needs verification
 
-## Japanese MMA fighter Sho Sekihara has died following bad RIZIN 55 slam KO
+## 52-year-old Mirko Cro Cop books MMA return after suffering stroke in 2019
 
-Source: MMA Mania | Published: 2026-12-01T12:39:21+00:00
+Source: MMA Fighting | Published: 2026-12-01T16:00:00+00:00
 
-https://www.mmamania.com/international-mma-news-results/489258/japanese-mma-fighter-sho-sekihara-has-died-following-bad-rizin-55-slam-ko
+https://www.mmafighting.com/latest-news/524069/52-year-old-mirko-cro-cop-books-mma-return-after-suffering-stroke-in-2019
 
-> After three weeks spent in the hospital fighting for his life, RIZIN Fighting Federation has announced that Japanese flyweight Sho Sekihara died on November 29th due to an acute subdural hematoma suffered during his RIZIN 55 fight against Takumi Hamada on November 7th, 2026. He was 35 years old. Sekihara and Hamada fought for three […]
+> Mirko Cro Cop is heading back to MMA nearly eight years after his most recent fight. Fight Nation Championship announced on Tuesday that Cro Cop is set to face former promotional heavyweight champion Hatef Moeil at FNC 37. The event takes place Feb. 6 at the SAP Garden in Munich, Germany. Cro Cop called it […]
+
+Status: needs verification
+
+## ‘Tell him to stop’ – Fans concerned as 52-year-old UFC legend Mirko Cro Cop announces MMA return - Yahoo News Singapore
+
+Source: Google News MMA discovery | Published: 2026-12-01T15:42:22+00:00
+
+https://news.google.com/rss/articles/CBMieEFVX3lxTE9DaWZXZGstSmhxTEJYd25lWWU3Ql9LbTk3Um5LVzc4VXFtR1FCT0Vsbm5VZjFYRW8yWE4ySnFfUDlQSDBxYlN3eEZBdVVTczkzV1RlU0JOc2F6cGwyOEZHeFlJSmJOQU9lalVtRVA2Nm5pMnhMLVo1RA?oc=5
+
+> ‘Tell him to stop’ – Fans concerned as 52-year-old UFC legend Mirko Cro Cop announces MMA return Yahoo News Singapore
+
+Status: needs verification
+
+## Ian Garry claims UFC blocked Michael Morales fight, mocks ‘fairy princess’ who wins interim strap
+
+Source: MMA Mania | Published: 2026-12-01T15:30:27+00:00
+
+https://www.mmamania.com/upcoming-ufc-events/489282/ian-garry-ufc-blocked-michael-morales-fight-mocks-fairy-princess-wins-interim-strap
+
+> Top-ranked welterweight contenders, Michael Morales and Carlos Prates, will collide for the interim 170-pound title in the upcoming UFC 336 co-main event on Sat., Jan. 30, 2027 at Scotiabank Arena in Toronto, Canada. That’s because reigning welterweight champion, Islam Makhachev, is taking an extended vacation. We should probably be used to it by now. To […]
 
 Status: needs verification
