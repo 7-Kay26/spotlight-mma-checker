@@ -1,45 +1,45 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-01T09:56:30.421963+00:00
+Checked: 2026-12-01T12:27:00.612588+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC 335 Secures Late Replacement to Save Main Card Fight From Falling Apart - شبكة تواصل الإخبارية
+## “Definitely”: Alex Pereira Predicts Jon Jones’ Comeback if He Becomes UFC Heavyweight Champion - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-01T09:39:52+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T12:24:22+00:00
 
-https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tWVQwVXktUXM3THJHT2pHRHNLVUhrVjlnRERHNDZJakg0RTdvcDItc0Znb0FGYjkta2Z2NExKellPZEkyLVVXZnBmTFpPZzc5WnA0?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHhlRkRDWWFaT1prMjBDRG9Sck5XVjdNcXhNT3hNX25Pa3p1SHdadkJZSHducjE3TG1vSGRtN3JkWERJVS03YWRFb1FXMmxQZnFjb1Z1czM1ZmVfV1RJTktDUWVZSkF5Ykw2bVJvVEx0S0tuY3RMS0pEcExxZHRPRGFUSjBjcDdDcWtvODVkdjcwbVlUTmUxTHJ0QVNVd3VFenhSUXY4NXdXOVgzS2lpMjBlQllMY3hO?oc=5
 
-> UFC 335 Secures Late Replacement to Save Main Card Fight From Falling Apart شبكة تواصل الإخبارية
-
-Status: needs verification
-
-## Song Yadong answers Merab Dvalishvili’s callout: ‘I will get another knockout’
-
-Source: MMA Mania | Published: 2026-12-01T08:00:00+00:00
-
-https://www.mmamania.com/latest-news/489243/song-yadong-answers-merab-dvalishvilis-callout-i-will-get-another-knockout
-
-> Song Yadong is still chasing his first-ever UFC title shot. Yadong joined the UFC almost ten years ago in 2017 at just 19 years of age. He quickly proved himself a talented prospect, but the Chinese knockout artist also ran into obstacles along the way. Several times, he secured a title eliminator matchup (or something […]
+> “Definitely”: Alex Pereira Predicts Jon Jones’ Comeback if He Becomes UFC Heavyweight Champion MMA Sucka
 
 Status: needs verification
 
-## Navajo Stirling Hints at Alternate UFC Title Path Plan Without Facing Teammate Carlos Ulberg - شبكة تواصل الإخبارية
+## Demetrious Johnson Flips His Defensive Stance About Ciryl Gane's Eye-Pokes With ONE Championship Reference - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-01T07:36:45+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T11:08:48+00:00
 
-https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yV00tRFZ1UDRRR3cybmpnRFlDWGxMdHRfNmpWNGhlazQ1UmdXUEdvSjl4Wl95TDM2U1RPUGtHZTVNMWlaV1pyYnAyamdIYXpkZmRz?oc=5
+https://news.google.com/rss/articles/CBMixAFBVV95cUxOWTlVYWF5N2VLV3F6Z2pGdHN1Y2pCbC1jQWFuQ0RLbUlEVWxhV1RmZnFwTkdWYkFueFp1ajZqeXBCT3VFZ1gxVEhrcERmVjNPMG5qTnh2UzRpTnpnekhOZnJvZVRWZnJDeTFlYmNfNzkydEh0cUFQTEZNWk1hc2FLd1NOQkxPODBEYlBrdDAwd1JHTTVtNmhUTzhFTTVheVhYNndSQWZpNzlIS0pWMWh5TGs3ZWc5aWk1UXZrbHpweXJxWUs4?oc=5
 
-> Navajo Stirling Hints at Alternate UFC Title Path Plan Without Facing Teammate Carlos Ulberg شبكة تواصل الإخبارية
+> Demetrious Johnson Flips His Defensive Stance About Ciryl Gane's Eye-Pokes With ONE Championship Reference MMA Sucka
 
 Status: needs verification
 
-## MMA Junkie's Knockout of the Month for November: Navajo Stirling breaks through - Yahoo Sports
+## Santiago Luna Calls Ilia Topuria a Liar Over Brother’s Injury Claims After UFC Qatar Win - شبكة تواصل الإخبارية
 
-Source: Google News MMA discovery | Published: 2026-12-01T02:20:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T10:40:53+00:00
 
-https://news.google.com/rss/articles/CBMikgFBVV95cUxOMUdrR0xtNG9kaXdkU1h6VzBOZ19VMkJfMDduaWdodlh2SG9fd1llYTAzaTd0ZkhuMy1OTEhVWTk2R2FqbmZ2NkJLbE40dzc2Vk1uREJvSjRlenllN2hQQnBnSGROWU5qcDVwZDVFVFhHTXBKWXYwYTlOQ0ppbjRMaGgtUmpmWFZNTGtkcmxUQW91QQ?oc=5
+https://news.google.com/rss/articles/CBMiU0FVX3lxTE82X2h3Sk1IeHNiR2d1TnhrZDFsMVpUenNDLS1UYkFkN0xkLVVrQjNmNzhFQ2JxYkRhLUl3cnZjWUFycWFvOHVsUnJDbUlYRy1zM2Fr?oc=5
 
-> MMA Junkie's Knockout of the Month for November: Navajo Stirling breaks through Yahoo Sports
+> Santiago Luna Calls Ilia Topuria a Liar Over Brother’s Injury Claims After UFC Qatar Win شبكة تواصل الإخبارية
+
+Status: needs verification
+
+## Justin Gaethje snubs Ilia Topuria rematch again as UFC champion makes decision on next fight - talkSPORT
+
+Source: Google News MMA discovery | Published: 2026-12-01T10:37:00+00:00
+
+https://news.google.com/rss/articles/CBMijgFBVV95cUxPSDYyYlVqTlpWaXA1dTNBV0ZhdFp1TU5vTTQ2NlBYMWh5TGFNSG5vTWNVeVRsempDZXFwQ0VVQ0NRRjFub2stenlGUWN6X2I0Y0drdWw1REpaVURfcUh6aHVITktuNGRiM0lzSUI4dEhHY0ZDanZzblJrMkpTb1M2bkNhRmlCLWZVc19GMlRR?oc=5
+
+> Justin Gaethje snubs Ilia Topuria rematch again as UFC champion makes decision on next fight talkSPORT
 
 Status: needs verification
