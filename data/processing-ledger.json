@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T19:29:34Z",
+    "checked_at": "2026-12-01T20:14:30Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-01T17:55:25.150137+00:00",
-    "queue_age_minutes": 94,
-    "queue_count": 261,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-01T20:13:53.861579+00:00",
+    "queue_age_minutes": 1,
+    "queue_count": 268,
+    "assessed": 7,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "No unprocessed candidates; unchanged held stories skipped. Dec2 all three slot reservations independently get_post verified scheduled at06/12/17UTC on authorized X channel, no errors. No new slot within24h needs preparation; no repeated blockers or reply discovery."
+    "notes": "Recovered stale collector via known manual workflow fallback46735303421(success). Seven new queue items screened: no qualifying MMA booking/result, duplicate or commentary only. All three Dec2 reservations get_post verified scheduled to authorized channel without error. No new actionable blocker or repeat alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +349,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46708731000",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46735303421",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T17:55:25.150137+00:00"
+    "latest_collector_checked_at": "2026-12-01T20:13:53.861579+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3610,5 +3610,54 @@
     "inspection": "Final1600x900 inspected. Real face, chin and original orientation preserved; portrait looks inward fromleft. Exact logo checksum rechecked. PRIDE typographic identifier accurately labels historical promotion, not recreated official wordmark. Practical licensed Anton oblique template, no exact original raster font claim.",
     "reserved_at": "2026-12-01T17:58:00Z",
     "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a"
+  },
+  "https://www.mmafighting.com/ufc/524118/khamzat-chimaev-interested-in-grappling-match-with-jon-jones": {
+    "title": "Khamzat Chimaev interested in grappling match with Jon Jones",
+    "published_at": "2026-12-01T20:00:00+00:00",
+    "assessed_at": "2026-12-01T20:14:30Z",
+    "status": "skipped",
+    "reason": "Interest in a grappling matchup/callout, no confirmed Jones booking. Do not infer agreement."
+  },
+  "https://www.mmamania.com/bare-knuckle-boxing-results-rules-ppv/489304/not-happy-andrei-arlovski-bkfc-return-on-hold-unpaid-medical-bills-ufc": {
+    "title": "‘Not happy’ Andrei Arlovski puts BKFC return on hold over unpaid medical bills — ‘They do not follow the agreement’",
+    "published_at": "2026-12-01T19:28:26+00:00",
+    "assessed_at": "2026-12-01T20:14:30Z",
+    "status": "skipped",
+    "reason": "Bare-knuckle boxing contract/payment dispute and boxing title plans, outside MMA news publishing scope."
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeEJkZC1Bbmp5U3pLYWg2UmRrWVJBcVpueXlVa0VFTVVTRUtlNUJYN25YU3phNHVBU2RVeGV6SzM0TWY0cVZMeVdGREhqSzk2VVhsNFR1YWdfakVrSWpYSFRiYnd6bkJBX3gzWmRYSjRBTXlqNWpxYllxLWVVR3JRbW5GMGViQXVHQ0thXzJJa1FDZWc1LTdGaVZrcldzV0JDN3EtYnJhUTRqaFZBVU1leVdzQjFpaHNIZzdN?oc=5": {
+    "title": "“Won’t Talk to Me to This Day”: Dana White Reveals Anderson Silva Fallout Over Retirement Advice - MMA Sucka",
+    "published_at": "2026-12-01T19:24:04+00:00",
+    "assessed_at": "2026-12-01T20:14:30Z",
+    "status": "skipped",
+    "reason": "Retrospective personal fallout/retirement-advice commentary, no new MMA booking/result."
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ra0hQLTgwVnB2NzRYQkVaZ3ZlTzU5YUhHRmQ3MTZNQUJEeTVWMUVGNzZOeW5lR1JlREoyQktqUGxPTnlOMGtac2tJRjRqanltTWN6SmVyWWhfQkxaakR4c0NjaHlnS3YtX3JHMGYzcVFwSFk1d29iRkhCVQ?oc=5": {
+    "title": "Mirko Cro Cop ends retirement at 52, set to face Hatef Moeil - MMA Sucka",
+    "published_at": "2026-12-01T18:34:03+00:00",
+    "assessed_at": "2026-12-01T20:14:30Z",
+    "status": "duplicate",
+    "reason": "Same primary-verified Cro Cop–Moeil FNC37 comeback already assessed; photo blocker unchanged."
+  },
+  "https://www.mmafighting.com/ufc/524092/conor-mcgregor-defends-oblique-kick-amid-calls-to-ban-technique-it-must-remain": {
+    "title": "Conor McGregor defends oblique kick amid calls to ban technique: ‘It must remain’",
+    "published_at": "2026-12-01T18:30:00+00:00",
+    "assessed_at": "2026-12-01T20:14:30Z",
+    "status": "skipped",
+    "reason": "Opinion in a technique rules debate, no commission rule change or confirmed event announcement."
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU192QlZOaWpzTnBCVkhmQ1BJZkt2c1MydjZCNVpYVTAyaTQyemxQYlk3RHZadXcwMUYxaVlfUTZjVEVXR2hQQ01VNnEzb2hfcEZvS1U5eEhuWHhtLU5wMW9FeF8xNl9jN0hHaENzMjBBclZWRmQyZ3BBX2ZLd2RmY1QwdHNoQVFzYzYtMVkwWkMzVkRMSTY5WkE2anZwNjd2TV9yWWZ2YXlURm1TVHdmVkZIUVdZRkJEV2daWTV3?oc=5": {
+    "title": "“That’s Actually in My Contract”: Alex Pereira Confirms Guaranteed Title Shot at Light Heavyweight - MMA Sucka",
+    "published_at": "2026-12-01T18:13:55+00:00",
+    "assessed_at": "2026-12-01T20:14:30Z",
+    "status": "skipped",
+    "reason": "Conditional light-heavyweight title-shot entitlement claim; no named opponent, date or confirmed return booking. Not a distinct qualifying event change; do not turn contract commentary into an announcement."
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHN3R0wwT1VCRGZ2b012RVl2UFc4bVNfVE1Uc0xFVE9EbW1qRUxjb3M2NGdaRElMWHFFVmdGbzlLVkxqZjhPamJJUTFpWVY4bkdIVjlpZUhBZ2RYVTd1MzZuWFJrTmxzZzdtenBWdDFaX29hUWFoQjUweHlCLXFzdEhmN28?oc=5": {
+    "title": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight - Yahoo Sports",
+    "published_at": "2026-12-01T14:09:41+00:00",
+    "assessed_at": "2026-12-01T20:14:30Z",
+    "status": "skipped",
+    "reason": "Syndicated duplicate of already assessed Garry criticism of UFC336 title fight, minor commentary."
   }
 }
