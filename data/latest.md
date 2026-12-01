@@ -1,75 +1,55 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-01T20:13:53.861579+00:00
+Checked: 2026-12-01T21:27:41.008439+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Khamzat Chimaev interested in grappling match with Jon Jones
+## Broadcast, commentary team revealed for Fury-Joshua Netflix card — featuring a pair of UFC regulars
 
-Source: MMA Fighting | Published: 2026-12-01T20:00:00+00:00
+Source: MMA Mania | Published: 2026-12-01T21:12:34+00:00
 
-https://www.mmafighting.com/ufc/524118/khamzat-chimaev-interested-in-grappling-match-with-jon-jones
+https://www.mmamania.com/boxing/489309/broadcast-commentary-team-revealed-fury-joshua-netflix-fight-pair-ufc-regulars
 
-> Khamzat Chimaev has gone toe-to-toe with some of the best fighters of his generation and now he’d like to share the mats with arguably the best of all-time, Jon Jones. This Friday, Chimaev headlines ALF League’s inaugural submissions-only event opposite fellow former UFC middleweight champion Chris Weidman. Chimaev answered questions at a press conference on […]
-
-Status: needs verification
-
-## ‘Not happy’ Andrei Arlovski puts BKFC return on hold over unpaid medical bills — ‘They do not follow the agreement’
-
-Source: MMA Mania | Published: 2026-12-01T19:28:26+00:00
-
-https://www.mmamania.com/bare-knuckle-boxing-results-rules-ppv/489304/not-happy-andrei-arlovski-bkfc-return-on-hold-unpaid-medical-bills-ufc
-
-> Former UFC heavyweight champion, Andrei Arlovski, won the BKFC heavyweight strap by defeating Ben Rothwell at the promotion’s “KnuckleMania” event back in February. Don’t hold your breath waiting for his first title defense. Arlovski is too busy chasing the Misfits Boxing heavyweight title, currently held by influencer Chase DeMoor. They’ll hook ‘em up at the […]
+> Former champions Tyson Fury and Anthony Joshua, two of the biggest names in heavyweight boxing over the last decade, will finally hook ‘em up atop a Netflix-streamed fight card on Fri., Dec. 11, 2026 at Principality Stadium in Cardiff, Wales. Assuming neither fighter breaks a thumb on the punch machine. Sky Sports Boxing commentator Andy Clarke is […]
 
 Status: needs verification
 
-## “Won’t Talk to Me to This Day”: Dana White Reveals Anderson Silva Fallout Over Retirement Advice - MMA Sucka
+## Five Lightweight Prospects the UFC Should Sign in 2027 - Combat Press
 
-Source: Google News MMA discovery | Published: 2026-12-01T19:24:04+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T20:59:00+00:00
 
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeEJkZC1Bbmp5U3pLYWg2UmRrWVJBcVpueXlVa0VFTVVTRUtlNUJYN25YU3phNHVBU2RVeGV6SzM0TWY0cVZMeVdGREhqSzk2VVhsNFR1YWdfakVrSWpYSFRiYnd6bkJBX3gzWmRYSjRBTXlqNWpxYllxLWVVR3JRbW5GMGViQXVHQ0thXzJJa1FDZWc1LTdGaVZrcldzV0JDN3EtYnJhUTRqaFZBVU1leVdzQjFpaHNIZzdN?oc=5
+https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXlON3g2NnVGOWM1UVlWU0I3aVc1eE5HdmRtNFBEVkoxdXJ4aUdycHU3SHdDNnJBTkw1TUliVlpnS1ZtX2JNX0dTbVNtcG5ucWtVQVV6OWVZV1pOUmdZdEYyQ19RMXRVeW1iS0dQR2RBLWIzT1RUOGxvUGFkSnFHeTViMk1lRjA0WkZ4NFYxZU4?oc=5
 
-> “Won’t Talk to Me to This Day”: Dana White Reveals Anderson Silva Fallout Over Retirement Advice MMA Sucka
-
-Status: needs verification
-
-## Mirko Cro Cop ends retirement at 52, set to face Hatef Moeil - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-01T18:34:03+00:00
-
-https://news.google.com/rss/articles/CBMie0FVX3lxTE1ra0hQLTgwVnB2NzRYQkVaZ3ZlTzU5YUhHRmQ3MTZNQUJEeTVWMUVGNzZOeW5lR1JlREoyQktqUGxPTnlOMGtac2tJRjRqanltTWN6SmVyWWhfQkxaakR4c0NjaHlnS3YtX3JHMGYzcVFwSFk1d29iRkhCVQ?oc=5
-
-> Mirko Cro Cop ends retirement at 52, set to face Hatef Moeil MMA Sucka
+> Five Lightweight Prospects the UFC Should Sign in 2027 Combat Press
 
 Status: needs verification
 
-## Conor McGregor defends oblique kick amid calls to ban technique: ‘It must remain’
+## Mixed martial arts champion dies after knockout blow - Goal.com
 
-Source: MMA Fighting | Published: 2026-12-01T18:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T20:54:15+00:00
 
-https://www.mmafighting.com/ufc/524092/conor-mcgregor-defends-oblique-kick-amid-calls-to-ban-technique-it-must-remain
+https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzd1YVp4M3Z1aXh0TW5qVDNId25JT0VBYkR2eVdpdWFERzlXTWlkeVE2blM5SGUwRGd2MGJUTmNEV1JxR1Fjb3Y4T0U1THltNkpkMVUteHptd1NRcXVpSGR3dEtPdHp4WVNINThsdW91NlVZQ3dHWHFscFR5QXdSbEFHMVo0aTNhSm5HLUFZWG9XcGVheVA1YVpNOGFNSTZ3aEFZ?oc=5
 
-> Conor McGregor isn’t interested in seeing a powerful in-cage weapon being taken away fighters. The oblique kick has drawn plenty of concern and criticism over the years, with the maneuver’s potential to injure a fighter’s leg and potentially keep them out of competition for months, not to mention the long-term damage the strike can cause. […]
-
-Status: needs verification
-
-## “That’s Actually in My Contract”: Alex Pereira Confirms Guaranteed Title Shot at Light Heavyweight - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-01T18:13:55+00:00
-
-https://news.google.com/rss/articles/CBMivgFBVV95cUxNU192QlZOaWpzTnBCVkhmQ1BJZkt2c1MydjZCNVpYVTAyaTQyemxQYlk3RHZadXcwMUYxaVlfUTZjVEVXR2hQQ01VNnEzb2hfcEZvS1U5eEhuWHhtLU5wMW9FeF8xNl9jN0hHaENzMjBBclZWRmQyZ3BBX2ZLd2RmY1QwdHNoQVFzYzYtMVkwWkMzVkRMSTY5WkE2anZwNjd2TV9yWWZ2YXlURm1TVHdmVkZIUVdZRkJEV2daWTV3?oc=5
-
-> “That’s Actually in My Contract”: Alex Pereira Confirms Guaranteed Title Shot at Light Heavyweight MMA Sucka
+> Mixed martial arts champion dies after knockout blow Goal.com
 
 Status: needs verification
 
-## UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight - Yahoo Sports
+## Champion In Our Corner: UFC Hall Of Famer Rashad “Suga” Evans Joins War Labs As Brand Ambassador - Bluefield Daily Telegraph
 
-Source: Google News MMA discovery | Published: 2026-12-01T14:09:41+00:00
+Source: Google News MMA discovery | Published: 2026-12-01T20:34:28+00:00
 
-https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHN3R0wwT1VCRGZ2b012RVl2UFc4bVNfVE1Uc0xFVE9EbW1qRUxjb3M2NGdaRElMWHFFVmdGbzlLVkxqZjhPamJJUTFpWVY4bkdIVjlpZUhBZ2RYVTd1MzZuWFJrTmxzZzdtenBWdDFaX29hUWFoQjUweHlCLXFzdEhmN28?oc=5
+https://news.google.com/rss/articles/CBMi8AFBVV95cUxON1pXTGFQUzBuazFBT0dfUkFwTmM5TktmUWVvcWhDS2VrSS03ZGxOWHlsUGF3UV9QSmRDUEZBQ1NOcHBKSUo1MW0wa0xycVJlTVBQeHFxTUhYcUZBYng1bkRlazlhTnlYQ0NKMzFVdjFsOTF3bGhjVmVhVVdqcVkxT3VrS3NSQ0NLVTc4WmRTcm9BX3hNNENNMDY1ZXFRZWJRd1ptOTM4bjYwUzhHc09XNkYyTGdJVmd4V084Q0F0TC1KdHBKVmpOWURhTXJhMmVoalVwNWVMY2tvRnYyOWRUY2tNVUNIeldkSDA2LUdjRUc?oc=5
 
-> UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight Yahoo Sports
+> Champion In Our Corner: UFC Hall Of Famer Rashad “Suga” Evans Joins War Labs As Brand Ambassador Bluefield Daily Telegraph
+
+Status: needs verification
+
+## UFC Saudi Arabia fight canceled - NewsBreak: Local News & Alerts
+
+Source: Google News MMA discovery | Published: 2026-12-01T11:18:46+00:00
+
+https://news.google.com/rss/articles/CBMilgFBVV95cUxONkFSR1B2a0tqWFRBSHVCcnU2NWdlYTB4V25hQnozc0c5bTVKUGFIRzg5YzRhOEg0X3lrS2t1ZVRjOV8xZHFUam1Hel84bHJYemk1clZOemlYSVVyVHVMTFQ5UEc1RTd1Tjl3NXEzeW94RXJJX3JXaTlPbmNKTFgyT0FlYmJZNVBkMTA4OWFlbmtzRngwMGc?oc=5
+
+> UFC Saudi Arabia fight canceled NewsBreak: Local News & Alerts
 
 Status: needs verification
