@@ -1605,6 +1605,15 @@
           "source_key": "editorial:aldo-faber-wec48-legkick-style-study",
           "buffer_post_id": "6b0eca88fa2dd432f15045e8",
           "due_at": "2026-12-02T12:00:00.000Z"
+        },
+        {
+          "story_id": "crocop-pride2006-two-wins-one-night",
+          "status": "scheduled",
+          "scheduled_slot": "22:00",
+          "content_type": "mma_history",
+          "source_key": "editorial:crocop-pride2006-two-wins",
+          "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a",
+          "due_at": "2026-12-02T17:00:00.000Z"
         }
       ],
       "scheduled_slots": {
@@ -1627,12 +1636,13 @@
           "buffer_post_id": "6b0eca88fa2dd432f15045e8"
         },
         "22:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "source_key": "editorial:crocop-pride2006-two-wins",
           "story_id": "crocop-pride2006-two-wins-one-night",
           "due_at": "2026-12-02T17:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a81901d894272e1d5a8ab65cdd686edbe8f1b84e/assets/posters/crocop-pride2006-history.png",
-          "consumes_slot": true
+          "consumes_slot": true,
+          "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a"
         }
       }
     }
@@ -3577,7 +3587,7 @@
     "story_id": "crocop-pride2006-two-wins-one-night",
     "content_type": "mma_history",
     "topic": "Two same-night wins over Silva and Barnett to win2006 PRIDE Openweight Grand Prix",
-    "status": "reserved",
+    "status": "scheduled",
     "scheduled_slot": "22:00",
     "due_at": "2026-12-02T17:00:00.000Z",
     "local_publication_date": "2026-12-02",
@@ -3596,6 +3606,7 @@
     ],
     "is_ai_generated": false,
     "inspection": "Final1600x900 inspected. Real face, chin and original orientation preserved; portrait looks inward fromleft. Exact logo checksum rechecked. PRIDE typographic identifier accurately labels historical promotion, not recreated official wordmark. Practical licensed Anton oblique template, no exact original raster font claim.",
-    "reserved_at": "2026-12-01T17:58:00Z"
+    "reserved_at": "2026-12-01T17:58:00Z",
+    "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a"
   }
 }
