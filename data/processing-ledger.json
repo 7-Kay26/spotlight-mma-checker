@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T03:33:15Z",
+    "checked_at": "2026-12-01T04:34:00Z",
     "local_date": "2026-12-01",
-    "queue_checked_at": "2026-12-01T02:30:02.794444+00:00",
-    "queue_age_minutes": 63,
+    "queue_checked_at": "2026-12-01T04:33:17.359502+00:00",
+    "queue_age_minutes": 1,
     "feed_errors": [],
-    "queue_count": 231,
-    "assessed": 4,
+    "queue_count": 234,
+    "assessed": 3,
     "published": 0,
     "editorial_slot_due": false,
-    "notes": "Fresh collector; four new candidates screened, no qualifying fresh confirmed news. Smith dismissal traced to Nov25; current article follow-up allegations/commentary. Buffer lists all Dec1 slots scheduled without errors; none due before06:00UTC. No repeated blockers or duplicate publication."
+    "notes": "Known stale collector refreshed successfully through manual fallback. Three new entries duplicate/recycled, no qualifying fresh confirmed news. Franklin11 get_post remains scheduled for06UTC without error; later slots reserved. No repeated blocker alert or duplicate submission."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -346,10 +346,10 @@
   },
   "_collector_health": {
     "status": "intermittent_schedule_manual_fallback",
-    "observed_at": "2026-12-01T03:33:15Z",
+    "observed_at": "2026-12-01T04:34:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46548660388",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46576549796",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T02:30:02.794444+00:00"
+    "latest_collector_checked_at": "2026-12-01T04:33:17.359502+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3148,5 +3148,27 @@
     "status": "skipped",
     "assessed_at": "2026-12-01T03:33:15Z",
     "reason": "Syndicated duplicate of previously assessed Song Yadong title-chances commentary; no confirmed booking."
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQejVhbzlCeXpiZUM5QTV0QWdCMHJxR0J1VE1ycmZjYVJvbnBYdDl0OE1mM2dGdFRqazc2SGx0Y3JwQWFwVC1yMzlhXzlkLUtUX2FZTHpjUjhmYmE4STNrbDBpMW5pUWtaUDFUT2ZTR2IwUGwtZ1M4dkIxeEZBSndHUmkzNmRGb3dpVzVmQ1dZNUUzeHJSSUdObl9MVFpKblByaldqY1FzdXNBRk1sNlprT1RWTktIUnZPRXBsM9IBwgFBVV95cUxObl90UUg4Ul85S19zOXFxRXQ2MEFtRTBEZ1ZKNnUzR3BRb0dWY1JrdEtBOWUzOXAzejFJSjZpdTlfVV8zMjNJWFJFVm5zVGxRQl9KMTc4UHVxa1F5TktLbllsMDRGR0h1UEs2OVFodlJDNHNPbURrWXhmeG1ZLURGNkNlY09BWjdoZTQwOTdvc0ZNWTJSUmFDaVFzT0J0U291X1haU3k5TkN4QXJwVElLaUdxWWZlQ2hBMk4wMXBhQ2s5UQ?oc=5": {
+    "title": "Damian Pinas draws DWCS alum after Baisangur Susurkaev’s withdrawal from UFC 335 - Sherdog",
+    "status": "duplicate",
+    "assessed_at": "2026-12-01T04:34:00Z",
+    "reason": "Duplicate of verified-held Pinas–Ewert replacement story; no new named opponent or change. Known photo rights blocker unchanged."
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkNxOFZaRzMwRzRFeGJlTFVBVW16bUtMeHBJazdEQmtDTnRDWWg1NU04US1SZ1l0c0xubklqOS03NEozclMwWG1QZnplSXozRnl5NzBqYlBMSGdXQTdsQ1pJOXdZOGRvRlowSWI0VC1UeHlzazR2SHBYaEE3Y3g3U3lLVmhBLXYz?oc=5": {
+    "title": "UFC Fight Night: Muhammad vs. Bonfim Results: Full Fight Card, Winners & Finishes | UFC - 懂球帝",
+    "status": "skipped",
+    "assessed_at": "2026-12-01T04:34:00Z",
+    "reason": "Recycled results: UFC primary event/results identify June6,2026, not a new November30 fight. Discovery timestamp does not make event current.",
+    "sources": [
+      "https://www.ufc.com/event/ufc-fight-night-june-06-2026",
+      "https://www.ufc.com/news/ufc-fight-night-muhammad-vs-bonfim-main-card-results-highlights-interviews"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXBreHBlOHd4LXl4ckMxeEdMbkt0a3pUOEd1VU5fX2NmRk9vV0VkNDdxYnI2cFhtcktCNVhMSU9PYjAzOFVxUmhpYlJtWXI0QnQ3ZTFwZC1JNTJ3WVZCLVJwUjR0QXhfSkZPdU5reFRKNHZHN1Q4STdBQV9OQ25ieUdR?oc=5": {
+    "title": "Ex-UFC Champ-Turned-RAF Star Cody Garbrandt Makes Announcement Before UFC Cleveland - Yahoo Sports",
+    "status": "duplicate",
+    "assessed_at": "2026-12-01T04:34:00Z",
+    "reason": "Syndicated duplicate of already-published Cody Garbrandt farewell plans; no newly verified opponent or event change."
   }
 }
