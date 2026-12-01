@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T20:14:30Z",
+    "checked_at": "2026-12-01T21:06:38Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-01T20:13:53.861579+00:00",
-    "queue_age_minutes": 1,
+    "queue_age_minutes": 53,
     "queue_count": 268,
-    "assessed": 7,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Recovered stale collector via known manual workflow fallback46735303421(success). Seven new queue items screened: no qualifying MMA booking/result, duplicate or commentary only. All three Dec2 reservations get_post verified scheduled to authorized channel without error. No new actionable blocker or repeat alert."
+    "notes": "Fresh collector, no unprocessed candidates. Dec2 11/17/22 all already reserved and recently reconciled as scheduled; none due or uncertain. No new preparation within24h, repeated held-story research, blocker alert or reply discovery."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
