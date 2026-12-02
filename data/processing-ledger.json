@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T05:20:00Z",
+    "checked_at": "2026-12-02T05:55:15Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-02T05:19:20.542552+00:00",
-    "queue_age_minutes": 1,
+    "queue_age_minutes": 36,
     "queue_count": 288,
-    "assessed": 2,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector recovered through known manual fallback46816228425success. Two new items duplicate death coverage/commentary only. All three Dec2 Buffer reservations verified scheduled to authorized X channel without errors; next due06UTC. No newly actionable blocker, no repeat alert."
+    "notes": "Fresh queue, no unprocessed candidates. Morning Hughes get_post verified scheduled06UTC on authorized X channel without error; afternoon/evening reserved. Next-day earliest slot still outside24h window at check time. No duplicate submission or repeated blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
