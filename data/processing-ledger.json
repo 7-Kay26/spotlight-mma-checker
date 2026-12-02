@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T22:50:43Z",
+    "checked_at": "2026-12-02T23:55:48Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-02T21:44:56.032415+00:00",
-    "queue_age_minutes": 66,
-    "queue_count": 315,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-02T23:50:28.105264+00:00",
+    "queue_count": 323,
+    "assessed": 8,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector under two hours old; no unprocessed candidates. All three Dec3 slots rechecked via Buffer get_post: scheduled on authorized X channel, no errors. Dec4 slots outside 24-hour preparation window. No new actionable blocker."
+    "notes": "Manual collector refresh successful; 8 new candidates assessed. Dec3 all three slots rechecked scheduled/no errors. Corroborated attributed Shara withdrawal/Kopylov replacement extra-news reserved independently of slots. No repeated unchanged blockers."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -361,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T21:44:56.032415+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46977638000"
+    "latest_collector_checked_at": "2026-12-02T23:50:28.105264+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46998187563"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -2401,6 +2400,24 @@
       ],
       "adaptation_license": "CC BY-SA 4.0; trademarks excluded",
       "isAiGenerated": false
+    },
+    "shara_2024": {
+      "source": "https://commons.wikimedia.org/wiki/File:Sharabutdin_Magomedov_2024.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sharabutdin_Magomedov_2024.png",
+      "author": "Sexto Round",
+      "date": "2024-06-29",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "rights_record": "assets/photos/shara-rights.md",
+      "original_sha256": "98a3f69cac008f223e3f8ad7bbcb183f9a3cc0b100e72c5cb099456eb8e5fbd6",
+      "edits": [
+        "non-generative rembg segmentation",
+        "head-and-shoulders crop",
+        "uniform resize",
+        "grayscale/contrast",
+        "text/logo composition"
+      ],
+      "isAiGenerated": false
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -4273,5 +4290,121 @@
       "reset_at": "2026-12-03T10:46:29.865Z",
       "fallback": "Available web search and direct source reads successfully used; publication not blocked."
     }
+  },
+  "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02": {
+    "title": "RBC citing TASS sources: Shara withdraws, Kopylov replaces him vs Adesanya",
+    "story_id": "shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
+    "status": "reserved",
+    "content_type": "source_confirmed_news",
+    "local_date": "2026-12-03",
+    "scheduled_slot": null,
+    "consumes_slot": false,
+    "assessed_at": "2026-12-02T23:55:48Z",
+    "verification": {
+      "sources": [
+        "https://www.rbc.ru/sport/02/12/2026/6b105b507df811237efabe88",
+        "https://www.sport-express.net/martial/mma/ufc/news/tass-kopylov-zamenit-sharu-bulleta-v-boyu-s-adesaney-na-turnire-ufc-v-saudovskoy-aravii-2481666/",
+        "https://www.1news.co.nz/2026/12/03/adesanyas-opponent-withdraws-just-days-out-from-ufc-saudi-arabia-main-event/"
+      ],
+      "event_date": "2026-12-05",
+      "event_city": "Riyadh",
+      "source_published": "RBC Dec2 21:10; 1News 2026-12-02T20:44:00.114Z, modified22:49:34.49Z",
+      "basis": "RBC and Sport-Express cite TASS sources for withdrawal/replacement and a source in Kopylov camp for Thursday travel; 1News corroborates. No official UFC announcement claimed. Original TASS URL found via Sport-Express, direct page anti-bot blocked. UFC older previews unchanged; date consistent with primary UFC announcement.",
+      "original_tass_url": "https://tass.ru/sport/28378411",
+      "primary_event_source": "https://www.ufc.com/news/ufc-returns-to-saudi-arabia-middleweight-showdown-between-israel-adesanya-shara-magomedov"
+    },
+    "caption": "🥊 RBC, citing TASS sources: Shara Magomedov is out of Dec 5’s Riyadh main event; Roman Kopylov replaces him vs Adesanya.\n\nhttps://www.rbc.ru/sport/02/12/2026/6b105b507df811237efabe88\n#UFC #MMA\nCan Kopylov spring a short-notice upset?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/30021ad0fb7163fafed8f4da2b94710bf12947cc/assets/posters/shara-riyadh-reported-withdrawal.png",
+    "poster_sha256": "8080c2d0e003ea3df49cdade5181d7dd9fd8e2047d047f465a6f82dc340c52fb",
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Sharabutdin_Magomedov_2024.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sharabutdin_Magomedov_2024.png",
+      "author": "Sexto Round",
+      "date": "2024-06-29",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "rights_record": "assets/photos/shara-rights.md",
+      "original_sha256": "98a3f69cac008f223e3f8ad7bbcb183f9a3cc0b100e72c5cb099456eb8e5fbd6",
+      "edits": [
+        "non-generative rembg segmentation",
+        "head-and-shoulders crop",
+        "uniform resize",
+        "grayscale/contrast",
+        "text/logo composition"
+      ],
+      "isAiGenerated": false
+    },
+    "validation": {
+      "dimensions": "1600x900",
+      "logo_checksum_verified": true,
+      "portrait_orientation_preserved": true,
+      "poster_likeness_spelling_and_qualifiers_inspected": true,
+      "caption_characters": 233,
+      "authorized_channel_connected": true,
+      "duplicate_check": "Latest50 account posts: existing Adesanya-Shara promotion/training content, no withdrawal/replacement duplicate",
+      "typography": "Existing licensed Anton oblique treatment; exact reference font identification remains unresolved, unchanged."
+    },
+    "publication": {
+      "status": "reserved",
+      "route": "buffer",
+      "channel_id": "6b0882b78541f09ecbb49519"
+    }
+  },
+  "https://www.mmamania.com/latest-news/489415/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting": {
+    "title": "UFC Dallas’ Yair Rodriguez opens up about ‘rough’ 21-month layoff — ‘My income is through fighting’",
+    "published_at": "2026-12-02T23:07:22+00:00",
+    "status": "skipped",
+    "reason": "Interview about existing layoff and previously booked return; no new booking/event change.",
+    "assessed_at": "2026-12-02T23:55:48Z"
+  },
+  "https://www.mmafighting.com/boxing/524274/jake-paul-asks-president-donald-trump-not-to-sign-very-scary-muhammad-ali-revival-act-into-law": {
+    "title": "Jake Paul asks President Donald Trump not to sign ‘very scary’ Muhammad Ali Revival Act into law",
+    "published_at": "2026-12-02T23:00:00+00:00",
+    "status": "skipped",
+    "reason": "Outside MMA editorial scope: boxing news.",
+    "assessed_at": "2026-12-02T23:55:48Z"
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TUUtuUWhtcXpsUXZjZkZiTFNBWERlLWZaWFNSWWQwcGh3azdWNjRzS18wQVhVeHJhV2JuQzZudEVOdW10VnJIUUtVOGtzUTg1LWZXU0hYSHo3WTNZX05Vai1CLV9MZVBJcXRBRUp1RQ?oc=5": {
+    "title": "UFC BJJ 14 Results - UFC.com",
+    "published_at": "2026-12-02T22:29:11+00:00",
+    "status": "skipped",
+    "reason": "Standalone grappling results outside MMA original-post stream; no MMA bout/roster change established.",
+    "assessed_at": "2026-12-02T23:55:48Z"
+  },
+  "https://www.mmamania.com/boxing/489377/david-benavidez-vs-michal-cieslak-full-fight-card-dazn-ppv-start-time": {
+    "title": "David Benavidez vs. Michal Cieslak full fight card, DAZN PPV start time",
+    "published_at": "2026-12-02T22:00:00+00:00",
+    "status": "skipped",
+    "reason": "Outside MMA editorial scope: boxing news.",
+    "assessed_at": "2026-12-02T23:55:48Z"
+  },
+  "https://www.mmamania.com/latest-news/489411/pay-to-play-ufc-wants-400k-for-fan-to-crown-bmf-champion-at-ufc-335": {
+    "title": "Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335",
+    "published_at": "2026-12-02T22:00:00+00:00",
+    "status": "skipped",
+    "reason": "Minor fan-experience auction/commercial activation; no meaningful fight, rule or roster change.",
+    "assessed_at": "2026-12-02T23:55:48Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFRkZnd1YXByYXBXeURCZHJ6WTQ3Vl9zVTNFM2VGaVhXaWxOZ0Y5MXhsTXVHc0ZudDMxNUJPZTh2aGxiQms2SWRfSXBKbjg3N2ZLTl9hXzZaS1FtaUdaY19FWmRvRllKRHA1akVILWM0Y3g5THB1ZTFkeG1pMmgwTG13?oc=5": {
+    "title": "Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335 - Yahoo Sports",
+    "published_at": "2026-12-02T22:00:00+00:00",
+    "status": "skipped",
+    "reason": "Minor fan-experience auction/commercial activation; no meaningful fight, rule or roster change.",
+    "assessed_at": "2026-12-02T23:55:48Z"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdC1tUUtOR1FVZzlzd0pVYWltcXQ2RlpnV2VEbHVxTkZxbXVHY2xZVENnOURsSEwtdUdiTHkwTl9TTVNZRTNUemtjNWhSM2tWRFpRdG9yYzMzR1dqdS1IYWdiMVRBdk1ZVDhQMWpGT2NwcG53cUlPZm9fZFlHNV9xWHdzbTRDclQxZmFYQm43aktHbDFoVHVxeGFSOUhfLW0td1lvSGQtbkg1SzloTkhqWA?oc=5": {
+    "title": "Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335 - MMA Mania",
+    "published_at": "2026-12-02T22:00:00+00:00",
+    "status": "skipped",
+    "reason": "Minor fan-experience auction/commercial activation; no meaningful fight, rule or roster change.",
+    "assessed_at": "2026-12-02T23:55:48Z"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWU1haVo1NUhWYmstd1NMVVFBWGlFQ1RDbmJidS05OVljYlpmMkoxZTVOZEh3WENHMEVXczFOSV9sRlBFUXhHSmt0VGN6eGRkV3ZHdjZmYmp4S203eWNudWxQaDFlUktMaERualludFV0Zkk1ZzlVbVQtNTQ2UHMzbUZ5STh0WGU5Z1p4WVlSdzRtNXFkYUdvRFFqVHFqQlV1REdXTXV4SzhlX3JRSmhCeQ?oc=5": {
+    "title": "Adesanya's opponent withdraws just days out from UFC Saudi Arabia main event - 1News",
+    "published_at": "2026-12-02T20:47:18+00:00",
+    "status": "duplicate",
+    "reason": "Same corroborated title change assessed and reserved under news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
+    "assessed_at": "2026-12-02T23:55:48Z",
+    "story_key": "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02"
   }
 }
