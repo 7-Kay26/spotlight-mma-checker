@@ -243,16 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T05:55:15Z",
+    "checked_at": "2026-12-02T07:39:00Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-02T05:19:20.542552+00:00",
-    "queue_age_minutes": 36,
-    "queue_count": 288,
-    "assessed": 0,
-    "published": 0,
+    "queue_checked_at": "2026-12-02T07:37:56.971752+00:00",
+    "queue_count": 289,
+    "assessed": 1,
+    "published": 1,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "Fresh queue, no unprocessed candidates. Morning Hughes get_post verified scheduled06UTC on authorized X channel without error; afternoon/evening reserved. Next-day earliest slot still outside24h window at check time. No duplicate submission or repeated blocker alert."
+    "notes": "Collector manual recovery46834229580success. Reconciled Hughes11sent. One new Garry commentary duplicate skipped. Dec3 11reserved before submission; Dec2 17/22remain independently reserved."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +347,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46816228425",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46834229580",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +359,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T05:19:20.542552+00:00"
+    "latest_collector_checked_at": "2026-12-02T07:37:56.971752+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -1592,12 +1590,14 @@
       "posts": [
         {
           "story_id": "hughes-trigg-ufc52-comeback-2005",
-          "status": "scheduled",
+          "status": "sent",
           "scheduled_slot": "11:00",
           "content_type": "mma_history",
           "source_key": "editorial:hughes-trigg-ufc52-comeback",
           "buffer_post_id": "6b0ebe41c5b42f2b218e121b",
-          "due_at": "2026-12-02T06:00:00.000Z"
+          "due_at": "2026-12-02T06:00:00.000Z",
+          "published_at": "2026-12-02T06:00:23.432Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128006342468092128"
         },
         {
           "story_id": "aldo-faber-wec48-legkick-style-study-2010",
@@ -1620,13 +1620,15 @@
       ],
       "scheduled_slots": {
         "11:00": {
-          "status": "scheduled",
+          "status": "sent",
           "story_id": "hughes-trigg-ufc52-comeback-2005",
           "source_key": "editorial:hughes-trigg-ufc52-comeback",
           "due_at": "2026-12-02T06:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/b43455ae1fb6ce73eb7fae26dc724fde8c52f8ba/assets/posters/hughes-trigg-ufc52-history.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b0ebe41c5b42f2b218e121b"
+          "buffer_post_id": "6b0ebe41c5b42f2b218e121b",
+          "published_at": "2026-12-02T06:00:23.432Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128006342468092128"
         },
         "17:00": {
           "status": "scheduled",
@@ -1645,6 +1647,20 @@
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a81901d894272e1d5a8ab65cdd686edbe8f1b84e/assets/posters/crocop-pride2006-history.png",
           "consumes_slot": true,
           "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a"
+        }
+      }
+    },
+    "2026-12-03": {
+      "timezone": "Asia/Karachi",
+      "posts": [],
+      "scheduled_slots": {
+        "11:00": {
+          "status": "reserved",
+          "source_key": "editorial:franklin-ufc99-footwork-debate",
+          "story_id": "franklin-ufc99-footwork-debate-2009",
+          "due_at": "2026-12-03T06:00:00.000Z",
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/dfa124d35951fa5a2bf5487f3058a35cec99f727/assets/posters/franklin-ufc99-footwork-debate.png",
+          "consumes_slot": true
         }
       }
     }
@@ -3330,7 +3346,7 @@
     "story_id": "hughes-trigg-ufc52-comeback-2005",
     "content_type": "mma_history",
     "topic": "Hughes escaping Trigg back control, cross-cage carry, submission comeback",
-    "status": "scheduled",
+    "status": "sent",
     "local_publication_date": "2026-12-02",
     "scheduled_slot": "11:00",
     "due_at": "2026-12-02T06:00:00.000Z",
@@ -3352,7 +3368,10 @@
     "is_ai_generated": false,
     "inspection": "Full head/ears/chin retained, no generative reconstruction, no mirrored image. Left portrait, text and Spotlight/divider/UFC row aligned right column left edge. Anton regular with fixed oblique consistent practical template, no claim exact Vucenic source font locked.",
     "reserved_at": "2026-12-01T12:31:05Z",
-    "buffer_post_id": "6b0ebe41c5b42f2b218e121b"
+    "buffer_post_id": "6b0ebe41c5b42f2b218e121b",
+    "published_at": "2026-12-02T06:00:23.432Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2128006342468092128",
+    "reconciled_at": "2026-12-02T07:39:00Z"
   },
   "editorial:aldo-faber-wec48-legkick-style-study": {
     "story_id": "aldo-faber-wec48-legkick-style-study-2010",
@@ -3796,5 +3815,35 @@
     "assessed_at": "2026-12-02T05:20:00Z",
     "status": "skipped",
     "reason": "Commentator's title-shot opinion, no confirmed Tsarukyan booking."
+  },
+  "editorial:franklin-ufc99-footwork-debate": {
+    "story_id": "franklin-ufc99-footwork-debate-2009",
+    "content_type": "fan_debate",
+    "topic": "Defensive movement creates space but retreat can concede position; circle out versus plant to counter",
+    "status": "reserved",
+    "local_publication_date": "2026-12-03",
+    "scheduled_slot": "11:00",
+    "due_at": "2026-12-03T06:00:00.000Z",
+    "caption": "🥊 MMA HISTORY • FAN DEBATE\nFranklin’s movement helped keep Silva at bay at UFC 99 (2009).\nhttps://www.ufc.com/news/vets-franklin-and-silva-close-ufc-99-style-memorable-scrap\n#UFC #MMA\nAgainst a charging puncher: circle out or plant and counter?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/dfa124d35951fa5a2bf5487f3058a35cec99f727/assets/posters/franklin-ufc99-footwork-debate.png",
+    "sources": [
+      "https://www.ufc.com/news/vets-franklin-and-silva-close-ufc-99-style-memorable-scrap",
+      "https://www.ufc.com/event/ufc-99"
+    ],
+    "image_source": "https://commons.wikimedia.org/wiki/File:MMA_Fighters_Visit_Charleston_(6).jpg",
+    "image_rights": "Brandon Parker/U.S. Navy, official federal work, public domain; original https://www.dvidshub.net/image/7385360/mma-fighters-visit-charleston . DoD endorsement disclaimer and attribution on poster.",
+    "image_edits": [
+      "ordinary background removal, proportional crop/resize and grayscale/contrast",
+      "exact original Spotlight logo and text composite"
+    ],
+    "is_ai_generated": false,
+    "inspection": "Final1600x900 inspected. Photo looks inward fromright, original real face preserved, no mirroring or reconstruction. Text and exact original-logo/divider/UFC row left aligned. Prominent MMA HISTORY/FAN DEBATE; historical UFC99June13,2009. Anton practical licensed oblique template consistent recent accepted layout; not claimed exact unidentified raster font. Distinct from UFC147 recovery topic and Liddell offensive cage-cutting question.",
+    "reserved_at": "2026-12-02T07:39:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EaUxNMG5SUUktMWY5Qi04eWdCUEh3eXdsVEJvNWUtUjBSOTVFSXdJeVc0MjhLTUlFMDhmbkFqUUMyZE9fUHc0VXdXcFctUWVyZm9F?oc=5": {
+    "title": "Ian Garry Calls UFC 336 Title Fight “Fake” Ahead of His Own Bout With Dangerous Former Champ - شبكة تواصل الإخبارية",
+    "status": "duplicate",
+    "assessed_at": "2026-12-02T07:39:00Z",
+    "reason": "Syndicated Garry UFC336 interim-title criticism already assessed; no new confirmed booking/event change."
   }
 }
