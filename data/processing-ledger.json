@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T21:54:00Z",
+    "checked_at": "2026-12-02T21:53:03Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-02T21:44:56.032415+00:00",
     "queue_count": 315,
     "assessed": 5,
-    "published": 0,
+    "published": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Manual collector recovery successful, no errors. Dec3 all three slots reconciled scheduled. Distinct title vacancy verified and reserved independently of slots."
+    "notes": "Collector manually refreshed successfully without feed errors; 5 new candidates assessed. Zhumagulov title vacancy published as additional confirmed news and get_post verified sent/live link. Dec3 all three independent scheduled slots remain reserved and verified scheduled. Dec4 preparation window not open."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1689,6 +1689,17 @@
           "source_key": "editorial:gsp-penn-ufc94-top-control",
           "buffer_post_id": "6b1057610ee7ae8d055f4228",
           "due_at": "2026-12-03T17:00:00.000Z"
+        },
+        {
+          "story_id": "zhumagulov-oktagon-vacates-title-2026-12-02",
+          "source_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02",
+          "status": "sent",
+          "content_type": "confirmed_news",
+          "scheduled_slot": null,
+          "consumes_slot": false,
+          "buffer_post_id": "6b109337db5c55cc6afdb14b",
+          "published_at": "2026-12-02T21:52:57.027Z",
+          "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128246061437227367"
         }
       ],
       "scheduled_slots": {
@@ -1719,7 +1730,20 @@
           "consumes_slot": true,
           "buffer_post_id": "6b1057610ee7ae8d055f4228"
         }
-      }
+      },
+      "additional_news": [
+        {
+          "story_id": "zhumagulov-oktagon-vacates-title-2026-12-02",
+          "source_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02",
+          "status": "sent",
+          "content_type": "confirmed_news",
+          "scheduled_slot": null,
+          "consumes_slot": false,
+          "buffer_post_id": "6b109337db5c55cc6afdb14b",
+          "published_at": "2026-12-02T21:52:57.027Z",
+          "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128246061437227367"
+        }
+      ]
     }
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjlOQk56bUdLS0tmcl9NNWs1d2w1R3JJMzZHTElmQjg4eTVCbXl5WnIyWGdqS3F3dFRlWVl5NlhpSERjT09uVGRPSDJ2WU9DVzF4dmNSa1lnNFRrcjA1aHMwWmRxc1NlZlUydmVnQnRZX25xbC1tdjBWTGJOQ0ozcnJfME43OFpiTHpDVEtyYlByVnhTY1o1T1lOLWhrQQ?oc=5": {
@@ -4144,12 +4168,12 @@
   "news:zhumagulov-oktagon-vacates-title-2026-12-02": {
     "title": "Zhalgas Zhumagulov vacates OKTAGON flyweight title",
     "story_id": "zhumagulov-oktagon-vacates-title-2026-12-02",
-    "status": "reserved",
+    "status": "sent",
     "content_type": "confirmed_news",
     "local_date": "2026-12-03",
     "scheduled_slot": null,
     "consumes_slot": false,
-    "assessed_at": "2026-12-02T21:54:00Z",
+    "assessed_at": "2026-12-02T21:52:30Z",
     "verification": {
       "basis": "Sports.kz original report quotes fighter's vacancy statement; corroborating infohub report reproduces same statement and OKTAGON response. Attributed reporting; direct social statement not accessed. No future booking inferred.",
       "source_published_at": "2026-12-02T20:22:43+05:00",
@@ -4190,31 +4214,39 @@
       "typography": "Existing licensed Anton oblique treatment; exact raster font identification remains pending."
     },
     "publication": {
-      "status": "reserved",
+      "status": "sent",
       "route": "buffer",
-      "channel_id": "6b0882b78541f09ecbb49519"
-    }
+      "channel_id": "6b0882b78541f09ecbb49519",
+      "buffer_post_id": "6b109337db5c55cc6afdb14b",
+      "sent_at": "2026-12-02T21:52:57.027Z",
+      "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128246061437227367",
+      "verified_at": "2026-12-02T21:53:03Z"
+    },
+    "buffer_post_id": "6b109337db5c55cc6afdb14b",
+    "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128246061437227367",
+    "published_at": "2026-12-02T21:52:57.027Z",
+    "poster_sha256": "658c30f11088e5455162898cfc76fe8d094a059f9f0b03dd42eface7e7807682"
   },
   "https://www.mmafighting.com/ufc/524259/renato-moicano-not-fighting-again-in-the-ufc-if-its-not-an-easy-fight-like-dan-hooker": {
     "title": "Renato Moicano not fighting again in the UFC if it’s not an easy fight ‘like Dan Hooker’",
     "published_at": "2026-12-02T21:00:00+00:00",
     "status": "skipped",
     "reason": "Minor commentary or conditional callout; no confirmed booking, retirement or event change.",
-    "assessed_at": "2026-12-02T21:54:00Z"
+    "assessed_at": "2026-12-02T21:52:30Z"
   },
   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMXBNeWtlNGJyZnF2WGU0YWxzVHFlSTdxT09xbzhIcXh3YzBCQXVnWDVxeWsxS0h5RTI4eHFmRmM3OGlKaTBndVV2NXZoTEdZblRBb2J6WWdsVElsV2R4UEE3d1UzOFoyTjMtclJfejNKVTVZRDFQcmRxN2w?oc=5": {
     "title": "UFC to close year with fourth CBS simulcast under new deal - Awful Announcing",
     "published_at": "2026-12-02T20:39:30+00:00",
     "status": "duplicate",
     "reason": "Same UFC335 CBS simulcast programming already assessed; no distinct fight news.",
-    "assessed_at": "2026-12-02T21:54:00Z"
+    "assessed_at": "2026-12-02T21:52:30Z"
   },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxORU1rak56Z0NpZjZUbW45NDU0UGlQeGZmQVpsWGp4VDVOMGpRcmFvX2NuQ1NNdzRqSnFySEdBTTNvaGJWa3F5X0FwV3FCMDdhLWM1SVdPangxUU9mVkV5OG5SSENxUWg3MUNQTzRfSUlBQ3lBM2J5amctVDZuWlZqYzdpRzhNejNocjhIWlV5X3AzTGxndXc?oc=5": {
     "title": "UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title - Yahoo Sports",
     "published_at": "2026-12-02T20:30:25+00:00",
     "status": "duplicate",
     "reason": "Same title-vacancy story assessed and reserved under news:zhumagulov-oktagon-vacates-title-2026-12-02",
-    "assessed_at": "2026-12-02T21:54:00Z",
+    "assessed_at": "2026-12-02T21:52:30Z",
     "story_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02"
   },
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGF0ejFadWtMbmgyREtLODJhblg4T2tfYU0zOHZHeS1hc3Zvbmt6Zk1IZWVYZmVJakRBV09nalNjTlYzbFVvNWZ5TDlkQUNVOG5pUFlvd2I5ZDlXczk4ekc1YkpnQ2tYMHBHUXVRMGczN0RheTdvamRxYjhLcXFsa3VPUHU1WFctNUNwWXdsYnBxUlhVZVh0NXlJbkRQODJYdHNVTndFSERSNGVNOU8yb05CakhRMzk3WnBNQnp1TFhabTZUSnc?oc=5": {
@@ -4222,7 +4254,7 @@
     "published_at": "2026-12-02T20:30:00+00:00",
     "status": "duplicate",
     "reason": "Same title-vacancy story assessed and reserved under news:zhumagulov-oktagon-vacates-title-2026-12-02",
-    "assessed_at": "2026-12-02T21:54:00Z",
+    "assessed_at": "2026-12-02T21:52:30Z",
     "story_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02"
   },
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQURPM1ZsT2NGUDlRTUtlOTk5Y1Z0WTVIZ0FSM2NkeFVfdVAtbG5MTThoZ2MzY3VOSkRGY0dXTk1XYkNmM2RidV9fN1loc3JjWXhuaGFSVEJXUHVXSzVlYmF6YTladElfN1YzUUxyM0swV2NzcDNvRXNnWlNoTjVIOHJmLXpIVndxX3ZTRg?oc=5": {
@@ -4230,12 +4262,12 @@
     "published_at": "2026-12-02T18:50:27+00:00",
     "status": "duplicate",
     "reason": "Syndicated reaction about existing debut booking already assessed.",
-    "assessed_at": "2026-12-02T21:54:00Z"
+    "assessed_at": "2026-12-02T21:52:30Z"
   },
   "_research_capabilities": {
     "firecrawl": {
       "status": "credits_exhausted",
-      "observed_at": "2026-12-02T21:54:00Z",
+      "observed_at": "2026-12-02T21:44:35Z",
       "reported": true,
       "reset_at": "2026-12-03T10:46:29.865Z",
       "fallback": "Available web search and direct source reads successfully used; publication not blocked."
