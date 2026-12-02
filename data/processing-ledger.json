@@ -1665,6 +1665,15 @@
           "source_key": "editorial:franklin-ufc99-footwork-debate",
           "buffer_post_id": "6b0fcb41ed720a9923e54135",
           "due_at": "2026-12-03T06:00:00.000Z"
+        },
+        {
+          "story_id": "johnson-horiguchi-ufc186-last-second-2015",
+          "status": "scheduled",
+          "content_type": "mma_history",
+          "scheduled_slot": "17:00",
+          "source_key": "editorial:johnson-horiguchi-ufc186-last-second",
+          "buffer_post_id": "6b1019cfaca318e85e6b5999",
+          "due_at": "2026-12-03T12:00:00.000Z"
         }
       ],
       "scheduled_slots": {
@@ -1678,12 +1687,13 @@
           "buffer_post_id": "6b0fcb41ed720a9923e54135"
         },
         "17:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "source_key": "editorial:johnson-horiguchi-ufc186-last-second",
           "story_id": "johnson-horiguchi-ufc186-last-second-2015",
           "due_at": "2026-12-03T12:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/7e4efe5611ce6cab46f4555a981a32e71bde6679/assets/posters/johnson-ufc186-last-second-history.png",
-          "consumes_slot": true
+          "consumes_slot": true,
+          "buffer_post_id": "6b1019cfaca318e85e6b5999"
         }
       }
     }
@@ -3898,7 +3908,7 @@
     "story_id": "johnson-horiguchi-ufc186-last-second-2015",
     "content_type": "mma_history",
     "topic": "Last-second armbar against Horiguchi and late-lead position/finish tradeoff",
-    "status": "reserved",
+    "status": "scheduled",
     "scheduled_slot": "17:00",
     "due_at": "2026-12-03T12:00:00.000Z",
     "local_publication_date": "2026-12-03",
@@ -3917,7 +3927,8 @@
     ],
     "is_ai_generated": false,
     "inspection": "1600x900 final inspected; original likeness/orientation retained, full head/chin, no generated details. Logo checksum verified; Spotlight/divider/UFC row aligned with text edge. Historical event/date/time verified, no current-record claim. Practical licensed Anton oblique template, no claim exact raster font identified. Distinct event and question from Nov30 Johnson/Borg suplex post.",
-    "reserved_at": "2026-12-02T13:15:00Z"
+    "reserved_at": "2026-12-02T13:15:00Z",
+    "buffer_post_id": "6b1019cfaca318e85e6b5999"
   },
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNjhxbU9JMHFvVXBqM2F1LWFaeEtKYW5SWXdlMlh2eGM5NFJrUnNXbFE2Sk1SYUM3M0JlTXdDVUx2Q3VvNG1DMm0yaFJPN2xZS242cFI5anFBMnlKZEpnY3RyM28tbUtQaGRTYUVZeEtEdVRmTC1ZNXN3VFlPS0RmeUZ3Q05LazNkQjNKbk1Mb20xeF9zNDJzenctT29TRGxrU2ViY2tfVFJabjBqbXBsdXlMVWlJUVpJRHVRWTVjTWtQYjhSVHNGSkZsM1JQVjNGUVlGdU1wQ1ZsNmh4cVp3QVRXTWR0TDM1WmdhYTRMYmlTUlk?oc=5": {
     "title": "Video: Rewatch Israel Adesanya's first title win ahead of UFC Saudi Arabia - MMA Junkie",
