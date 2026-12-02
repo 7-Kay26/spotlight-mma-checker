@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T08:05:53Z",
+    "checked_at": "2026-12-02T09:12:54Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-02T07:37:56.971752+00:00",
-    "queue_age_minutes": 28,
+    "queue_age_minutes": 95,
     "queue_count": 289,
     "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh queue and no unprocessed candidates. Hughes11sent reconciled/reported prior run. Dec2 17/22 remain reserved; Dec3 11 already scheduled and get_post verified. No new slot within24h needs preparation, no due/uncertain submission or changed blocker."
+    "notes": "Collector under2h; no unprocessed candidates. Dec2 11sent already reconciled,17/22reserved, Dec3 11scheduled. Next unreserved slot Dec3 17 still >24h away. No due/uncertain submission, new blocker or repeated held-story work."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
