@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-01T23:03:36Z",
+    "checked_at": "2026-12-02T00:04:30Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-01T21:27:41.008439+00:00",
-    "queue_age_minutes": 96,
-    "queue_count": 273,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-02T00:03:41.538616+00:00",
+    "queue_age_minutes": 1,
+    "queue_count": 281,
+    "assessed": 8,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector under2h with no feed errors or unprocessed candidates. Dec2 three slots already reserved and reconciled scheduled; none due or uncertain, next due06UTC. Dec3 earliest slot outside24h preparation window. No repeated held-story assessment or blocker alert."
+    "notes": "Known intermittent collector recovered manually via46775492704 success; eight new items duplicate/commentary/outsideMMA. Nine ambiguous death headline resolved as known Sekihara. Dec2 three get_post verified reservations scheduled on authorized X channel, no errors. No newly actionable blocker or repeat alert; next due06UTC."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +349,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46735303421",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46775492704",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-01T20:13:53.861579+00:00"
+    "latest_collector_checked_at": "2026-12-02T00:03:41.538616+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3691,5 +3691,61 @@
     "assessed_at": "2026-12-01T21:45:30Z",
     "reason": "Queued page read: Pinto–Spivac cancellation, already published. No distinct new withdrawal.",
     "resolved_url": "https://www.newsbreak.com/f4wonline-360490534/5040365796439-ufc-saudi-arabia-fight-canceled"
+  },
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmxIQ2RXeTFEa19aNmhXNXk0S1g0eVM3dXByaTU4S2hDM1pvMFRkVlN3YkNBS0dXWHlyMnp6ZFFMTVFGczBFc0hEXzNwNEZfOWlwQ3VCenRYV0ZOdXhWM01GMlRadTBRbDI4VjgwajlIazAyaG5BcENJVHBiOXNwN1UwenFrRV94NU13Tm8wTTJRaWZBbmtSdmZONk1vc1RGM25aTXc4cno5RjRZT3lXSnZVTFZHYTM4U18zNGh5OVNVWnVrcFNNVHNRUjJmQTYyZXFnNXZxdGdOOEdBOVBCb3dPc2xMQQ?oc=5": {
+    "title": "‘Cruel’ death of Japanese MMA star after brutal knockout - Nine.com.au",
+    "published_at": "2026-12-01T23:50:08+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "duplicate",
+    "reason": "Same primary-confirmed Sho Sekihara death already verified-held, no newly distinct outcome. Nine original page identified Sekihara. Known cleared-photo blocker unchanged."
+  },
+  "https://www.mmamania.com/boxing/489316/floyd-mayweather-hit-with-rico-lawsuit-alleging-threats-stalking-and-brutal-bat-attack": {
+    "title": "Floyd Mayweather hit with RICO lawsuit alleging threats, stalking and brutal bat attack",
+    "published_at": "2026-12-01T23:12:45+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "skipped",
+    "reason": "Boxing legal allegations, outside MMA publishing scope."
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjJCOS1RUl9NU2tCWVhhRjF2a2tTUjNBVVd2Zk8waWhZalE1N0NrOThUV2pyaFJQY25WQXhnUnZ5MGxEbEVKM3dRZU1LQllBY3lhcE9Kbkhsa2dXV3BwaFRNb1NFa1BWU0UxXzBFdXUyd2x2ZnlMMHpaZElRcHZnVlFJRURLLU9VWm9fX0M5a2hYbkhaU2N5MnVRTjFTWlNoZUlZWkRMeEw5UnMx0gGyAUFVX3lxTE9qcDk2OWVkd1hGNmtWQV9QMC1OY25nQzNFMVYtNUV4ZU5vd2tnUjF4XzZNd0VuclhPWGtaeWJYOC1CcWg1YlNETS0xMnRYZ0swQ2NKSzJBWkJXd2k0bDFoZ2JMNVd3WC1jSmdZNFQtam1pUzdoTjU0bzJ1SUQwbDdYeUhqejg0NkItUllFU0l5b2xIUDQwZklBS21BRWktNEJRWDIwNXRFUm5STmNMYzZZWmc?oc=5": {
+    "title": "Alex Pereira claims he has two routes back to UFC championship gold - Sherdog",
+    "published_at": "2026-12-01T22:18:45+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "duplicate",
+    "reason": "Same conditional title-shot/contract-entitlement commentary already assessed; no new opponent/date or confirmed booking. Do not infer an announced title fight."
+  },
+  "https://www.mmamania.com/latest-news/489314/ian-garry-finally-fires-back-at-dana-white-why-speak-negatively-about-your-fighters": {
+    "title": "Ian Garry finally fires back at Dana White — ‘Why speak negatively about your fighters?’",
+    "published_at": "2026-12-01T22:17:28+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "skipped",
+    "reason": "Garry defending prior performance/responding to White, retrospective commentary without new MMA event change."
+  },
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeEJTVWhuSEt6eWZGb1RFdkwwNjRoX0VXcm9XRUt4ZXozYW9EZUg0cW9PMkxwUWRYR2dta2dnY2lSUDhHTDk3Z0lMYjMtZWpWLWlsRFhIQkhTcEkxaFRNVGdKUzRBaTQ3Z1VmbmxUS3lkaVRnQkFMcUVwNnVrZ2EwVzR0LUdUdXNNNHZWNGRtUnppMDJ5cEVUWVp3Vl9VdXJBN0g4alJMSVFCWG5UWGVnbFRRRElOaENpSzBQVlBjRHhwam1vdl9HSFpMT2g3V1It?oc=5": {
+    "title": "Alex Pereira Claims UFC Has Promised Him Another Heavyweight Title Shot and Immediate 205-Pound Title Fight - LowKickMMA.com",
+    "published_at": "2026-12-01T22:07:17+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "duplicate",
+    "reason": "Same conditional title-shot/contract-entitlement commentary already assessed; no new opponent/date or confirmed booking. Do not infer an announced title fight."
+  },
+  "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face": {
+    "title": "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: ‘I can respect someone and break their face’",
+    "published_at": "2026-12-01T22:00:00+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "skipped",
+    "reason": "Garry defending prior performance/responding to White, retrospective commentary without new MMA event change."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxObzk1a3prRTBnLTE5c0U0S1JnSGYyc2ZaR1RGM0NJV0NPam5HLW83cnNTRlpSVkVBckRIdzNqaFBnVjBETzJraUV6OEUwemtQaFl3VmQ5bmZVQ0FkVDhyV0Y1c05IOG9wRXZJVzdOOFcwRjFkX1RlVUJaUWV3dEhsaEdyS3FnR3NWcy1Qci1rdC11LThwdGZ4cDVvalA?oc=5": {
+    "title": "Japanese MMA fighter Sho Sekihara, 35, dies from head injuries in slam knockout - ESPN",
+    "published_at": "2026-12-01T18:06:00+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "duplicate",
+    "reason": "Same primary-confirmed Sho Sekihara death already verified-held, no newly distinct outcome. Nine original page identified Sekihara. Known cleared-photo blocker unchanged."
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE93NGlwSUxfVTh0ZUdmdElnYnFsajZfNmo0dTNKV2lSRzNBLW81N0MtY1V2aHhnTlUwSWc5b0FIdTY2YU9seTh5U0M5Q1pKczNka3lzNXh2MjVMRVJGaEZjNERGSkNBX0dVZ01xNEFTREZfMDg?oc=5": {
+    "title": "‘Tell him to stop’ – Fans concerned as 52-year-old UFC legend Mirko Cro Cop announces MMA return - Yahoo",
+    "published_at": "2026-12-01T15:42:22+00:00",
+    "assessed_at": "2026-12-02T00:04:30Z",
+    "status": "duplicate",
+    "reason": "Syndicated duplicate of primary-confirmed FNC37 return; known asset blocker unchanged."
   }
 }
