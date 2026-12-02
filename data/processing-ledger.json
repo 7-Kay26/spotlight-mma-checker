@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T20:20:01Z",
+    "checked_at": "2026-12-02T20:48:18Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-02T19:34:22.792074+00:00",
-    "queue_age_minutes": 46,
+    "queue_age_minutes": 74,
     "queue_count": 311,
     "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector, no unprocessed candidates. Three Dec3 slots already independently reserved and recently get_post verified scheduled; none due/uncertain. Dec4 earliest slot outside24h advance window. No repeated held-story assessment or blocker alert."
+    "notes": "Collector fresh with no unprocessed candidates. Dec3 three slots independently reserved and recently verified scheduled; none due/uncertain. Dec4 preparation window not open. No repeated held-story work or alerts."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
