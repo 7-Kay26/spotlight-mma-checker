@@ -1652,15 +1652,26 @@
     },
     "2026-12-03": {
       "timezone": "Asia/Karachi",
-      "posts": [],
+      "posts": [
+        {
+          "story_id": "franklin-ufc99-footwork-debate-2009",
+          "status": "scheduled",
+          "content_type": "fan_debate",
+          "scheduled_slot": "11:00",
+          "source_key": "editorial:franklin-ufc99-footwork-debate",
+          "buffer_post_id": "6b0fcb41ed720a9923e54135",
+          "due_at": "2026-12-03T06:00:00.000Z"
+        }
+      ],
       "scheduled_slots": {
         "11:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "source_key": "editorial:franklin-ufc99-footwork-debate",
           "story_id": "franklin-ufc99-footwork-debate-2009",
           "due_at": "2026-12-03T06:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/dfa124d35951fa5a2bf5487f3058a35cec99f727/assets/posters/franklin-ufc99-footwork-debate.png",
-          "consumes_slot": true
+          "consumes_slot": true,
+          "buffer_post_id": "6b0fcb41ed720a9923e54135"
         }
       }
     }
@@ -3820,7 +3831,7 @@
     "story_id": "franklin-ufc99-footwork-debate-2009",
     "content_type": "fan_debate",
     "topic": "Defensive movement creates space but retreat can concede position; circle out versus plant to counter",
-    "status": "reserved",
+    "status": "scheduled",
     "local_publication_date": "2026-12-03",
     "scheduled_slot": "11:00",
     "due_at": "2026-12-03T06:00:00.000Z",
@@ -3838,7 +3849,8 @@
     ],
     "is_ai_generated": false,
     "inspection": "Final1600x900 inspected. Photo looks inward fromright, original real face preserved, no mirroring or reconstruction. Text and exact original-logo/divider/UFC row left aligned. Prominent MMA HISTORY/FAN DEBATE; historical UFC99June13,2009. Anton practical licensed oblique template consistent recent accepted layout; not claimed exact unidentified raster font. Distinct from UFC147 recovery topic and Liddell offensive cage-cutting question.",
-    "reserved_at": "2026-12-02T07:39:00Z"
+    "reserved_at": "2026-12-02T07:39:00Z",
+    "buffer_post_id": "6b0fcb41ed720a9923e54135"
   },
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EaUxNMG5SUUktMWY5Qi04eWdCUEh3eXdsVEJvNWUtUjBSOTVFSXdJeVc0MjhLTUlFMDhmbkFqUUMyZE9fUHc0VXdXcFctUWVyZm9F?oc=5": {
     "title": "Ian Garry Calls UFC 336 Title Fight “Fake” Ahead of His Own Bout With Dangerous Former Champ - شبكة تواصل الإخبارية",
