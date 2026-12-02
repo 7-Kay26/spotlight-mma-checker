@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T04:11:11Z",
+    "checked_at": "2026-12-02T05:20:00Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-02T02:28:14.266995+00:00",
-    "queue_age_minutes": 103,
-    "queue_count": 286,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-02T05:19:20.542552+00:00",
+    "queue_age_minutes": 1,
+    "queue_count": 288,
+    "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector under2h and no unprocessed candidates. Dec2 all three slots reserved and recently reconciled scheduled; next due06UTC, none uncertain. Dec3 earliest slot outside24h preparation window. No repeated blocker or held-story research."
+    "notes": "Collector recovered through known manual fallback46816228425success. Two new items duplicate death coverage/commentary only. All three Dec2 Buffer reservations verified scheduled to authorized X channel without errors; next due06UTC. No newly actionable blocker, no repeat alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +349,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46795236899",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46816228425",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T02:28:14.266995+00:00"
+    "latest_collector_checked_at": "2026-12-02T05:19:20.542552+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3782,5 +3782,19 @@
     "status": "skipped",
     "reason": "Title-shot case/callout, no confirmed Volkanovski booking.",
     "assessed_at": "2026-12-02T02:29:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmJuX0xPME1zU1ZhODVmbTZENUJyMXJQR1RWcTJDa0lnNUhaaEg2eXdseGJKRno1dXVaVTdXRS1KbDFuRFc5ZURsMEJYYklqWm9DUWYzNzU3TDFCTU5CMUJsZi1LdEgwb193UlpqR1c1cUctSDRSa09sUVBLX1FJYnp2c2F3OUtXbEE?oc=5": {
+    "title": "MMA World Mourns Sho Sekihara After Fatal Injuries in Ring - Yahoo Sports",
+    "published_at": "2026-12-01T23:52:38+00:00",
+    "assessed_at": "2026-12-02T05:20:00Z",
+    "status": "duplicate",
+    "reason": "Same Sho Sekihara death and mourning already primary-verified/held; no distinct new announcement. Known photo blocker unchanged."
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWGJWaDdhaGczQVNQZm9yWk82U3BKM3pWSGUxc2s5LVBMR1R0aTc2UnVOQURBMGkxTWZlWVk2S0c3YmpSMnpwb1JKUnEzNFFkTUZydGx2Y2YtNWZQd3ktTDdGdGVYUC1ndy05TWdfeE44bFZqeVNxaDctRnViWFh5X291QUpLUWpjbVpEdzJOaW1FY1E?oc=5": {
+    "title": "UFC Commentator Says Arman Tsarukyan Deserves Title Shot - Yahoo Sports",
+    "published_at": "2026-12-01T18:28:26+00:00",
+    "assessed_at": "2026-12-02T05:20:00Z",
+    "status": "skipped",
+    "reason": "Commentator's title-shot opinion, no confirmed Tsarukyan booking."
   }
 }
