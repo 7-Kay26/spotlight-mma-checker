@@ -243,16 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T11:51:28Z",
+    "checked_at": "2026-12-02T13:15:00Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-02T10:27:10.036154+00:00",
-    "queue_age_minutes": 84,
-    "queue_count": 292,
-    "assessed": 0,
-    "published": 0,
+    "queue_checked_at": "2026-12-02T13:13:28.928740+00:00",
+    "queue_count": 297,
+    "assessed": 5,
+    "published": 1,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "No unprocessed candidates. Aldo17 get_post verified still scheduled12UTC on authorized X channel, no error; not due yet. Dec2 22/Dec3 11 reserved. Dec3 17 still outside24h preparation window. No duplicate or premature submission, no repeated blocker."
+    "notes": "Manual collector46889164983success. Reconciled Aldo17sent. Five fresh queue items duplicate/speculation/replay, no qualifying news. Dec3 17history reserved before submission; Dec2 22 and Dec3 11 remain independent reservations."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +347,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46861272177",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46889164983",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +359,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T10:27:10.036154+00:00"
+    "latest_collector_checked_at": "2026-12-02T13:13:28.928740+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -1603,12 +1601,14 @@
         },
         {
           "story_id": "aldo-faber-wec48-legkick-style-study-2010",
-          "status": "scheduled",
+          "status": "sent",
           "scheduled_slot": "17:00",
           "content_type": "technique_analysis",
           "source_key": "editorial:aldo-faber-wec48-legkick-style-study",
           "buffer_post_id": "6b0eca88fa2dd432f15045e8",
-          "due_at": "2026-12-02T12:00:00.000Z"
+          "due_at": "2026-12-02T12:00:00.000Z",
+          "published_at": "2026-12-02T12:03:04.528Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128097615019413720"
         },
         {
           "story_id": "crocop-pride2006-two-wins-one-night",
@@ -1633,13 +1633,15 @@
           "live_x_link": "https://x.com/1686041620247199744/status/2128006342468092128"
         },
         "17:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:aldo-faber-wec48-legkick-style-study",
           "story_id": "aldo-faber-wec48-legkick-style-study-2010",
           "due_at": "2026-12-02T12:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/fea1857b3a216fe760303cf5729e8c298e9b919d/assets/posters/aldo-wec48-style-study.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b0eca88fa2dd432f15045e8"
+          "buffer_post_id": "6b0eca88fa2dd432f15045e8",
+          "published_at": "2026-12-02T12:03:04.528Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128097615019413720"
         },
         "22:00": {
           "status": "scheduled",
@@ -1674,6 +1676,14 @@
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/dfa124d35951fa5a2bf5487f3058a35cec99f727/assets/posters/franklin-ufc99-footwork-debate.png",
           "consumes_slot": true,
           "buffer_post_id": "6b0fcb41ed720a9923e54135"
+        },
+        "17:00": {
+          "status": "reserved",
+          "source_key": "editorial:johnson-horiguchi-ufc186-last-second",
+          "story_id": "johnson-horiguchi-ufc186-last-second-2015",
+          "due_at": "2026-12-03T12:00:00.000Z",
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/7e4efe5611ce6cab46f4555a981a32e71bde6679/assets/posters/johnson-ufc186-last-second-history.png",
+          "consumes_slot": true
         }
       }
     }
@@ -3390,7 +3400,7 @@
     "story_id": "aldo-faber-wec48-legkick-style-study-2010",
     "content_type": "technique_analysis",
     "topic": "Leg kicks to limit lead-leg mobility; switch stance versus close distance tradeoff",
-    "status": "scheduled",
+    "status": "sent",
     "scheduled_slot": "17:00",
     "due_at": "2026-12-02T12:00:00.000Z",
     "local_publication_date": "2026-12-02",
@@ -3412,7 +3422,10 @@
     "is_ai_generated": false,
     "inspection": "Actual face details and original orientation preserved, full head/chin within canvas; mask inspected; one-line accented name reflowed to avoid overlap. Practical licensed Anton oblique template, not asserted exact unidentified raster master.",
     "reserved_at": "2026-12-01T13:23:30Z",
-    "buffer_post_id": "6b0eca88fa2dd432f15045e8"
+    "buffer_post_id": "6b0eca88fa2dd432f15045e8",
+    "published_at": "2026-12-02T12:03:04.528Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2128097615019413720",
+    "reconciled_at": "2026-12-02T13:15:00Z"
   },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDNaRDhiUW05ZlMyeDZuUWxwZE5PRlpiZGxFNDhISzhHbk5zY0xPSno1YlBMRmVmNHRjOTFVcTNXT1NGaV81cXJ3dGNpZXMtRE0yaUtlOExRYVVSN09NdFpuZjdTcV9WMDN4anJMcHpKNkpUeEpBanQ1UnJpaXI4QWpoYXc0QVFDWHFRdTA5YVUzeDg4cWc1ME9NU0ljYlQ1aktya1pDNWhYMmRpNGc?oc=5": {
     "title": "MMA Legend Booked to Return Eight Years After Retiring on 10-Fight Win Streak - Sports Illustrated",
@@ -3880,5 +3893,60 @@
     "assessed_at": "2026-12-02T10:28:00Z",
     "status": "duplicate",
     "reason": "Repeated commentator endorsement of Tsarukyan title-shot case, no confirmed booking."
+  },
+  "editorial:johnson-horiguchi-ufc186-last-second": {
+    "story_id": "johnson-horiguchi-ufc186-last-second-2015",
+    "content_type": "mma_history",
+    "topic": "Last-second armbar against Horiguchi and late-lead position/finish tradeoff",
+    "status": "reserved",
+    "scheduled_slot": "17:00",
+    "due_at": "2026-12-03T12:00:00.000Z",
+    "local_publication_date": "2026-12-03",
+    "caption": "⏱️ MMA HISTORY: Demetrious Johnson submitted Kyoji Horiguchi at 4:59 of round five at UFC 186 (Apr. 25, 2015)—one second left.\nhttps://www.ufc.com/news/super-six-dj-subs-horiguchi\n#UFC #MMAHistory\nWith a late lead: protect position or chase the finish?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/7e4efe5611ce6cab46f4555a981a32e71bde6679/assets/posters/johnson-ufc186-last-second-history.png",
+    "sources": [
+      "https://www.ufc.com/news/super-six-dj-subs-horiguchi",
+      "https://www.ufc.com/news/numbers-fifth-round-finishes",
+      "https://www.ufc.com/event/ufc-186"
+    ],
+    "image_source": "https://commons.wikimedia.org/wiki/File:MMA_Fighters_Visit_Charleston_(6).jpg",
+    "image_rights": "Brandon Parker/U.S. Navy official federal work, public domain. Original https://www.dvidshub.net/image/7385360/mma-fighters-visit-charleston ; attribution/source/date/modifications on poster.",
+    "image_edits": [
+      "ordinary background removal, proportional crop/resize, grayscale/contrast",
+      "exact archived original publisher logo plus text composite"
+    ],
+    "is_ai_generated": false,
+    "inspection": "1600x900 final inspected; original likeness/orientation retained, full head/chin, no generated details. Logo checksum verified; Spotlight/divider/UFC row aligned with text edge. Historical event/date/time verified, no current-record claim. Practical licensed Anton oblique template, no claim exact raster font identified. Distinct event and question from Nov30 Johnson/Borg suplex post.",
+    "reserved_at": "2026-12-02T13:15:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNjhxbU9JMHFvVXBqM2F1LWFaeEtKYW5SWXdlMlh2eGM5NFJrUnNXbFE2Sk1SYUM3M0JlTXdDVUx2Q3VvNG1DMm0yaFJPN2xZS242cFI5anFBMnlKZEpnY3RyM28tbUtQaGRTYUVZeEtEdVRmTC1ZNXN3VFlPS0RmeUZ3Q05LazNkQjNKbk1Mb20xeF9zNDJzenctT29TRGxrU2ViY2tfVFJabjBqbXBsdXlMVWlJUVpJRHVRWTVjTWtQYjhSVHNGSkZsM1JQVjNGUVlGdU1wQ1ZsNmh4cVp3QVRXTWR0TDM1WmdhYTRMYmlTUlk?oc=5": {
+    "title": "Video: Rewatch Israel Adesanya's first title win ahead of UFC Saudi Arabia - MMA Junkie",
+    "status": "skipped",
+    "assessed_at": "2026-12-02T13:15:00Z",
+    "reason": "Historical fight replay promotion, no new fight result; not fresh confirmed news."
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQjJpaVVaTG9kX0prUnJRNnhPZjM0Sy04bWM4UlpXeDI3V25IbDV5amdRQlJUcVVpb3hBMkJ1NE5jR2F2Z3h4Z0s4MTJRdlpZeEpVNzhrRTQ4SEJMcGtueTB6UUUydTV5ZFJHWDhCQ1p5RTdKWEgya3lqd2JyMlE4dmllMXRYUXlBMnZXNV9HZlFOSmhWOHZCSTBQa1ZpSk05RWdvZFk3TE4xVGlyS2F3WW84UVNaazZPOWRmMGFFQWtRMlBheTdTZ183UkxpcUdMODF4WkI5Y2dGTVNVRTViakFvVEtGamNZYjVB?oc=5": {
+    "title": "Morning Report | Alex Pereira expects light heavyweight title shot if he drops back down: ‘That’s actually in my contract’ - MMA Fighting",
+    "status": "duplicate",
+    "assessed_at": "2026-12-02T13:15:00Z",
+    "reason": "Same conditional title-shot contract commentary already assessed; no new confirmed opponent/date or booking."
+  },
+  "https://www.mmamania.com/ufc-news/489360/golden-ticket-alex-pereira-says-he-has-a-title-shot-waiting-for-him-win-or-lose-after-ufc-335": {
+    "title": "Golden ticket! Alex Pereira says he has a title shot waiting for him win or lose after UFC 335",
+    "status": "duplicate",
+    "assessed_at": "2026-12-02T13:15:00Z",
+    "reason": "Same conditional title-shot contract commentary already assessed; no new confirmed opponent/date or booking."
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3ZmMllNU0swbGdNVm9PaTNnT29obWJKazYyQnV3djRsZ3NSaVE5dlgwUVgwN2JBS2xvNUlkLVpmcEphbndxVGpIQ0QzVnAtY1htMkhvWmFzY0kwWE9VWDVDel9nVmdKWEhVMlktT0xLa1FFSWx2VnpKUXhRTWk4eDJETkd1UUJVN2hwNg?oc=5": {
+    "title": "Golden ticket! Alex Pereira says he has a title shot waiting for him win or lose after UFC 335 - Yahoo Sports",
+    "status": "duplicate",
+    "assessed_at": "2026-12-02T13:15:00Z",
+    "reason": "Same conditional title-shot contract commentary already assessed; no new confirmed opponent/date or booking."
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDZvYzItYUJ6ZU9ONElXeGg3aF8tY0taMFFFU3JRS19tRm95ZGw1cTl0TlFzSjZhbmYtY0RsV0JlRFNFOG1VbjhhTE5fdWRJSzJ6ay15OEJXenNXLVRfNGZZTzlCSTkwZWdIRGJaaHROQURyWDBkVE5ZazFBRVhpbzE4cEV6VmM?oc=5": {
+    "title": "Mark Zuckerberg, who spars UFC champions and keeps a cage in his backyard, would give Bruce Lee a real fight, says Chael Sonnen, but the Facebook billionaire has a single flaw which will make him crumble against Lee's fabled 118 mph punch - Luxurylaunches",
+    "status": "skipped",
+    "assessed_at": "2026-12-02T13:15:00Z",
+    "reason": "Speculative celebrity versus deceased fighter debate and sensational speed claim; not qualifying confirmed MMA news."
   }
 }
