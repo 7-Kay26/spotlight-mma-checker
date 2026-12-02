@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T09:12:54Z",
+    "checked_at": "2026-12-02T10:28:00Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-02T07:37:56.971752+00:00",
-    "queue_age_minutes": 95,
-    "queue_count": 289,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-02T10:27:10.036154+00:00",
+    "queue_age_minutes": 1,
+    "queue_count": 292,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector under2h; no unprocessed candidates. Dec2 11sent already reconciled,17/22reserved, Dec3 11scheduled. Next unreserved slot Dec3 17 still >24h away. No due/uncertain submission, new blocker or repeated held-story work."
+    "notes": "Known intermittent collector recovered manually46861272177success. Three new queue items recycled conditional claim/commentator case/camp-dispute background; no qualifying fresh announcement. Get_post confirmed Dec2 17/22 and Dec3 11scheduled to authorized channel without errors. Next unreserved slot Dec3 17 outside24h window. No repeated blocker alerts."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +349,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46834229580",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46861272177",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T07:37:56.971752+00:00"
+    "latest_collector_checked_at": "2026-12-02T10:27:10.036154+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3859,5 +3859,26 @@
     "status": "duplicate",
     "assessed_at": "2026-12-02T07:39:00Z",
     "reason": "Syndicated Garry UFC336 interim-title criticism already assessed; no new confirmed booking/event change."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wZmZKZE5xaGNzZ3lNTnR1VDF4QkZuMkt2Qy15a3E2ZUVydk80RVVZeXhiclByQklIUXljMm9mX0xMa1FNMTNpUFFBOE9ONk5wMFJV?oc=5": {
+    "title": "Alex Pereira Confirms Light Heavyweight Title Shot Regardless of UFC 335 Fight Result - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-02T09:16:46+00:00",
+    "assessed_at": "2026-12-02T10:28:00Z",
+    "status": "duplicate",
+    "reason": "Same previously assessed conditional title-shot contract claim, no named opponent/date or newly confirmed booking."
+  },
+  "https://www.mmamania.com/latest-news/489355/beef-explained-ufc-saudi-arabias-israel-adesanya-left-city-kickboxing-after-coach-told-him-to-retire": {
+    "title": "Beef explained? UFC Saudi Arabia’s Israel Adesanya left City Kickboxing after coach told him to retire",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "assessed_at": "2026-12-02T10:28:00Z",
+    "status": "skipped",
+    "reason": "Retrospective explanation of already-known City Kickboxing departure and retirement-advice dispute. No new camp change, retirement or competition announcement."
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1F6eGhxMzlhbFBBWi05TmJ3YVV2WDd6bHhKUDc0bjJSSDJlMjc2ZFV0dUpXc250SkRkWkpaOFVPdzU5am1uWUdjekhnZllIZllVT0VwRXdaWTdQTXZxTGFvREJVbVdrbnl6T1Q1YVduWXhJTU5rUWdXcV9OQVk0Qk9peF9rYVZoeDB6M0YzcW85WnpiZE0wSlJaU1ZTZExOQW1EdktRMzFWcWd0eWpTWkNBdkhib3M?oc=5": {
+    "title": "“No One Is More Deserving”: Daniel Cormier Makes Strong Case for Arman Tsarukyan’s Title Shot - MMA Sucka",
+    "published_at": "2026-12-02T03:43:29+00:00",
+    "assessed_at": "2026-12-02T10:28:00Z",
+    "status": "duplicate",
+    "reason": "Repeated commentator endorsement of Tsarukyan title-shot case, no confirmed booking."
   }
 }
