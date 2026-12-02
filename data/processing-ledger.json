@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T17:45:23Z",
-    "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-02T17:33:23.191129+00:00",
-    "queue_age_minutes": 12,
-    "queue_count": 309,
-    "assessed": 0,
+    "checked_at": "2026-12-02T19:35:30Z",
+    "local_date": "2026-12-03",
+    "queue_checked_at": "2026-12-02T19:34:22.792074+00:00",
+    "queue_age_minutes": 1,
+    "queue_count": 311,
+    "assessed": 4,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh queue, no unprocessed candidates. All Dec2 slots sent and reconciled; all Dec3 slots independently reserved/scheduled, newest GSP get_post verified prior run. No new preparation within24h or uncertain submission. No repeated blocker alerts."
+    "notes": "Manual recovery46953406374success for known intermittent collector. Four new items screened; original Pimblett offer explicitly conditional/unconfirmed, no booking inferred. All three Dec3 reservations get_post scheduled to authorized X channel without errors. No new preparation within24h or repeated blocker alerts."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +349,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46919327739",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46953406374",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T15:49:49.629060+00:00"
+    "latest_collector_checked_at": "2026-12-02T19:34:22.792074+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -4092,5 +4092,33 @@
     "status": "duplicate",
     "assessed_at": "2026-12-02T17:37:00Z",
     "reason": "Same conditional title-shot commentary already assessed, no newly confirmed booking."
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzV4eGRKVUF0SGR0VlROdk1DUEFnaFhJVXhVR0xyQjZkMU1nWk4zRm1NVnVnWWxES0VRM3lMVXJsTWlhbjFpMU8zNks2SE1zMWZMSk0zZEtrRHBNcU9RZ1hRaHB6dmVvVU9zczlSSzhETmlMSkR2UVVVd0UxVGZuV291SmhMbGRjVVdkNEZfYnIzaHdDRnhTbkp3aUE2a1pyWXR0ZlJnYU1Ja1daTmJkekk5S3c?oc=5": {
+    "title": "Paddy Pimblett Volunteers To Replace Shara Bullet Against Israel Adesanya at UFC Riyadh - MMA Sucka",
+    "published_at": "2026-12-02T18:54:19+00:00",
+    "status": "skipped",
+    "reason": "Original MMA Sucka article read. Pimblett jokes/offers to step in, conditional on unconfirmed reports of Shara withdrawal/Kopylov replacement; article explicitly says UFC has provided no official update. No primary confirmation cited. Not a booking; do not infer withdrawal or replacement from offer. Reassess only if new primary/reputable confirmed reporting arrives.",
+    "assessed_at": "2026-12-02T19:35:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX2M1elMyWEJjaW5DRzhsaTF4NlcwUF9TSW5fX2RscGlyOEhGNWJrMDZBQ09BM2VDeWZhdUVxMUsxWVdSTjVFRHRDRjc2cEY0clBlMWtFYVBxRkRLV2xnM24yN3pLNDFUSmZmNTVZdzdzVnpyZzhIVV96RmlmbWlJUkVzX3BjdW9Ldmh4UkVCSXFET3c2dFNId2NtSVhkTjBMc0trS2RIYW5WYWdmOGU5V1RpMC1HbzdaRWNxbG1KVkdsdzUwX2RvLVdzalpoZ2tHa01ZUmhpUQ?oc=5": {
+    "title": "Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut - MMA Junkie",
+    "published_at": "2026-12-02T18:50:00+00:00",
+    "status": "skipped",
+    "reason": "Retrospective expectations for UFC debut; interview commentary, no newly confirmed booking.",
+    "assessed_at": "2026-12-02T19:35:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHFVWXBpeGItWmFUbUp4bjdLdHp2SHdNYmdWSVR3T3FKZjBqVkxEZ1ZOUW1heHU5amhFalk2eEpKazc1RGVhR0JEV3p2Nnl4Yzk4UndyWkZXNEtYTUI1Zmd2dDJUUEdGMzNnel9YSmtwTVVlNzVaR3VFMmpmNm1kR2RZeV9sb1VfZmJ0azBuWVFYYkZWNFB3ZXhBMTVkOU1XUlZER2I1RmQ4NEFSSDlfWi1oWk4?oc=5": {
+    "title": "UFC Riyadh: Pre-Event Facts: Former Bellator Champion Boasts Mammoth Win Record - MMA Sucka",
+    "published_at": "2026-12-02T17:54:27+00:00",
+    "status": "skipped",
+    "reason": "Pre-event statistical recap of existing card, no distinct new result or announcement.",
+    "assessed_at": "2026-12-02T19:35:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQm1lMzJaZ0xrRTVOeE1JSEM2TmR4d3BUTFJKdEdFN2xwZ051TlY3U25jSW1ja3FqLTdqeHJZT0VtWFRSRkViQ2NmRFhJcVJoQ1h6Z1JaSTZmSDRvaUtNZUlIYS1nRzM5bzZfOW0xZEpHNVlYQ0NiYTNIVnNGMktael9jN0lIZTJyWWhnVjNBaTVTVFFf?oc=5": {
+    "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger - Yahoo Sports",
+    "published_at": "2026-12-02T14:00:00+00:00",
+    "status": "duplicate",
+    "reason": "Syndicated Amosov reaction to existing Garry booking already assessed; no new event change.",
+    "assessed_at": "2026-12-02T19:35:30Z"
   }
 }
