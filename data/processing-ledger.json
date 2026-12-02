@@ -243,16 +243,14 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T15:51:00Z",
+    "checked_at": "2026-12-02T17:37:00Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-02T15:49:49.629060+00:00",
-    "queue_age_minutes": 1,
-    "queue_count": 305,
-    "assessed": 8,
-    "published": 0,
+    "queue_checked_at": "2026-12-02T17:33:23.191129+00:00",
+    "queue_count": 309,
+    "assessed": 4,
+    "published": 1,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "Known collector issue recovered manually46919327739success. Eight items screened, original CBS report read; no selected distinct meaningful confirmed news. Dec2 22/Dec3 11/17 get_post verified scheduled to authorized X channel, no error. Dec3 22 not within24h. No repeated blocker alert."
+    "notes": "Fresh scheduled collector. Reconciled CroCop22sent; four new items duplicate/reaction/scouting/retrospective commentary. Dec3 22style study reserved before submission. Earlier slots independent; no repeated blockers."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1614,12 +1612,14 @@
         },
         {
           "story_id": "crocop-pride2006-two-wins-one-night",
-          "status": "scheduled",
+          "status": "sent",
           "scheduled_slot": "22:00",
           "content_type": "mma_history",
           "source_key": "editorial:crocop-pride2006-two-wins",
           "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a",
-          "due_at": "2026-12-02T17:00:00.000Z"
+          "due_at": "2026-12-02T17:00:00.000Z",
+          "published_at": "2026-12-02T17:04:55.979Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128173579871133851"
         }
       ],
       "scheduled_slots": {
@@ -1646,13 +1646,15 @@
           "live_x_link": "https://x.com/1686041620247199744/status/2128097615019413720"
         },
         "22:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:crocop-pride2006-two-wins",
           "story_id": "crocop-pride2006-two-wins-one-night",
           "due_at": "2026-12-02T17:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a81901d894272e1d5a8ab65cdd686edbe8f1b84e/assets/posters/crocop-pride2006-history.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a"
+          "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a",
+          "published_at": "2026-12-02T17:04:55.979Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128173579871133851"
         }
       }
     },
@@ -1696,6 +1698,14 @@
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/7e4efe5611ce6cab46f4555a981a32e71bde6679/assets/posters/johnson-ufc186-last-second-history.png",
           "consumes_slot": true,
           "buffer_post_id": "6b1019cfaca318e85e6b5999"
+        },
+        "22:00": {
+          "status": "reserved",
+          "source_key": "editorial:gsp-penn-ufc94-top-control",
+          "story_id": "gsp-penn-ufc94-top-control-2009",
+          "due_at": "2026-12-03T17:00:00.000Z",
+          "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/5f92aace383902e197501f79f9765f88b01fd7c1/assets/posters/gsp-ufc94-top-control-study.png",
+          "consumes_slot": true
         }
       }
     }
@@ -3646,7 +3656,7 @@
     "story_id": "crocop-pride2006-two-wins-one-night",
     "content_type": "mma_history",
     "topic": "Two same-night wins over Silva and Barnett to win2006 PRIDE Openweight Grand Prix",
-    "status": "scheduled",
+    "status": "sent",
     "scheduled_slot": "22:00",
     "due_at": "2026-12-02T17:00:00.000Z",
     "local_publication_date": "2026-12-02",
@@ -3666,7 +3676,10 @@
     "is_ai_generated": false,
     "inspection": "Final1600x900 inspected. Real face, chin and original orientation preserved; portrait looks inward fromleft. Exact logo checksum rechecked. PRIDE typographic identifier accurately labels historical promotion, not recreated official wordmark. Practical licensed Anton oblique template, no exact original raster font claim.",
     "reserved_at": "2026-12-01T17:58:00Z",
-    "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a"
+    "buffer_post_id": "6b0f0a9e32ecba1ae6722c4a",
+    "published_at": "2026-12-02T17:04:55.979Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2128173579871133851",
+    "reconciled_at": "2026-12-02T17:37:00Z"
   },
   "https://www.mmafighting.com/ufc/524118/khamzat-chimaev-interested-in-grappling-match-with-jon-jones": {
     "title": "Khamzat Chimaev interested in grappling match with Jon Jones",
@@ -4017,5 +4030,54 @@
     "assessed_at": "2026-12-02T15:51:00Z",
     "status": "duplicate",
     "reason": "Repeated conditional title-shot contract entitlement/title-picture commentary already assessed; no confirmed new booking."
+  },
+  "editorial:gsp-penn-ufc94-top-control": {
+    "story_id": "gsp-penn-ufc94-top-control-2009",
+    "content_type": "technique_analysis",
+    "topic": "Top control versus posturing to strike; escape-space tradeoff using UFC94 historical example",
+    "status": "reserved",
+    "local_publication_date": "2026-12-03",
+    "scheduled_slot": "22:00",
+    "due_at": "2026-12-03T17:00:00.000Z",
+    "caption": "🥋 MMA HISTORY • STYLE STUDY\nGSP controlled BJ Penn for four rounds before Penn’s corner stopped the bout at UFC 94 (Jan. 31, 2009).\nhttps://www.ufc.com/event/ufc-94\n#UFC #MMA\nPosturing up adds striking room but can open escapes. Stay tight or create space to hit?",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/5f92aace383902e197501f79f9765f88b01fd7c1/assets/posters/gsp-ufc94-top-control-study.png",
+    "sources": [
+      "https://www.ufc.com/event/ufc-94",
+      "https://www.ufc.com/news/gsp-7-greatest-hits",
+      "https://www.ufc.com/news/georges-st-pierres-top-ten"
+    ],
+    "image_source": "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_DG4_5599_(51654081676).jpg",
+    "image_rights": "Diarmuid Greene/Web Summit viaSportsfile; CC BY2.0 https://creativecommons.org/licenses/by/2.0/ . Original https://www.flickr.com/photos/74711243@N06/51654081676 . Author/source/license/modifications on poster.",
+    "image_edits": [
+      "ordinary background removal, proportional crop/resize and grayscale/contrast",
+      "exact original logo and editorial text composite"
+    ],
+    "is_ai_generated": false,
+    "inspection": "Final1600x900 inspected; original likeness/orientation preserved, inward-looking portraitleft, full head/chin. Logo checksum verified. Text/logo-row aligned. Practical licensed Anton oblique template, no exact unidentified raster font claim. Distinct from GSP jab/takedown and Bisping finish topics. Historical corner stoppage after4rounds; posture/escape tradeoff presented as analysis, not invented fighter quote.",
+    "reserved_at": "2026-12-02T17:37:00Z"
+  },
+  "https://www.mmafighting.com/rizin/524220/brutal-reminder-pros-react-to-tragic-death-of-sho-sekihara": {
+    "title": "‘Brutal reminder’: Pros react to tragic death of Sho Sekihara",
+    "status": "duplicate",
+    "assessed_at": "2026-12-02T17:37:00Z",
+    "reason": "Reaction roundup to already primary-verified death; no distinct new outcome. Do not repeat erroneous Thursday announcement wording; primary statement datedDec1."
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHJOWUhFY25sb0ExN01QTmxtRXdDdVBUbWhYZHlRMGt4Q2RVS3pSX29EejlkcVdhaHgtZnE4V2dnc09yMENpM0ZGbW5KTmU0VDZlaFlXc1NMdWFBUGZqNnNSeVpzbTYyMjdQYWQ5UHpDZ1VzalJDeHhXbW5LMkttT2dIVkpYc0tRNkxqQkZ5bGU?oc=5": {
+    "title": "Five Strawweight Prospects the UFC Should Sign in 2027 - Combat Press",
+    "status": "skipped",
+    "assessed_at": "2026-12-02T17:37:00Z",
+    "reason": "Editorial signing wish list, not actual UFC signings."
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZlJTMWJBUUd2d0hkZW44NUNEYjFuaHpFSFlQMW4tek1USG4wNmFMY0tIMjJHT0NQQWVFUk1OVVJhd0VvV0F0LTRNLVBSb3hSa1BPbG9LeVRESFZkRHNxYkEwNm9MTF85cGxHVEp1NDNNZjdZeVlUcmVKd0VocHhLeFFyX3lTa0tzdXQ4U3JtdjF4dTd4MU1mbklGZ0xKVWlCWEljRndiTUdyaGkxR1hHWk5NZTc0ZDlkYVRlVU8tcTRpSXNMWm9BbnJ2MHJaVmEwemVmOXNCeFlXemQ3S0E?oc=5": {
+    "title": "'Wonderboy' Thompson expertly breaks down what led to retirement TKO win - MMA Junkie",
+    "status": "skipped",
+    "assessed_at": "2026-12-02T17:37:00Z",
+    "reason": "Retrospective technical breakdown of previously completed Thompson retirement win, not a new result or announcement."
+  },
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkhnS0JhVkhmVlc0ODlTV3dGMVU2WjIxVmdMOUh5UWJEQnRRbVZFN1FSUmZTMDRfY3ZjYmtES05nUU1oS2MwU0pSZGc2aE56VUV2RmY5Q1Nra0tFNnJXbTNFZGZndGNkZmJ4RFJZNmtUMHBFODJObEVqZ194eGV2ZE5XeW81NjRpSWppNnlzdFphWGNwV3ZfTHRWTk5YOFY4bXM4elFpY2VPRjJLdHl2TXNNSWl5TTdCVzhyNFlmbHJvbGJaWktIcXZ1OUljMDQ?oc=5": {
+    "title": "Golden ticket! Alex Pereira says he has a title shot waiting for him win or lose after UFC 335 - MMA Mania",
+    "status": "duplicate",
+    "assessed_at": "2026-12-02T17:37:00Z",
+    "reason": "Same conditional title-shot commentary already assessed, no newly confirmed booking."
   }
 }
