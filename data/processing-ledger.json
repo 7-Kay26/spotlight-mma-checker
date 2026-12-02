@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T00:45:21Z",
+    "checked_at": "2026-12-02T02:29:00Z",
     "local_date": "2026-12-02",
-    "queue_checked_at": "2026-12-02T00:03:41.538616+00:00",
-    "queue_age_minutes": 42,
-    "queue_count": 281,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-02T02:28:14.266995+00:00",
+    "queue_age_minutes": 1,
+    "queue_count": 286,
+    "assessed": 5,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh queue, no unprocessed candidates. All Dec2 slots already reserved and recently reconciled scheduled, none due or uncertain. Dec3 slots outside24h advance window. No repeated assessments, blockers or unsupported reply discovery."
+    "notes": "Known intermittent collector manually refreshed46795236899success. Five new items: original Jackson story read; opinion/duplicate/non-MMA wrestling. No qualifying confirmed MMA news. Dec2 all three reservations independently get_post scheduled on authorized channel without errors; next due06UTC. No repeated blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -349,7 +349,7 @@
     "observed_at": "2026-12-01T12:28:00Z",
     "workflow_state": "active",
     "observed_scheduled_runs": 2,
-    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46775492704",
+    "manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46795236899",
     "manual_recovery_result": "success",
     "alert_reported": true,
     "latest_scheduled_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/45987035208",
@@ -361,7 +361,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T00:03:41.538616+00:00"
+    "latest_collector_checked_at": "2026-12-02T02:28:14.266995+00:00"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -3747,5 +3747,40 @@
     "assessed_at": "2026-12-02T00:04:30Z",
     "status": "duplicate",
     "reason": "Syndicated duplicate of primary-confirmed FNC37 return; known asset blocker unchanged."
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXV1Z216X2FxdldDQ0VxS0hCT1JHLXhDLUdaNjJsWV83MXlxWkpSQk1rQU5uOUFjNkQ3VEtsTlc0TTFJbFJoSHBJWUd3VzkyRVhSS1dsTVVoZHgyS2twNFQyaEpnUWNGMUV5ME9qc2JNRWYwdHdsTTFxYkN4LUdEU0FRYVo0REtwazB4TjBDSldkaHJ1dlFCU2J30gGfAUFVX3lxTE9MOTh3WG42WTdZTl9wNWdtelZJazJldW0tejdZdkI0WDZIZEpLNnptYlJ0TW1BVHM2ZG52eFZqU2wwWW9GbExMRGEzdXp1LVV0UnphQjVLM1ZodlJPR2pvVGNyR3NtVVdjNU9NTE4tbFduWTJZaHg2OEJnSU81THFQdnp5c2NyQjA4NUpzbjFRdVd5bjBOR2d2cG9RQUhqYw?oc=5": {
+    "title": "Jason Jackson slams UFC snub after Mike Perry re-signs - Sherdog",
+    "published_at": "2026-12-02T02:24:41+00:00",
+    "status": "skipped",
+    "reason": "Original Sherdog article read: Jackson's frustration over not being signed; no UFC signing for Jackson. Perry signing is background described as earlier this month, not a newly announced signing in this report. No confirmed new booking.",
+    "assessed_at": "2026-12-02T02:29:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUm5icUJheHJKbFpHUEE2ZTF4azkwRjNqNXdWbHl4d1Fqb1NrQkJsV3YzY2FRUG85MHhiNGN3N0JEb2FQaGRQel9hVlJnUl9PcVBOYUhuekdnWmpKT05oN21lQ3FVektYb3ZMaXJQZ0lidU1feVd3WFp6NUdJckFTaTAxUlBKWTdn?oc=5": {
+    "title": "Jason Jackson slams UFC snub after Mike Perry re-signs - Yahoo Sports",
+    "published_at": "2026-12-02T02:18:00+00:00",
+    "status": "duplicate",
+    "reason": "Syndicated same Jackson UFC-snub commentary assessed against original Sherdog, no new announcement.",
+    "assessed_at": "2026-12-02T02:29:00Z"
+  },
+  "https://www.mmamania.com/latest-news/489326/ufc-saudi-arabias-ian-garry-trashes-yaroslav-amosovs-false-30-1-record-a-lot-of-padding": {
+    "title": "UFC Saudi Arabia’s Ian Garry trashes Yaroslav Amosov’s ‘false’ 30-1 record — ‘A lot of padding’",
+    "published_at": "2026-12-02T01:40:03+00:00",
+    "status": "skipped",
+    "reason": "Opponent-record trash talk before existing confirmed bout, no new competition outcome or event change.",
+    "assessed_at": "2026-12-02T02:29:00Z"
+  },
+  "https://www.mmafighting.com/raf-wrestling/524138/aljamain-sterling-faces-former-bellator-rizin-champion-at-raf-16": {
+    "title": "Aljamain Sterling faces former Bellator, RIZIN champion at RAF 16",
+    "published_at": "2026-12-02T01:00:00+00:00",
+    "status": "skipped",
+    "reason": "RAF freestyle-wrestling booking, outside MMA competition news scope; do not present it as an MMA fight.",
+    "assessed_at": "2026-12-02T02:29:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNU9mcmZVdUQ4M0VpSlNKR3kxN1kxWk9qTlVPakpWOWZTbmx0dlE1MS01RkJvWHlhZ1FnVU1TdzhVTExFVGRxRGlxdURnbkRQQW42SDlndE1yX1hyM0dHTHRiWHo1S1VwLUh1N0FLNnFabTFRVE45aUdKbTZUYnFObmNSSWFqZ0tGemJUdDJBYlFCQ2ZUQkJYVUg4RnZVcFg3SzFsRmV2YWpRZ2NHUm9RRFdfN2owNENDd01hdElMQ3BhQmhMaXcyMlJtbkZlM0Z6WWRRSkx6aTZHekJkc1E?oc=5": {
+    "title": "Kevin Vallejos states his 'big case' for Alexander Volkanovski UFC title fight - MMA Junkie",
+    "published_at": "2026-12-02T00:40:00+00:00",
+    "status": "skipped",
+    "reason": "Title-shot case/callout, no confirmed Volkanovski booking.",
+    "assessed_at": "2026-12-02T02:29:00Z"
   }
 }
