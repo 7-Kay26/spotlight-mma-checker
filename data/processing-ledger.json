@@ -243,14 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T17:37:00Z",
+    "checked_at": "2026-12-02T17:45:23Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-02T17:33:23.191129+00:00",
+    "queue_age_minutes": 12,
     "queue_count": 309,
-    "assessed": 4,
-    "published": 1,
+    "assessed": 0,
+    "published": 0,
     "feed_errors": [],
-    "notes": "Fresh scheduled collector. Reconciled CroCop22sent; four new items duplicate/reaction/scouting/retrospective commentary. Dec3 22style study reserved before submission. Earlier slots independent; no repeated blockers."
+    "editorial_slot_due": false,
+    "notes": "Fresh queue, no unprocessed candidates. All Dec2 slots sent and reconciled; all Dec3 slots independently reserved/scheduled, newest GSP get_post verified prior run. No new preparation within24h or uncertain submission. No repeated blocker alerts."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
