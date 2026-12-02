@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T00:04:30Z",
+    "checked_at": "2026-12-02T00:45:21Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-02T00:03:41.538616+00:00",
-    "queue_age_minutes": 1,
+    "queue_age_minutes": 42,
     "queue_count": 281,
-    "assessed": 8,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Known intermittent collector recovered manually via46775492704 success; eight new items duplicate/commentary/outsideMMA. Nine ambiguous death headline resolved as known Sekihara. Dec2 three get_post verified reservations scheduled on authorized X channel, no errors. No newly actionable blocker or repeat alert; next due06UTC."
+    "notes": "Fresh queue, no unprocessed candidates. All Dec2 slots already reserved and recently reconciled scheduled, none due or uncertain. Dec3 slots outside24h advance window. No repeated assessments, blockers or unsupported reply discovery."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
