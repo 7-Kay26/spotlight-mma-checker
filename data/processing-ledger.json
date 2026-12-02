@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T14:07:31Z",
+    "checked_at": "2026-12-02T14:48:30Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-02T13:13:28.928740+00:00",
-    "queue_age_minutes": 54,
+    "queue_age_minutes": 95,
     "queue_count": 297,
     "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector, no unprocessed candidates. Aldo17sent reconciled and reported prior run. Dec2 22/Dec3 11/17 already reserved, latest reservation get_post verified. Next unreserved Dec3 22 outside24h window; no due/uncertain submissions or new blocker."
+    "notes": "Collector under2h, no unprocessed candidates. Dec2 22/Dec3 11/17 already reserved and recently reconciled; none due or uncertain. Next unreserved Dec3 22 outside24h preparation window. No repeated held-story research or blocker alerts."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
