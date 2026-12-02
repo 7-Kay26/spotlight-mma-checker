@@ -243,15 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T21:53:03Z",
+    "checked_at": "2026-12-02T22:50:43Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-02T21:44:56.032415+00:00",
+    "queue_age_minutes": 66,
     "queue_count": 315,
-    "assessed": 5,
-    "published": 1,
+    "assessed": 0,
+    "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector manually refreshed successfully without feed errors; 5 new candidates assessed. Zhumagulov title vacancy published as additional confirmed news and get_post verified sent/live link. Dec3 all three independent scheduled slots remain reserved and verified scheduled. Dec4 preparation window not open."
+    "notes": "Collector under two hours old; no unprocessed candidates. All three Dec3 slots rechecked via Buffer get_post: scheduled on authorized X channel, no errors. Dec4 slots outside 24-hour preparation window. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
