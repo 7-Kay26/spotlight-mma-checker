@@ -1678,6 +1678,15 @@
           "source_key": "editorial:johnson-horiguchi-ufc186-last-second",
           "buffer_post_id": "6b1019cfaca318e85e6b5999",
           "due_at": "2026-12-03T12:00:00.000Z"
+        },
+        {
+          "story_id": "gsp-penn-ufc94-top-control-2009",
+          "status": "scheduled",
+          "content_type": "technique_analysis",
+          "scheduled_slot": "22:00",
+          "source_key": "editorial:gsp-penn-ufc94-top-control",
+          "buffer_post_id": "6b1057610ee7ae8d055f4228",
+          "due_at": "2026-12-03T17:00:00.000Z"
         }
       ],
       "scheduled_slots": {
@@ -1700,12 +1709,13 @@
           "buffer_post_id": "6b1019cfaca318e85e6b5999"
         },
         "22:00": {
-          "status": "reserved",
+          "status": "scheduled",
           "source_key": "editorial:gsp-penn-ufc94-top-control",
           "story_id": "gsp-penn-ufc94-top-control-2009",
           "due_at": "2026-12-03T17:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/5f92aace383902e197501f79f9765f88b01fd7c1/assets/posters/gsp-ufc94-top-control-study.png",
-          "consumes_slot": true
+          "consumes_slot": true,
+          "buffer_post_id": "6b1057610ee7ae8d055f4228"
         }
       }
     }
@@ -4035,7 +4045,7 @@
     "story_id": "gsp-penn-ufc94-top-control-2009",
     "content_type": "technique_analysis",
     "topic": "Top control versus posturing to strike; escape-space tradeoff using UFC94 historical example",
-    "status": "reserved",
+    "status": "scheduled",
     "local_publication_date": "2026-12-03",
     "scheduled_slot": "22:00",
     "due_at": "2026-12-03T17:00:00.000Z",
@@ -4054,7 +4064,8 @@
     ],
     "is_ai_generated": false,
     "inspection": "Final1600x900 inspected; original likeness/orientation preserved, inward-looking portraitleft, full head/chin. Logo checksum verified. Text/logo-row aligned. Practical licensed Anton oblique template, no exact unidentified raster font claim. Distinct from GSP jab/takedown and Bisping finish topics. Historical corner stoppage after4rounds; posture/escape tradeoff presented as analysis, not invented fighter quote.",
-    "reserved_at": "2026-12-02T17:37:00Z"
+    "reserved_at": "2026-12-02T17:37:00Z",
+    "buffer_post_id": "6b1057610ee7ae8d055f4228"
   },
   "https://www.mmafighting.com/rizin/524220/brutal-reminder-pros-react-to-tragic-death-of-sho-sekihara": {
     "title": "‘Brutal reminder’: Pros react to tragic death of Sho Sekihara",
