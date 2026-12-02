@@ -1,55 +1,85 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-02T21:44:56.032415+00:00
+Checked: 2026-12-02T23:50:28.105264+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Renato Moicano not fighting again in the UFC if it’s not an easy fight ‘like Dan Hooker’
+## UFC Dallas’ Yair Rodriguez opens up about ‘rough’ 21-month layoff — ‘My income is through fighting’
 
-Source: MMA Fighting | Published: 2026-12-02T21:00:00+00:00
+Source: MMA Mania | Published: 2026-12-02T23:07:22+00:00
 
-https://www.mmafighting.com/ufc/524259/renato-moicano-not-fighting-again-in-the-ufc-if-its-not-an-easy-fight-like-dan-hooker
+https://www.mmamania.com/latest-news/489415/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting
 
-> Renato Moicano might never come back to the octagon again to fight if it’s not against what he considers an easy opponent, especially Dan Hooker. A veteran of 21 octagon appearances over 12 years, including a short-notice shot at the UFC lightweight title, Moicano admits he “miscalculated” his most recent move in the UFC but […]
-
-Status: needs verification
-
-## UFC to close year with fourth CBS simulcast under new deal - Awful Announcing
-
-Source: Google News MMA discovery | Published: 2026-12-02T20:39:30+00:00
-
-https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMXBNeWtlNGJyZnF2WGU0YWxzVHFlSTdxT09xbzhIcXh3YzBCQXVnWDVxeWsxS0h5RTI4eHFmRmM3OGlKaTBndVV2NXZoTEdZblRBb2J6WWdsVElsV2R4UEE3d1UzOFoyTjMtclJfejNKVTVZRDFQcmRxN2w?oc=5
-
-> UFC to close year with fourth CBS simulcast under new deal Awful Announcing
+> Yair Rodriguez’s lengthy absence from the Octagon was not by choice. The former interim Ultimate Fighting Championship (UFC) Featherweight champion finally returns against Steve Garcia in the UFC Dallas main event on Jan. 16, 2027, inside American Airlines Center in Dallas, Texas. It will be Rodriguez’s first fight since defeating Patricio Pitbull by unanimous decision […]
 
 Status: needs verification
 
-## UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title - Yahoo Sports
+## Jake Paul asks President Donald Trump not to sign ‘very scary’ Muhammad Ali Revival Act into law
 
-Source: Google News MMA discovery | Published: 2026-12-02T20:30:25+00:00
+Source: MMA Fighting | Published: 2026-12-02T23:00:00+00:00
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxORU1rak56Z0NpZjZUbW45NDU0UGlQeGZmQVpsWGp4VDVOMGpRcmFvX2NuQ1NNdzRqSnFySEdBTTNvaGJWa3F5X0FwV3FCMDdhLWM1SVdPangxUU9mVkV5OG5SSENxUWg3MUNQTzRfSUlBQ3lBM2J5amctVDZuWlZqYzdpRzhNejNocjhIWlV5X3AzTGxndXc?oc=5
+https://www.mmafighting.com/boxing/524274/jake-paul-asks-president-donald-trump-not-to-sign-very-scary-muhammad-ali-revival-act-into-law
 
-> UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title Yahoo Sports
-
-Status: needs verification
-
-## UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-02T20:30:00+00:00
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGF0ejFadWtMbmgyREtLODJhblg4T2tfYU0zOHZHeS1hc3Zvbmt6Zk1IZWVYZmVJakRBV09nalNjTlYzbFVvNWZ5TDlkQUNVOG5pUFlvd2I5ZDlXczk4ekc1YkpnQ2tYMHBHUXVRMGczN0RheTdvamRxYjhLcXFsa3VPUHU1WFctNUNwWXdsYnBxUlhVZVh0NXlJbkRQODJYdHNVTndFSERSNGVNOU8yb05CakhRMzk3WnBNQnp1TFhabTZUSnc?oc=5
-
-> UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title MMA Junkie
+> Jake Paul has plenty of concerns about the new Muhammad Ali Boxing Revival Act that soon lands on President Donald Trump’s desk. The long debated bill passed through the Senate and the House of Representatives recently with overwhelming support, with Trump expected to sign the act into law sooner than later. But Paul continued to […]
 
 Status: needs verification
 
-## Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut - Yahoo
+## UFC BJJ 14 Results - UFC.com
 
-Source: Google News MMA discovery | Published: 2026-12-02T18:50:27+00:00
+Source: Google News MMA discovery | Published: 2026-12-02T22:29:11+00:00
 
-https://news.google.com/rss/articles/CBMijAFBVV95cUxPQURPM1ZsT2NGUDlRTUtlOTk5Y1Z0WTVIZ0FSM2NkeFVfdVAtbG5MTThoZ2MzY3VOSkRGY0dXTk1XYkNmM2RidV9fN1loc3JjWXhuaGFSVEJXUHVXSzVlYmF6YTladElfN1YzUUxyM0swV2NzcDNvRXNnWlNoTjVIOHJmLXpIVndxX3ZTRg?oc=5
+https://news.google.com/rss/articles/CBMib0FVX3lxTE9TUUtuUWhtcXpsUXZjZkZiTFNBWERlLWZaWFNSWWQwcGh3azdWNjRzS18wQVhVeHJhV2JuQzZudEVOdW10VnJIUUtVOGtzUTg1LWZXU0hYSHo3WTNZX05Vai1CLV9MZVBJcXRBRUp1RQ?oc=5
 
-> Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut Yahoo
+> UFC BJJ 14 Results UFC.com
+
+Status: needs verification
+
+## David Benavidez vs. Michal Cieslak full fight card, DAZN PPV start time
+
+Source: MMA Mania | Published: 2026-12-02T22:00:00+00:00
+
+https://www.mmamania.com/boxing/489377/david-benavidez-vs-michal-cieslak-full-fight-card-dazn-ppv-start-time
+
+> Event: David Benavidez vs. Michal CieslakDate: Sat., Dec. 5, 2026Location: Desert Diamond Arena in Glendale, ArizonaStart Time: DAZN PPV main card start time at 8 p.m. ET Benavidez vs. Cieslak Main Event on DAZN PPV: 200 lbs.: David Benavidez (32-0) vs. Michal Cieslak (28-2) for Benavidez’s WBA, WBC and WBO cruiserweight championship Benavidez vs. Cieslak […]
+
+Status: needs verification
+
+## Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335
+
+Source: MMA Mania | Published: 2026-12-02T22:00:00+00:00
+
+https://www.mmamania.com/latest-news/489411/pay-to-play-ufc-wants-400k-for-fan-to-crown-bmf-champion-at-ufc-335
+
+> Ultimate Fighting Championship (UFC) has finally answered a question nobody was asking: How much would you pay to perform one of Dana White’s ceremonial duties for approximately 30 seconds? The answer is at least $400,000. UFC has launched a new bidding experience allowing one extremely wealthy fan to enter the Octagon and personally wrap the […]
+
+Status: needs verification
+
+## Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335 - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-02T22:00:00+00:00
+
+https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFRkZnd1YXByYXBXeURCZHJ6WTQ3Vl9zVTNFM2VGaVhXaWxOZ0Y5MXhsTXVHc0ZudDMxNUJPZTh2aGxiQms2SWRfSXBKbjg3N2ZLTl9hXzZaS1FtaUdaY19FWmRvRllKRHA1akVILWM0Y3g5THB1ZTFkeG1pMmgwTG13?oc=5
+
+> Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335 Yahoo Sports
+
+Status: needs verification
+
+## Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335 - MMA Mania
+
+Source: Google News MMA discovery | Published: 2026-12-02T22:00:00+00:00
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxQdC1tUUtOR1FVZzlzd0pVYWltcXQ2RlpnV2VEbHVxTkZxbXVHY2xZVENnOURsSEwtdUdiTHkwTl9TTVNZRTNUemtjNWhSM2tWRFpRdG9yYzMzR1dqdS1IYWdiMVRBdk1ZVDhQMWpGT2NwcG53cUlPZm9fZFlHNV9xWHdzbTRDclQxZmFYQm43aktHbDFoVHVxeGFSOUhfLW0td1lvSGQtbkg1SzloTkhqWA?oc=5
+
+> Pay to play! UFC wants $400K for fan to crown BMF champion at UFC 335 MMA Mania
+
+Status: needs verification
+
+## Adesanya's opponent withdraws just days out from UFC Saudi Arabia main event - 1News
+
+Source: Google News MMA discovery | Published: 2026-12-02T20:47:18+00:00
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPWU1haVo1NUhWYmstd1NMVVFBWGlFQ1RDbmJidS05OVljYlpmMkoxZTVOZEh3WENHMEVXczFOSV9sRlBFUXhHSmt0VGN6eGRkV3ZHdjZmYmp4S203eWNudWxQaDFlUktMaERualludFV0Zkk1ZzlVbVQtNTQ2UHMzbUZ5STh0WGU5Z1p4WVlSdzRtNXFkYUdvRFFqVHFqQlV1REdXTXV4SzhlX3JRSmhCeQ?oc=5
+
+> Adesanya's opponent withdraws just days out from UFC Saudi Arabia main event 1News
 
 Status: needs verification
