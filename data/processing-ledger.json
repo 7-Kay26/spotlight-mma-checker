@@ -243,14 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T07:39:00Z",
+    "checked_at": "2026-12-02T08:05:53Z",
     "local_date": "2026-12-02",
     "queue_checked_at": "2026-12-02T07:37:56.971752+00:00",
+    "queue_age_minutes": 28,
     "queue_count": 289,
-    "assessed": 1,
-    "published": 1,
+    "assessed": 0,
+    "published": 0,
     "feed_errors": [],
-    "notes": "Collector manual recovery46834229580success. Reconciled Hughes11sent. One new Garry commentary duplicate skipped. Dec3 11reserved before submission; Dec2 17/22remain independently reserved."
+    "editorial_slot_due": false,
+    "notes": "Fresh queue and no unprocessed candidates. Hughes11sent reconciled/reported prior run. Dec2 17/22 remain reserved; Dec3 11 already scheduled and get_post verified. No new slot within24h needs preparation, no due/uncertain submission or changed blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
