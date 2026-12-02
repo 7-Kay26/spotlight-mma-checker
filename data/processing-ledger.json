@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T20:48:18Z",
+    "checked_at": "2026-12-02T21:54:00Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-02T19:34:22.792074+00:00",
-    "queue_age_minutes": 74,
-    "queue_count": 311,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-02T21:44:56.032415+00:00",
+    "queue_count": 315,
+    "assessed": 5,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh with no unprocessed candidates. Dec3 three slots independently reserved and recently verified scheduled; none due/uncertain. Dec4 preparation window not open. No repeated held-story work or alerts."
+    "notes": "Manual collector recovery successful, no errors. Dec3 all three slots reconciled scheduled. Distinct title vacancy verified and reserved independently of slots."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -361,7 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T19:34:22.792074+00:00"
+    "latest_collector_checked_at": "2026-12-02T21:44:56.032415+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46977638000"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -2356,6 +2356,26 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "inspection": "Authentic interview portrait, looks right, suitable left-side photo subject to ordinary segmentation and full poster inspection.",
       "verified_at": "2026-12-01T15:43:00Z"
+    },
+    "zhumagulov_2020": {
+      "source": "https://commons.wikimedia.org/wiki/File:Жалгас_Жумагулов_-_сидит_во_дворе_.jpg",
+      "author": "Zhadra Mukhambetovna",
+      "date": "2020-04-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_record": "assets/photos/zhumagulov-rights.md",
+      "original_sha256": "431cf52f5b4e6ba023aa7ede4ac0b0db010c73187604378854f6fd8175484a2a",
+      "edits": [
+        "non-generative background removal",
+        "manual external background mask cleanup",
+        "crop",
+        "uniform resize",
+        "grayscale",
+        "contrast",
+        "text/logo compositing"
+      ],
+      "adaptation_license": "CC BY-SA 4.0; trademarks excluded",
+      "isAiGenerated": false
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -4120,5 +4140,105 @@
     "status": "duplicate",
     "reason": "Syndicated Amosov reaction to existing Garry booking already assessed; no new event change.",
     "assessed_at": "2026-12-02T19:35:30Z"
+  },
+  "news:zhumagulov-oktagon-vacates-title-2026-12-02": {
+    "title": "Zhalgas Zhumagulov vacates OKTAGON flyweight title",
+    "story_id": "zhumagulov-oktagon-vacates-title-2026-12-02",
+    "status": "reserved",
+    "content_type": "confirmed_news",
+    "local_date": "2026-12-03",
+    "scheduled_slot": null,
+    "consumes_slot": false,
+    "assessed_at": "2026-12-02T21:54:00Z",
+    "verification": {
+      "basis": "Sports.kz original report quotes fighter's vacancy statement; corroborating infohub report reproduces same statement and OKTAGON response. Attributed reporting; direct social statement not accessed. No future booking inferred.",
+      "source_published_at": "2026-12-02T20:22:43+05:00",
+      "sources": [
+        "https://www.sports.kz/news/jalgas-jumagulov-ofitsialno-osvobodil-chempionskiy-poyas-evropeyskoy-ligi",
+        "https://infohub.kz/en/article/zhalgas-zhumagulov-oktagon-flyweight-title"
+      ]
+    },
+    "caption": "🥊 Zhumagulov vacates OKTAGON’s flyweight title as his contract nears expiry, Sports.kz reports from his statement.\n\nWho should fight for the vacant belt?\nhttps://www.sports.kz/news/jalgas-jumagulov-ofitsialno-osvobodil-chempionskiy-poyas-evropeyskoy-ligi\n#MMA #OKTAGON",
+    "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/93b89904adfed29e06d4ff05e721f24cb7a4100c/assets/posters/zhumagulov-oktagon-title-vacancy.png",
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Жалгас_Жумагулов_-_сидит_во_дворе_.jpg",
+      "author": "Zhadra Mukhambetovna",
+      "date": "2020-04-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_record": "assets/photos/zhumagulov-rights.md",
+      "original_sha256": "431cf52f5b4e6ba023aa7ede4ac0b0db010c73187604378854f6fd8175484a2a",
+      "edits": [
+        "non-generative background removal",
+        "manual external background mask cleanup",
+        "crop",
+        "uniform resize",
+        "grayscale",
+        "contrast",
+        "text/logo compositing"
+      ],
+      "adaptation_license": "CC BY-SA 4.0; trademarks excluded",
+      "isAiGenerated": false
+    },
+    "validation": {
+      "dimensions": "1600x900",
+      "logo_checksum_verified": true,
+      "real_likeness_and_spelling_reviewed": true,
+      "caption_characters": 268,
+      "channel_connected_verified": true,
+      "recent_buffer_duplicates_checked": true,
+      "typography": "Existing licensed Anton oblique treatment; exact raster font identification remains pending."
+    },
+    "publication": {
+      "status": "reserved",
+      "route": "buffer",
+      "channel_id": "6b0882b78541f09ecbb49519"
+    }
+  },
+  "https://www.mmafighting.com/ufc/524259/renato-moicano-not-fighting-again-in-the-ufc-if-its-not-an-easy-fight-like-dan-hooker": {
+    "title": "Renato Moicano not fighting again in the UFC if it’s not an easy fight ‘like Dan Hooker’",
+    "published_at": "2026-12-02T21:00:00+00:00",
+    "status": "skipped",
+    "reason": "Minor commentary or conditional callout; no confirmed booking, retirement or event change.",
+    "assessed_at": "2026-12-02T21:54:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMXBNeWtlNGJyZnF2WGU0YWxzVHFlSTdxT09xbzhIcXh3YzBCQXVnWDVxeWsxS0h5RTI4eHFmRmM3OGlKaTBndVV2NXZoTEdZblRBb2J6WWdsVElsV2R4UEE3d1UzOFoyTjMtclJfejNKVTVZRDFQcmRxN2w?oc=5": {
+    "title": "UFC to close year with fourth CBS simulcast under new deal - Awful Announcing",
+    "published_at": "2026-12-02T20:39:30+00:00",
+    "status": "duplicate",
+    "reason": "Same UFC335 CBS simulcast programming already assessed; no distinct fight news.",
+    "assessed_at": "2026-12-02T21:54:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxORU1rak56Z0NpZjZUbW45NDU0UGlQeGZmQVpsWGp4VDVOMGpRcmFvX2NuQ1NNdzRqSnFySEdBTTNvaGJWa3F5X0FwV3FCMDdhLWM1SVdPangxUU9mVkV5OG5SSENxUWg3MUNQTzRfSUlBQ3lBM2J5amctVDZuWlZqYzdpRzhNejNocjhIWlV5X3AzTGxndXc?oc=5": {
+    "title": "UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title - Yahoo Sports",
+    "published_at": "2026-12-02T20:30:25+00:00",
+    "status": "duplicate",
+    "reason": "Same title-vacancy story assessed and reserved under news:zhumagulov-oktagon-vacates-title-2026-12-02",
+    "assessed_at": "2026-12-02T21:54:00Z",
+    "story_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02"
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGF0ejFadWtMbmgyREtLODJhblg4T2tfYU0zOHZHeS1hc3Zvbmt6Zk1IZWVYZmVJakRBV09nalNjTlYzbFVvNWZ5TDlkQUNVOG5pUFlvd2I5ZDlXczk4ekc1YkpnQ2tYMHBHUXVRMGczN0RheTdvamRxYjhLcXFsa3VPUHU1WFctNUNwWXdsYnBxUlhVZVh0NXlJbkRQODJYdHNVTndFSERSNGVNOU8yb05CakhRMzk3WnBNQnp1TFhabTZUSnc?oc=5": {
+    "title": "UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title - MMA Junkie",
+    "published_at": "2026-12-02T20:30:00+00:00",
+    "status": "duplicate",
+    "reason": "Same title-vacancy story assessed and reserved under news:zhumagulov-oktagon-vacates-title-2026-12-02",
+    "assessed_at": "2026-12-02T21:54:00Z",
+    "story_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQURPM1ZsT2NGUDlRTUtlOTk5Y1Z0WTVIZ0FSM2NkeFVfdVAtbG5MTThoZ2MzY3VOSkRGY0dXTk1XYkNmM2RidV9fN1loc3JjWXhuaGFSVEJXUHVXSzVlYmF6YTladElfN1YzUUxyM0swV2NzcDNvRXNnWlNoTjVIOHJmLXpIVndxX3ZTRg?oc=5": {
+    "title": "Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut - Yahoo",
+    "published_at": "2026-12-02T18:50:27+00:00",
+    "status": "duplicate",
+    "reason": "Syndicated reaction about existing debut booking already assessed.",
+    "assessed_at": "2026-12-02T21:54:00Z"
+  },
+  "_research_capabilities": {
+    "firecrawl": {
+      "status": "credits_exhausted",
+      "observed_at": "2026-12-02T21:54:00Z",
+      "reported": true,
+      "reset_at": "2026-12-03T10:46:29.865Z",
+      "fallback": "Available web search and direct source reads successfully used; publication not blocked."
+    }
   }
 }
