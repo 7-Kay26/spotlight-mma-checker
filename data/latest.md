@@ -1,55 +1,85 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-02T13:13:28.928740+00:00
+Checked: 2026-12-02T15:49:49.629060+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Video: Rewatch Israel Adesanya's first title win ahead of UFC Saudi Arabia - MMA Junkie
+## Alex Pereira Controls the Light Heavyweight Title Picture - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-02T13:01:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-02T15:45:45+00:00
 
-https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNjhxbU9JMHFvVXBqM2F1LWFaeEtKYW5SWXdlMlh2eGM5NFJrUnNXbFE2Sk1SYUM3M0JlTXdDVUx2Q3VvNG1DMm0yaFJPN2xZS242cFI5anFBMnlKZEpnY3RyM28tbUtQaGRTYUVZeEtEdVRmTC1ZNXN3VFlPS0RmeUZ3Q05LazNkQjNKbk1Mb20xeF9zNDJzenctT29TRGxrU2ViY2tfVFJabjBqbXBsdXlMVWlJUVpJRHVRWTVjTWtQYjhSVHNGSkZsM1JQVjNGUVlGdU1wQ1ZsNmh4cVp3QVRXTWR0TDM1WmdhYTRMYmlTUlk?oc=5
+https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDlvSXQ2REd1MDVYTGYtUkFzU1JDc2d1Q2lYNU9nQnI5RVVQNVFzSVBsdHRRa1RlekJMdC1mUHJRLUZvMloxeHRNZlU4ZWNSQjhiWXhwRWF0b3lfY29YbWRXU3libDhvN04tR1hhUXNQSjZjRE5LRzdheGF1d2ptU3BXNnphSEhvMmZmd0ZWM0E?oc=5
 
-> Video: Rewatch Israel Adesanya's first title win ahead of UFC Saudi Arabia MMA Junkie
-
-Status: needs verification
-
-## Morning Report | Alex Pereira expects light heavyweight title shot if he drops back down: ‘That’s actually in my contract’ - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-02T13:00:00+00:00
-
-https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQjJpaVVaTG9kX0prUnJRNnhPZjM0Sy04bWM4UlpXeDI3V25IbDV5amdRQlJUcVVpb3hBMkJ1NE5jR2F2Z3h4Z0s4MTJRdlpZeEpVNzhrRTQ4SEJMcGtueTB6UUUydTV5ZFJHWDhCQ1p5RTdKWEgya3lqd2JyMlE4dmllMXRYUXlBMnZXNV9HZlFOSmhWOHZCSTBQa1ZpSk05RWdvZFk3TE4xVGlyS2F3WW84UVNaazZPOWRmMGFFQWtRMlBheTdTZ183UkxpcUdMODF4WkI5Y2dGTVNVRTViakFvVEtGamNZYjVB?oc=5
-
-> Morning Report | Alex Pereira expects light heavyweight title shot if he drops back down: ‘That’s actually in my contract’ MMA Fighting
+> Alex Pereira Controls the Light Heavyweight Title Picture MMA Sucka
 
 Status: needs verification
 
-## Golden ticket! Alex Pereira says he has a title shot waiting for him win or lose after UFC 335
+## UFC 335 is headed to CBS — but with a catch
 
-Source: MMA Mania | Published: 2026-12-02T12:39:15+00:00
+Source: MMA Mania | Published: 2026-12-02T15:27:56+00:00
 
-https://www.mmamania.com/ufc-news/489360/golden-ticket-alex-pereira-says-he-has-a-title-shot-waiting-for-him-win-or-lose-after-ufc-335
+https://www.mmamania.com/ufc-on-cbs-paramount-broadcast-schedule/489372/ufc-335-headed-cbs-with-catch
 
-> Alex Pereira is in a good position coming into his UFC 335 fight with Sergei Pavlovich on December 12th. According to “Poatan,” he’s got a title shot waiting for him whether he wins or loses … it all just depends on what weight class he has to be in to collect it. Pereira moved up […]
-
-Status: needs verification
-
-## Golden ticket! Alex Pereira says he has a title shot waiting for him win or lose after UFC 335 - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-02T12:39:15+00:00
-
-https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3ZmMllNU0swbGdNVm9PaTNnT29obWJKazYyQnV3djRsZ3NSaVE5dlgwUVgwN2JBS2xvNUlkLVpmcEphbndxVGpIQ0QzVnAtY1htMkhvWmFzY0kwWE9VWDVDel9nVmdKWEhVMlktT0xLa1FFSWx2VnpKUXhRTWk4eDJETkd1UUJVN2hwNg?oc=5
-
-> Golden ticket! Alex Pereira says he has a title shot waiting for him win or lose after UFC 335 Yahoo Sports
+> Ultimate Fighting Championship (UFC) will roll out its next numbered event, UFC 335, on Sat., Dec. 12, 2026 at T-Mobile Arena in Las Vegas, Nevada. The fight card is topped by the “BMF” title fight between Charles Oliveira and Diego Lopes, with Alex Pereira vs. Sergei Pavlovich handling co-headlining duties. The entire lineup will air […]
 
 Status: needs verification
 
-## Mark Zuckerberg, who spars UFC champions and keeps a cage in his backyard, would give Bruce Lee a real fight, says Chael Sonnen, but the Facebook billionaire has a single flaw which will make him crumble against Lee's fabled 118 mph punch - Luxurylaunches
+## Israel Adesanya reveals he left City Kickboxing because coach told him to retire
 
-Source: Google News MMA discovery | Published: 2026-12-02T12:18:19+00:00
+Source: MMA Fighting | Published: 2026-12-02T15:06:59+00:00
 
-https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDZvYzItYUJ6ZU9ONElXeGg3aF8tY0taMFFFU3JRS19tRm95ZGw1cTl0TlFzSjZhbmYtY0RsV0JlRFNFOG1VbjhhTE5fdWRJSzJ6ay15OEJXenNXLVRfNGZZTzlCSTkwZWdIRGJaaHROQURyWDBkVE5ZazFBRVhpbzE4cEV6VmM?oc=5
+https://www.mmafighting.com/ufc/524213/israel-adesanya-reveals-he-left-city-kickboxing-because-coach-told-him-to-retire
 
-> Mark Zuckerberg, who spars UFC champions and keeps a cage in his backyard, would give Bruce Lee a real fight, says Chael Sonnen, but the Facebook billionaire has a single flaw which will make him crumble against Lee's fabled 118 mph punch Luxurylaunches
+> Israel Adesanya reached the point of no return with former coach Eugene Bareman. Following his recent loss to Joe Pyfer, Adesanya found himself at a crossroads, and according to comments he made on a UFC Journey video ahead of his upcoming fight with Shara “Bullet” Magomedov at UFC Saudi Arabia this Saturday, Bareman told him […]
+
+Status: needs verification
+
+## Israel Adesanya reveals he left City Kickboxing because coach told him to retire - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-02T15:06:59+00:00
+
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmpJRXJQUklrZnNvaS1MYndoX2tZSjdkbF8xdlBZV2J4YjlFaU45ZWl5NXItUGNiQ3BHbGs3VktSeHhfZGJVTEh6bHJYTWhETlhwbDBvSExyREhUSzBseElvVnJwdUdMNUt2LUthV2daTEhfQlJIYXhwZ1Z3QzBLQmVxXzNIYTd5UE1OVjQza29lUGswT255bFBZaERQU2diNW5iUl9pS3FaLUd6RkZYMEpQbXkxVVNaRHJj?oc=5
+
+> Israel Adesanya reveals he left City Kickboxing because coach told him to retire MMA Fighting
+
+Status: needs verification
+
+## Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger
+
+Source: MMA Fighting | Published: 2026-12-02T14:00:00+00:00
+
+https://www.mmafighting.com/ufc/524124/yaroslav-amosov-surprised-by-ian-machado-garry-booking-but-not-buying-ufc-punishing-recent-title-challenger
+
+> Yaroslav Amosov was as surprised as most that Ian Machado Garry was offered to face him at UFC Saudi Arabia. The two top welterweights battle in a five-round co-main event at Saturday’s UFC Fight Night event. The bout serves as Amosov’s third octagon appearance after a long run with Bellator, while Machado Garry makes a […]
+
+Status: needs verification
+
+## Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-02T14:00:00+00:00
+
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxQekJfa3VnN2RGTzdRRUpMMWExYll6em9OdWFqWmZzWnp3c1ZNNXoxX2NXa2htSnB5Zm9zZG5OcGdpdjZkMi1pa0laRmxCb2pTU0FSTmUxZUFfcFNMZE8xMnc3clQ2VzNSaFN6LTAzS19VRUpPWHBXcWRPQWlla3VldHJMT3JydzNTOVlCZHppQkdTLUV2czB3NnZnOXE1dTFPWVE5dFNZYS1aTGtETVNHTENfbk5qV0hXUWp5d1BtNmJoZkc5QzBYeEFkSFRkVUlEd3gxZ0pOQzhOTi01YWlv?oc=5
+
+> Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger MMA Fighting
+
+Status: needs verification
+
+## Alex Pereira claims his UFC contract has a clause that guarantees a title shot in one scenario - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-02T13:46:38+00:00
+
+https://news.google.com/rss/articles/CBMijgFBVV95cUxPVjExYUJGWG1SMXBGb00yWk5xZk5GbWcxRlVWcC1fenhwYU9QTlhhU1F0TE5UTHFVYXVXRldBbmdCLVFqbmVORmxzMkVsSThrV3V4aXJHRUdXelgtdFRmdlJSZnpGa054UEtfdFgyVV8zT2VKeV9pTGRMQ0VScGlOMXFrUnhvVnoxYWtIV0xn?oc=5
+
+> Alex Pereira claims his UFC contract has a clause that guarantees a title shot in one scenario Yahoo Sports
+
+Status: needs verification
+
+## Morning Report | Alex Pereira expects light heavyweight title shot if he drops back down: ‘That’s actually in my contract’
+
+Source: MMA Fighting | Published: 2026-12-02T13:00:00+00:00
+
+https://www.mmafighting.com/ufc/524088/morning-report-alex-pereira-expects-light-heavyweight-title-shot-if-he-drops-back-down-thats-actually-in-my-contract
+
+> Alex Pereira is certain he’s fighting for a UFC title one way or another in the near future. At the moment, “Poatan” is focused on becoming the first-ever UFC fighter to become champion in three divisions. Pereira won the middleweight title in just his 8th pro MMA fight with a late knockout over rival Israel […]
 
 Status: needs verification
