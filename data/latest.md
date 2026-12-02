@@ -1,45 +1,55 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-02T19:34:22.792074+00:00
+Checked: 2026-12-02T21:44:56.032415+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Paddy Pimblett Volunteers To Replace Shara Bullet Against Israel Adesanya at UFC Riyadh - MMA Sucka
+## Renato Moicano not fighting again in the UFC if it’s not an easy fight ‘like Dan Hooker’
 
-Source: Google News MMA discovery | Published: 2026-12-02T18:54:19+00:00
+Source: MMA Fighting | Published: 2026-12-02T21:00:00+00:00
 
-https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzV4eGRKVUF0SGR0VlROdk1DUEFnaFhJVXhVR0xyQjZkMU1nWk4zRm1NVnVnWWxES0VRM3lMVXJsTWlhbjFpMU8zNks2SE1zMWZMSk0zZEtrRHBNcU9RZ1hRaHB6dmVvVU9zczlSSzhETmlMSkR2UVVVd0UxVGZuV291SmhMbGRjVVdkNEZfYnIzaHdDRnhTbkp3aUE2a1pyWXR0ZlJnYU1Ja1daTmJkekk5S3c?oc=5
+https://www.mmafighting.com/ufc/524259/renato-moicano-not-fighting-again-in-the-ufc-if-its-not-an-easy-fight-like-dan-hooker
 
-> Paddy Pimblett Volunteers To Replace Shara Bullet Against Israel Adesanya at UFC Riyadh MMA Sucka
-
-Status: needs verification
-
-## Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-02T18:50:00+00:00
-
-https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX2M1elMyWEJjaW5DRzhsaTF4NlcwUF9TSW5fX2RscGlyOEhGNWJrMDZBQ09BM2VDeWZhdUVxMUsxWVdSTjVFRHRDRjc2cEY0clBlMWtFYVBxRkRLV2xnM24yN3pLNDFUSmZmNTVZdzdzVnpyZzhIVV96RmlmbWlJUkVzX3BjdW9Ldmh4UkVCSXFET3c2dFNId2NtSVhkTjBMc0trS2RIYW5WYWdmOGU5V1RpMC1HbzdaRWNxbG1KVkdsdzUwX2RvLVdzalpoZ2tHa01ZUmhpUQ?oc=5
-
-> Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut MMA Junkie
+> Renato Moicano might never come back to the octagon again to fight if it’s not against what he considers an easy opponent, especially Dan Hooker. A veteran of 21 octagon appearances over 12 years, including a short-notice shot at the UFC lightweight title, Moicano admits he “miscalculated” his most recent move in the UFC but […]
 
 Status: needs verification
 
-## UFC Riyadh: Pre-Event Facts: Former Bellator Champion Boasts Mammoth Win Record - MMA Sucka
+## UFC to close year with fourth CBS simulcast under new deal - Awful Announcing
 
-Source: Google News MMA discovery | Published: 2026-12-02T17:54:27+00:00
+Source: Google News MMA discovery | Published: 2026-12-02T20:39:30+00:00
 
-https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHFVWXBpeGItWmFUbUp4bjdLdHp2SHdNYmdWSVR3T3FKZjBqVkxEZ1ZOUW1heHU5amhFalk2eEpKazc1RGVhR0JEV3p2Nnl4Yzk4UndyWkZXNEtYTUI1Zmd2dDJUUEdGMzNnel9YSmtwTVVlNzVaR3VFMmpmNm1kR2RZeV9sb1VfZmJ0azBuWVFYYkZWNFB3ZXhBMTVkOU1XUlZER2I1RmQ4NEFSSDlfWi1oWk4?oc=5
+https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMXBNeWtlNGJyZnF2WGU0YWxzVHFlSTdxT09xbzhIcXh3YzBCQXVnWDVxeWsxS0h5RTI4eHFmRmM3OGlKaTBndVV2NXZoTEdZblRBb2J6WWdsVElsV2R4UEE3d1UzOFoyTjMtclJfejNKVTVZRDFQcmRxN2w?oc=5
 
-> UFC Riyadh: Pre-Event Facts: Former Bellator Champion Boasts Mammoth Win Record MMA Sucka
+> UFC to close year with fourth CBS simulcast under new deal Awful Announcing
 
 Status: needs verification
 
-## Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger - Yahoo Sports
+## UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2026-12-02T14:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-02T20:30:25+00:00
 
-https://news.google.com/rss/articles/CBMilAFBVV95cUxQQm1lMzJaZ0xrRTVOeE1JSEM2TmR4d3BUTFJKdEdFN2xwZ051TlY3U25jSW1ja3FqLTdqeHJZT0VtWFRSRkViQ2NmRFhJcVJoQ1h6Z1JaSTZmSDRvaUtNZUlIYS1nRzM5bzZfOW0xZEpHNVlYQ0NiYTNIVnNGMktael9jN0lIZTJyWWhnVjNBaTVTVFFf?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxORU1rak56Z0NpZjZUbW45NDU0UGlQeGZmQVpsWGp4VDVOMGpRcmFvX2NuQ1NNdzRqSnFySEdBTTNvaGJWa3F5X0FwV3FCMDdhLWM1SVdPangxUU9mVkV5OG5SSENxUWg3MUNQTzRfSUlBQ3lBM2J5amctVDZuWlZqYzdpRzhNejNocjhIWlV5X3AzTGxndXc?oc=5
 
-> Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger Yahoo Sports
+> UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title Yahoo Sports
+
+Status: needs verification
+
+## UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title - MMA Junkie
+
+Source: Google News MMA discovery | Published: 2026-12-02T20:30:00+00:00
+
+https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGF0ejFadWtMbmgyREtLODJhblg4T2tfYU0zOHZHeS1hc3Zvbmt6Zk1IZWVYZmVJakRBV09nalNjTlYzbFVvNWZ5TDlkQUNVOG5pUFlvd2I5ZDlXczk4ekc1YkpnQ2tYMHBHUXVRMGczN0RheTdvamRxYjhLcXFsa3VPUHU1WFctNUNwWXdsYnBxUlhVZVh0NXlJbkRQODJYdHNVTndFSERSNGVNOU8yb05CakhRMzk3WnBNQnp1TFhabTZUSnc?oc=5
+
+> UFC veteran Zhalgas Zhumagulov vacates OKATON MMA title MMA Junkie
+
+Status: needs verification
+
+## Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut - Yahoo
+
+Source: Google News MMA discovery | Published: 2026-12-02T18:50:27+00:00
+
+https://news.google.com/rss/articles/CBMijAFBVV95cUxPQURPM1ZsT2NGUDlRTUtlOTk5Y1Z0WTVIZ0FSM2NkeFVfdVAtbG5MTThoZ2MzY3VOSkRGY0dXTk1XYkNmM2RidV9fN1loc3JjWXhuaGFSVEJXUHVXSzVlYmF6YTladElfN1YzUUxyM0swV2NzcDNvRXNnWlNoTjVIOHJmLXpIVndxX3ZTRg?oc=5
+
+> Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut Yahoo
 
 Status: needs verification
