@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T23:55:48Z",
+    "checked_at": "2026-12-02T23:57:06Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-02T23:50:28.105264+00:00",
     "queue_count": 323,
     "assessed": 8,
-    "published": 0,
+    "published": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Manual collector refresh successful; 8 new candidates assessed. Dec3 all three slots rechecked scheduled/no errors. Corroborated attributed Shara withdrawal/Kopylov replacement extra-news reserved independently of slots. No repeated unchanged blockers."
+    "notes": "Manual collector refresh succeeded with no feed errors; 8 new candidates assessed. Attributed Shara withdrawal/Kopylov replacement additional news published and get_post confirmed sent/live link. All three Dec3 named slots remain independently reserved and rechecked scheduled; none due. No new blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1700,6 +1700,17 @@
           "buffer_post_id": "6b109337db5c55cc6afdb14b",
           "published_at": "2026-12-02T21:52:57.027Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128246061437227367"
+        },
+        {
+          "story_id": "shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
+          "source_key": "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
+          "status": "sent",
+          "content_type": "source_confirmed_news",
+          "scheduled_slot": null,
+          "consumes_slot": false,
+          "buffer_post_id": "6b10b0496842936700b2d383",
+          "published_at": "2026-12-02T23:56:58.814Z",
+          "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128277275011326310"
         }
       ],
       "scheduled_slots": {
@@ -1742,6 +1753,17 @@
           "buffer_post_id": "6b109337db5c55cc6afdb14b",
           "published_at": "2026-12-02T21:52:57.027Z",
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128246061437227367"
+        },
+        {
+          "story_id": "shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
+          "source_key": "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
+          "status": "sent",
+          "content_type": "source_confirmed_news",
+          "scheduled_slot": null,
+          "consumes_slot": false,
+          "buffer_post_id": "6b10b0496842936700b2d383",
+          "published_at": "2026-12-02T23:56:58.814Z",
+          "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128277275011326310"
         }
       ]
     }
@@ -4294,7 +4316,7 @@
   "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02": {
     "title": "RBC citing TASS sources: Shara withdraws, Kopylov replaces him vs Adesanya",
     "story_id": "shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
-    "status": "reserved",
+    "status": "sent",
     "content_type": "source_confirmed_news",
     "local_date": "2026-12-03",
     "scheduled_slot": null,
@@ -4345,10 +4367,17 @@
       "typography": "Existing licensed Anton oblique treatment; exact reference font identification remains unresolved, unchanged."
     },
     "publication": {
-      "status": "reserved",
+      "status": "sent",
       "route": "buffer",
-      "channel_id": "6b0882b78541f09ecbb49519"
-    }
+      "channel_id": "6b0882b78541f09ecbb49519",
+      "buffer_post_id": "6b10b0496842936700b2d383",
+      "sent_at": "2026-12-02T23:56:58.814Z",
+      "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128277275011326310",
+      "verified_at": "2026-12-02T23:57:06Z"
+    },
+    "buffer_post_id": "6b10b0496842936700b2d383",
+    "published_at": "2026-12-02T23:56:58.814Z",
+    "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128277275011326310"
   },
   "https://www.mmamania.com/latest-news/489415/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting": {
     "title": "UFC Dallas’ Yair Rodriguez opens up about ‘rough’ 21-month layoff — ‘My income is through fighting’",
@@ -4403,7 +4432,7 @@
     "title": "Adesanya's opponent withdraws just days out from UFC Saudi Arabia main event - 1News",
     "published_at": "2026-12-02T20:47:18+00:00",
     "status": "duplicate",
-    "reason": "Same corroborated title change assessed and reserved under news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
+    "reason": "Same corroborated withdrawal/replacement assessed and reserved under news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
     "assessed_at": "2026-12-02T23:55:48Z",
     "story_key": "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02"
   }
