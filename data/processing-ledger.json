@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T03:01:27Z",
+    "checked_at": "2026-12-03T04:20:27Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-03T02:06:33.758415+00:00",
-    "queue_age_minutes": 55,
-    "queue_count": 322,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-03T04:18:36.338968+00:00",
+    "queue_count": 323,
+    "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh and no unprocessed candidates. Dec3 three independent slots rechecked via Buffer get_post: scheduled, authorized X channel, no errors. Dec4 preparation window not open. No new actionable blocker."
+    "notes": "Manual collector refresh succeeded after stale threshold; no feed errors. Jones ambassador headline recycled from promotion welcome ~4weeks earlier; second headline adds no verified material fact beyond published vacancy. Dec3 all three slots rechecked scheduled on authorized X channel/no errors. Dec4 preparation window not open. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -361,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T02:06:33.758415+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47017013656"
+    "latest_collector_checked_at": "2026-12-03T04:18:36.338968+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47034248691"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -4457,5 +4456,26 @@
     "status": "duplicate",
     "reason": "Same reported withdrawal/replacement already published: Buffer 6b10b0496842936700b2d383; no new material change.",
     "assessed_at": "2026-12-03T02:06:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmVqUlVFMkhXdUNKUk1yb0MtbDQ3aU15dmtJbUM0X3Njc2dmb2RGOW54RURKZjV3ZWR1RmU3RkRNNVdsUlNBSmMxeDJtYnd3ZGZXSGtCUE1mUElMNFpLbFR2ZGN4SlNVSWlrZDdQZ2NhOW03NWlZMTdaMlJ3SEpWRHFKc0tSMXRVUlVtdFpIaVpVM0dvY2lxaDIzR0htclk5UVFUTzJoMnFGZTBxMUhIX1BBNjZRLVFsTVFn?oc=5": {
+    "title": "Jon Jones Named Ambassador For Royal Fighting Championship After UFC Retirement - NDTV Sports",
+    "published_at": "2026-12-03T03:59:02+00:00",
+    "status": "skipped_recycled",
+    "reason": "Ambassador role is not a new Dec3 announcement. Promotion's own LinkedIn welcome is about four weeks old; Ali Al-Qaisi original interview covered role six days ago; Petra Nov28 already covered Jones attending Dec4 RFC004. No new Jones fight booking. NDTV original blocked; verified older primary/reputable sources establish recycled premise.",
+    "sources": [
+      "https://jo.linkedin.com/company/rfc.rsg",
+      "https://mymmanews.com/ali-al-qaisi-discusses-jon-jones-being-an-ambassador-for-royal-fighting-championship/",
+      "https://org.petra.gov.jo/Include/InnerPage.jsp?ID=93378&lang=en&name=en_news"
+    ],
+    "assessed_at": "2026-12-03T04:20:27Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNk9SR1JMVWhGNnlRM2Vpb3FOQkhfb3BYdkJkSGdkcERTS2hxNGQyajNKd05qUVVaMS03TnlmSWh4Skc5VEtpX2syemRfMGdpbDQ0Y212RmNfa3hQbXEzbWg0Qk1id0ZaZjFjSG9ZS3F4ckFrYnpuMzJIRjlINDdaY2pXbFFqbWFf0gGOAUFVX3lxTE1Pb3BzeHZ6cUZPQnpneXNFSmZpd3cwZ3ZMUU81UnNKbWY1RVh5TzlCVTE0WmEwcXp6M1kxQUNONll4QXJ3UHhyQW1WWVJfZmtRVHJQaEpDb0dnXzJwd09Nb29qd215MWpFVVVJOVF5Qk1VdGFQSjRoUHQ0ci1ERFFXRkFFbERnQjRkX0Ftamc?oc=5": {
+    "title": "Former UFC fighter vacates Oktagon title - Sherdog",
+    "published_at": "2026-12-03T02:31:47+00:00",
+    "status": "assessed_no_new_verified_facts",
+    "reason": "Headline matches the already-published Zhumagulov vacancy news. Decoded Sherdog article and AMP are inaccessible; no distinct material development verified. Do not repost existing title-vacancy story; reassess only on changed content/new supported facts.",
+    "canonical_url": "https://www.sherdog.com/news/news/Former-UFC-fighter-vacates-Oktagon-title-203835",
+    "related_story_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02",
+    "assessed_at": "2026-12-03T04:20:27Z"
   }
 }
