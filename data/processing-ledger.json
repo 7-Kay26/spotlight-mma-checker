@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T07:00:27Z",
+    "checked_at": "2026-12-03T08:22:44Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-03T06:18:12.103879+00:00",
-    "queue_age_minutes": 42,
+    "queue_checked_at": "2026-12-03T08:21:40.474862+00:00",
     "queue_count": 325,
-    "assessed": 0,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh; no unprocessed candidates. Dec3 17/22 posts rechecked scheduled on authorized X channel/no errors. Dec4 11 draft remains held after further licensed-font research and equal-cap-height same-word review; no reservation/slot consumption or exact-font claim. Known typography issue unchanged."
+    "notes": "Manual collector refresh succeeded after stale threshold. Three new candidates excluded: speculative guest-meeting commentary, confirmed standalone grappling (article read; no MMA return), boxing weigh-in. Dec3 17/22 rechecked scheduled on authorized X channel/no errors. Dec4 11 draft remains held for known typography mismatch; no new slot consumption or repeated blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -361,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T06:18:12.103879+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47048978143"
+    "latest_collector_checked_at": "2026-12-03T08:21:40.474862+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47065766513"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -4611,5 +4610,28 @@
     "blocker": "Equal-scale master/candidate visual review still shows different letterforms/proportions. Current Anton oblique is not locked as a matching font. TEST DRAFT retained; no Buffer reservation or slot consumption until corrected.",
     "inspection": "Inward gaze: portrait RIGHT, left-aligned text and Spotlight|divider|UFC row LEFT. Facts/rights/caption checked. Final typography inspection failed; not publishable.",
     "comparison_local_path": "/tmp/rousey-font-review.png"
+  },
+  "https://www.mmamania.com/latest-news/489457/betrayal-sean-sharaf-links-up-with-gable-stevesons-coach-jon-jones-video": {
+    "title": "Betrayal? Sean Sharaf links up with Gable Steveson’s coach Jon Jones | Video",
+    "published_at": "2026-12-03T08:00:00+00:00",
+    "status": "skipped",
+    "reason": "Guest meeting/video and speculative betrayal framing, not confirmed coaching/team change or new bout.",
+    "assessed_at": "2026-12-03T08:22:44Z"
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tRG1HWkcxWG5wRHFzUmc3d1VRSUpWeUlSQnVtbHJidFdxbVkxYnhFbDV0bjg0R2xZOUItOWZTVVBzaWZ1enpqclNlNDJEQTF0Sk5r?oc=5": {
+    "title": "Ex UFC Champion Jose Aldo Confirms Next Opponent Just Two Months After a Draw in Grappling - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-03T07:42:53+00:00",
+    "status": "skipped",
+    "reason": "Decoded and read article: Aldo–Ronaldo Rodriguez is submission-only Hype FC grappling on Dec20 in Santiago, not an MMA return. No qualifying MMA booking; standalone grappling excluded consistently.",
+    "assessed_at": "2026-12-03T08:22:44Z",
+    "canonical_url": "https://twaslnews1.twaslnews.com/8736024/",
+    "source_attribution": "Syndicated EssentiallySports article quoting Aldo's Dec2 social post; no direct social/video platforms accessed."
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtRG91bW14UXFRVGhWU1pfSURqbGNiM0lFRmUxVE1FQlNlR3pGdmxKNzJPS0JqYWlBNFFGWXNMTmRKZjhZT21fS1poejJnU3ZpdkM3eUg0blVBakpqRjRwMVVSRFBzcWZtVkhfNHEwUUM?oc=5": {
+    "title": "Official Weigh-In Results | Zuffa Boxing 14 - UFC.com",
+    "published_at": "2026-12-03T06:00:00+00:00",
+    "status": "skipped",
+    "reason": "Routine boxing weigh-in results outside MMA editorial scope.",
+    "assessed_at": "2026-12-03T08:22:44Z"
   }
 }
