@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T08:53:01Z",
+    "checked_at": "2026-12-03T10:29:24Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-03T08:21:40.474862+00:00",
-    "queue_age_minutes": 31,
-    "queue_count": 325,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-03T10:28:56.899435+00:00",
+    "queue_count": 326,
+    "assessed": 1,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector; no unprocessed candidates. Dec3 17/22 Buffer posts rechecked scheduled on authorized X channel/no errors. Dec4 11 ready caption and photo draft remain held for unchanged typography mismatch; no reservation or consumed slot. No new actionable blocker."
+    "notes": "Manual collector refresh succeeded after stale threshold; one retrospective stat feature excluded from breaking news. Dec3 17/22 remain scheduled on authorized X channel/no errors. Dec4 11 draft held for unchanged typography mismatch; Dec4 17/22 outside 24-hour preparation window. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -361,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T08:21:40.474862+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47065766513"
+    "latest_collector_checked_at": "2026-12-03T10:28:56.899435+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47086441778"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -4634,5 +4633,12 @@
     "status": "skipped",
     "reason": "Routine boxing weigh-in results outside MMA editorial scope.",
     "assessed_at": "2026-12-03T08:22:44Z"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2tOSnJabmw1MnZyS3A2TzhJMHVwa1lnbUh0amNrdlNsazhxSHlMaFRPS25ULUlKTVg2Z2k3UmEyOV8yZ1FsLU1UaGkycEdxWjFPcUlXMlRycVhBUVM3MGdoVmU3eHZOc0h3VVJDRzhocUZ4c0hwZG5TTC1UamdRRFlqanR2R2dlY0hXVHY3RTFteFQ1LWZKU19VY014amJwWEZjWHFZdkFhbEZI?oc=5": {
+    "title": "Islam Makhachev Completes 11 Years Without a Defeat - MMA Sucka",
+    "published_at": "2026-12-03T04:42:10+00:00",
+    "status": "skipped_retrospective_feature",
+    "reason": "Retrospective undefeated-streak feature, not a fresh result, booking or newly confirmed event change. Do not treat its publication timestamp as an exact anniversary. Potential editorial lead only; any later use needs primary record/as-of verification and cleared photo.",
+    "assessed_at": "2026-12-03T10:29:24Z"
   }
 }
