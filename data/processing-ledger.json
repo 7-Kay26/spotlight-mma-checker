@@ -243,17 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T12:20:21Z",
+    "checked_at": "2026-12-03T13:36:56Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-03T10:28:56.899435+00:00",
-    "queue_age_minutes": 111,
-    "queue_count": 326,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-03T13:36:27.822947+00:00",
+    "queue_count": 327,
+    "assessed": 3,
     "published": 0,
-    "reconciled_sent": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector under two hours and no unprocessed candidates. Dec3 17slot verified sent with live X link;22 remains scheduled/no errors. Dec4 17slot advance-prepared with new verified technical topic and cleared photo, held for known typography mismatch;11 draft remains held. Neither draft consumes a slot. Additional Noto candidate rejected; no exact-font claim."
+    "notes": "Manual refresh succeeded with no feed errors. Three new candidates excluded as preferred-challenger commentary, boxing stream and older replacement uncertainty duplicate. Dec3 22slot rechecked scheduled on authorized X channel/no errors. Dec4 11/17 drafts held for unchanged typography issue;22 preparation window not open. No repeated blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -362,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T10:28:56.899435+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47086441778"
+    "latest_collector_checked_at": "2026-12-03T13:36:27.822947+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47117428646"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -4723,5 +4721,26 @@
     "is_ai_generated": false,
     "inspection": "Draft1600x900 inspected: authentic likeness/full head and chin, original orientation retained, text/masthead left-aligned in opposite column; TEST DRAFT conspicuous. Fact/rights and caption checked. Existing Anton letterforms still not matched to Vucenic; final production not approved.",
     "blocker": "Known typography mismatch unresolved. Do not schedule/publish or consume slot until visually matched licensed typography passes inspection."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82aXgyV3hSSVVZRUJNcDhiWVowVGpyUlR0RWg2UFV1cHBvT0lOdjNFb3dIVTk1ZWM3RFp3dHpvRlJJLXVzay1zZVRmZFhkWjV5WXdz?oc=5": {
+    "title": "Navajo Stirling Picks Ex-UFC Champion as the “Clear” Next Challenger for Teammate Carlos Ulberg’s LW Belt - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-03T12:37:51+00:00",
+    "status": "skipped",
+    "reason": "Teammate's preferred title challenger is opinion/speculation, not a confirmed title booking; do not infer fight from pick.",
+    "assessed_at": "2026-12-03T13:36:56Z"
+  },
+  "https://www.mmamania.com/boxing/489439/live-watch-daniel-dubois-vs-joseph-parker-kickoff-press-conference-video-stream": {
+    "title": "Live: Watch Daniel Dubois vs. Joseph Parker kickoff press conference video stream",
+    "published_at": "2026-12-03T11:00:00+00:00",
+    "status": "skipped",
+    "reason": "Boxing press-conference stream outside MMA editorial scope.",
+    "assessed_at": "2026-12-03T13:36:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc1d3NHY4VUE3TkNYaTRNRjlMUzIzcmV0amRKLXRDcEtyemNwcDdjdTJ0ZG4tOUZGVGg2YVM4RGNMYk9kbG5ReTM3RHlSdHRVMHJwaDdrb0dhLUgyVzh0bHR2MnpRaE1pVFR1aXR0ZnU4cEVBVnY4VG9jZzc0VG9vRDJDa0RyQXhBdld5bXltTnEyUGRGVUE?oc=5": {
+    "title": "Roman Kopylov Emerges as Potential Israel Adesanya Replacement as UFC Riyadh Main Event Faces Uncertainty - Yahoo Sports",
+    "published_at": "2026-12-02T21:03:57+00:00",
+    "status": "duplicate",
+    "reason": "Older potential-replacement/uncertainty coverage of the same source-confirmed reported replacement already published; no distinct material development.",
+    "assessed_at": "2026-12-03T13:36:56Z"
   }
 }
