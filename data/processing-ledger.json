@@ -243,15 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T15:58:55Z",
+    "checked_at": "2026-12-03T17:32:05Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-03T15:58:11.413925+00:00",
+    "queue_age_minutes": 94,
     "queue_count": 336,
-    "assessed": 18,
+    "assessed": 0,
     "published": 0,
+    "reconciled_sent": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector refreshed after stale threshold; transient GoogleNews503 recovered on immediate retry.18 candidates assessed: official withdrawal duplicates, previews/opinion, wrestling-only booking and speculative callout; no distinct qualifying MMA news. UFC primary update read directly confirms illness and existing replacement. Dec3 22slot remains scheduled/no errors. Dec4 11/17 drafts remain held for known typography mismatch;22 preparation window not open. No new actionable blocker."
+    "notes": "Dec3 GSP22slot get_post verified sent/live link; all three independent scheduled slots sent. Collector under two hours, no unprocessed candidates. Dec4 22slot advance-prepared as new verified Aldo fan debate with cleared photo, kept TEST DRAFT for known typography mismatch. All Dec4 drafts have captions/sources/assets and precise blocker; no reservation or slot consumption."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1694,12 +1696,14 @@
         },
         {
           "story_id": "gsp-penn-ufc94-top-control-2009",
-          "status": "scheduled",
+          "status": "sent",
           "content_type": "technique_analysis",
           "scheduled_slot": "22:00",
           "source_key": "editorial:gsp-penn-ufc94-top-control",
           "buffer_post_id": "6b1057610ee7ae8d055f4228",
-          "due_at": "2026-12-03T17:00:00.000Z"
+          "due_at": "2026-12-03T17:00:00.000Z",
+          "published_at": "2026-12-03T17:04:12.503Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128535785443938739"
         },
         {
           "story_id": "zhumagulov-oktagon-vacates-title-2026-12-02",
@@ -1750,13 +1754,16 @@
           "verified_at": "2026-12-03T12:20:21Z"
         },
         "22:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:gsp-penn-ufc94-top-control",
           "story_id": "gsp-penn-ufc94-top-control-2009",
           "due_at": "2026-12-03T17:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/5f92aace383902e197501f79f9765f88b01fd7c1/assets/posters/gsp-ufc94-top-control-study.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b1057610ee7ae8d055f4228"
+          "buffer_post_id": "6b1057610ee7ae8d055f4228",
+          "published_at": "2026-12-03T17:04:12.503Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128535785443938739",
+          "verified_at": "2026-12-03T17:32:05Z"
         }
       },
       "additional_news": [
@@ -1803,6 +1810,14 @@
           "consumes_slot": false,
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png"
+        },
+        "22:00": {
+          "status": "held_typography",
+          "source_key": "editorial:aldo-edgar-ufc156-distance-fan-debate",
+          "due_at": "2026-12-04T17:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png"
         }
       }
     }
@@ -4244,7 +4259,7 @@
     "story_id": "gsp-penn-ufc94-top-control-2009",
     "content_type": "technique_analysis",
     "topic": "Top control versus posturing to strike; escape-space tradeoff using UFC94 historical example",
-    "status": "scheduled",
+    "status": "sent",
     "local_publication_date": "2026-12-03",
     "scheduled_slot": "22:00",
     "due_at": "2026-12-03T17:00:00.000Z",
@@ -4264,7 +4279,10 @@
     "is_ai_generated": false,
     "inspection": "Final1600x900 inspected; original likeness/orientation preserved, inward-looking portraitleft, full head/chin. Logo checksum verified. Text/logo-row aligned. Practical licensed Anton oblique template, no exact unidentified raster font claim. Distinct from GSP jab/takedown and Bisping finish topics. Historical corner stoppage after4rounds; posture/escape tradeoff presented as analysis, not invented fighter quote.",
     "reserved_at": "2026-12-02T17:37:00Z",
-    "buffer_post_id": "6b1057610ee7ae8d055f4228"
+    "buffer_post_id": "6b1057610ee7ae8d055f4228",
+    "published_at": "2026-12-03T17:04:12.503Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2128535785443938739",
+    "last_verified_at": "2026-12-03T17:32:05Z"
   },
   "https://www.mmafighting.com/rizin/524220/brutal-reminder-pros-react-to-tragic-death-of-sho-sekihara": {
     "title": "‘Brutal reminder’: Pros react to tragic death of Sho Sekihara",
@@ -4908,5 +4926,46 @@
     "assessed_at": "2026-12-03T15:58:55Z",
     "related_story_key": "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
     "verification_source": "https://www.ufc.com/news/updates-ufc-saudi-arabia"
+  },
+  "editorial:aldo-edgar-ufc156-distance-fan-debate": {
+    "story_id": "aldo-edgar-ufc156-distance-fan-debate-2013",
+    "content_type": "fan_debate",
+    "topic": "Against prime Aldo: jab pressure versus takedown feints to close distance; UFC156 historical example",
+    "status": "held_typography",
+    "local_publication_date": "2026-12-04",
+    "intended_slot": "22:00",
+    "due_at": "2026-12-04T17:00:00Z",
+    "consumes_slot": false,
+    "buffer_post_id": null,
+    "prepared_at": "2026-12-03T17:32:05Z",
+    "caption": "🥊 MMA HISTORY • FAN DEBATE\nAldo beat Edgar by unanimous decision at UFC 156 (Feb 2, 2013).\nhttps://www.ufc.com/news/viva-brasil-ufc-156-main-card-results\n#UFC #MMA\nAgainst prime Aldo: pressure behind the jab or use takedown feints?",
+    "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
+    "sources": [
+      "https://www.ufc.com/news/viva-brasil-ufc-156-main-card-results",
+      "https://www.ufc.com/event/ufc-156",
+      "https://www.ufc.com/news/ufc-156-post-fight-presser-and-bonus-recap"
+    ],
+    "verified_facts": {
+      "date": "2013-02-02",
+      "event": "UFC156",
+      "result": "Aldo unanimous decision over Frankie Edgar after five rounds",
+      "context": "Official recap describes Aldo evading offense and answering pressure, takedown defense plus immediate returns to feet. Final question is labeled fan analysis, not a booking or factual prediction."
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Aldo_(30_de_dezembro_de_2010)_(cropped).jpg",
+      "author": "Maddox / crop by Beastpack",
+      "rights": "CC BY3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/9f83bb68ac4690c7532ad017d59fe3a66e5621c7/assets/photos/aldo-2010-ccby3-cutout.png",
+      "verified_at": "2026-12-01T13:23:30Z"
+    },
+    "image_edits": [
+      "reuse cleared real-photo segmentation/grayscale",
+      "proportional head-and-shoulders crop/resize",
+      "exact original publisher logo and UFC identifier plus text composition"
+    ],
+    "is_ai_generated": false,
+    "inspection": "1600x900 TEST DRAFT inspected; original authentic portrait/no mirroring, text/logo row left-aligned, historical date and FAN DEBATE conspicuous; no official booking implied. Typography remains unmatched to Vucenic master, so not publishable.",
+    "blocker": "Known typography mismatch unresolved; no Buffer reservation/consumed slot until corrected and final inspection passes."
   }
 }
