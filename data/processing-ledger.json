@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T04:40:32Z",
+    "checked_at": "2026-12-03T06:20:59Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-03T04:18:36.338968+00:00",
-    "queue_age_minutes": 22,
-    "queue_count": 323,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-03T06:18:12.103879+00:00",
+    "queue_count": 325,
+    "assessed": 3,
     "published": 0,
+    "reconciled_sent": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh; no unprocessed candidates. Dec3 all three named slots rechecked scheduled on authorized X channel, no errors. Dec4 preparation window not open. No new actionable blocker."
+    "notes": "Dec3 11slot verified sent/live link.17/22 remain scheduled. Manual refresh succeeded; three new candidates excluded as opinion/callout/duplicate. Dec4 11slot advance-prepared with verified history and cleared photo but held after typography inspection, no reservation or consumed slot. Known typography issue persists."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -361,8 +361,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T04:18:36.338968+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47034248691"
+    "latest_collector_checked_at": "2026-12-03T06:18:12.103879+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47048978143"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -1666,12 +1666,14 @@
       "posts": [
         {
           "story_id": "franklin-ufc99-footwork-debate-2009",
-          "status": "scheduled",
+          "status": "sent",
           "content_type": "fan_debate",
           "scheduled_slot": "11:00",
           "source_key": "editorial:franklin-ufc99-footwork-debate",
           "buffer_post_id": "6b0fcb41ed720a9923e54135",
-          "due_at": "2026-12-03T06:00:00.000Z"
+          "due_at": "2026-12-03T06:00:00.000Z",
+          "published_at": "2026-12-03T06:00:24.563Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128368735022887044"
         },
         {
           "story_id": "johnson-horiguchi-ufc186-last-second-2015",
@@ -1716,13 +1718,16 @@
       ],
       "scheduled_slots": {
         "11:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:franklin-ufc99-footwork-debate",
           "story_id": "franklin-ufc99-footwork-debate-2009",
           "due_at": "2026-12-03T06:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/dfa124d35951fa5a2bf5487f3058a35cec99f727/assets/posters/franklin-ufc99-footwork-debate.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b0fcb41ed720a9923e54135"
+          "buffer_post_id": "6b0fcb41ed720a9923e54135",
+          "published_at": "2026-12-03T06:00:24.563Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128368735022887044",
+          "verified_at": "2026-12-03T06:20:59Z"
         },
         "17:00": {
           "status": "scheduled",
@@ -1767,6 +1772,20 @@
           "live_x_link": "https://twitter.com/SpotlightEncoun/status/2128277275011326310"
         }
       ]
+    },
+    "2026-12-04": {
+      "timezone": "Asia/Karachi",
+      "posts": [],
+      "scheduled_slots": {
+        "11:00": {
+          "status": "held_typography",
+          "source_key": "editorial:rousey-tate-ufc168-first-later-rounds",
+          "due_at": "2026-12-04T06:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png"
+        }
+      }
     }
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjlOQk56bUdLS0tmcl9NNWs1d2w1R3JJMzZHTElmQjg4eTVCbXl5WnIyWGdqS3F3dFRlWVl5NlhpSERjT09uVGRPSDJ2WU9DVzF4dmNSa1lnNFRrcjA1aHMwWmRxc1NlZlUydmVnQnRZX25xbC1tdjBWTGJOQ0ozcnJfME43OFpiTHpDVEtyYlByVnhTY1o1T1lOLWhrQQ?oc=5": {
@@ -2479,6 +2498,12 @@
       "source": "https://github.com/google/fonts/tree/main/ofl/robotocondensed",
       "result": "Rendered beside equal-height master lettering; materially wider, does not meet matching letter-shape/proportion requirement. Rejected for house-font lock.",
       "local_preview": "/tmp/compare-new.png"
+    },
+    "latest_review": {
+      "checked_at": "2026-12-03T06:20:59Z",
+      "story_key": "editorial:rousey-tate-ufc168-first-later-rounds",
+      "result": "Visibly different after side-by-side comparison; draft held, no font-lock or exact-match claim.",
+      "comparison": "/tmp/rousey-font-review.png"
     }
   },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkRfcS1VTXY3ZWVqeUl2WkZFWnZJV0hudjQ1dUlpTlZLSGN4VU1QcERHTG1DSFJvcEZoUFgzcDdqbnZ0elUxUEVmcXlxZ284a1BMUW5lc3BBNjJEenR3UjRqQzV5RE96N1A4c0xtYnoxcE1RLVFlOEs1clZQOGNPUmZQVEt0MW16aE5XQTl2MFVkcnU1ZDZhd0JvNGhQUVk?oc=5": {
@@ -3968,7 +3993,7 @@
     "story_id": "franklin-ufc99-footwork-debate-2009",
     "content_type": "fan_debate",
     "topic": "Defensive movement creates space but retreat can concede position; circle out versus plant to counter",
-    "status": "scheduled",
+    "status": "sent",
     "local_publication_date": "2026-12-03",
     "scheduled_slot": "11:00",
     "due_at": "2026-12-03T06:00:00.000Z",
@@ -3987,7 +4012,10 @@
     "is_ai_generated": false,
     "inspection": "Final1600x900 inspected. Photo looks inward fromright, original real face preserved, no mirroring or reconstruction. Text and exact original-logo/divider/UFC row left aligned. Prominent MMA HISTORY/FAN DEBATE; historical UFC99June13,2009. Anton practical licensed oblique template consistent recent accepted layout; not claimed exact unidentified raster font. Distinct from UFC147 recovery topic and Liddell offensive cage-cutting question.",
     "reserved_at": "2026-12-02T07:39:00Z",
-    "buffer_post_id": "6b0fcb41ed720a9923e54135"
+    "buffer_post_id": "6b0fcb41ed720a9923e54135",
+    "published_at": "2026-12-03T06:00:24.563Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2128368735022887044",
+    "last_verified_at": "2026-12-03T06:20:59Z"
   },
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EaUxNMG5SUUktMWY5Qi04eWdCUEh3eXdsVEJvNWUtUjBSOTVFSXdJeVc0MjhLTUlFMDhmbkFqUUMyZE9fUHc0VXdXcFctUWVyZm9F?oc=5": {
     "title": "Ian Garry Calls UFC 336 Title Fight “Fake” Ahead of His Own Bout With Dangerous Former Champ - شبكة تواصل الإخبارية",
@@ -4478,5 +4506,72 @@
     "canonical_url": "https://www.sherdog.com/news/news/Former-UFC-fighter-vacates-Oktagon-title-203835",
     "related_story_key": "news:zhumagulov-oktagon-vacates-title-2026-12-02",
     "assessed_at": "2026-12-03T04:20:27Z"
+  },
+  "https://www.mmamania.com/ufc-news/489436/200-pound-paddy-pimblett-offers-to-step-up-as-shara-magomedov-injury-rumors-swirl-gotta-make-185-by-friday": {
+    "title": "200-pound Paddy Pimblett offers to step up as Shara Magomedov injury rumors swirl: ‘Gotta make 185 by Friday’",
+    "published_at": "2026-12-03T04:59:00+00:00",
+    "status": "skipped",
+    "reason": "Recycled conditional volunteer/callout, no booked Pimblett replacement; do not infer booking.",
+    "assessed_at": "2026-12-03T06:20:59Z"
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtLXBJRjE3ZzVyOTNLMUNFQk9qYXM5N29wdnFsOW1SWWtueldOR1ZqMVVNTnpZU1NseHlpZzVmV280dDA5ZW1wQWxfaHY4eTBUdE13?oc=5": {
+    "title": "UFC Riyadh Reportedly Books Israel Adesanya vs. Roman Kopylov to Save Main Event After Shara Bullet’s Unexpected Pullout - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-03T04:51:45+00:00",
+    "status": "duplicate",
+    "reason": "Already-published source-confirmed withdrawal/replacement story; no new distinct verified fact.",
+    "assessed_at": "2026-12-03T06:20:59Z"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzNZeGFmM1pxekdJc0t3eU1uYVltU3B6UHYya0JRcGk5UkNONWY5ZFZpYk5TVEFtRDcteWRHbE11R0lLM1BjVFVMX0l0TzBlanhfR0ZhZ09kcGtucXRpYWNMSVZ6c2tmNDdISUJSR2ViQkN4b3JVbk5zUmYzeWR6ajdlbmwxZzhGbWp0Zm9IZFFNWVc1NzZqNg?oc=5": {
+    "title": "Five Men’s Bantamweight Prospects the UFC Should Sign in 2027 - Combat Press",
+    "published_at": "2026-12-03T04:27:00+00:00",
+    "status": "skipped",
+    "reason": "Prospect-signing wish list/opinion, not an actual contract or booking.",
+    "assessed_at": "2026-12-03T06:20:59Z"
+  },
+  "editorial:rousey-tate-ufc168-first-later-rounds": {
+    "story_id": "rousey-tate-ufc168-first-later-rounds-2013",
+    "content_type": "mma_history",
+    "topic": "First professional Rousey fight past round one; third-round armbar against Tate",
+    "status": "held_typography",
+    "local_publication_date": "2026-12-04",
+    "intended_slot": "11:00",
+    "due_at": "2026-12-04T06:00:00Z",
+    "consumes_slot": false,
+    "buffer_post_id": null,
+    "prepared_at": "2026-12-03T06:20:59Z",
+    "caption": "🥋 MMA HISTORY: Rousey’s first pro fight past round one ended with Tate tapping to an armbar at 0:58 of R3, UFC 168 (Dec 28, 2013).\nhttps://www.ufc.com/news/ronda-2-miesha-0-168-main-card\n#UFC #MMA\nWas avoiding the clinch Tate’s best chance?",
+    "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
+    "sources": [
+      "https://www.ufc.com/news/ronda-2-miesha-0-168-main-card",
+      "https://www.ufc.com/index.php/event/ufc-168"
+    ],
+    "verified_facts": {
+      "event_date": "2013-12-28",
+      "opponent": "Miesha Tate",
+      "result": "Rousey armbar submission, round3 0:58",
+      "significance": "First pro fight past round one, after seven first-round finishes in seven professional fights"
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Ronda_Rousey_retouch.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ronda_Rousey_retouch.jpg",
+      "creators": [
+        "PedroGaytan",
+        "Jdcollins13"
+      ],
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit_required": true,
+      "notes": "Photo reusable with credit, license link and modifications notice. Do not imply endorsement."
+    },
+    "image_edits": [
+      "existing cleared real-photo background removal/grayscale",
+      "proportional head-and-shoulders crop and resize",
+      "unchanged original photo orientation",
+      "exact original logo and text composite"
+    ],
+    "is_ai_generated": false,
+    "blocker": "Equal-scale master/candidate visual review still shows different letterforms/proportions. Current Anton oblique is not locked as a matching font. TEST DRAFT retained; no Buffer reservation or slot consumption until corrected.",
+    "inspection": "Inward gaze: portrait RIGHT, left-aligned text and Spotlight|divider|UFC row LEFT. Facts/rights/caption checked. Final typography inspection failed; not publishable.",
+    "comparison_local_path": "/tmp/rousey-font-review.png"
   }
 }
