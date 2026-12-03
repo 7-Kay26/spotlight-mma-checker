@@ -243,16 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T06:20:59Z",
+    "checked_at": "2026-12-03T07:00:27Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-03T06:18:12.103879+00:00",
+    "queue_age_minutes": 42,
     "queue_count": 325,
-    "assessed": 3,
+    "assessed": 0,
     "published": 0,
-    "reconciled_sent": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Dec3 11slot verified sent/live link.17/22 remain scheduled. Manual refresh succeeded; three new candidates excluded as opinion/callout/duplicate. Dec4 11slot advance-prepared with verified history and cleared photo but held after typography inspection, no reservation or consumed slot. Known typography issue persists."
+    "notes": "Collector fresh; no unprocessed candidates. Dec3 17/22 posts rechecked scheduled on authorized X channel/no errors. Dec4 11 draft remains held after further licensed-font research and equal-cap-height same-word review; no reservation/slot consumption or exact-font claim. Known typography issue unchanged."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -2504,6 +2504,44 @@
       "story_key": "editorial:rousey-tate-ufc168-first-later-rounds",
       "result": "Visibly different after side-by-side comparison; draft held, no font-lock or exact-match claim.",
       "comparison": "/tmp/rousey-font-review.png"
+    },
+    "latest_search": {
+      "checked_at": "2026-12-03T07:00:27Z",
+      "provider": "Adobe Fonts",
+      "skill": "adobe-fonts",
+      "catalog_query": {
+        "weight": "heavy",
+        "width": "condensed",
+        "slant": "italic",
+        "results": 70
+      },
+      "additional_queries": [
+        "Oswald",
+        "Impact"
+      ],
+      "observed_comparison": {
+        "method": "Same word JORDAN rendered at equal cap height; proportional size normalization only, no horizontal glyph stretching. Master crop compared to licensed candidate fonts.",
+        "candidates": [
+          "Anton Regular with fixed oblique",
+          "Roboto Condensed Black Italic",
+          "Barlow Condensed ExtraBold Italic",
+          "Archivo ExtraCondensed Black Italic (native wght900/wdth62)",
+          "Archivo Condensed Black Italic (native wght900/wdth75)",
+          "Archivo ExtraCondensed ExtraBold Italic (native wght800/wdth62)",
+          "Oswald Bold with fixed oblique (native wght700)",
+          "Barlow Condensed Black Italic"
+        ],
+        "result": "None established as a sufficiently close full letterform/proportion match. Exact master source not identified. No font locked or new poster submitted.",
+        "review_asset_path": "assets/brand/typography-review-2026-12-03.png",
+        "local_review_path": "/tmp/font-matrix.png"
+      },
+      "candidate_files": {
+        "archivo": "/tmp/archivo-Archivo-Italic[wdth,wght].ttf",
+        "archivo_license": "/tmp/archivo-OFL.txt",
+        "oswald": "/tmp/oswald-Oswald[wght].ttf",
+        "barlow_black": "/tmp/barlowcondensed-BarlowCondensed-BlackItalic.ttf"
+      },
+      "notes": "Catalog tool returned actual families/styles. Archive local candidates for further assessment; do not substitute them as approved without visual validation."
     }
   },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkRfcS1VTXY3ZWVqeUl2WkZFWnZJV0hudjQ1dUlpTlZLSGN4VU1QcERHTG1DSFJvcEZoUFgzcDdqbnZ0elUxUEVmcXlxZ284a1BMUW5lc3BBNjJEenR3UjRqQzV5RE96N1A4c0xtYnoxcE1RLVFlOEs1clZQOGNPUmZQVEt0MW16aE5XQTl2MFVkcnU1ZDZhd0JvNGhQUVk?oc=5": {
