@@ -243,15 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T04:20:27Z",
+    "checked_at": "2026-12-03T04:40:32Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-03T04:18:36.338968+00:00",
+    "queue_age_minutes": 22,
     "queue_count": 323,
-    "assessed": 2,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Manual collector refresh succeeded after stale threshold; no feed errors. Jones ambassador headline recycled from promotion welcome ~4weeks earlier; second headline adds no verified material fact beyond published vacancy. Dec3 all three slots rechecked scheduled on authorized X channel/no errors. Dec4 preparation window not open. No new actionable blocker."
+    "notes": "Collector fresh; no unprocessed candidates. Dec3 all three named slots rechecked scheduled on authorized X channel, no errors. Dec4 preparation window not open. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
