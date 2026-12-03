@@ -243,15 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T13:36:56Z",
+    "checked_at": "2026-12-03T13:48:14Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-03T13:36:27.822947+00:00",
+    "queue_age_minutes": 12,
     "queue_count": 327,
-    "assessed": 3,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Manual refresh succeeded with no feed errors. Three new candidates excluded as preferred-challenger commentary, boxing stream and older replacement uncertainty duplicate. Dec3 22slot rechecked scheduled on authorized X channel/no errors. Dec4 11/17 drafts held for unchanged typography issue;22 preparation window not open. No repeated blocker alert."
+    "notes": "Collector fresh; no unprocessed candidates. Dec3 22slot verified scheduled on authorized X channel/no errors. Dec4 11/17 drafts remain held for unchanged typography issue;22 preparation window not open. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
