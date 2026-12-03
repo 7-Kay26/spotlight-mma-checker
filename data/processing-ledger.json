@@ -243,16 +243,17 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T11:07:22Z",
+    "checked_at": "2026-12-03T12:20:21Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-03T10:28:56.899435+00:00",
-    "queue_age_minutes": 38,
+    "queue_age_minutes": 111,
     "queue_count": 326,
     "assessed": 0,
     "published": 0,
+    "reconciled_sent": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector; no unprocessed candidates. Dec3 17/22 Buffer posts verified scheduled on authorized X channel/no errors. Dec4 11 draft remains held for unchanged typography mismatch; Dec4 17/22 outside 24-hour preparation window. No new actionable blocker."
+    "notes": "Collector under two hours and no unprocessed candidates. Dec3 17slot verified sent with live X link;22 remains scheduled/no errors. Dec4 17slot advance-prepared with new verified technical topic and cleared photo, held for known typography mismatch;11 draft remains held. Neither draft consumes a slot. Additional Noto candidate rejected; no exact-font claim."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1677,12 +1678,14 @@
         },
         {
           "story_id": "johnson-horiguchi-ufc186-last-second-2015",
-          "status": "scheduled",
+          "status": "sent",
           "content_type": "mma_history",
           "scheduled_slot": "17:00",
           "source_key": "editorial:johnson-horiguchi-ufc186-last-second",
           "buffer_post_id": "6b1019cfaca318e85e6b5999",
-          "due_at": "2026-12-03T12:00:00.000Z"
+          "due_at": "2026-12-03T12:00:00.000Z",
+          "published_at": "2026-12-03T12:02:44.563Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128459919162560994"
         },
         {
           "story_id": "gsp-penn-ufc94-top-control-2009",
@@ -1730,13 +1733,16 @@
           "verified_at": "2026-12-03T06:20:59Z"
         },
         "17:00": {
-          "status": "scheduled",
+          "status": "sent",
           "source_key": "editorial:johnson-horiguchi-ufc186-last-second",
           "story_id": "johnson-horiguchi-ufc186-last-second-2015",
           "due_at": "2026-12-03T12:00:00.000Z",
           "poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/7e4efe5611ce6cab46f4555a981a32e71bde6679/assets/posters/johnson-ufc186-last-second-history.png",
           "consumes_slot": true,
-          "buffer_post_id": "6b1019cfaca318e85e6b5999"
+          "buffer_post_id": "6b1019cfaca318e85e6b5999",
+          "published_at": "2026-12-03T12:02:44.563Z",
+          "live_x_link": "https://x.com/1686041620247199744/status/2128459919162560994",
+          "verified_at": "2026-12-03T12:20:21Z"
         },
         "22:00": {
           "status": "scheduled",
@@ -1784,6 +1790,14 @@
           "consumes_slot": false,
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png"
+        },
+        "17:00": {
+          "status": "held_typography",
+          "source_key": "editorial:hughes-penn-ufc63-crucifix-study",
+          "due_at": "2026-12-04T12:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png"
         }
       }
     }
@@ -2542,6 +2556,30 @@
         "barlow_black": "/tmp/barlowcondensed-BarlowCondensed-BlackItalic.ttf"
       },
       "notes": "Catalog tool returned actual families/styles. Archive local candidates for further assessment; do not substitute them as approved without visual validation."
+    },
+    "latest_additional_candidate": {
+      "checked_at": "2026-12-03T12:20:21Z",
+      "family": "Noto Sans Display",
+      "style": "Black/ExtraBold Italic with native width axis",
+      "source": "https://github.com/google/fonts/tree/main/ofl/notosansdisplay",
+      "local_file": "/tmp/NotoSansDisplay-Italic[wdth,wght].ttf",
+      "license": "SIL OFL per Google Fonts family",
+      "tested_native_axes": [
+        {
+          "wght": 900,
+          "wdth": 62.5
+        },
+        {
+          "wght": 900,
+          "wdth": 70
+        },
+        {
+          "wght": 850,
+          "wdth": 62.5
+        }
+      ],
+      "review": "Same word JORDAN equal overall glyph-height comparison; clearly different J baseline/terminal and proportions. Rejected; no font lock or publication.",
+      "comparison_local_path": "/tmp/noto-review.png"
     }
   },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkRfcS1VTXY3ZWVqeUl2WkZFWnZJV0hudjQ1dUlpTlZLSGN4VU1QcERHTG1DSFJvcEZoUFgzcDdqbnZ0elUxUEVmcXlxZ284a1BMUW5lc3BBNjJEenR3UjRqQzV5RE96N1A4c0xtYnoxcE1RLVFlOEs1clZQOGNPUmZQVEt0MW16aE5XQTl2MFVkcnU1ZDZhd0JvNGhQUVk?oc=5": {
@@ -4086,7 +4124,7 @@
     "story_id": "johnson-horiguchi-ufc186-last-second-2015",
     "content_type": "mma_history",
     "topic": "Last-second armbar against Horiguchi and late-lead position/finish tradeoff",
-    "status": "scheduled",
+    "status": "sent",
     "scheduled_slot": "17:00",
     "due_at": "2026-12-03T12:00:00.000Z",
     "local_publication_date": "2026-12-03",
@@ -4106,7 +4144,10 @@
     "is_ai_generated": false,
     "inspection": "1600x900 final inspected; original likeness/orientation retained, full head/chin, no generated details. Logo checksum verified; Spotlight/divider/UFC row aligned with text edge. Historical event/date/time verified, no current-record claim. Practical licensed Anton oblique template, no claim exact raster font identified. Distinct event and question from Nov30 Johnson/Borg suplex post.",
     "reserved_at": "2026-12-02T13:15:00Z",
-    "buffer_post_id": "6b1019cfaca318e85e6b5999"
+    "buffer_post_id": "6b1019cfaca318e85e6b5999",
+    "published_at": "2026-12-03T12:02:44.563Z",
+    "live_x_link": "https://x.com/1686041620247199744/status/2128459919162560994",
+    "last_verified_at": "2026-12-03T12:20:21Z"
   },
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNjhxbU9JMHFvVXBqM2F1LWFaeEtKYW5SWXdlMlh2eGM5NFJrUnNXbFE2Sk1SYUM3M0JlTXdDVUx2Q3VvNG1DMm0yaFJPN2xZS242cFI5anFBMnlKZEpnY3RyM28tbUtQaGRTYUVZeEtEdVRmTC1ZNXN3VFlPS0RmeUZ3Q05LazNkQjNKbk1Mb20xeF9zNDJzenctT29TRGxrU2ViY2tfVFJabjBqbXBsdXlMVWlJUVpJRHVRWTVjTWtQYjhSVHNGSkZsM1JQVjNGUVlGdU1wQ1ZsNmh4cVp3QVRXTWR0TDM1WmdhYTRMYmlTUlk?oc=5": {
     "title": "Video: Rewatch Israel Adesanya's first title win ahead of UFC Saudi Arabia - MMA Junkie",
@@ -4641,5 +4682,46 @@
     "status": "skipped_retrospective_feature",
     "reason": "Retrospective undefeated-streak feature, not a fresh result, booking or newly confirmed event change. Do not treat its publication timestamp as an exact anniversary. Potential editorial lead only; any later use needs primary record/as-of verification and cleared photo.",
     "assessed_at": "2026-12-03T10:29:24Z"
+  },
+  "editorial:hughes-penn-ufc63-crucifix-study": {
+    "story_id": "hughes-penn-ufc63-crucifix-study-2006",
+    "content_type": "technique_analysis",
+    "topic": "Crucifix arm control versus mobility/adjustment against a flexible defender; historical Hughes-Penn2 example",
+    "status": "held_typography",
+    "local_publication_date": "2026-12-04",
+    "intended_slot": "17:00",
+    "due_at": "2026-12-04T12:00:00Z",
+    "consumes_slot": false,
+    "buffer_post_id": null,
+    "prepared_at": "2026-12-03T12:20:21Z",
+    "caption": "🤼 MMA HISTORY • STYLE STUDY\nHughes finished Penn from a mounted crucifix at UFC 63 (2006).\nhttps://www.ufc.com/news/dynamic-dozen-ufc-trilogies-part-2\n#UFC #MMA\nAgainst a flexible defender: pin both arms or stay mobile to adjust?",
+    "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
+    "sources": [
+      "https://www.ufc.com/news/dynamic-dozen-ufc-trilogies-part-2",
+      "https://www.ufc.com/news/defining-matt-hughes",
+      "https://www.ufc.com/event/ufc-63"
+    ],
+    "verified_facts": {
+      "event": "UFC63 in2006",
+      "result": "Hughes TKO3 vs BJ Penn; UFC event record time3:53",
+      "position": "UFC trilogy recap describes mounted crucifix finish after side-control advance",
+      "date_handling": "Caption/poster use2006 only; UFC event page's timezone/day conflicts with historical recap Sept23, no exact day asserted."
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:USMC-090221-M-3273C-001_Cropped.jpg",
+      "original_source": "https://commons.wikimedia.org/wiki/File:USMC-090221-M-3273C-001.jpg",
+      "author": "United States Marine Corps",
+      "rights": "Public-domain official U.S. federal work",
+      "adaptation_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/0cc18acbdd5412c599dce8a3f41660df55311eb2/assets/photos/hughes-usmc2009-cutout.png",
+      "verified_at": "2026-12-01T12:31:05Z"
+    },
+    "image_edits": [
+      "reuse cleared ordinary background removal/grayscale",
+      "proportional portrait crop/resize",
+      "exact archived original logo and text composition"
+    ],
+    "is_ai_generated": false,
+    "inspection": "Draft1600x900 inspected: authentic likeness/full head and chin, original orientation retained, text/masthead left-aligned in opposite column; TEST DRAFT conspicuous. Fact/rights and caption checked. Existing Anton letterforms still not matched to Vucenic; final production not approved.",
+    "blocker": "Known typography mismatch unresolved. Do not schedule/publish or consume slot until visually matched licensed typography passes inspection."
   }
 }
