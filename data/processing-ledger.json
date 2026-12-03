@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T18:37:56Z",
-    "local_date": "2026-12-03",
+    "checked_at": "2026-12-03T19:32:01Z",
+    "local_date": "2026-12-04",
     "queue_checked_at": "2026-12-03T18:37:10.303763+00:00",
     "queue_count": 349,
-    "assessed": 16,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Manual refresh succeeded after stale threshold, no feed errors.16 new candidates excluded as replacement duplicates/reactions, existing RAF wrestling-only story, speculative callout or minor interview commentary. All Dec3 scheduled slots already verified sent. Dec4 all three advance drafts have ready captions, verified facts and cleared photos but remain held for unchanged typography mismatch, with no reservations or slot consumption. No new actionable blocker."
+    "notes": "Collector current (under one hour old); all rolling-queue URLs already assessed, unchanged items skipped. Dec3 scheduled slots already verified sent. Dec4 advance drafts retain ready captions, facts and cleared-photo records but remain held for unchanged typography mismatch; no reservations or slot consumption. No new actionable blocker; no publication."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
