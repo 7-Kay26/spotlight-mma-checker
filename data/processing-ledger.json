@@ -243,15 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-02T23:57:06Z",
+    "checked_at": "2026-12-03T00:43:48Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-02T23:50:28.105264+00:00",
+    "queue_age_minutes": 53,
     "queue_count": 323,
-    "assessed": 8,
-    "published": 1,
+    "assessed": 0,
+    "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Manual collector refresh succeeded with no feed errors; 8 new candidates assessed. Attributed Shara withdrawal/Kopylov replacement additional news published and get_post confirmed sent/live link. All three Dec3 named slots remain independently reserved and rechecked scheduled; none due. No new blocker."
+    "notes": "Fresh collector; no unprocessed candidates. All three Dec3 slots reconciled via get_post: scheduled, authorized X channel, no errors. Dec4 preparation window not open. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
