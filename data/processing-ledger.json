@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T21:17:51Z",
+    "checked_at": "2026-12-03T22:22:45Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-03T19:38:23.527937+00:00",
-    "queue_count": 353,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-03T22:22:03.618302+00:00",
+    "queue_count": 356,
+    "assessed": 10,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector remains within two-hour freshness threshold with no feed errors. No unprocessed queue candidates; unchanged assessments skipped. Dec4 advance editorial captions, verified facts and cleared-photo drafts remain held on previously reported typography mismatch, with no Buffer reservation or slot consumption. No new actionable blocker or publishable item."
+    "notes": "Stale collector manually refreshed successfully; no feed errors. Ten unprocessed candidates excluded as commentary, odds/previews, speculative callout or boxing-only coverage. Existing held Dec4 editorial drafts retain ready facts/captions/cleared-photo records; unchanged typography blocker prevents scheduling, with no slot reservations or consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T18:37:10.303763+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47175810483",
+    "latest_collector_checked_at": "2026-12-03T22:22:03.618302+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47216560895",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5105,5 +5105,75 @@
     "assessed_at": "2026-12-03T19:44:46Z",
     "status": "duplicate",
     "reason": "Same Kopylov replacement for Shara against Adesanya already published and subsequently verified against UFC's official update; no repost."
+  },
+  "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc3BzVUlTTGJtUXV6akgyVEFfelhOYnFYUlc2NDMwRlMwUWpqMWc0ZG5iZ2hUTXlSZzlXdGQ4QUVyMmRaVVNZVUhKcFl3RmM3c1JUTFlXVnFYWkVJSHZLaVJ6ZmtFZUFBbnFJSlB0SGRzdkI0N2EwWDV5VGt3Wmd1UUYyLUJnWUduUmx6QlRhaVJqUlNIMEJWR2tHNGstT21BQ0stTDgxdFpBbUMtQzZuZzd5RDItU1E5Uzl4NEpwZzdKbVo3LVJ4OVJUVXM3TUpVcGY2emZNbXY4eVFEaTd6REFqaTNJNmtqLUNrT1FCUGpUeHhFdFBvWmRrNm5OVVhX?oc=5": {
+    "title": "Ian Machado Garry: Makhachev dismissing Prates not what we expected him to be as champion - MMA Junkie",
+    "published_at": "2026-12-03T22:10:00+00:00",
+    "status": "skipped",
+    "reason": "Garry criticism of champion/opponent selection; commentary, no confirmed new booking.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://www.mmamania.com/boxing/489575/report-ryan-garcia-vs-teofimo-lopez-set-for-feb-6-in-sin-city": {
+    "title": "Report: Ryan Garcia vs. Teofimo Lopez set for Feb. 6 in ‘Sin City’",
+    "published_at": "2026-12-03T22:03:11+00:00",
+    "status": "skipped",
+    "reason": "Boxing-only coverage, outside MMA news stream.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://www.mmafighting.com/bkfc/523346/wwe-rematch-in-bkfc-gzim-selmani-all-in-on-fight-with-former-colleague-bobby-lashley": {
+    "title": "WWE rematch in BKFC? Gzim Selmani all-in on fight with former colleague Bobby Lashley",
+    "published_at": "2026-12-03T22:00:00+00:00",
+    "status": "skipped",
+    "reason": "Speculative bare-knuckle callout; no confirmed Selmani–Lashley booking.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTW1EeEpYa2ZTeVc0NkxOSmYweEJCMkhZOFFhLV9aUFZRZzIya2RFcFV1TWFVdFNNS2F3aFdXbEhDT0tsbGhxZWdtNlBJbHhvdWk0S1BuSmFXUDRiU3I3Q0FVRFl3Tk92ZG5YYmZ4WGo4b0hnVmVsRTZZMTA4WVdDWUdrUEw0c184MWtRb0NjVGtaRTVUVFpFdTRObXVLcnlDaTdaTUJOT2plLUFGYUJqYTJOVDJ3MGw5VjJNQjJPMG1BTGs?oc=5": {
+    "title": "Andrei Arlovski willing to accept all of Chase DeMoor's requests, but not defeat - MMA Junkie",
+    "published_at": "2026-12-03T21:20:00+00:00",
+    "status": "skipped",
+    "reason": "Interview commentary on requests and willingness; no distinct confirmed MMA booking indicated.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://www.mmamania.com/ufc-events-ppv/489421/ian-machado-garry-vs-yaroslav-amosov-odds-full-fight-preview-and-prediction-ufc-saudi-arabia": {
+    "title": "Ian Machado Garry vs. Yaroslav Amosov: Odds, full fight preview and prediction | UFC Saudi Arabia",
+    "published_at": "2026-12-03T21:15:00+00:00",
+    "status": "skipped",
+    "reason": "Odds movement or fight preview for an existing bout; no distinct new confirmed development.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://www.mmamania.com/ufc-odds/489558/ufc-saudi-arabia-odds-bettors-hammer-roman-kopylov-against-israel-adesanya": {
+    "title": "UFC Saudi Arabia odds: Thirsty bettors hammer Roman Kopylov’s underdog line against Israel Adesanya",
+    "published_at": "2026-12-03T20:00:00+00:00",
+    "status": "skipped",
+    "reason": "Odds movement or fight preview for an existing bout; no distinct new confirmed development.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1M1b0QtYkpWZU1EaFR6WnM1akNwNFBwT1dvZzV4bzVRY3d1MjBhUThzV0NLVmJQTGk5QXVCa0hVUUc1TmdDellVc3ViV1l4M2RRbVFpaVFGUFpzcUJBMG1sblVqN19ocThNcFl3Zml5QkM3d1NHQU9reU5SWXIyYVRoVVh4RE9kb3E3dWJwYk9LSzNqb2JJZGdZMk9wYXhTbmVOZ25sNjc2MkF1OFVJQnZUNkU5SldVWUMzYS1aNEY1QQ?oc=5": {
+    "title": "Alex Pereira 'without a doubt' still chasing third division UFC title - MMA Junkie",
+    "published_at": "2026-12-03T19:40:00+00:00",
+    "status": "skipped",
+    "reason": "Continued third-division ambition; no new confirmed heavyweight booking or title-fight agreement.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://www.mmamania.com/boxing/489539/live-watch-david-benavidez-michael-cieslak-final-press-conference-video-stream": {
+    "title": "Live: Watch David Benavidez Michael Cieslak final press conference video stream",
+    "published_at": "2026-12-03T19:31:00+00:00",
+    "status": "skipped",
+    "reason": "Boxing-only coverage, outside MMA news stream.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1hJdUxPcHI2WU9iWnpsLUxiWGhpR3ZvMVgxRnlXU2tkUTZxeDBmMWFNci12SWdncWp4SGVhVmVwUXZhVUU3RmlwTVdKRGl5aktfVlJ0Z3hUTkIweWUzT1NuV0RWcGRxY0dJQk5PTThQbFNJM0JLQzRuTHR5XzNQSWJaVHRlZ1ItVnZ1YVp3aDU1SjhrMjlxRG9zUUZUbEhCZGo1YWVyeEbSAa4BQVVfeXFMTjVEd3V6SS14UzRuQzc4ZTVJRE01ekl6ZWVndDV2WjFlcTExUkhaOWJrcXNSZUFmTVRBOFVXU1Y5czhkb2R0RzBXbUZNSkNoYW8wMnB1a3ppQmFhRDNUM210Y0NJWk15eWF3ZGNVbUIySExSYy0yOFBqM24tYW5mNEpUMWt1VVFwcHFqSHFnck5KTmtscksxZW9ocVpPd2tyLUlTbE51ck5vNV8tblNn?oc=5": {
+    "title": "Conor McGregor still haunted by his injury-shortened UFC comeback - Sherdog",
+    "published_at": "2026-12-03T19:27:05+00:00",
+    "status": "skipped",
+    "reason": "Retrospective injury commentary; no confirmed comeback booking or material new development indicated.",
+    "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT1lCY0pDVEZoNHRrTVMyS2tBZzVQWDE2TlBhT25Ua3VRSTBicDBWRVpVXzE1SlItM0ZmMzYtRHI1eE1tNXppcjlGYlYyOV9jdXNJMG8yRGJjVl9SR2IyS3dwMHNkNUc0czdfN2NzQkQyMFVYV0gtU2p2a2YyUkFUajBNR05UNjFCUTNHZ0hzUWVlZw?oc=5": {
+    "title": "Conor McGregor still haunted by his injury-shortened UFC comeback - Yahoo Sports",
+    "published_at": "2026-12-03T19:24:08+00:00",
+    "status": "skipped",
+    "reason": "Retrospective injury commentary; no confirmed comeback booking or material new development indicated.",
+    "assessed_at": "2026-12-03T22:22:45Z"
   }
 }
