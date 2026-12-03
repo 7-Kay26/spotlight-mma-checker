@@ -1,25 +1,35 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-03T04:18:36.338968+00:00
+Checked: 2026-12-03T06:18:12.103879+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Jon Jones Named Ambassador For Royal Fighting Championship After UFC Retirement - NDTV Sports
+## 200-pound Paddy Pimblett offers to step up as Shara Magomedov injury rumors swirl: ‘Gotta make 185 by Friday’
 
-Source: Google News MMA discovery | Published: 2026-12-03T03:59:02+00:00
+Source: MMA Mania | Published: 2026-12-03T04:59:00+00:00
 
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmVqUlVFMkhXdUNKUk1yb0MtbDQ3aU15dmtJbUM0X3Njc2dmb2RGOW54RURKZjV3ZWR1RmU3RkRNNVdsUlNBSmMxeDJtYnd3ZGZXSGtCUE1mUElMNFpLbFR2ZGN4SlNVSWlrZDdQZ2NhOW03NWlZMTdaMlJ3SEpWRHFKc0tSMXRVUlVtdFpIaVpVM0dvY2lxaDIzR0htclk5UVFUTzJoMnFGZTBxMUhIX1BBNjZRLVFsTVFn?oc=5
+https://www.mmamania.com/ufc-news/489436/200-pound-paddy-pimblett-offers-to-step-up-as-shara-magomedov-injury-rumors-swirl-gotta-make-185-by-friday
 
-> Jon Jones Named Ambassador For Royal Fighting Championship After UFC Retirement NDTV Sports
+> Welcome to Midnight Mania! Let’s start the night off by taking a look back over the three biggest stories of 2026. Insomnia 200-pound Paddy Pimblett is ready to step up and face Israel Adesanya. By the way, there’s still been no OFFICIAL confirmation that Shara Magomedov is out despite persistent rumors, so … stay tuned! […]
 
 Status: needs verification
 
-## Former UFC fighter vacates Oktagon title - Sherdog
+## UFC Riyadh Reportedly Books Israel Adesanya vs. Roman Kopylov to Save Main Event After Shara Bullet’s Unexpected Pullout - شبكة تواصل الإخبارية
 
-Source: Google News MMA discovery | Published: 2026-12-03T02:31:47+00:00
+Source: Google News MMA discovery | Published: 2026-12-03T04:51:45+00:00
 
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNk9SR1JMVWhGNnlRM2Vpb3FOQkhfb3BYdkJkSGdkcERTS2hxNGQyajNKd05qUVVaMS03TnlmSWh4Skc5VEtpX2syemRfMGdpbDQ0Y212RmNfa3hQbXEzbWg0Qk1id0ZaZjFjSG9ZS3F4ckFrYnpuMzJIRjlINDdaY2pXbFFqbWFf0gGOAUFVX3lxTE1Pb3BzeHZ6cUZPQnpneXNFSmZpd3cwZ3ZMUU81UnNKbWY1RVh5TzlCVTE0WmEwcXp6M1kxQUNONll4QXJ3UHhyQW1WWVJfZmtRVHJQaEpDb0dnXzJwd09Nb29qd215MWpFVVVJOVF5Qk1VdGFQSjRoUHQ0ci1ERFFXRkFFbERnQjRkX0Ftamc?oc=5
+https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtLXBJRjE3ZzVyOTNLMUNFQk9qYXM5N29wdnFsOW1SWWtueldOR1ZqMVVNTnpZU1NseHlpZzVmV280dDA5ZW1wQWxfaHY4eTBUdE13?oc=5
 
-> Former UFC fighter vacates Oktagon title Sherdog
+> UFC Riyadh Reportedly Books Israel Adesanya vs. Roman Kopylov to Save Main Event After Shara Bullet’s Unexpected Pullout شبكة تواصل الإخبارية
+
+Status: needs verification
+
+## Five Men’s Bantamweight Prospects the UFC Should Sign in 2027 - Combat Press
+
+Source: Google News MMA discovery | Published: 2026-12-03T04:27:00+00:00
+
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzNZeGFmM1pxekdJc0t3eU1uYVltU3B6UHYya0JRcGk5UkNONWY5ZFZpYk5TVEFtRDcteWRHbE11R0lLM1BjVFVMX0l0TzBlanhfR0ZhZ09kcGtucXRpYWNMSVZ6c2tmNDdISUJSR2ViQkN4b3JVbk5zUmYzeWR6ajdlbmwxZzhGbWp0Zm9IZFFNWVc1NzZqNg?oc=5
+
+> Five Men’s Bantamweight Prospects the UFC Should Sign in 2027 Combat Press
 
 Status: needs verification
