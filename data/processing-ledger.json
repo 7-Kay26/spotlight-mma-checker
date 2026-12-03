@@ -243,16 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T00:43:48Z",
+    "checked_at": "2026-12-03T02:06:50Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-02T23:50:28.105264+00:00",
-    "queue_age_minutes": 53,
-    "queue_count": 323,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-03T02:06:33.758415+00:00",
+    "queue_count": 322,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector; no unprocessed candidates. All three Dec3 slots reconciled via get_post: scheduled, authorized X channel, no errors. Dec4 preparation window not open. No new actionable blocker."
+    "notes": "Collector manually refreshed successfully after crossing two-hour threshold. Three new candidates: standalone grappling, reaction commentary, already-published withdrawal duplicate; none qualifies. Dec3 all three slots verified scheduled on authorized X channel/no errors. Dec4 preparation window not open. Existing collector issue unchanged; no repeated blocker alert."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -361,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-02T23:50:28.105264+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/46998187563"
+    "latest_collector_checked_at": "2026-12-03T02:06:33.758415+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47017013656"
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
     "story": "MMAmania.com’s ‘Prospect of the Month:’ Sebastian Oyervidez",
@@ -4436,5 +4435,26 @@
     "reason": "Same corroborated withdrawal/replacement assessed and reserved under news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02",
     "assessed_at": "2026-12-02T23:55:48Z",
     "story_key": "news:shara-riyadh-withdrawal-kopylov-replacement-2026-12-02"
+  },
+  "https://www.mmamania.com/jiu-jitsu-tournaments/489431/cji-3-announced-for-miami-in-2027-with-1-million-prize": {
+    "title": "CJI 3 announced for Miami in 2027 with $1 million prize",
+    "published_at": "2026-12-03T01:30:30+00:00",
+    "status": "skipped",
+    "reason": "Standalone grappling event outside MMA original-post stream; no MMA event or roster change.",
+    "assessed_at": "2026-12-03T02:06:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSVEyTWtoZnBnM3NvZzlUaklSbXcwYmpFT2RKTG9tOGRsaktUamN3VkRxeEkyTHlJck11aVFKR1RNS0VNSUJ6RFRuUzlGQ2tmbmFZWEwxSU5tRmsyNlR5N2NoMGR4WjlQUzVzVnR6YUVoME04M05LcGZQMEpWbzBTX1JONTIySGxGRGtId0s1bE43T1ZnYmhCdU1Zbk00YTlqVGkzazNVNk5yNDlsc2d6TFItTmxHUkw1aS05ZHZURWRhc2tzZzhHZDdrMHVYSzlJNnhjdjRlSk1sOGRmUDl2YlpmTXpIYnI5QVpGUTl3?oc=5": {
+    "title": "Ian Machado Garry: Prates vs. Morales being for interim title is 'just ridiculous' - MMA Junkie",
+    "published_at": "2026-12-03T00:40:00+00:00",
+    "status": "skipped",
+    "reason": "Reaction to existing interim-title matchup; minor commentary, no new booking or title decision.",
+    "assessed_at": "2026-12-03T02:06:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLUR0REg1SkgwVWVjWTlibWFDUm4wMEZNSjd3Y2l0bV9xdFZuV1JaMFpOSElMWkI4aEd0MDk2bnkzRlVRa0hPbXR4MUlLa3JETU9mT3Z4U2tCZWJqVGV4OW93ZDJvaF9KemR5dmdXdjBnWW96THdJOVo3dm92aGhaT0NyUXdPTjlEZmJvS3pKMWhSNGdqbFlGQWJ5VUs0c1ZsTkR2eFJVckliMXhVNi1vZXdWQndSN1Q4b3paNmxqYkVIX2J3dVdFb0FwTTJHV2xtZTBDaDdZSDBZdFI5elR5ZnFn?oc=5": {
+    "title": "Israel Adesanya's opponent Shara Magomedov withdraws just days out from UFC Saudi Arabia main event - reports - RNZ",
+    "published_at": "2026-12-02T23:18:05+00:00",
+    "status": "duplicate",
+    "reason": "Same reported withdrawal/replacement already published: Buffer 6b10b0496842936700b2d383; no new material change.",
+    "assessed_at": "2026-12-03T02:06:50Z"
   }
 }
