@@ -243,17 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T17:32:05Z",
+    "checked_at": "2026-12-03T18:37:56Z",
     "local_date": "2026-12-03",
-    "queue_checked_at": "2026-12-03T15:58:11.413925+00:00",
-    "queue_age_minutes": 94,
-    "queue_count": 336,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-03T18:37:10.303763+00:00",
+    "queue_count": 349,
+    "assessed": 16,
     "published": 0,
-    "reconciled_sent": 1,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Dec3 GSP22slot get_post verified sent/live link; all three independent scheduled slots sent. Collector under two hours, no unprocessed candidates. Dec4 22slot advance-prepared as new verified Aldo fan debate with cleared photo, kept TEST DRAFT for known typography mismatch. All Dec4 drafts have captions/sources/assets and precise blocker; no reservation or slot consumption."
+    "notes": "Manual refresh succeeded after stale threshold, no feed errors.16 new candidates excluded as replacement duplicates/reactions, existing RAF wrestling-only story, speculative callout or minor interview commentary. All Dec3 scheduled slots already verified sent. Dec4 all three advance drafts have ready captions, verified facts and cleared photos but remain held for unchanged typography mismatch, with no reservations or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -362,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T15:58:11.413925+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47144904701",
+    "latest_collector_checked_at": "2026-12-03T18:37:10.303763+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47175810483",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -4967,5 +4965,117 @@
     "is_ai_generated": false,
     "inspection": "1600x900 TEST DRAFT inspected; original authentic portrait/no mirroring, text/logo row left-aligned, historical date and FAN DEBATE conspicuous; no official booking implied. Typography remains unmatched to Vucenic master, so not publishable.",
     "blocker": "Known typography mismatch unresolved; no Buffer reservation/consumed slot until corrected and final inspection passes."
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWhGLThXODJXSHFmcnNaV3RHUkRjODZ6Ym1LV1FHbjRUVjlLUzNsQ2pacTI2dHZCV3hQMjltdWZXZm00T1l4amtpTVROWXVtYVQtRjFpejJxLTR3SzNKdXVmeW5BMVZqNVZCNUJ2b1JMRzBMUGluVkVMOUcxT3hCclNQeEV5clFYVWVSNTdUQjJLQQ?oc=5": {
+    "title": "Sean O'Malley Reveals the Mindset That Made Him a UFC Champion - MMA Sucka",
+    "published_at": "2026-12-03T18:34:47+00:00",
+    "status": "skipped",
+    "reason": "Minor interview/mindset commentary, no new fight, event or roster confirmation.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUJ0aUZUSU5nRE9lOHN3MmpVOWlGN1VreFBSN1lHQ1Vxei1zSlV5dWdtQVpaUXVEbFVRaUZJdWhNRVFBR1BfNDdKcHI3bjYxczlDaml6Y0dBajNXRlE3bFB0SlZsTGIybEViOHVxc2xHSU5HY1dUUXlCbHVvUUZPSUJrMGhhRTN1NlpjNWVZM0hjcVhsNmZ5WGR0dUV4SnM3bG1FekpiUFNqeDFURTk4bkZVak10N2dCR2FBNndFSW4?oc=5": {
+    "title": "Israel Adesanya’s New Opponent Is Locked In for UFC Saudi Arabia After Shara Magomedov Withdraws - LowKickMMA.com",
+    "published_at": "2026-12-03T18:31:03+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnVVVnJnV0VyUW9jRktNTi1xcGZrVEJSdUlfcEt1cmktRXMzcjE2N25Da19Ic2tMSVZGSmt2a3dpNXFPVlNoVXJwSkVPRU5xLXN6TV9kWE94ZklKNGMyVjJTR3ZRYjNqOXBrMmloRlRsRm9SRENjTDh0RGtZeHVTZ25SNDNnYzA?oc=5": {
+    "title": "Roman Kopylov to replace Shara Magomedov at UFC Fight Night - SRN News",
+    "published_at": "2026-12-03T18:21:16+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGpDZlhXaTRHcjBKWkkzMmJWZDVtZW5CYUVZX2tuRm40b0N6bGNGX0NwMlRQQnpibERQQzh6R1R1V0hDV2lpSVFqclNSMlBBeldLQ010NG0zd1hOOXVsaFpOaEZxNTlYTld3bWNrdkZERk5hTlFxUDl0dFBBaEhLTC1rbjhteUxoSzEzQk5OSllmUXZ1Z09mM2RjVXdrZXpvY2FFOG5fWUZKMlRNWHc?oc=5": {
+    "title": "Yair Rodriguez Hopes UFC Books him vs. Diego Lopes - MMA Sucka",
+    "published_at": "2026-12-03T18:01:17+00:00",
+    "status": "skipped",
+    "reason": "Speculative desired matchup/callout; not a booked Rodriguez–Lopes fight.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://www.mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg": {
+    "title": "Navajo Stirling won’t leave gym to chase potential UFC title fight with teammate Carlos Ulberg",
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "status": "skipped",
+    "reason": "Recycled teammate-title-fight preference and gym-loyalty commentary; no booking or team change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUGVtT3o1MWZUdjgwSnphTEhHZWxRZTY0eWpqSHJUMmtZd1NpS05QQXdfTFZtNnhjcGNuTHFEblFTQXVTaTU3eWpVX0VqWXE5RUdSbldxTmFvNDNYTC1RVlR3U0pGTk9lUFZSS0ZLN2tCTkpENGk5dVdzaWRyR2N2Y0FqUGNOSE9tOWZpSGxNd0g4WFpZay0yNHZoQjdHNEc3anQ4a19rOFBLZExwZExUb0hWUnVDenRXSnZfYllVLThsbHlySndRQU56R2I?oc=5": {
+    "title": "Navajo Stirling won’t leave gym to chase potential UFC title fight with teammate Carlos Ulberg - MMA Fighting",
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "status": "skipped",
+    "reason": "Recycled teammate-title-fight preference and gym-loyalty commentary; no booking or team change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3JnV0ZZUlIxZ3ZzTHJhUkZENUszWHN6ZEJhUkZYRGVnVzFlYkRhc0E2T3BqT3AxQWtTcW54Z2FfSi1LYXo3aFpESkdSZzVPbXVyWGl1bzFSNF9DZ2FlMmlPek9sSHFoODhTbzFFeUZjUWd3X2huVDV3LWM3SEY2SmVHaTJsYWxlQ1lSZzF0aFlRZ0FpS1RhRHBUMHh5QnNzWUJnWmtvcnNBdHlBY3dzQVlfNXo?oc=5": {
+    "title": "Ex-UFC Champion Israel Adesanya Reacts to Late Opponent Switch for UFC Saudi Arabia - Sports Illustrated",
+    "published_at": "2026-12-03T17:43:14+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTXEyNWpWSlh1XzZlNk5kaEpHUXBXLVV6QnNtY3ZVLXgwV0g0SVlpWm0yYXBiampkN0ZEVXlSSmNNTUVfaFRtWXNvaVZmc250UWF3S0RIU0Q3a3R5SEdQbXJwb0xRNjVYTUx6b0NueXkwYVNYYXc0TF9LSDFMR1J2YWlHc2NoSm9fZzN2SlRuRENTWm5hSlN6aS0tNTFya1lRRUpqZjQ4RjVrdlhwQVVwN0tFUlFKdWdoQVBLdkctVlRNckFpcENwdmw1THk1bTRSR0N4UldQWEdlc1I2TEpuYnlocEJMbTRyVWgxNDdR?oc=5": {
+    "title": "Roman Kopylov to replace Shara Magomedov at UFC Fight Night - The Lufkin Daily News",
+    "published_at": "2026-12-03T17:30:07+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOem1hQVFjcWZ6bGs0LTBrOHJYcUc4Q2J1T3VnZGZWcFhGbjFQcWh2V0lJcEVpM2x3emFtak1BUXRubFd2RTJRaWpDQ3RNalZWZTJVeVBsemZnSmRBbG5GU3NsWWpKaGk0NE5BTmRhb1dkTHpRblVJaVhpOWhjZl9QZjQ5Y2hFM3lmWnFrYjZFUFNhUWl2OTNSNU9sODFQU2ZLR1BoUldIQ19QbXZBdEQ0b1pxYlMwWWpWVmU0Xw?oc=5": {
+    "title": "Shara Magomdeov Withdraws from UFC Saudi Arabia Due to Illness - news.bet365.com",
+    "published_at": "2026-12-03T17:07:45+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3NmYXBnekJyX3loMUdBQWlmSzBtYk1YZmxLNjBpalAyMXNlMV91dnJReWVOVE5IZTV4blA2V1FURldETzZBbG1KUkVIUXp4OXBiVGxBSWgydHlXa1JBUTRVLVNQb0dOUlRneUpaTkNWQVEtYmlMNVVGRzJFYmVhaTlHYV8tMWlQaEdSU0tGaEEwcjh0Qko4Nw?oc=5": {
+    "title": "UFC flyweight great Demetrious Johnson lands first bout in new promotion four years after retiring - talkSPORT",
+    "published_at": "2026-12-03T17:04:39+00:00",
+    "status": "skipped",
+    "reason": "Same already-assessed wrestling-only RAF announcement; no verified MMA return inferred from UFC-legend headline.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://www.mmamania.com/latest-news/489482/merab-dvalishvili-meets-former-ufc-flyweight-champion-demetrious-johnson-at-raf-18": {
+    "title": "Merab Dvalishvili meets former UFC flyweight champion Demetrious Johnson at RAF 18",
+    "published_at": "2026-12-03T16:30:00+00:00",
+    "status": "skipped",
+    "reason": "Same already-assessed wrestling-only RAF announcement; no verified MMA return inferred from UFC-legend headline.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGF3NDQ2Tk1lV18tNzRBSklBV2djRHVaUlRSQ3I2bEJ5MFVpbkJNdmtFWDZCY2oxRFlIcVFfbWF0cm5yQTlRM3VZa2k0QmxJakFVY1dybWFrRHduaDN2Nm01OVNreTlrblhUbjhNUHdYbGg5S1d1TVNRMnhVdGxMR25ncTFSN0dTMGphc0VONEZ5MnBiRE5mS0t6Z1ZPZ09DZWc3WlMtaGlwQVpFcGo0eTc0R1lSc1Y4M2pBT0VrMmgzX0JT?oc=5": {
+    "title": "Merab Dvalishvili meets former UFC flyweight champion Demetrious Johnson at RAF 18 - MMA Mania",
+    "published_at": "2026-12-03T16:30:00+00:00",
+    "status": "skipped",
+    "reason": "Same already-assessed wrestling-only RAF announcement; no verified MMA return inferred from UFC-legend headline.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRFNhXzJOb3pVTmRlNzVJaHVieS13WWFJSDlyNlZEWGtRQ3FYZWpSZ1o5TkxKWXkwNTFBZDNlWE41VmpUY2lOc3BzTlZ6ZVZZenAtRGVzRXlORVI4Wk93VGs1R25STXNoNU05eUlzOFNYdXJlOUcxQzhnbGhmQ1NGSGExb0JSaHdMb0Z3UHRmcks?oc=5": {
+    "title": "Demetrious Johnson to headline RAF 18 vs. fellow former UFC champion - Yahoo Sports",
+    "published_at": "2026-12-03T16:13:54+00:00",
+    "status": "skipped",
+    "reason": "Same already-assessed wrestling-only RAF announcement; no verified MMA return inferred from UFC-legend headline.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnIwSTc4ZnNzYlJwYmE5NjVRNS03dGxNaXdCQ3dXQlNuUXhmX3gzZ2xiYnA3MkpRMVEzY0EyWFM1TEpNLVdibHpFdDlQbkc4RTd1THl1b0ZqU0FWRV8ydEl2dVR6WHpaU3dRQktvVk90OGx2WHcwd3BoaTk3eVFtNGJTa0xnR1YxYkFaTldSV1pIWWJIZkFTZDR5ZXhFenNEbHlpZlduNE5Tell4MGlZczYxbHV6UW8?oc=5": {
+    "title": "UFC Riyadh: Roman Kopylov replaces Sharabutdin Magomedov against Israel Adesanya three days before the event - KarloBag.eu",
+    "published_at": "2026-12-03T15:30:28+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzNfVkUtTTR4SjNPdndabWZSRDdmNDFsU1ZDYWQ5WXpDLVlWVnhUY0NYWlZ0ZUdjb0lJZHQwT3VyVGpQOWFqUHZBX2JsNXBXVUJNUlZvNlNFOHFGbHgxUENGMUtuSjJnUHNUUFpha3B4WVVieFJhRHF6YndSa0R6bnl1bEt4LWJTNW4yUkFxS095STdqWjAwOG1UbDJoVTluSG83UVRHZXhoM21nRGZXZGRkakFLZXFEWEZpMlR1RzA?oc=5": {
+    "title": "Israel Adesanya to face Roman Kopylov at UFC Saudi Arabia after Shara Magomedov withdraws - BVM Sports",
+    "published_at": "2026-12-03T15:24:34+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkRzUGRpMG8xc2w3RWlMY0V2TnpmS3llQ00yVUdfNkQxSFBpSkh1UXpzREtpSnhKLUJJUkFYcXdLMFJGUlNvbUVYTDRtV2dJSjk1dExOaUN5MWpxc3p3WThnSkg3YjZOUmUtWDMtbWM4NkJWLUlfUUtZZGw4WkxNMDI0a2Y1czB1MHRGSGZ5OGpVbndRMEt0Wkx2LWZNR1E?oc=5": {
+    "title": "Magomedov withdraws from UFC Saudi Arabia main event vs. Adesanya - BVM Sports",
+    "published_at": "2026-12-03T15:17:09+00:00",
+    "status": "duplicate",
+    "reason": "Same already-published and subsequently UFC-confirmed Adesanya–Kopylov/Shara illness replacement, or minor fighter reaction; no distinct new event change.",
+    "assessed_at": "2026-12-03T18:37:56Z"
   }
 }
