@@ -243,15 +243,16 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-03T10:29:24Z",
+    "checked_at": "2026-12-03T11:07:22Z",
     "local_date": "2026-12-03",
     "queue_checked_at": "2026-12-03T10:28:56.899435+00:00",
+    "queue_age_minutes": 38,
     "queue_count": 326,
-    "assessed": 1,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Manual collector refresh succeeded after stale threshold; one retrospective stat feature excluded from breaking news. Dec3 17/22 remain scheduled on authorized X channel/no errors. Dec4 11 draft held for unchanged typography mismatch; Dec4 17/22 outside 24-hour preparation window. No new actionable blocker."
+    "notes": "Fresh collector; no unprocessed candidates. Dec3 17/22 Buffer posts verified scheduled on authorized X channel/no errors. Dec4 11 draft remains held for unchanged typography mismatch; Dec4 17/22 outside 24-hour preparation window. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
