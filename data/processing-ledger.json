@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T17:46:40Z",
-    "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T17:44:01.332543+00:00",
-    "queue_count": 391,
-    "assessed": 11,
+    "checked_at": "2026-12-04T21:17:15Z",
+    "local_date": "2026-12-05",
+    "queue_checked_at": "2026-12-04T19:46:06.346366+00:00",
+    "queue_count": 382,
+    "assessed": 6,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": true,
-    "notes": "Collector refreshed successfully. Eleven new URLs excluded as predictions/commentary, existing wrestling-only booking, routine weigh-ins, previously known camp split and regional incident without confirmed material UFC event change. Due22:00 fallback remains held under previously reported typography mismatch, ready facts/caption/cleared-photo draft retained. All Dec4 slots remain unfilled, no reservations or consumption. No backfill/burst and no new actionable blocker."
+    "editorial_slot_due": false,
+    "notes": "Collector fresh. Six candidates excluded as retirement speculation, routine weigh-ins, boxing and recycled commentary. Dec4 held/unfilled history preserved. Dec5 current-day slot plans assigned never-published verified evergreen drafts with cleared-photo records/ready captions; all remain held under unchanged typography mismatch, no reservations/slot consumption. No backfill or burst. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T17:44:01.332543+00:00",
+    "latest_collector_checked_at": "2026-12-04T19:46:06.346366+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47390135577",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
@@ -1822,6 +1822,42 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "last_due_check_at": "2026-12-04T17:46:40Z",
           "blocker": "Previously reported visibly unmatched house typography; ready factual caption, cleared-photo draft and verification sources retained. Not sent or reserved."
+        }
+      }
+    },
+    "2026-12-05": {
+      "timezone": "Asia/Karachi",
+      "posts": [],
+      "scheduled_slots": {
+        "11:00": {
+          "status": "held_typography",
+          "source_key": "editorial:rousey-tate-ufc168-first-later-rounds",
+          "due_at": "2026-12-05T06:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
+          "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
+          "prepared_at": "2026-12-04T21:17:15Z"
+        },
+        "17:00": {
+          "status": "held_typography",
+          "source_key": "editorial:hughes-penn-ufc63-crucifix-study",
+          "due_at": "2026-12-05T12:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
+          "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
+          "prepared_at": "2026-12-04T21:17:15Z"
+        },
+        "22:00": {
+          "status": "held_typography",
+          "source_key": "editorial:aldo-edgar-ufc156-distance-fan-debate",
+          "due_at": "2026-12-05T17:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
+          "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
+          "prepared_at": "2026-12-04T21:17:15Z"
         }
       }
     }
@@ -5645,5 +5681,47 @@
     "assessed_at": "2026-12-04T17:46:40Z",
     "status": "skipped",
     "reason": "Follow-up team reaction to already-published illness withdrawal; candidate indicates no distinct new booking or material change."
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZEZLakR2LTNwZ1BHZ1FqZDNtQ3o2V01sa1N2a0ZZVFhoUERDV3gyeW1PWVlNczBhT2toNzJEN0dRZE5QSzRselg3RHpMNTAxbXBiOEhyNTFESmJmZTdPZ0xCVEhsaFBWRTNMbHNNeFU0cUtHQkNXUzA5QTFaR2lrQ3M3NVgyUkY1Q2U4STVTaFRJM2tlbVZDM09JT3JvUmhkMXJTeWlDQy1jdmdh?oc=5": {
+    "title": "Sharaf drops retirement hint after 12-second knockout of Steveson at UFC 331 - Boxing Social",
+    "published_at": "2026-12-04T19:30:34+00:00",
+    "assessed_at": "2026-12-04T21:17:15Z",
+    "status": "skipped",
+    "reason": "Possible retirement/hint is not a confirmed retirement; September fight result is retrospective, no new confirmed career decision."
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3JxNHp3VnBhRFkwX0F2WmpTc2FmbnE5RnhWNjVvdGxERHVKaVU3amZIeWhyamhlcndqQ3RGOG1ZQ18xX0VHVnFPdHByaDg5T0EtYjhJRVl5RVlsWE5uNXVTeFMzOF9ZaEtoNWNKY3BLQ01zWm9WTUthWXlPU2VIRjd3?oc=5": {
+    "title": "UFC Saudi Arabia weigh-in results – Adesanya vs. Kopylov - MyMMANews",
+    "published_at": "2026-12-04T18:42:30+00:00",
+    "assessed_at": "2026-12-04T21:17:15Z",
+    "status": "skipped",
+    "reason": "Syndication of routine successful UFC weights already assessed; no distinct meaningful development."
+  },
+  "https://www.mmamania.com/boxing/489753/benavidez-vs-cieslak-weigh-ins-video-live-results-stream": {
+    "title": "Benavidez vs. Cieslak weigh ins video, live results stream",
+    "published_at": "2026-12-04T18:07:47+00:00",
+    "assessed_at": "2026-12-04T21:17:15Z",
+    "status": "skipped",
+    "reason": "Boxing-only weigh-in stream, outside MMA news scope."
+  },
+  "https://www.mmafighting.com/ufc/524421/sean-sharaf-weighs-possibly-retiring-after-massive-upset-win-over-gable-steveson": {
+    "title": "Sean Sharaf weighs possibly retiring after massive upset win over Gable Steveson",
+    "published_at": "2026-12-04T18:00:00+00:00",
+    "assessed_at": "2026-12-04T21:17:15Z",
+    "status": "skipped",
+    "reason": "Possible retirement/hint is not a confirmed retirement; September fight result is retrospective, no new confirmed career decision."
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGJTX1hlWFhjS3RFMkx3T09ISjIxVWFzcmw5ODIwbUducVpCZkt3SUlGZ1BaSU9RS1ZHbFdLTUN5QmFVVkNEUDQ4TEdLZnRTemRtWHNZQklZa2k3M3FZT2Q4cEhQVmxQMjNJVDVOYlNWYWZmNFZaa3Rkbm8wY3lfUEpMbkNYOUFQamZkc2l0c2gwLXNzcjlfUUNUVlNtWG5FbHZIS3h1VjItc000MnBKazZycGw?oc=5": {
+    "title": "Khabib Nurmagomedov theorizes he hadn't reached prime when he retired from UFC - MMA Junkie",
+    "published_at": "2026-12-04T18:00:00+00:00",
+    "assessed_at": "2026-12-04T21:17:15Z",
+    "status": "skipped",
+    "reason": "Retired fighter's prime speculation already assessed; minor commentary."
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3E5Q3JyODBlbjdYZGkwRWh6OXBvVjFnaXJneEQ2dy1YRHlpZ0FrWTA5SlFGR1RFdXd5aGQwYkdJQ2x3M0oyQzdaM2VONHZtTkM0WElwdEpDbVpyR3VEQzlLZ3NLUk5GT0ZEY1kxdUwycFdpZm9ZbmhHc1Y1RWV1dmJ6VFhfVHBlS0JsbA?oc=5": {
+    "title": "Jiri Prochazka Dismisses Ex-UFC Champion in Major Update on UFC Future - Yahoo Sports",
+    "published_at": "2026-12-04T14:36:03+00:00",
+    "assessed_at": "2026-12-04T21:17:15Z",
+    "status": "skipped",
+    "reason": "Recycled declined-callout/potential division-change discussion; no confirmed new booking or move."
   }
 }
