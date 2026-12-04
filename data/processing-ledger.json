@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T11:36:30Z",
+    "checked_at": "2026-12-04T12:52:55Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T10:19:49.574391+00:00",
-    "queue_count": 379,
-    "assessed": 4,
+    "queue_checked_at": "2026-12-04T12:52:11.659625+00:00",
+    "queue_count": 380,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh, no feed errors. Four new URLs excluded as live-results syndications without a confirmed material outcome, existing wrestling-only story and personal anecdote. Official weigh-in result source unchanged, Bruno Silva blank.11:00 slot remains unfilled on previously reported typography blocker;17:00 and22:00 advance drafts retain ready captions/facts/cleared-photo records but cannot be scheduled under unchanged mismatch. No new actionable blocker."
+    "notes": "Stale collector manually refreshed, success/no errors. Three new syndications excluded as existing wrestling-only/BJJ coverage or unchanged live weigh-in headline. Due17:00 slot remains held on unchanged typography mismatch with verified caption/facts/cleared-photo draft retained;11:00 likewise unfilled,22:00 advance draft held. No reservations or slot consumption, no catch-up burst. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T10:19:49.574391+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47301403328",
+    "latest_collector_checked_at": "2026-12-04T12:52:11.659625+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47338236495",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1809,7 +1809,9 @@
           "due_at": "2026-12-04T12:00:00Z",
           "consumes_slot": false,
           "buffer_post_id": null,
-          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png"
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
+          "last_due_check_at": "2026-12-04T12:52:55Z",
+          "blocker": "Previously reported visibly unmatched house typography; verified factual caption and cleared-photo draft retained. Not sent or reserved."
         },
         "22:00": {
           "status": "held_typography",
@@ -5447,5 +5449,26 @@
       "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov"
     ],
     "recheck_on": "Material update to ongoing official results"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb0d6eWdOSzQ0d2cyU2VzNUpjZHJiV19tM29tdkRrTHI3R1NDa2cyZnVHX3NWUlMyUkxhRmRaRlZSeF92M2hfcjF0MHhtSEpSNlI5UWtmWER5WWdNdHhCZUlnY0J4UDdXVkJDckc3aGpPTmtQcmlYOVhEVXZDcFZnc2V4dkg2QQ?oc=5": {
+    "title": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo",
+    "published_at": "2026-12-04T08:24:34+00:00",
+    "assessed_at": "2026-12-04T12:52:55Z",
+    "status": "skipped",
+    "reason": "Syndication of existing Johnson–Dvalishvili wrestling-only RAF18 announcement; no new MMA comeback."
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlpXTXoyODVoVDI2bHQ4Sm1hV3hPV3MtZkxJd3ZEcXh6aWhNZk1wckpaMFJBWUV6UHFMLWZmUS1ObHZtSGhObUYtM2k3NUJuVnVLNHRSMzRybEw1Q01zelU5dWsxU0lDcnBmaXpfM0NHX0toS2tGLU1JZzlNZGwtM2RsU1VUMGNxWmNEWkdSaW1mcnRpR1NXcXVHVG42UEsyNlVsT2J6SQ?oc=5": {
+    "title": "UFC BJJ 14 Live Results: Welterweight King Eyes Monumental Fifth Title Defense - MMA Sucka",
+    "published_at": "2026-12-04T06:06:03+00:00",
+    "assessed_at": "2026-12-04T12:52:55Z",
+    "status": "skipped",
+    "reason": "Grappling-only event coverage, outside MMA news stream."
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVR1aVNlczU3WFFPaDBKVUVyY1Zhd2NiYmJYWFZCRnlwX1QycWdqelFxZWU0ZGxDVlZmQWFzYUtQYmE4NTVuTEYtODlnQUVwMUhHczBWQTN0NHhGZW1nTlpBUG5QSi0yZTJGYnZFdm12WUw4NnJmUndHR0d0MDB2RG5ONVI?oc=5": {
+    "title": "UFC Saudi Arabia weigh-in results - Yahoo",
+    "published_at": "2026-12-04T04:47:00+00:00",
+    "assessed_at": "2026-12-04T12:52:55Z",
+    "status": "assessed_live_in_progress",
+    "reason": "Syndication of previously assessed live weigh-in results; no new claim or material outcome in candidate. Existing incomplete-results follow-up retained."
   }
 }
