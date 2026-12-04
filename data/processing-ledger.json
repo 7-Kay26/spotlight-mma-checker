@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T08:15:00Z",
+    "checked_at": "2026-12-04T08:54:10Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T06:26:12.540670+00:00",
-    "queue_count": 370,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-04T08:53:01.942265+00:00",
+    "queue_count": 376,
+    "assessed": 7,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector within two-hour threshold, no feed errors or unprocessed candidates. Previously incomplete official weigh-in source rechecked: unchanged, no material confirmed outcome to publish.11:00 editorial remains held on previously reported typography mismatch; ready facts/caption/cleared-photo draft retained, not reserved or filled. Future slots held likewise. No new actionable blocker."
+    "notes": "Collector manually refreshed successfully. Seven new URLs assessed as existing wrestling-only story, speculative callout/division-move commentary and live weigh-in syndications. Primary/original weigh-in pages unchanged: Bruno Silva blank, no confirmed miss/cancellation.11:00 ready editorial remains held on previously reported typography mismatch; future drafts held as well, no reservations/slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T06:26:12.540670+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47281283598",
+    "latest_collector_checked_at": "2026-12-04T08:53:01.942265+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47301403328",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5345,10 +5345,71 @@
   },
   "_live_weigh_in_review": {
     "source": "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
-    "checked_at": "2026-12-04T08:15:00Z",
+    "checked_at": "2026-12-04T08:54:10Z",
     "event_date": "2026-12-05",
     "status": "in_progress",
     "observation": "Official results unchanged from prior targeted check: all main-card athletes within limits, Bruno Silva blank; no confirmed miss/cancellation. Do not infer completion.",
     "action": "No distinct meaningful confirmed news; recheck only material update/completion."
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWE4SW9sZEVxQ04xZFVfcjh0VHdrQUJhVjBmcXF1aUhPa3hUaTdFZE5hUUlWZDIwTmVzd3hfYlNtNUNnN2FSeWJXQ3lST3V5UTlXQVlnY01SOF9rY3YxbW9rNFFyTDdoandCdEFEUVcteFd1MkJTYVJQc3M4OFR5eVVMbFl1WUZna3BNVVpB?oc=5": {
+    "title": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo Sports",
+    "published_at": "2026-12-04T08:24:34+00:00",
+    "assessed_at": "2026-12-04T08:54:10Z",
+    "status": "skipped",
+    "reason": "Existing RAF18 wrestling-only Johnson–Dvalishvili announcement; no MMA comeback inferred."
+  },
+  "https://www.mmamania.com/latest-news/489643/middleweight-next-jiri-prochazka-turns-down-jan-blachowicz-callout-i-deserve-the-best-fighters": {
+    "title": "Middleweight next? Jiri Prochazka turns down Jan Blachowicz callout: ‘I deserve the best fighters’",
+    "published_at": "2026-12-04T08:00:00+00:00",
+    "assessed_at": "2026-12-04T08:54:10Z",
+    "status": "skipped",
+    "reason": "Declined callout/speculative division-move framing; no confirmed middleweight booking or official move established."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUbUJUbnFiY0paOXFhSHVQMnhSa011Z2lnbUZBRVNIWHNiYTluUVhrajNuNEk1di0zak5pS3JHOS1JU0dyWlNRdkhQRldJVEVELWFz?oc=5": {
+    "title": "UFC Legend Demetrious Johnson Confirms Merab Dvalishvili Bout Next for RAF 18 Return - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-04T07:43:52+00:00",
+    "assessed_at": "2026-12-04T08:54:10Z",
+    "status": "skipped",
+    "reason": "Existing RAF18 wrestling-only Johnson–Dvalishvili announcement; no MMA comeback inferred."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wejk3SXI2elhndUZDUWdnam1nMG1CWTJTNi1FZkpaNHN3MXdXYnN4QTM3SGQ2SnBSc21XZkdlaEJRYzdkejZKbmwxaHF2YjRPTUI0?oc=5": {
+    "title": "Jiri Prochazka Hints at Middleweight Move After Turning Down Ex-UFC Champion’s Callout Following KO Loss - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-04T07:33:55+00:00",
+    "assessed_at": "2026-12-04T08:54:10Z",
+    "status": "skipped",
+    "reason": "Declined callout/speculative division-move framing; no confirmed middleweight booking or official move established."
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVI4bVRFc19NODhEQmZHM24yVjlWdWE0OWJfOFJ1QXJxQUNNckIyMDJlQkdEUmNYU25rYko5RUsxbGZ1MTM2WUZOMHU5UkpMSThJdmhsc1lYR21vX245SHFvWFM4VjV2QTRkdWx6TUVyTXRLZHhDZlVDUjRESnRzVC1Wc2swbTJTZTg1OHVUSi04UEtjbFBRQ0xwMExqLVFkNjMwREVGUkVIaXFLbUs5YmlkUHI3dm9VVk4zMnN1ZXlOZkl6bTZOX0tNeUhqY3RjcGljRlNrSFFlVXYzZVZpS21xT0JUVGxVNlFv?oc=5": {
+    "title": "UFC Fight Night 295 official weigh-in results from Saudi Arabia - Central Oregon Daily",
+    "published_at": "2026-12-04T06:25:55+00:00",
+    "assessed_at": "2026-12-04T08:54:10Z",
+    "status": "assessed_live_in_progress",
+    "reason": "Syndicated/live weigh-in coverage. Official UFC and original MMAmania pages rechecked; Bruno Silva still blank, no confirmed miss/cancellation. No material new outcome to publish.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov"
+    ],
+    "recheck_on": "Material results update/completion"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVlabFRUYjd4cS1ueUcxOGc0XzUzc09zX0Z2dDRMUWFXT3pYMkRCRHExYk54OW9YZm5YRXBNX3I4QTRHRTF3VVhuUUhoUk4wamU3R3B6dlVqOVVtUndPMnJPS09TY0d3TnpXVGwxb2xnTFlUR2hqdGFTOENEX1RIUlB6WEI3Z0V3QjFUMS15cDlmZEdRVWdFdHFpZWtIN3VGTlhteEROcXo0WEN1QWlwbU5mYkFYUQ?oc=5": {
+    "title": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov - MMA Mania",
+    "published_at": "2026-12-04T05:30:00+00:00",
+    "assessed_at": "2026-12-04T08:54:10Z",
+    "status": "assessed_live_in_progress",
+    "reason": "Syndicated/live weigh-in coverage. Official UFC and original MMAmania pages rechecked; Bruno Silva still blank, no confirmed miss/cancellation. No material new outcome to publish.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov"
+    ],
+    "recheck_on": "Material results update/completion"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRRc2JiYjNvWWRjMVJnSnJCeno4T0ZGeWlYX0NDRmJjTmhoNnd6ZTAwVllqLU4yUUVlOXphQkRKMUpDemdpcFAwblFRZHFPV1RFMzVWN0JfbEgxUExMVXBTNXl1UTlSbFd4YzFpRU9pS2xBcDE1ZkR2QnVVTVkxeFZad0MxZGVIdlBpWV9TNmVDZHRBbnc?oc=5": {
+    "title": "UFC Saudi Arabia: Adesanya vs. Kopylov Weigh-In Results - Cageside Press",
+    "published_at": "2026-12-04T05:01:40+00:00",
+    "assessed_at": "2026-12-04T08:54:10Z",
+    "status": "assessed_live_in_progress",
+    "reason": "Syndicated/live weigh-in coverage. Official UFC and original MMAmania pages rechecked; Bruno Silva still blank, no confirmed miss/cancellation. No material new outcome to publish.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov"
+    ],
+    "recheck_on": "Material results update/completion"
   }
 }
