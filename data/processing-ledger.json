@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T01:25:40Z",
+    "checked_at": "2026-12-04T02:12:10Z",
     "local_date": "2026-12-04",
     "queue_checked_at": "2026-12-04T01:24:48.408514+00:00",
     "queue_count": 362,
-    "assessed": 10,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Stale collector refreshed successfully. GitHub jobs-watch returned transient502, but run view independently confirmed completed/success and fresh files have no feed errors. Ten new queue URLs excluded as previews/predictions, minor commentary, grappling-only coverage or published replacement duplicate. Dec4 ready editorial drafts remain held on unchanged typography mismatch, with no reservations/slot consumption. No new actionable blocker."
+    "notes": "Collector fresh and error-free, with no unprocessed candidates. Unchanged assessments skipped. No scheduled slot due. Dec4 advance editorial facts, captions and cleared-photo drafts retained under previously reported typography hold; no Buffer reservations or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
