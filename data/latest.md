@@ -1,45 +1,35 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-04T10:19:49.574391+00:00
+Checked: 2026-12-04T12:52:11.659625+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC Saudi Arabia Weigh In Results - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-04T09:51:07+00:00
-
-https://news.google.com/rss/articles/CBMibEFVX3lxTFBhcE5uclliMEwzRTlORUJGTUFWQmpsU1hhaHhNU1JoWDNBeEsxT05xR01kVl82amFnM0tiMDlJNk5nTDhxWGg5QjBodjctdERNaENRZVlvWnRGTGhRTGNRTHR6ZXdvSW9wQXVOMw?oc=5
-
-> UFC Saudi Arabia Weigh In Results MMA Sucka
-
-Status: needs verification
-
-## Ex-UFC Champion Reveals Armed Encounter With Fan Who Showed Up at His Home Claiming to Be His Father - شبكة تواصل الإخبارية
-
-Source: Google News MMA discovery | Published: 2026-12-04T09:45:51+00:00
-
-https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LTlRLUDJJMnRNZjlxQkdOU1lnOEpVUkNHUklfQ1ZnaURuT1MwVlhhSzJ0UEdjNmRSMmVWajgybFd5em8zRGpidUdHZzd3SmxDUzFR?oc=5
-
-> Ex-UFC Champion Reveals Armed Encounter With Fan Who Showed Up at His Home Claiming to Be His Father شبكة تواصل الإخبارية
-
-Status: needs verification
-
-## UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Forbes
+## UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo
 
 Source: Google News MMA discovery | Published: 2026-12-04T08:24:34+00:00
 
-https://news.google.com/rss/articles/CBMixwFBVV95cUxQWDBmc3ZlWE9pS0NkWTQycFlzX3BRb1JtUWZDY09HRWE0TjVwd0tMTEw3SElRdkJNM0hfV1E5XzFNRnBONG5IQlVjNTNBekVHbzE0bWxhZGVacnY5VnowTnBVRzBtemY3bTg0MDRJUUFaY2htaTdydlBfaDE0UTRiSFF1dVZQRmFfa000VFltNUJMOEVMUWtLcVpvMGM0R2xrMmdwaTdmZWozYWttUG9YTTZiYWYxVnRRN2FYbkJMSVc2N053UkdZ?oc=5
+https://news.google.com/rss/articles/CBMihgFBVV95cUxQb0d6eWdOSzQ0d2cyU2VzNUpjZHJiV19tM29tdkRrTHI3R1NDa2cyZnVHX3NWUlMyUkxhRmRaRlZSeF92M2hfcjF0MHhtSEpSNlI5UWtmWER5WWdNdHhCZUlnY0J4UDdXVkJDckc3aGpPTmtQcmlYOVhEVXZDcFZnc2V4dkg2QQ?oc=5
 
-> UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 Forbes
+> UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 Yahoo
 
 Status: needs verification
 
-## UFC Fight Night 295 official weigh-in results - Yahoo Sports
+## UFC BJJ 14 Live Results: Welterweight King Eyes Monumental Fifth Title Defense - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-04T04:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-04T06:06:03+00:00
 
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUU00YUdWZ19EdTl4OWpMUmR4RTVtN0ZZNUZJclZ3T2IwOUQ3SVNoUXVXNWpkblZKdEh2RUtBUWRBWUhpeXhZTWt1Z3poQmxXVjB4ZElyMTBXQkhBbzUwZEhTeU9CNVgyOU4xdTlNV2g1cVREY21LOUY4RDNuLVBvWkVDTjMyWjhl?oc=5
+https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlpXTXoyODVoVDI2bHQ4Sm1hV3hPV3MtZkxJd3ZEcXh6aWhNZk1wckpaMFJBWUV6UHFMLWZmUS1ObHZtSGhObUYtM2k3NUJuVnVLNHRSMzRybEw1Q01zelU5dWsxU0lDcnBmaXpfM0NHX0toS2tGLU1JZzlNZGwtM2RsU1VUMGNxWmNEWkdSaW1mcnRpR1NXcXVHVG42UEsyNlVsT2J6SQ?oc=5
 
-> UFC Fight Night 295 official weigh-in results Yahoo Sports
+> UFC BJJ 14 Live Results: Welterweight King Eyes Monumental Fifth Title Defense MMA Sucka
+
+Status: needs verification
+
+## UFC Saudi Arabia weigh-in results - Yahoo
+
+Source: Google News MMA discovery | Published: 2026-12-04T04:47:00+00:00
+
+https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVR1aVNlczU3WFFPaDBKVUVyY1Zhd2NiYmJYWFZCRnlwX1QycWdqelFxZWU0ZGxDVlZmQWFzYUtQYmE4NTVuTEYtODlnQUVwMUhHczBWQTN0NHhGZW1nTlpBUG5QSi0yZTJGYnZFdm12WUw4NnJmUndHR0d0MDB2RG5ONVI?oc=5
+
+> UFC Saudi Arabia weigh-in results Yahoo
 
 Status: needs verification
