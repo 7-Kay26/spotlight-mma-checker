@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T08:54:10Z",
+    "checked_at": "2026-12-04T09:45:56Z",
     "local_date": "2026-12-04",
     "queue_checked_at": "2026-12-04T08:53:01.942265+00:00",
     "queue_count": 376,
-    "assessed": 7,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector manually refreshed successfully. Seven new URLs assessed as existing wrestling-only story, speculative callout/division-move commentary and live weigh-in syndications. Primary/original weigh-in pages unchanged: Bruno Silva blank, no confirmed miss/cancellation.11:00 ready editorial remains held on previously reported typography mismatch; future drafts held as well, no reservations/slot consumption. No new actionable blocker."
+    "notes": "Collector fresh and error-free, no unprocessed candidates. Unchanged assessed items skipped.11:00 editorial remains held under previously reported typography mismatch with ready factual caption and cleared-photo draft retained.17:00/22:00 advance drafts likewise held, no reservations/slot consumption. No new actionable blocker or safe publishable content."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
