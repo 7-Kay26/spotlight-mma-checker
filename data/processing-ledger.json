@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T02:12:10Z",
+    "checked_at": "2026-12-04T03:29:55Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T01:24:48.408514+00:00",
-    "queue_count": 362,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-04T03:29:18.414409+00:00",
+    "queue_count": 364,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh and error-free, with no unprocessed candidates. Unchanged assessments skipped. No scheduled slot due. Dec4 advance editorial facts, captions and cleared-photo drafts retained under previously reported typography hold; no Buffer reservations or slot consumption. No new actionable blocker."
+    "notes": "Collector manually refreshed after two-hour threshold; success, no feed errors. Three unprocessed URLs excluded as boxing-only result, already-published replacement duplicate and minor reaction. Dec4 advance drafts retain ready facts/captions and cleared photographs but remain held on unchanged previously reported typography mismatch; no slot reservations/consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T01:24:48.408514+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47243245273",
+    "latest_collector_checked_at": "2026-12-04T03:29:18.414409+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47259523303",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5245,5 +5245,26 @@
     "assessed_at": "2026-12-04T01:25:40Z",
     "status": "duplicate",
     "reason": "Syndication of already-published Shara withdrawal/Kopylov replacement, subsequently confirmed by official UFC update; no repost."
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XVk01NjFteGlTYjFkZHpUbnZYU3ZOZjZZMlVXeEs5enZZQWVSTU1jeDJZbVRlMnBvbU1YbER2YzhuLXlqcXZNQlFmbTJhWXYyVXlHbDRCcGFaY2dHTzZzRXQyLTZwVC1yQUNzeFJLaw?oc=5": {
+    "title": "Zuffa Boxing 14 Results & Highlights - UFC.com",
+    "published_at": "2026-12-03T22:31:12+00:00",
+    "assessed_at": "2026-12-04T03:29:55Z",
+    "status": "skipped",
+    "reason": "Boxing-only results, outside MMA news stream."
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZEt2VnlkQi0xVXVibXMtNHpQRktmNzJpTDk0ZFJBRld3WElaLWRjd1FCQVczODhhSDhmX1NfTU95NGRwTEZfbldzNnhLSG9RNWhiSTVsMHFqS3hHS3NOMVM1OEhIM1QwWnhPZw?oc=5": {
+    "title": "Roman Kopylov to replace Shara Magomedov at UFC Fight Night - Sacramento Bee",
+    "published_at": "2026-12-03T18:19:12+00:00",
+    "assessed_at": "2026-12-04T03:29:55Z",
+    "status": "duplicate",
+    "reason": "Syndication of already-published and officially corroborated Kopylov replacement for Shara; no new distinct development."
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXFqZ1daUW5VZGJWNTEtY1JjU3pVNTNsZ3otcEI4eFQ0dXd2d2hRblpjS09mWWRyWmxfUWc1TGdIOWxvT2hzY3pyakpZLXdxUmRwRkNkODdHVkc4bE9ZdHcteVRac1I5SVBWTDZ6eE9JcUlhbzYweXpKdGhEQXo4Sk9td1BGeVFzanhLVw?oc=5": {
+    "title": "Ex-UFC Champion Israel Adesanya Reacts to Late Opponent Switch for UFC Saudi Arabia - Yahoo Sports",
+    "published_at": "2026-12-03T17:43:15+00:00",
+    "assessed_at": "2026-12-04T03:29:55Z",
+    "status": "skipped",
+    "reason": "Reaction to already-published opponent switch; minor commentary and recycled headline, no new distinct confirmed news."
   }
 }
