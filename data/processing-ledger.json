@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T04:31:05Z",
+    "checked_at": "2026-12-04T06:28:10Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T03:29:18.414409+00:00",
-    "queue_count": 364,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-04T06:26:12.540670+00:00",
+    "queue_count": 370,
+    "assessed": 7,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "Collector within two-hour freshness threshold and error-free. No unprocessed candidates, unchanged assessments skipped. Dec4 advance editorial drafts remain held under previously reported typography mismatch, with verified facts, captions and cleared-photo assets retained; no Buffer reservations or slot consumption. No new actionable blocker; no scheduled slot due."
+    "editorial_slot_due": true,
+    "notes": "Collector manually refreshed successfully. Live weigh-in candidate checked against actual official UFC page and original reporting; ongoing, no material miss/cancellation observed, main/co-main pairs within limits. Duplicate replacement and prediction excluded. Due11:00 slot held on unchanged previously reported typography mismatch; ready caption/facts/cleared-photo draft retained. Not filled/reserved; no catch-up burst. Future slots remain held. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T03:29:18.414409+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47259523303",
+    "latest_collector_checked_at": "2026-12-04T06:26:12.540670+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47281283598",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1799,7 +1799,9 @@
           "due_at": "2026-12-04T06:00:00Z",
           "consumes_slot": false,
           "buffer_post_id": null,
-          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png"
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
+          "last_due_check_at": "2026-12-04T06:28:10Z",
+          "blocker": "Previously reported visibly unmatched house typography; ready factual caption/cleared-photo draft retained, publication not approved by visual quality checks."
         },
         "17:00": {
           "status": "held_typography",
@@ -5266,5 +5268,79 @@
     "assessed_at": "2026-12-04T03:29:55Z",
     "status": "skipped",
     "reason": "Reaction to already-published opponent switch; minor commentary and recycled headline, no new distinct confirmed news."
+  },
+  "https://www.mmamania.com/ufc-weigh-in-video/489596/live-ufc-saudi-arabia-early-weigh-in-results-adesanya-vs-kopylov": {
+    "title": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov",
+    "published_at": "2026-12-04T05:30:00+00:00",
+    "status": "assessed_live_in_progress",
+    "reason": "Official UFC page currently records Adesanya185/Kopylov186, Garry171/Amosov170.5, other results incomplete. No confirmed miss/cancellation or distinct meaningful outcome observed; routine successful weights do not qualify. Reassess only on material source update after weigh-ins finish.",
+    "assessed_at": "2026-12-04T06:28:10Z",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmamania.com/ufc-weigh-in-video/489596/live-ufc-saudi-arabia-early-weigh-in-results-adesanya-vs-kopylov"
+    ],
+    "recheck_on": "Material update to live weigh-in results; do not infer all fighters made weight."
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVQ5QTB4a1cxWXhBd1IxRkZxcVlCbDUxRTZ1Zk01Z3pPUHV5c1NsOFY0YUx1MXRFeUNWYjNkb1NWREUwaXdLQXgzckdlMGdZZ2ttNHlVQkZYbk5nZkNuMFNmdmZsMzJHN3V0Z2FYcVlUMWxuejNVUkI2VFJzVnRLTUFVUC0tX28?oc=5": {
+    "title": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov - Yahoo Sports",
+    "published_at": "2026-12-04T05:30:00+00:00",
+    "status": "assessed_live_in_progress",
+    "reason": "Official UFC page currently records Adesanya185/Kopylov186, Garry171/Amosov170.5, other results incomplete. No confirmed miss/cancellation or distinct meaningful outcome observed; routine successful weights do not qualify. Reassess only on material source update after weigh-ins finish.",
+    "assessed_at": "2026-12-04T06:28:10Z",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmamania.com/ufc-weigh-in-video/489596/live-ufc-saudi-arabia-early-weigh-in-results-adesanya-vs-kopylov"
+    ],
+    "recheck_on": "Material update to live weigh-in results; do not infer all fighters made weight."
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZF83VzdYNGcyaGdLc2hjNkpFeXQxWkRpdWZXUWlUaVNBMlBzX1JOdUVhQ3JpYUo1RHZQN214WHctOWhUckcwRk9xTm83cjUzNlI4eGRlR3FXLWpJeDMwSVNCUkVYOXozUFRpbkw5dklxRFVJUVFjRkNrZzZQSi12dDItdkZNZnR5VWlV?oc=5": {
+    "title": "UFC Saudi Arabia weigh-in results - Yahoo Sports",
+    "published_at": "2026-12-04T04:47:00+00:00",
+    "status": "assessed_live_in_progress",
+    "reason": "Official UFC page currently records Adesanya185/Kopylov186, Garry171/Amosov170.5, other results incomplete. No confirmed miss/cancellation or distinct meaningful outcome observed; routine successful weights do not qualify. Reassess only on material source update after weigh-ins finish.",
+    "assessed_at": "2026-12-04T06:28:10Z",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmamania.com/ufc-weigh-in-video/489596/live-ufc-saudi-arabia-early-weigh-in-results-adesanya-vs-kopylov"
+    ],
+    "recheck_on": "Material update to live weigh-in results; do not infer all fighters made weight."
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2hmd0tpdkd5d3c0QzJhdzdXeDNFcUphRGFjZ3h1aDBZbDloenNRSjkzQlg5MW9ycEFyY291RmowcGhuazBDRVBiMms5UFhfV2lBUkVjNHdKYlZ3ZEVuTFVpZ2hTVUNIMnJjSlhPazF1N0I5OGpoNFZrSVZLTlBQaTYtLVJ5aVlJM1RMRg?oc=5": {
+    "title": "Official Weigh-In Results | UFC Saudi Arabia - UFC.com",
+    "published_at": "2026-12-04T04:45:00+00:00",
+    "status": "assessed_live_in_progress",
+    "reason": "Official UFC page currently records Adesanya185/Kopylov186, Garry171/Amosov170.5, other results incomplete. No confirmed miss/cancellation or distinct meaningful outcome observed; routine successful weights do not qualify. Reassess only on material source update after weigh-ins finish.",
+    "assessed_at": "2026-12-04T06:28:10Z",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmamania.com/ufc-weigh-in-video/489596/live-ufc-saudi-arabia-early-weigh-in-results-adesanya-vs-kopylov"
+    ],
+    "recheck_on": "Material update to live weigh-in results; do not infer all fighters made weight."
+  },
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPME9IbUl5Q3ZOWmR4LUY3RDJIUWRNSEhTbXVlbGR5aVJrZ2tKRDdjSVVtOU9fRGM1c2NyTEEzVzZwcHBDWV94eEozbnMyUDVjZFdsOHZUQ3FuTE04Wm9LU3hOSi1ocTExdTh0VEVNMzVmM2xvdHNING9zblZIV0VPT2JvQ2M0TnJyak1hRU5PR0FDS1Z2VEljSERKdFdpSm1Pejl2TlJoM1NPMVRCRGR5N3paZExvTHd2WVVDOTQxMHZyVVZaU212bzZJREs4cTRCX2FkMl9kcTRKYTEtTGxjVjVQTTc?oc=5": {
+    "title": "UFC Fight Night 295 official weigh-in results from Saudi Arabia - MMA Junkie",
+    "published_at": "2026-12-04T04:30:00+00:00",
+    "status": "assessed_live_in_progress",
+    "reason": "Official UFC page currently records Adesanya185/Kopylov186, Garry171/Amosov170.5, other results incomplete. No confirmed miss/cancellation or distinct meaningful outcome observed; routine successful weights do not qualify. Reassess only on material source update after weigh-ins finish.",
+    "assessed_at": "2026-12-04T06:28:10Z",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmamania.com/ufc-weigh-in-video/489596/live-ufc-saudi-arabia-early-weigh-in-results-adesanya-vs-kopylov"
+    ],
+    "recheck_on": "Material update to live weigh-in results; do not infer all fighters made weight."
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2kyMlo5R2oxcHZyRmszRXJuMzJYbXZqVVlad0FCclpEX2d0RnRUQ2NmOGIxeF9MN0lsQS00bHB3djEtblNYNzkxWHhBLTNiWU9aTHdIS25aLXplaFh6Zmx2QkxoMHJwM1NockM5RTlDbmRmRGlkOGE3blBVTVR6UjZ1SGVJUWlKd3pVYjQxZlFvOFR3MHU3dXBuZkNhOHpndGphWnNzZWhUcVhvTXlwc3BOS0NqRTdjTHQzRTk4bWhUSGVnVTg0?oc=5": {
+    "title": "‘More hyped than skilled?’ Top UFC prospect Islam Dulatov promises first-round knockout - MMA Mania",
+    "published_at": "2026-12-04T00:04:00+00:00",
+    "status": "skipped",
+    "reason": "Syndicated Dulatov knockout prediction already assessed; minor commentary.",
+    "assessed_at": "2026-12-04T06:28:10Z"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN01aeGZoa0JRQkQyRVB3dmhjcDhOOWtuLW45S3BIZXkza0NSY3RPb0gyY2N6Skg5UDlXejZjUWR1Zk9LTTVpVHQwM2FUcTZMcVV2Nk8ySTVOcHZnaVpJb0s1T21vUkxTeTBuWTMwSGZ6ajhGZjIzWHFTV0dRblVMSjNhNG44eVE3ejJfM2dfdWVjbVIx?oc=5": {
+    "title": "Roman Kopylov to replace Shara Magomedov at UFC Fight Night - WTVB",
+    "published_at": "2026-12-03T18:48:42+00:00",
+    "status": "duplicate",
+    "reason": "Syndication of already-published and officially corroborated replacement story.",
+    "assessed_at": "2026-12-04T06:28:10Z"
   }
 }
