@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T06:28:10Z",
+    "checked_at": "2026-12-04T06:48:20Z",
     "local_date": "2026-12-04",
     "queue_checked_at": "2026-12-04T06:26:12.540670+00:00",
     "queue_count": 370,
-    "assessed": 7,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector manually refreshed successfully. Live weigh-in candidate checked against actual official UFC page and original reporting; ongoing, no material miss/cancellation observed, main/co-main pairs within limits. Duplicate replacement and prediction excluded. Due11:00 slot held on unchanged previously reported typography mismatch; ready caption/facts/cleared-photo draft retained. Not filled/reserved; no catch-up burst. Future slots remain held. No new actionable blocker."
+    "notes": "Collector fresh, no unprocessed URLs. Targeted follow-up on previously incomplete live official weigh-ins: routine within-limit main-card weights updated, Bruno Silva blank, no confirmed miss/cancellation. Due11:00 editorial remains held on previously reported typography mismatch; caption/facts/cleared-photo draft retained, not filled/reserved. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1800,7 +1800,7 @@
           "consumes_slot": false,
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
-          "last_due_check_at": "2026-12-04T06:28:10Z",
+          "last_due_check_at": "2026-12-04T06:48:20Z",
           "blocker": "Previously reported visibly unmatched house typography; ready factual caption/cleared-photo draft retained, publication not approved by visual quality checks."
         },
         "17:00": {
@@ -5342,5 +5342,13 @@
     "status": "duplicate",
     "reason": "Syndication of already-published and officially corroborated replacement story.",
     "assessed_at": "2026-12-04T06:28:10Z"
+  },
+  "_live_weigh_in_review": {
+    "source": "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+    "checked_at": "2026-12-04T06:48:20Z",
+    "event_date": "2026-12-05",
+    "status": "in_progress",
+    "observation": "All main-card athletes now have weights within their non-title limits. Bruno Silva weight remains blank. No weight-miss/cancellation announcement on official results page. Do not claim all28 made weight.",
+    "action": "No distinct meaningful confirmed news; recheck only material update/completion."
   }
 }
