@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T00:05:57Z",
+    "checked_at": "2026-12-04T01:25:40Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-03T22:22:03.618302+00:00",
-    "queue_count": 356,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-04T01:24:48.408514+00:00",
+    "queue_count": 362,
+    "assessed": 10,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector remains within two-hour freshness threshold, no feed errors and no unprocessed candidates. No scheduled slot is due. All three Dec4 advance editorial drafts retain verified facts, captions and cleared-photo records but remain held on unchanged, previously reported typography mismatch; no reservations or slot consumption. No new actionable blocker."
+    "notes": "Stale collector refreshed successfully. GitHub jobs-watch returned transient502, but run view independently confirmed completed/success and fresh files have no feed errors. Ten new queue URLs excluded as previews/predictions, minor commentary, grappling-only coverage or published replacement duplicate. Dec4 ready editorial drafts remain held on unchanged typography mismatch, with no reservations/slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-03T22:22:03.618302+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47216560895",
+    "latest_collector_checked_at": "2026-12-04T01:24:48.408514+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47243245273",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5175,5 +5175,75 @@
     "status": "skipped",
     "reason": "Retrospective injury commentary; no confirmed comeback booking or material new development indicated.",
     "assessed_at": "2026-12-03T22:22:45Z"
+  },
+  "https://www.mmamania.com/latest-news/489591/ufc-saudi-arabias-one-must-watch-prospect-to-keep-your-eyes-on-this-weekend": {
+    "title": "UFC Saudi Arabia’s one must-watch prospect to keep your eyes on this weekend",
+    "published_at": "2026-12-04T01:15:00+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Prospect preview or promised knockout prediction for an existing event; no meaningful new confirmed development."
+  },
+  "https://www.mmafighting.com/raf-wrestling/524429/cris-cyborg-wrestles-julianna-pena-at-raf-18": {
+    "title": "Cris Cyborg wrestles Julianna Peña at RAF 18",
+    "published_at": "2026-12-04T01:00:00+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Explicit RAF wrestling booking against Peña; not an MMA matchup. No MMA booking inferred."
+  },
+  "https://www.mmamania.com/bjj-news/489587/ufc-bjj-14-live-stream-results-discussion-and-video-highlights-tackett-vs-wojcik": {
+    "title": "UFC BJJ 14 live stream, results, discussion and video highlights | Tackett vs. Wojcik",
+    "published_at": "2026-12-04T00:30:00+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Grappling-only event/results coverage; not a confirmed MMA bout or distinct MMA news development."
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHJFQ1pEMWZucDdWbEpnRW9WWGcyMVY3ZFhUamswdlg5Y2NuNGNtRUpvd0tUWjQ3anpkRkdZNWdBV2hOOW5ZY2RaaHZCTmw5V25HdXk5elNfSlEtMEVETUFZenREVGhWdUZYdUZ1elF6a3VTTkZEcG9zRzVDT19McA?oc=5": {
+    "title": "UFC BJJ 14 live stream, results, discussion and video highlights | Tackett vs. Wojcik - Yahoo Sports",
+    "published_at": "2026-12-04T00:30:00+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Grappling-only event/results coverage; not a confirmed MMA bout or distinct MMA news development."
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYTlMcW9wdzdiaHVFS0xjT3dQdXVWSXB2QUV5NXUzam1ld1hpUVlTVzAtUGM4SmFlTGlkUmVwNi1VVzBlVWZycy0wOVdvTklDUHUxNmRyTVFIRl9WNFNnS2k2UElLeTU1bGZYUmNfQXh0Nm5vTEJVM2xDdnRMX0VuM3duVmVBbERqYlNoUFEwanJta18wNFNQVWg0T2tTUWVKbmZwRkprbVFNczcwd3B6cm1JRjRHaWhXN1pkbHpB?oc=5": {
+    "title": "UFC BJJ 14 live stream, results, discussion and video highlights | Tackett vs. Wojcik - MMA Mania",
+    "published_at": "2026-12-04T00:30:00+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Grappling-only event/results coverage; not a confirmed MMA bout or distinct MMA news development."
+  },
+  "https://www.mmamania.com/latest-news/489584/more-hyped-than-skilled-top-ufc-prospect-islam-dulatov-promises-first-round-knockout": {
+    "title": "‘More hyped than skilled?’ Top UFC prospect Islam Dulatov promises first-round knockout",
+    "published_at": "2026-12-04T00:04:44+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Prospect preview or promised knockout prediction for an existing event; no meaningful new confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0w1cXA1QVNYMGh1Z256M3U3aE9Kd19PM0psQVJNWEEtTWE3a2hRck5xekJDN1FnNTEtT1d1ODZobVJkanViWEh4SlF0OElocHpfaElIcWxCQXNIQUZyOGt2RWJ3SEhpVFF3U3ppMk9DVjhPdC1tYnAta05zbUJQWGU2SlI2Zw?oc=5": {
+    "title": "‘More hyped than skilled?’ Top UFC prospect Islam Dulatov promises first-round knockout - Yahoo Sports",
+    "published_at": "2026-12-04T00:04:00+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Prospect preview or promised knockout prediction for an existing event; no meaningful new confirmed development."
+  },
+  "https://www.mmamania.com/latest-news/489579/charles-oliveira-rejects-bmf-point-down-expectations-at-ufc-335-wrong-two-guys": {
+    "title": "Charles Oliveira rejects BMF point-down expectations at UFC 335 — ‘Wrong two guys’",
+    "published_at": "2026-12-03T23:18:06+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Interview commentary about tactical approach/BMF expectations for an existing fight; no distinct new confirmed news."
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE44aElCME1keXliNHF2dHkxakdIR2FQeUtzSVFzSk1EN1FsZTZrR2tLeHdMV1hqWEJjSC05U1VTWkpWQjMxZzE3S1NsdnlRYVIwbS12VGxXeHY0RVY3WlpISmJYcjRLSkJpWTdkd1VB?oc=5": {
+    "title": "UFC BJJ 14: Tackett vs Wojcik Results - UFC.com",
+    "published_at": "2026-12-03T20:53:53+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "skipped",
+    "reason": "Grappling-only event/results coverage; not a confirmed MMA bout or distinct MMA news development."
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXJfQ3hjRG9uR3J5d1N1YWd3cVRMVlFiWmNCX3F0SWhSMTJjYzFZMTRHUUxZMTR2WXVqY2d1WjE1cjJaelphWWxaNS1WMVRPVlItN2phMzY2TFhsSUZfSW44VkRibXNiek1kMzZqLXZXN2tpT0VvdU1oVFYwbS1uV3VMbXVnb3N1MExxNENOREhMQQ?oc=5": {
+    "title": "Roman Kopylov to replace Shara Magomedov at UFC Fight Night - WKZO",
+    "published_at": "2026-12-03T18:13:41+00:00",
+    "assessed_at": "2026-12-04T01:25:40Z",
+    "status": "duplicate",
+    "reason": "Syndication of already-published Shara withdrawal/Kopylov replacement, subsequently confirmed by official UFC update; no repost."
   }
 }
