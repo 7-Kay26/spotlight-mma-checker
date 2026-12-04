@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T09:45:56Z",
+    "checked_at": "2026-12-04T11:36:30Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T08:53:01.942265+00:00",
-    "queue_count": 376,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-04T10:19:49.574391+00:00",
+    "queue_count": 379,
+    "assessed": 4,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh and error-free, no unprocessed candidates. Unchanged assessed items skipped.11:00 editorial remains held under previously reported typography mismatch with ready factual caption and cleared-photo draft retained.17:00/22:00 advance drafts likewise held, no reservations/slot consumption. No new actionable blocker or safe publishable content."
+    "notes": "Collector fresh, no feed errors. Four new URLs excluded as live-results syndications without a confirmed material outcome, existing wrestling-only story and personal anecdote. Official weigh-in result source unchanged, Bruno Silva blank.11:00 slot remains unfilled on previously reported typography blocker;17:00 and22:00 advance drafts retain ready captions/facts/cleared-photo records but cannot be scheduled under unchanged mismatch. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T08:53:01.942265+00:00",
+    "latest_collector_checked_at": "2026-12-04T10:19:49.574391+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47301403328",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
@@ -5345,7 +5345,7 @@
   },
   "_live_weigh_in_review": {
     "source": "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
-    "checked_at": "2026-12-04T08:54:10Z",
+    "checked_at": "2026-12-04T11:36:30Z",
     "event_date": "2026-12-05",
     "status": "in_progress",
     "observation": "Official results unchanged from prior targeted check: all main-card athletes within limits, Bruno Silva blank; no confirmed miss/cancellation. Do not infer completion.",
@@ -5411,5 +5411,41 @@
       "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov"
     ],
     "recheck_on": "Material results update/completion"
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhcE5uclliMEwzRTlORUJGTUFWQmpsU1hhaHhNU1JoWDNBeEsxT05xR01kVl82amFnM0tiMDlJNk5nTDhxWGg5QjBodjctdERNaENRZVlvWnRGTGhRTGNRTHR6ZXdvSW9wQXVOMw?oc=5": {
+    "title": "UFC Saudi Arabia Weigh In Results - MMA Sucka",
+    "published_at": "2026-12-04T09:51:07+00:00",
+    "assessed_at": "2026-12-04T11:36:30Z",
+    "status": "assessed_live_in_progress",
+    "reason": "Same live weigh-in coverage. Official results rechecked, Bruno Silva still blank and no confirmed miss/cancellation; do not infer completion.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov"
+    ],
+    "recheck_on": "Material update to ongoing official results"
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LTlRLUDJJMnRNZjlxQkdOU1lnOEpVUkNHUklfQ1ZnaURuT1MwVlhhSzJ0UEdjNmRSMmVWajgybFd5em8zRGpidUdHZzd3SmxDUzFR?oc=5": {
+    "title": "Ex-UFC Champion Reveals Armed Encounter With Fan Who Showed Up at His Home Claiming to Be His Father - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-04T09:45:51+00:00",
+    "assessed_at": "2026-12-04T11:36:30Z",
+    "status": "skipped",
+    "reason": "Retrospective personal anecdote framed as a reveal; no dated current incident or meaningful new MMA development established by candidate. Excluded from news stream."
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWDBmc3ZlWE9pS0NkWTQycFlzX3BRb1JtUWZDY09HRWE0TjVwd0tMTEw3SElRdkJNM0hfV1E5XzFNRnBONG5IQlVjNTNBekVHbzE0bWxhZGVacnY5VnowTnBVRzBtemY3bTg0MDRJUUFaY2htaTdydlBfaDE0UTRiSFF1dVZQRmFfa000VFltNUJMOEVMUWtLcVpvMGM0R2xrMmdwaTdmZWozYWttUG9YTTZiYWYxVnRRN2FYbkJMSVc2N053UkdZ?oc=5": {
+    "title": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Forbes",
+    "published_at": "2026-12-04T08:24:34+00:00",
+    "assessed_at": "2026-12-04T11:36:30Z",
+    "status": "skipped",
+    "reason": "Existing Johnson–Dvalishvili RAF wrestling-only announcement; no MMA comeback inferred."
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUU00YUdWZ19EdTl4OWpMUmR4RTVtN0ZZNUZJclZ3T2IwOUQ3SVNoUXVXNWpkblZKdEh2RUtBUWRBWUhpeXhZTWt1Z3poQmxXVjB4ZElyMTBXQkhBbzUwZEhTeU9CNVgyOU4xdTlNV2g1cVREY21LOUY4RDNuLVBvWkVDTjMyWjhl?oc=5": {
+    "title": "UFC Fight Night 295 official weigh-in results - Yahoo Sports",
+    "published_at": "2026-12-04T04:30:00+00:00",
+    "assessed_at": "2026-12-04T11:36:30Z",
+    "status": "assessed_live_in_progress",
+    "reason": "Same live weigh-in coverage. Official results rechecked, Bruno Silva still blank and no confirmed miss/cancellation; do not infer completion.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov"
+    ],
+    "recheck_on": "Material update to ongoing official results"
   }
 }
