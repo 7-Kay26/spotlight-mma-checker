@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T15:10:00Z",
+    "checked_at": "2026-12-04T17:46:40Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T15:08:50.197803+00:00",
-    "queue_count": 381,
+    "queue_checked_at": "2026-12-04T17:44:01.332543+00:00",
+    "queue_count": 391,
     "assessed": 11,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector recovered successfully after stale threshold.11 new URLs excluded as boxing-only broadcasts, previews/opinion, faceoffs/recycled callout and routine successful weigh-ins. Original MMA Fighting supplies Silva125.5; no meaningful new weight miss/cancellation.11/17 editorial slots unfilled under unchanged reported typography mismatch;22 advance draft held likewise, captions/facts/cleared-photo records retained. No reservations/consumption or catch-up burst. No new actionable blocker."
+    "notes": "Collector refreshed successfully. Eleven new URLs excluded as predictions/commentary, existing wrestling-only booking, routine weigh-ins, previously known camp split and regional incident without confirmed material UFC event change. Due22:00 fallback remains held under previously reported typography mismatch, ready facts/caption/cleared-photo draft retained. All Dec4 slots remain unfilled, no reservations or consumption. No backfill/burst and no new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T15:08:50.197803+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47361536050",
+    "latest_collector_checked_at": "2026-12-04T17:44:01.332543+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47390135577",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1819,7 +1819,9 @@
           "due_at": "2026-12-04T17:00:00Z",
           "consumes_slot": false,
           "buffer_post_id": null,
-          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png"
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
+          "last_due_check_at": "2026-12-04T17:46:40Z",
+          "blocker": "Previously reported visibly unmatched house typography; ready factual caption, cleared-photo draft and verification sources retained. Not sent or reserved."
         }
       }
     }
@@ -5560,5 +5562,88 @@
     "assessed_at": "2026-12-04T15:10:00Z",
     "status": "skipped",
     "reason": "Opinion/prediction or retrospective prime discussion; not distinct meaningful confirmed news."
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3F3X21DSF9LbHR2RS1hQk9mSWxxT2Z5QW9NRTBnRUhDbjRxeTZlanZoQjFRT05QVU81d09HS3B2S2M2bmVnYnl4VlcyRlBLMWVqa2tVTlZ6dE1FZ0laVk9MXzhaWG9GM1dDR2QyZmRyX2t4Z2QxcDQ2dUEwN2pXZFVEcUJUMm90Qk5jZ01HMjFxUnB5UlNnX1BsaTIwNEluUzBLLUExVkZsc05SZjZTRXE5eHk?oc=5": {
+    "title": "Henry Cejudo Predicts Ian Machado Garry to Defeat Yaroslav Amosov by Unanimous Decision - MMA Sucka",
+    "published_at": "2026-12-04T17:31:17+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Prediction, retired-prime opinion or interpersonal/retirement-advice commentary; no distinct meaningful confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd2REeHRWX2E0TV9qYVFSaG5hZ0ZzRkZCbE5LQWRubTN0Um0yV3dWZVdDOGFnekhvRU9ENUNSdUVadHJtUXBxaE9oSWVWMkwtUGwzN0EySWRkUzVaamswQm9aQXZwUWxMUHNpSTJ2Q0pRNy1TcjV5TklUTUVPQ3ZueE9JSHY2LUZTS1pHU3JrWTMybFBPRnFlcGFheWhsUHhFU2FiSVFqUkhtbGQ4eVIyVng4V2ZVd9IBtgFBVV95cUxQM29RYk1xdnpIaHlOWVRYLVVTXzRCNHlNeW9zM0VxdThJQ3AxSHJlVUVOV3BfY2V6cEl0Ul9OUDh2eXpMMGxqVVM5N3pWVWxXRDBBaHFoSHZLLVU0SU9nWkhNUmdpU3U1d0RyT3VZN1I2MVVGWi1lQTdNc2hvdWZ2dTR0NFhVODRGVUFJN2c4cTRsMEpHcW1vbndrZ1R1SFhvU0hTZ2lEanROQV9Ta0xTb3I1M3hpZw?oc=5": {
+    "title": "Missile debris falls in Riyadh ahead of UFC Saudi Arabia, injuring four - MARCA",
+    "published_at": "2026-12-04T17:18:39+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "December3 Riyadh debris incident reported by SBS citing Saudi Civil Defense; no confirmed UFC cancellation, venue/schedule change or fighter injury established. Do not imply event disruption or treat reused geographic headline as new MMA announcement.",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?cooper=SBSNEWSMAIN&news_id=N1008876945&plink=NEW"
+    ]
+  },
+  "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/489735/former-ufc-champs-collide-cris-cyborg-julianna-pena-raf-18-feb-13-fresno": {
+    "title": "Former UFC champs collide as Cris Cyborg takes on Julianna Pena at RAF 18 on Feb. 13 in Fresno",
+    "published_at": "2026-12-04T17:02:46+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Existing Cyborg–Peña wrestling-only RAF18 booking already assessed, not MMA."
+  },
+  "https://www.mmafighting.com/ufc/524531/jiri-prochazka-shoots-down-jan-blachowicz-fight-talk-ahead-of-potential-division-change-blachowicz-responds": {
+    "title": "Jiri Prochazka shoots down Jan Blachowicz fight talk ahead of potential division change, Blachowicz responds",
+    "published_at": "2026-12-04T17:00:00+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Recycled declined-callout and potential division change, no confirmed new booking or division move."
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1NQNXNiYjY5QmtHX2RMM0ZQbVoyMmRxM1diRXRzeUFBYVo5S3JSRDdDdzh3bHhMLWxZOUluVk1uUmdVem5zc2dBZHJYMi1aX0sxb0I1Q2pmY0FFczhscW5lYmlicGVCNnoyZUlGUWwtSHVqS3ZDWnlNSUxzdHY3YUl5OXB0U1hUU2hNdk5B?oc=5": {
+    "title": "Former UFC champion might change divisions after recent knockout loss - Yahoo Sports",
+    "published_at": "2026-12-04T17:00:00+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Recycled declined-callout and potential division change, no confirmed new booking or division move."
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWowVm1uOWJ1UEplOGFJRWlvdEdodGlkOGMzRUZ6STJFLTFJc1lCeFY2V1U1MExXWjk0V1JTWC05MGoyMTdmblNHcmNjR3pJU2E5SzNvYmtLRmd4SmNob3JpRC1nVGpUanU4cWs5R3lCOXAwQW01WkRWTExMcnFfRHRGR3E1eFdnSDg3d3AwOXlxdEZXNGc?oc=5": {
+    "title": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’ - Yahoo Sports",
+    "published_at": "2026-12-04T16:27:38+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Prediction, retired-prime opinion or interpersonal/retirement-advice commentary; no distinct meaningful confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNngtNmVfRFlDTExfX0JBTkFVdWhGajEzNHM5azJCNmluLUFrNnpTdkxCYWZqRWthRnF6NXVVR3NfTWFIcVIwLWRTN3FZV3JWYV9hRUJCWkJ5ZGNoTzJIdmkyeHFDTU1MRVh3eVUtNGNyQUVnUEZfRUhRN0t3clk?oc=5": {
+    "title": "Dana White says UFC legend still isn’t talking to him after his unwanted retirement advice - Yahoo",
+    "published_at": "2026-12-04T16:01:58+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Prediction, retired-prime opinion or interpersonal/retirement-advice commentary; no distinct meaningful confirmed development."
+  },
+  "https://www.mmafighting.com/ufc/524281/israel-adesanya-a-lot-happier-in-his-new-training-camp-ahead-of-ufc-saudi-arabia-i-know-its-working": {
+    "title": "Israel Adesanya ‘a lot happier’ in his new training camp ahead of UFC Saudi Arabia: ‘I know it’s working’",
+    "published_at": "2026-12-04T16:00:00+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Original interview reviewed; emotional/training reflections on previously known CKB split, already covered before this run. No new camp departure or booking.",
+    "sources": [
+      "https://www.mmafighting.com/ufc/524213/israel-adesanya-reveals-he-left-city-kickboxing-because-coach-told-him-to-retire"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWkxDNE9XZDZKZm42YmhxVUFZN2ptRk5RMmEtbjM0OFlrcmppZ3ZZVU1MT3ZkNlFlSHRBZHFrTFBURnQxMGdzc1BNYjFaV3I3ME1ST2hIb3hheGFyemhYejlSZ2dPakg4ZFpfUTU4SXc5bG5ZaU5xSEZlWjlIS1ZldE9kdnI3bGczbkVYZTFocVBaRGxOLWNUNVJwQ3NjTEg1TkE?oc=5": {
+    "title": "UFC Saudi Arabia: Official Weigh-In Results - news.bet365.com",
+    "published_at": "2026-12-04T15:24:21+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Routine successful weights and syndication already assessed; no distinct new material development."
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWR4dmV1c0MycUxQaERYSTQxVlYydHF5TzNzUkRZSU9BS0V3VGI4Q1RDQkV2TXB0UkY1TjIxWkxUTzFtU0kxaV9uNFQzZTNvWWZXcUFqblRYNGp5bkVuRzF2Q19QUXRVaXQ1OHRqN2JobzZhZ0o4X2I3Q3BVRVpnamYza2N0bi10Ymg4YXA3V2hPUjZMQUI2REVYalZ1Q3pwa0xYSnl0b1l1cEZsZ3dhOXMwdGM3cWVGc1RTT19mWVdldjVOWXk4TnRDSFBzYXZQTmdSSjVNaFpTdw?oc=5": {
+    "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya - MMA Fighting",
+    "published_at": "2026-12-04T13:30:22+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Routine successful weights and syndication already assessed; no distinct new material development."
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XVU5rU29vaXBkT2cwNEVZN1oycmpmMnhHdGpBdFB0dGRlS0hQWHpKOVhqMXlKZzYwd0NYX3Vwbk5OVWpPbXI2OTl6amcwZy1nVTZn?oc=5": {
+    "title": "Shara Bullet’s Team Delivers First Statement After Withdrawal From UFC Saudi Fight Against Israel Adesanya - شبكة تواصل الإخبارية",
+    "published_at": "2026-12-04T13:18:52+00:00",
+    "assessed_at": "2026-12-04T17:46:40Z",
+    "status": "skipped",
+    "reason": "Follow-up team reaction to already-published illness withdrawal; candidate indicates no distinct new booking or material change."
   }
 }
