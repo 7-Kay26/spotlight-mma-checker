@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T12:52:55Z",
+    "checked_at": "2026-12-04T15:10:00Z",
     "local_date": "2026-12-04",
-    "queue_checked_at": "2026-12-04T12:52:11.659625+00:00",
-    "queue_count": 380,
-    "assessed": 3,
+    "queue_checked_at": "2026-12-04T15:08:50.197803+00:00",
+    "queue_count": 381,
+    "assessed": 11,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Stale collector manually refreshed, success/no errors. Three new syndications excluded as existing wrestling-only/BJJ coverage or unchanged live weigh-in headline. Due17:00 slot remains held on unchanged typography mismatch with verified caption/facts/cleared-photo draft retained;11:00 likewise unfilled,22:00 advance draft held. No reservations or slot consumption, no catch-up burst. No new actionable blocker."
+    "notes": "Collector recovered successfully after stale threshold.11 new URLs excluded as boxing-only broadcasts, previews/opinion, faceoffs/recycled callout and routine successful weigh-ins. Original MMA Fighting supplies Silva125.5; no meaningful new weight miss/cancellation.11/17 editorial slots unfilled under unchanged reported typography mismatch;22 advance draft held likewise, captions/facts/cleared-photo records retained. No reservations/consumption or catch-up burst. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T12:52:11.659625+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47338236495",
+    "latest_collector_checked_at": "2026-12-04T15:08:50.197803+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47361536050",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5347,11 +5347,12 @@
   },
   "_live_weigh_in_review": {
     "source": "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
-    "checked_at": "2026-12-04T11:36:30Z",
+    "checked_at": "2026-12-04T15:10:00Z",
     "event_date": "2026-12-05",
-    "status": "in_progress",
-    "observation": "Official results unchanged from prior targeted check: all main-card athletes within limits, Bruno Silva blank; no confirmed miss/cancellation. Do not infer completion.",
-    "action": "No distinct meaningful confirmed news; recheck only material update/completion."
+    "status": "routine_results_assessed",
+    "observation": "Official main/co-main unchanged within limits; UFC page still blanks Silva, original MMA Fighting Dec4 report supplies125.5. No miss/cancellation reported. Routine successful weights excluded, no publication.",
+    "action": "No further recurring follow-up unless material new candidate/update.",
+    "corroborating_source": "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya"
   },
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWE4SW9sZEVxQ04xZFVfcjh0VHdrQUJhVjBmcXF1aUhPa3hUaTdFZE5hUUlWZDIwTmVzd3hfYlNtNUNnN2FSeWJXQ3lST3V5UTlXQVlnY01SOF9rY3YxbW9rNFFyTDdoandCdEFEUVcteFd1MkJTYVJQc3M4OFR5eVVMbFl1WUZna3BNVVpB?oc=5": {
     "title": "UFC’s Record-Setting Champion Ends 3-Year Absence To Face Merab Dvalishvili At RAF 18 - Yahoo Sports",
@@ -5470,5 +5471,94 @@
     "assessed_at": "2026-12-04T12:52:55Z",
     "status": "assessed_live_in_progress",
     "reason": "Syndication of previously assessed live weigh-in results; no new claim or material outcome in candidate. Existing incomplete-results follow-up retained."
+  },
+  "https://www.mmamania.com/boxing/489693/jake-paul-streaming-partner-christmas-eve-comeback-how-watch-cedric-doumbe-fight": {
+    "title": "Jake Paul announces streaming partner for Cedric Doumbe fight on Christmas Eve",
+    "published_at": "2026-12-04T14:54:38+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Boxing-only broadcaster/PPV details, outside MMA news stream."
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0czTERDMkphT0M4aEI0VlhDbG5FZlAxSFN2eTVtblo5RDhneUQ4U3RKN0k1VVdRcFVONExnQXpPZFQybjBBblNsVFU1TGs5LW1UNGYtMDlPMThGQUNDbDR4OGpXUzJjRWR1V0l0Vlo5NlBjOVBIbm8ycW5CZXYxMWRhOGRScnlZUTJWR2xpNUVlYW5iTko0Y2tyQjF2aUpQNXhTLQ?oc=5": {
+    "title": "Jiri Prochazka Dismisses Ex-UFC Champion in Major Update on UFC Future - Sports Illustrated",
+    "published_at": "2026-12-04T14:36:02+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Recycled declined-callout/speculative future framing; no new confirmed booking."
+  },
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVG43a0FkTGxOVVZzS25jNmI1ZjRCbU1hVG5OWkhXWjM5WWJpOWtmcVg4Q2MtaW4tU0dxMFhrUzBnbmdxRU1nMUhHcEhUZjB4aXR2Z2xQOVBHdkZwQXpYTTNpQTU5U0N4azNwb2xqTHhONmN5OXFvaUZubmZBbFZjUFUtS1E5WEl4UHVqUVZfZ3JmWkhfc0lkcnE3UXVqYlFFcGhwSmtieTBNN0RyczQ2T21oZktrSFYtQ1hFX2dfZGU4amJhSS1VNThZTdIB0AFBVV95cUxOcmkzSnFwUFVlMy1NeGhhdHNXUHV0LVNyN0tIM0U5Mjc4eWpscElVZ29XTks2aUEzRlBqMHk4YzlJSWNTdkpxZVZmTW1QSXZSbm1wOXRLTFpNVTdIcV9zcmYzbHlfYTNmVm5IYktSOUZLZnlxTVZXVGhKc2ZDelFDQzlZV1ExWGxJUk1qM01FRnZnY2N6N1pmcUlUNVFkOHp0U3I0T196TUxHMTZCSFZsNVMwSmo1YTJfOFF5cHUxWGVsc2tjNEhXTG50Ri14bmQ0?oc=5": {
+    "title": "UFC champion who wrestled Amosov predicts outcome of the Ukrainian's fight with Ian Garry - Ukranews",
+    "published_at": "2026-12-04T14:17:39+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Opinion/prediction or retrospective prime discussion; not distinct meaningful confirmed news."
+  },
+  "https://www.mmafighting.com/boxing/524458/jake-paul-vs-cedric-doumbe-pay-per-view-details-announced": {
+    "title": "Jake Paul vs. Cedric Doumbe pay-per-view details announced",
+    "published_at": "2026-12-04T14:00:00+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Boxing-only broadcaster/PPV details, outside MMA news stream."
+  },
+  "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya": {
+    "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya",
+    "published_at": "2026-12-04T13:30:00+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Routine successful weigh-in coverage for existing card. Primary confirms main/co-main within limits; MMA Fighting reports Silva125.5. No confirmed miss/cancellation or distinct meaningful development.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXFYSDQ0dkxEUzhhd0dqNHo2YkQteDk1NkZfN05LVmJEYmtJRUZvbDlzel83UFl5SEh1ZzN0S1R3dXJMcEVQYkJ3RE9OUGRsNzA3Mmh3a3lUaXFERmx2ZHNHTms1MEFxeTlBN0JPazJFWEZYbkJLeUQwbHJ1N3dYUVlocFplVUJxMWE0?oc=5": {
+    "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya - Yahoo Sports",
+    "published_at": "2026-12-04T13:30:00+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Routine successful weigh-in coverage for existing card. Primary confirms main/co-main within limits; MMA Fighting reports Silva125.5. No confirmed miss/cancellation or distinct meaningful development.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnEtNWNtSkhTQlB2eHNIejFlclZpM2NZUWJidEtPY3JlcXJzVWFENDlsbUE4eVV5dGhySmdjQ1VEZkxkenBTVjdyb1oxZDF0eTRMZkY4a3dfVWlCVnZ6LVRnNlBFZFNsbVJib2IxMXpXR3JLSlYxb3dJZWJrQzZmc0EzRjA4cEYwMV80YnJpRWdKajFhRmE5NGpWUC1RZw?oc=5": {
+    "title": "UFC Year-End Showdowns: Key Fights and Title Implications for December 2026 - MyMMANews",
+    "published_at": "2026-12-04T13:18:02+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Year-end card preview/title-implications commentary; no new confirmed announcement."
+  },
+  "https://www.mmamania.com/ufc-news/489665/faceoffs-garry-towers-over-amosov-izzy-claps-kopylov-at-ufc-saudi-arabia": {
+    "title": "Faceoffs! Garry towers over Amosov, Izzy claps Kopylov at UFC Saudi Arabia",
+    "published_at": "2026-12-04T13:14:38+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Ceremonial faceoffs and physical-comparison commentary, no distinct meaningful confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXJNWUd4TGNXa203TjJTbEJneDNCTEJsVTVYcXk3SzFzb2x6dldLOXFkTmhWcndMc1I1TVc5LTVyM0ZzXzVIQjRyQnc0RHN0ZmpqT2Z2OHhCUDU5WmRGUnpTSl9zVW9Jc0FCWGJfZENjY1hlVlozSjBDVUJDcGZCSTMxTnBsd2xtVHd2c2tBSjRMc2dsa0QxaHNsLU9GQ1BxY3Bv0gGoAUFVX3lxTE8yNXdURlpEQ1NpN0VTSUF1WURrNVpBbFQ3M2txS0hwVDA0S3N0NHFJSXBhM1FZdmNEOExPVDhOSUpiM1Y0SFltQnJIT2FzWW9QVXZPUHcya0UyMmhSazJ5ekp4OHQ1dU45cTFwUWRZSGVFRnQwU2w4QnBpbFVvQ0VWUFhfMGQ1bGh3aUNIQnh4eGE2U0JyZjdObGNEbWZpQ2JpbmNqOUN4Rw?oc=5": {
+    "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return - Sherdog",
+    "published_at": "2026-12-04T13:07:30+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Routine successful weigh-in coverage for existing card. Primary confirms main/co-main within limits; MMA Fighting reports Silva125.5. No confirmed miss/cancellation or distinct meaningful development.",
+    "sources": [
+      "https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov",
+      "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya"
+    ]
+  },
+  "https://www.mmafighting.com/ufc/524367/morning-report-khabib-nurmagomedov-say-he-wasnt-even-in-his-prime-when-he-was-ufc-retired-from-mma": {
+    "title": "Morning Report: Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA",
+    "published_at": "2026-12-04T13:00:00+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Opinion/prediction or retrospective prime discussion; not distinct meaningful confirmed news."
+  },
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclFjVVlmQUx4MkRsRjNUX0sweG1fY2Y5S2N5cFplSE9tWGpqMzJpbUx0T1I0aUlUM3puR0NIekhKUHgtcTFKZ2dfQ1NNdDAxenptWkppYXM1R21pcWZUZldHY2VHLTdmcVFkMU5SRzdZbDRzOXgzQy04NTlITVNUMENyRUw4ckQtWWdUWUJ1c0pyRHpiRV9XTzFjd1c3S1NKTGtoczVaVnNkeFQ2QmpDRDZBZE9xS19OcGlNeWpyRXhfNExneXZTc2tDQnJrWDZuUmZR?oc=5": {
+    "title": "Morning Report | Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA - MMA Fighting",
+    "published_at": "2026-12-04T13:00:00+00:00",
+    "assessed_at": "2026-12-04T15:10:00Z",
+    "status": "skipped",
+    "reason": "Opinion/prediction or retrospective prime discussion; not distinct meaningful confirmed news."
   }
 }
