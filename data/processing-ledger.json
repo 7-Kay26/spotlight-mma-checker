@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T03:18:27Z",
+    "checked_at": "2026-12-05T05:27:00Z",
     "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-05T02:30:56.522070+00:00",
-    "queue_count": 373,
-    "assessed": 1,
+    "queue_checked_at": "2026-12-05T05:23:06.317230+00:00",
+    "queue_count": 375,
+    "assessed": 6,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh/no errors. One new candidate excluded as grappling-only injury highlight. Unchanged assessments skipped. Dec5 advance editorial plans retain ready captions, verified facts and cleared-photo drafts under previously reported typography hold; no reservations or slot consumption. No new actionable blocker."
+    "notes": "Collector recovered. New source-confirmed Wellmaker–Yannis report held for newly actionable cleared-photo blocker with ready caption retained; no Buffer submission. Erosa retirement retrospective, McGregor commentary and advance results placeholders excluded. Dec5 editorial plans remain held under previously reported typography mismatch; no slot reservations/consumption."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T02:30:56.522070+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47459189296",
+    "latest_collector_checked_at": "2026-12-05T05:23:06.317230+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47483539205",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5813,5 +5813,83 @@
     "assessed_at": "2026-12-05T03:18:27Z",
     "status": "skipped",
     "reason": "Grappling-only UFC BJJ injury highlight, outside MMA news stream; no need to inspect graphic footage."
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGpNbU1NNnZyY2ZBRkNMejZyVllOcnluSWN6LTJkOG1LYkFsOUx1aFdTZnh3bVQ1aXZlM3J2YkZoTTZXbWh4eHVpNU9tLURRTV9nT2s3bkZSd0ZFVldaZ19JWTFVNFZtV25Ld0ZhQkFyQk5Bdmg1LVNKMFRPak93TjkwUEJ4WUktUFJR?oc=5": {
+    "title": "UFC Saudi Arabia Results: Adesanya vs. Kopylov - MMA Fighting",
+    "published_at": "2026-12-05T05:01:37+00:00",
+    "assessed_at": "2026-12-05T05:27:00Z",
+    "status": "skipped",
+    "reason": "Advance results placeholder published before Dec5 afternoon event; no completed outcomes inferred."
+  },
+  "https://www.mmafighting.com/ufc/524574/ufc-saudi-arabia-results-adesanya-vs-kopylov": {
+    "title": "UFC Saudi Arabia Results: Adesanya vs. Kopylov",
+    "published_at": "2026-12-05T05:00:00+00:00",
+    "assessed_at": "2026-12-05T05:27:00Z",
+    "status": "skipped",
+    "reason": "Advance results placeholder published before Dec5 afternoon event; no completed outcomes inferred."
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOXRKR25IR0xobkItZ2VKa2lKbzZPc0lvcmREaEtQc2FuMkZTZXYwOS1xYUI1WDBOSmhNakpqTGFyZ3YxblhNa0JzR3J6bGFwUFZ4d3pPQVNmWGJLdW5pVnNYVzk5Z2hJQ2RYbnB3RnVaQjFtQnhIQ0NDdlNGcUxiSE9pR3d6N0U1NkdxckVqZjRQdDBPUEJYeXc0cWc3c2FHYjFTbkZjZVY4eVhkVzBQMWpubmpmQmEtdTNVeGhEc2VmcEdiQjdRMWdWVjFCYXBPcFNodg?oc=5": {
+    "title": "Yakima's Julian Erosa retires from UFC, honored by city - Nonstop Local News",
+    "published_at": "2026-12-05T04:17:00+00:00",
+    "assessed_at": "2026-12-05T05:27:00Z",
+    "status": "skipped",
+    "reason": "Retirement is old: primary UFC athlete bio identified Oct31 retirement fight; November1 reports confirm. Dec1 civic recognition is a retrospective local honor, not new retirement.",
+    "sources": [
+      "https://www.ufc.com/athlete/julian-erosa?language_content_entity=en-can",
+      "https://mmasucka.com/news/julian-erosa-retires-after-first-round-knockout-of-jeongyeong-lee-at-ufc-vegas-123/"
+    ]
+  },
+  "https://www.mmamania.com/latest-news/489726/conor-mcgregor-still-haunted-by-heartbreaking-ufc-329-injury-its-something-im-still-dealing-with-traumatically": {
+    "title": "Conor McGregor still haunted by ‘heartbreaking’ UFC 329 injury: ‘It’s something I’m still dealing with traumatically’",
+    "published_at": "2026-12-05T03:00:00+00:00",
+    "assessed_at": "2026-12-05T05:27:00Z",
+    "status": "skipped",
+    "reason": "Recycled retrospective McGregor injury commentary, no new confirmed return booking."
+  },
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMmd0NjBidS1tb2dXN09yM2dZcHJ6eURyM3NCR3V4elF4WnNjLTFVci0zaHVaSEEyNVhjQmdkR01PNl93bU95elpTekNfWEZhY21mRzBUQ3Nxc1NCd0l3bmF0Z0RINnFVTk1XUjBnTlNYSl9HQm1UamNxVFZtckR1dW8yOG1uRFpWalQ5ZWtpZVVCSU9Cb3ZCX1hkMExjS1M3NmZNVGg1SjYtekRFbVVyQm96ZmlaNFA4YmZIdjJ4NHI0OVNwQjZwYmoyWngwaWVUNmNyc0pBbVFIWFdoMDlleFMyYndYSEVMUnc?oc=5": {
+    "title": "Conor McGregor still haunted by ‘heartbreaking’ UFC 329 injury: ‘It’s something I’m still dealing with traumatically’ - MMA Mania",
+    "published_at": "2026-12-05T03:00:00+00:00",
+    "assessed_at": "2026-12-05T05:27:00Z",
+    "status": "skipped",
+    "reason": "Recycled retrospective McGregor injury commentary, no new confirmed return booking."
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW5SWm0wTUpjQ2xhMDZDMW4wNzlNS09WZ2NPajh2VGlJeTFqd0lnZzYzMDlsMHJxd1FMdTNqajFSRkF4cG95LTJYSWVfaXgzTlI0ajBwNG1HRzE5aHZsY2lxai1wMTBXbmNuOXd4ZkFhUndodi1CSzBZa2hoWDBnSHZqLTVGTC1ScU5uRmpwQTExclBy?oc=5": {
+    "title": "Malcolm Wellmaker Reacts to Short-Notice UFC 335 Fight Booking - Yahoo Sports",
+    "published_at": "2026-12-05T02:07:00+00:00",
+    "assessed_at": "2026-12-05T05:27:00Z",
+    "status": "verified_report_held_assets",
+    "reason": "Original Heavy report read, updated Dec4 9:18pm; source-confirmed Wellmaker–Yannis Dec12 LasVegas. Fighter statement quoted accepts UFC335 short-notice offer. No official announcement claimed; weight omitted because syndication135 vs updated original145. No cleared photographs for either fighter located in inventory or targeted Commons search; hold poster.",
+    "sources": [
+      "https://heavy.com/sports/ufc/malcolm-wellmaker-short-notice-ufc-335/"
+    ],
+    "story_key": "news:wellmaker-yannis-ufc335-2026-12-04"
+  },
+  "news:wellmaker-yannis-ufc335-2026-12-04": {
+    "title": "Heavy reports Wellmaker–Yannis added to UFC335",
+    "story_id": "wellmaker-yannis-ufc335-2026-12-04",
+    "status": "held_assets",
+    "content_type": "source_confirmed_news",
+    "assessed_at": "2026-12-05T05:27:00Z",
+    "scheduled_slot": null,
+    "consumes_slot": false,
+    "sources": [
+      "https://heavy.com/sports/ufc/malcolm-wellmaker-short-notice-ufc-335/"
+    ],
+    "verification": {
+      "source_published": "Dec4 2026, original updated9:18pm; Yahoo syndicatedDec5 02:07UTC",
+      "event_date": "2026-12-12",
+      "city": "Las Vegas",
+      "attribution": "Heavy reporting, quoting Wellmaker's acceptance. Not described as official UFC announcement.",
+      "uncertainty": "Updated Heavy says145lb; earlier syndication135. Weight omitted pending primary corroboration."
+    },
+    "caption": "🥊 Short notice, big opportunity!\nHeavy reports Malcolm Wellmaker vs John Yannis at UFC 335, Dec 12 in Las Vegas.\nhttps://heavy.com/sports/ufc/malcolm-wellmaker-short-notice-ufc-335/\n#UFC #MMA\nCan Wellmaker make the quick turnaround count?",
+    "poster_url": null,
+    "blocker": "No documented cleared real photographs for Wellmaker or Yannis found in reusable inventory or targeted Commons search. Cannot create compliant matchup poster.",
+    "asset_search": {
+      "checked_at": "2026-12-05T05:27:00Z",
+      "scope": "Repository durable inventory plus targeted Wikimedia Commons searches for both names",
+      "result": "No suitable cleared fighter photo identified; publicly available Getty/press photos not licensed for this task."
+    },
+    "alert_reported": true
   }
 }
