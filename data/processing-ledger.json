@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T05:27:00Z",
+    "checked_at": "2026-12-05T06:52:01Z",
     "local_date": "2026-12-05",
     "queue_checked_at": "2026-12-05T05:23:06.317230+00:00",
     "queue_count": 375,
-    "assessed": 6,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "Collector recovered. New source-confirmed Wellmaker–Yannis report held for newly actionable cleared-photo blocker with ready caption retained; no Buffer submission. Erosa retirement retrospective, McGregor commentary and advance results placeholders excluded. Dec5 editorial plans remain held under previously reported typography mismatch; no slot reservations/consumption."
+    "editorial_slot_due": true,
+    "notes": "Collector fresh/no errors, no unprocessed candidates. Due11:00 current-day editorial remains held under previously reported typography mismatch; ready caption/facts/cleared-photo draft retained, no slot consumption or reservation. Wellmaker–Yannis held for previously reported cleared-photo blocker, no retry/repost. Future slots remain held. No new actionable blocker or safe publishable content."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1836,8 +1836,9 @@
           "consumes_slot": false,
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
-          "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
-          "prepared_at": "2026-12-04T21:17:15Z"
+          "blocker": "Previously reported visibly unmatched house typography; ready factual caption, cleared-photo draft and verification sources retained. Not sent or reserved.",
+          "prepared_at": "2026-12-04T21:17:15Z",
+          "last_due_check_at": "2026-12-05T06:52:01Z"
         },
         "17:00": {
           "status": "held_typography",
