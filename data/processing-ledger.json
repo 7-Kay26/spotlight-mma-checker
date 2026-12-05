@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T01:07:55Z",
+    "checked_at": "2026-12-05T03:18:27Z",
     "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-05T01:07:16.507126+00:00",
-    "queue_count": 376,
-    "assessed": 3,
+    "queue_checked_at": "2026-12-05T02:30:56.522070+00:00",
+    "queue_count": 373,
+    "assessed": 1,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector refreshed successfully after stale threshold. Three new URLs excluded as profile, recycled retrospective commentary and advance results placeholder before event start. Dec5 advance editorial plans retain ready verified captions/facts/cleared-photo drafts but remain held on unchanged previously reported typography mismatch, no reservations or slot consumption. No new actionable blocker."
+    "notes": "Collector fresh/no errors. One new candidate excluded as grappling-only injury highlight. Unchanged assessments skipped. Dec5 advance editorial plans retain ready captions, verified facts and cleared-photo drafts under previously reported typography hold; no reservations or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T01:07:16.507126+00:00",
+    "latest_collector_checked_at": "2026-12-05T02:30:56.522070+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47459189296",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
@@ -5806,5 +5806,12 @@
     "assessed_at": "2026-12-05T01:07:55Z",
     "status": "skipped",
     "reason": "Recycled retrospective injury/comeback commentary; no confirmed new return booking."
+  },
+  "https://www.mmamania.com/bjj-news/489729/it-was-so-loud-listen-to-this-horrific-snap-during-leg-breaking-submission-at-ufc-bjj-14-video": {
+    "title": "‘It was so loud!’ Listen to this horrific snap during leg-breaking submission at UFC BJJ 14 | Video",
+    "published_at": "2026-12-05T01:30:00+00:00",
+    "assessed_at": "2026-12-05T03:18:27Z",
+    "status": "skipped",
+    "reason": "Grappling-only UFC BJJ injury highlight, outside MMA news stream; no need to inspect graphic footage."
   }
 }
