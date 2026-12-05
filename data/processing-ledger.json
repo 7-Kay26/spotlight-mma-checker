@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T10:42:00Z",
+    "checked_at": "2026-12-05T11:51:20Z",
     "local_date": "2026-12-05",
     "queue_checked_at": "2026-12-05T10:38:22.712901+00:00",
     "queue_count": 370,
-    "assessed": 2,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Manual collector recovery succeeded. ESPN clip is a February2024 recycled result; official Saudi Arabia main-card headline is a pre-event placeholder.11:00 remains unfilled/held and17:00/22:00 advance drafts remain held under previously reported typography mismatch, with factual captions/cleared-photo drafts retained. No Buffer reservations or slot consumption. Wellmaker–Yannis photo blocker unchanged. No new actionable blocker."
+    "notes": "Collector within two-hour freshness threshold; all370 queued URLs already assessed. No unchanged item reverified.11:00 remains unfilled;17:00 and22:00 advance drafts held under previously reported typography mismatch. Ready captions, sources and cleared-photo drafts retained in story records; no Buffer reservation or slot consumption. Existing news photo blockers unchanged. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1848,7 +1848,8 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
-          "prepared_at": "2026-12-04T21:17:15Z"
+          "prepared_at": "2026-12-04T21:17:15Z",
+          "last_advance_check_at": "2026-12-05T11:51:20Z"
         },
         "22:00": {
           "status": "held_typography",
