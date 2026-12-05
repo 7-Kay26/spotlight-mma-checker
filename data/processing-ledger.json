@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T13:28:10Z",
+    "checked_at": "2026-12-05T13:52:00Z",
     "local_date": "2026-12-05",
     "queue_checked_at": "2026-12-05T12:12:17.998542+00:00",
     "queue_count": 373,
-    "assessed": 4,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh with no feed errors. Four new low-value candidates assessed: two advance results headlines, a routine event guide and career-management commentary. No broad research or unchanged-story reverification.17:00 slot due but held/unfilled under previously reported typography mismatch; ready factual caption, cleared-photo draft and sources retained.22:00 advance draft likewise held. No Buffer reservations or slot consumption; existing asset blockers unchanged. No new actionable blocker."
+    "notes": "Collector within two-hour freshness threshold; all queued URLs assessed. No unchanged news reverified. Due17:00 slot remains held/unfilled under previously reported typography mismatch with ready factual caption, cleared-photo draft and sources retained.22:00 advance draft also held. No Buffer reservations or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1850,7 +1850,7 @@
           "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
           "prepared_at": "2026-12-04T21:17:15Z",
           "last_advance_check_at": "2026-12-05T11:51:20Z",
-          "last_due_check_at": "2026-12-05T13:28:10Z"
+          "last_due_check_at": "2026-12-05T13:52:00Z"
         },
         "22:00": {
           "status": "held_typography",
