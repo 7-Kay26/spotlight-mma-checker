@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T20:21:37Z",
+    "checked_at": "2026-12-05T20:47:00Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-05T20:20:23.848297+00:00",
+    "queue_checked_at": "2026-12-05T20:40:39.799895+00:00",
     "queue_count": 378,
-    "assessed": 6,
+    "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector recovered via successful manual run47564798667. Santos KO0:44R2 and Satybaldiev TKO4:03R2 verified primary UFC. Four Santos-related candidates grouped as one story. Two captions saved; new cleared-photo blockers reported once. Co-main live blog still blank/no decision, no outcome inferred. Dec6 three prospective slots remain held by previously reported typography mismatch, no Buffer reservations or slot consumption. No backfill."
+    "notes": "Collector fresh with no feed errors. Two versions of Riley decision/crowd-reaction story assessed together and excluded as routine result/minor commentary. No unchanged assessed items reverified. Dec6 slots remain prospectively prepared/held by previously reported typography mismatch; captions, cleared-photo drafts and sources retained. Prior news asset holds unchanged. No Buffer submission, slot consumption or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T20:20:23.848297+00:00",
+    "latest_collector_checked_at": "2026-12-05T20:40:39.799895+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47564798667",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
@@ -1879,7 +1879,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T20:21:37Z"
+          "last_advance_check_at": "2026-12-05T20:47:00Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1890,7 +1890,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T20:21:37Z"
+          "last_advance_check_at": "2026-12-05T20:47:00Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1901,7 +1901,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T20:21:37Z"
+          "last_advance_check_at": "2026-12-05T20:47:00Z"
         }
       }
     }
@@ -6312,5 +6312,19 @@
       "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
       "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/ufc-saudi-arabia-video-uran-satybaldiev-rallies-tko-ivan-gnizditskiy/93103386007/"
     ]
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaVdxM2YxOE9tYzlTRWlTdmd3cGlIS1RHVGxWSnhmdUVSVkpzSkVtVzFuQks0WlNLVzc0SERSbzVtRlg4ZF96d3ZuMzA5X0lhdmxFRkxGUjVLMXpaNFBOaDFpVDAwM3BuX0djTElXUERBaHE5eFpWd3NQXzc5ZzhjenZoQWc2dVJwNnA3Yjd6dDVfTWhZRVZGNFhlY3VUZGtEOG1hOTk2M0tFUWstQkhBZzJsSkJMcVpVc0RmMmRzSF9td3FycDh6VTQ4LXd5ZzgweXVSWXVkMVoyNEVja0E?oc=5": {
+    "title": "UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos - MMA Fighting",
+    "published_at": "2026-12-05T20:24:22+00:00",
+    "assessed_at": "2026-12-05T20:47:00Z",
+    "status": "skipped",
+    "reason": "Routine prospect decision/crowd-reaction commentary headline, with no new title, booking, record or other meaningful competitive development asserted. Direct article and Google RSS version grouped; not treated as separate news or a publishable verified alert."
+  },
+  "https://www.mmafighting.com/ufc/524672/ufc-saudi-arabia-results-luke-riley-lashes-out-at-crowd-after-hard-fought-decision-win-over-gabriel-santos": {
+    "title": "UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos",
+    "published_at": "2026-12-05T20:24:07+00:00",
+    "assessed_at": "2026-12-05T20:47:00Z",
+    "status": "skipped",
+    "reason": "Routine prospect decision/crowd-reaction commentary headline, with no new title, booking, record or other meaningful competitive development asserted. Direct article and Google RSS version grouped; not treated as separate news or a publishable verified alert."
   }
 }
