@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T22:10:40Z",
+    "checked_at": "2026-12-05T23:06:07Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-05T20:40:39.799895+00:00",
-    "queue_count": 378,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-05T23:04:35.196960+00:00",
+    "queue_count": 389,
+    "assessed": 11,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector within two-hour freshness threshold; no unprocessed candidates/material repository updates. Unchanged assessed items not reverified. Dec6 three independent slots remain prepared/held for previously reported typography mismatch; ready captions, cleared-photo drafts and verification sources retained. Existing news photo holds unchanged. No Buffer reservations, submissions, slot consumption or new actionable blocker."
+    "notes": "Manual collector recovery succeeded. Two distinct meaningful results verified primary UFC and original reporting: Kopylov UD48-47/49-46/48-47, Garry TKO3:48R4. All syndications grouped, reaction/retirement speculation excluded. Ready captions saved. New asset blockers reported: no cleared Kopylov photo, CC BY-SA Garry candidate download403 prevents inspection. Existing typography hold unchanged; Dec6 three advance slots retained without Buffer reservation/consumption. No publication."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T20:40:39.799895+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47564798667",
+    "latest_collector_checked_at": "2026-12-05T23:04:35.196960+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47580401833",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1879,7 +1879,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T22:10:40Z"
+          "last_advance_check_at": "2026-12-05T23:06:07Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1890,7 +1890,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T22:10:40Z"
+          "last_advance_check_at": "2026-12-05T23:06:07Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1901,7 +1901,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T22:10:40Z"
+          "last_advance_check_at": "2026-12-05T23:06:07Z"
         }
       }
     }
@@ -2578,6 +2578,23 @@
         "text/logo composition"
       ],
       "isAiGenerated": false
+    },
+    "garry_dublin_2023_candidate": {
+      "source": "https://commons.wikimedia.org/wiki/File:IanGarry.jpg",
+      "creator": "Oisinvg",
+      "license": "CC BY-SA4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "photo_date": "2023-03-05",
+      "dimensions": [
+        308,
+        553
+      ],
+      "download_attempt_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/IanGarry.jpg",
+      "result": "HTTP403, same for file description direct fetch; no visual likeness/quality validation possible. Do not mark production ready.",
+      "observed_at": "2026-12-05T23:06:07Z",
+      "status": "candidate_not_validated",
+      "reuse_ready": false,
+      "required_attribution": "Photo: Oisinvg / Wikimedia Commons / CC BY-SA4.0; indicate edits and distribute adaptation under compatible license."
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -6246,12 +6263,15 @@
     "title": "UFC Saudi Arabia live blog: Ian Machado Garry vs. Yaroslav Amosov",
     "published_at": "2026-12-05T20:17:53+00:00",
     "assessed_at": "2026-12-05T20:21:37Z",
-    "status": "live_results_pending",
+    "status": "verified_held_assets",
     "reason": "Original co-main live blog read; round text/official decision blank. Primary UFC also lists Garry–Amosov still to come. No result inferred. Recheck only substantive completed outcome.",
     "verification_sources": [
       "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
       "https://www.mmafighting.com/ufc/524597/ufc-saudi-arabia-live-blog-ian-machado-garry-vs-yaroslav-amosov"
-    ]
+    ],
+    "story_key": "news:garry-amosov-riyadh-tko-2026-12-05",
+    "resolved_at": "2026-12-05T23:06:07Z",
+    "resolution": "New repository result candidate supplied completed outcome; official UFC confirms TKO3:48R4."
   },
   "https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/489988/watch-ufc-saudi-arabia-results-video-highlights-paramount-santos-head-kick-knockout-abdullaev": {
     "title": "Highlights! Mairon Santos stuns Contender Series star Akbar Abdullaev with vicious head kick knockout | UFC Saudi Arabia",
@@ -6326,5 +6346,190 @@
     "assessed_at": "2026-12-05T20:47:00Z",
     "status": "skipped",
     "reason": "Routine prospect decision/crowd-reaction commentary headline, with no new title, booking, record or other meaningful competitive development asserted. Direct article and Google RSS version grouped; not treated as separate news or a publishable verified alert."
+  },
+  "news:kopylov-adesanya-riyadh-decision-2026-12-05": {
+    "title": "Roman Kopylov defeats Israel Adesanya by unanimous decision",
+    "content_type": "confirmed_result",
+    "status": "held_assets",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "event_date": "2026-12-05",
+    "local_assessment_date": "2026-12-06",
+    "source_published_at": "2026-12-05T21:55:29Z",
+    "sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmafighting.com/ufc/524737/roman-kopylov-stuns-israel-adesanya-hands-him-5th-loss-in-a-row-in-ufc-saudi-arabia-main-event"
+    ],
+    "verified_facts": [
+      "Unanimous decision48-47,49-46,48-47, Dec5Riyadh.",
+      "Three days notice per original reporting, third consecutive win per UFC.",
+      "Adesanya fifth consecutive loss; retirement NOT confirmed, no retirement claim."
+    ],
+    "caption": "🥊 Three days’ notice, five rounds, one huge win!\nRoman Kopylov beat Israel Adesanya by unanimous decision in Riyadh (Dec 5).\nhttps://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov\n#UFC #MMA\nWhich middleweight should Kopylov face next?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "photo_rights_status": "not_cleared",
+    "blocker": "No cleared Roman Kopylov photograph identified in archive or targeted Commons search. Existing unmatched typography remains.",
+    "alert_reported": true
+  },
+  "news:garry-amosov-riyadh-tko-2026-12-05": {
+    "title": "Ian Machado Garry stops Yaroslav Amosov in fourth round",
+    "content_type": "confirmed_result",
+    "status": "held_asset_validation",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "event_date": "2026-12-05",
+    "local_assessment_date": "2026-12-06",
+    "source_published_at": "2026-12-05T20:57:10Z",
+    "sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmamania.com/ufc-results/490168/ufc-saudi-arabia-results-ian-machado-garry-outlasts-yaroslav-amosov-turns-up-the-heat-late-in-bloody-finish"
+    ],
+    "verified_facts": [
+      "UFC official TKO(strikes),3:48R4, Dec5Riyadh.",
+      "Some original headlines call KO; use official TKO.",
+      "No title-shot guarantee or new booking inferred."
+    ],
+    "caption": "🥊 Garry breaks through!\nIan Machado Garry stopped Yaroslav Amosov at 3:48 of R4 in Riyadh (Dec 5).\nhttps://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov\n#UFC #MMA\nDoes this earn Garry another title eliminator?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "photo_rights_status": "licensed_candidate_download_unvalidated",
+    "photo_candidate": {
+      "source": "https://commons.wikimedia.org/wiki/File:IanGarry.jpg",
+      "creator": "Oisinvg",
+      "license": "CC BY-SA4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "photo_date": "2023-03-05",
+      "dimensions": [
+        308,
+        553
+      ],
+      "download_attempt_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/IanGarry.jpg",
+      "result": "HTTP403, same for file description direct fetch; no visual likeness/quality validation possible. Do not mark production ready.",
+      "observed_at": "2026-12-05T23:06:07Z"
+    },
+    "blocker": "Licensed CC BY-SA Garry candidate identified but download returns HTTP403; cannot inspect likeness/quality or build poster. Existing typography mismatch remains.",
+    "alert_reported": true
+  },
+  "https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/490245/hes-becoming-tony-ferguson-fight-fans-react-to-washed-israel-adesanyas-fifth-straight-loss-ufc-saudi-arabia": {
+    "title": "‘He’s becoming Tony Ferguson’ — Fight fans react to ‘washed’ Israel Adesanya’s fifth-straight loss | UFC Saudi Arabia",
+    "published_at": "2026-12-05T22:46:15+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "skipped",
+    "story_key": "news:kopylov-adesanya-riyadh-decision-2026-12-05",
+    "reason": "Reaction/retirement speculation adds no distinct confirmed development beyond verified underlying result; no retirement announcement inferred.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMVdYT1lTa3U4RUFKOHlwNk9uSTdBSVJjSEU2dGFlSVVHWXRORzVGcFV2R2NMcnRsUjE5bXFfWDYxcWVTNzQyVlNCSko1TXB2UTQ4SGNYRWJPSGk2QTF2b0k0WGwxQ0ZUTldZZHdMclBWdnBHT0U5VFMwWURDQVBqTlNCemFFT2RqUjNPNW82eVJhYTBDRm81dE9EVWs2N3VUUDBmUlFTZWl1V1JtRkp5NVhaems5ei1CZlVNdGNjc2U2cTBhX2g1Y0RJVEgyNTV3MVdraXpUQlBla0RVeW5IRU5TaDNGLVdSZ2oxRmVHb2hVejFs?oc=5": {
+    "title": "UFC Fight Night Adesanya-Kopylov Results, Bonuses, Highlights - Forbes",
+    "published_at": "2026-12-05T22:09:18+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "assessed_aggregate_results",
+    "story_key": "news:kopylov-adesanya-riyadh-decision-2026-12-05",
+    "reason": "Aggregate results/bonuses headline grouped under event results; official primary main/co-main outcomes verified separately, routine bonuses not a distinct meaningful alert.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTUZBZTVyUE9WWXFObXRhaVliUGxaY05DRXpBUVlJUHRTVTFhMy11Ql9nc2p6Q1NNSjdfbDRjUVRGU1AyNndBVDhVelNuYzVkc1hlTksyTlBfcUJFY3dXcF9LbUpzeW5YQjUwbzMtVXduUkxzMENmckFJaGtMRE53aGdqN3VNUXBxT243Q1lDWUhVM3pzSlA5akJHQ1VLYmJhUXdQUEFfUENqcXRtSzRaSHRlMjU5WldWU0QteS12Z2t3RmFqTjRjV2F6blZGaXEzNmtZbnprSHRJSTBZbk1VTEJtaWd6QQ?oc=5": {
+    "title": "UFC Saudi Arabia results: Roman Kopylov stuns Israel Adesanya on three days' notice - MMA Junkie",
+    "published_at": "2026-12-05T21:57:00+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "verified_held_assets",
+    "story_key": "news:kopylov-adesanya-riyadh-decision-2026-12-05",
+    "reason": "Official UFC main/co-main results crosschecked original reporting and event date; candidate grouped by distinct result, no duplicate submission. Caption retained with precise asset blocker.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://www.mmafighting.com/ufc/524737/roman-kopylov-stuns-israel-adesanya-hands-him-5th-loss-in-a-row-in-ufc-saudi-arabia-main-event": {
+    "title": "Roman Kopylov stuns Israel Adesanya, hands him 5th loss in a row in UFC Saudi Arabia main event",
+    "published_at": "2026-12-05T21:55:29+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "verified_held_assets",
+    "story_key": "news:kopylov-adesanya-riyadh-decision-2026-12-05",
+    "reason": "Official UFC main/co-main results crosschecked original reporting and event date; candidate grouped by distinct result, no duplicate submission. Caption retained with precise asset blocker.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://www.mmamania.com/ufc-results/490169/ufc-saudi-arabia-results-short-notice-roman-kopylov-rocks-israel-adesanya-multiple-times-in-one-sided-win": {
+    "title": "UFC Saudi Arabia results: Short-notice Roman Kopylov rocks Israel Adesanya multiple times in one-sided win",
+    "published_at": "2026-12-05T21:48:07+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "verified_held_assets",
+    "story_key": "news:kopylov-adesanya-riyadh-decision-2026-12-05",
+    "reason": "Official UFC main/co-main results crosschecked original reporting and event date; candidate grouped by distinct result, no duplicate submission. Caption retained with precise asset blocker.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMnZzMGdHSWhkdVVURjAwbG1HdnF5VkNZZ2pzajA4UFdTbUdFbloyME9SQThYWVNhQ0hZZUloUUY3UXc3eEpHRkZ3QkJWRTFmN2wtTHJpX3MweXRFUkFmLUhYYkQ0cGdoaXJQR1MzTnNXZnVES2NWS1pzNHZkbk93SWQ1Q25qZElGVDhWazdDcVZEYW5vbTFhT1BMd0p4UmFwQzMwU0N2aHk2dkFtNDVSalJHOVR5a095Q04tYVdMM1hSVFBZeUlnc1gtQzczMUlTM1BLNU01eTJDVWRmVXI4WnluOA?oc=5": {
+    "title": "Retirement Time? Short-Notice Kopylov Batters Izzy For Five Rounds - MMA Mania",
+    "published_at": "2026-12-05T21:48:07+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "skipped",
+    "story_key": "news:kopylov-adesanya-riyadh-decision-2026-12-05",
+    "reason": "Reaction/retirement speculation adds no distinct confirmed development beyond verified underlying result; no retirement announcement inferred.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://www.mmafighting.com/ufc/524694/ian-ducks-no-fades-islam-makhachev-pros-react-to-ian-machado-garrys-knockout-win-at-ufc-saudi-arabia": {
+    "title": "‘Ian ducks no fades’: Islam Makhachev, pros react to Ian Machado Garry’s knockout win at UFC Saudi Arabia",
+    "published_at": "2026-12-05T21:15:53+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "skipped",
+    "story_key": "news:garry-amosov-riyadh-tko-2026-12-05",
+    "reason": "Reaction/retirement speculation adds no distinct confirmed development beyond verified underlying result; no retirement announcement inferred.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUDNCbGFENWUxakl2RWhDbmlWdnBVSk03aEZqS3J1ZkFrZmkxMS1KWjdaZnhibXh3a3J4YkpPejQ0a3NOYllzR2FfRU5GSnhUN1Z4UU93R3hMTGF1TmJON095NFpDVW10bmc1TUZHZXdkN21yeXpZT3hHN2VBQnBteUJFYkdzR3AwRkZmbFU2SjViSWNneDRSMDF1a1o5bkhUZWJRQjdWa3ZmVFZNQVNZNHBpVk1ySjdDS3U5NGZrM05ic292R2tZMnY1VzVfaFg3UklzU1VR?oc=5": {
+    "title": "UFC Saudi Arabia results: Ian Machado Garry brutalizes Yaroslav Amosov with statement KO - Yahoo Sports",
+    "published_at": "2026-12-05T21:13:12+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "verified_held_assets",
+    "story_key": "news:garry-amosov-riyadh-tko-2026-12-05",
+    "reason": "Official UFC main/co-main results crosschecked original reporting and event date; candidate grouped by distinct result, no duplicate submission. Caption retained with precise asset blocker.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYWlUOXlIWFo5QkgtajN4blFIVmhPMFhtdUFkdHQycEJIaGF2UVNVR0VZN1VHdU13T0F0XzlZY05PTDI4V3V1NzVsMS1pNkNPVWNub0VHRjIya213VU5xTVpiTGozejhHYnBUM2N2RmhEdTNxS3E3c3d6MEd5WDR6Z01kRnFCdWZsSHJsSVhPUXY0UnFxcm5NUzBPNDkwMHo3VUM4YkNma2FjTG9uLTd2S09IQ3FsU1FYRUR6MHl1bnBTOHhWeDJXbkpVVGY3c19iZklUQQ?oc=5": {
+    "title": "UFC Saudi Arabia results: Ian Machado Garry finishes Yaroslav Amosov with barrage - MMA Junkie",
+    "published_at": "2026-12-05T21:10:00+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "verified_held_assets",
+    "story_key": "news:garry-amosov-riyadh-tko-2026-12-05",
+    "reason": "Official UFC main/co-main results crosschecked original reporting and event date; candidate grouped by distinct result, no duplicate submission. Caption retained with precise asset blocker.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/489990/watch-ufc-saudi-arabia-results-video-highlights-paramount-garry-knockout-amosov": {
+    "title": "Highlights! Ian Machado Garry busts up Yaroslav Amosov with late body kick knockout | UFC Saudi Arabia",
+    "published_at": "2026-12-05T21:07:21+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "verified_held_assets",
+    "story_key": "news:garry-amosov-riyadh-tko-2026-12-05",
+    "reason": "Official UFC main/co-main results crosschecked original reporting and event date; candidate grouped by distinct result, no duplicate submission. Caption retained with precise asset blocker.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
+  },
+  "https://www.mmamania.com/ufc-results/490168/ufc-saudi-arabia-results-ian-machado-garry-outlasts-yaroslav-amosov-turns-up-the-heat-late-in-bloody-finish": {
+    "title": "UFC Saudi Arabia results: Ian Machado Garry outlasts Yaroslav Amosov, turns up heat late in bloody finish",
+    "published_at": "2026-12-05T20:57:10+00:00",
+    "assessed_at": "2026-12-05T23:06:07Z",
+    "status": "verified_held_assets",
+    "story_key": "news:garry-amosov-riyadh-tko-2026-12-05",
+    "reason": "Official UFC main/co-main results crosschecked original reporting and event date; candidate grouped by distinct result, no duplicate submission. Caption retained with precise asset blocker.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ]
   }
 }
