@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T08:09:40Z",
+    "checked_at": "2026-12-05T10:42:00Z",
     "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-05T08:08:54.155892+00:00",
-    "queue_count": 368,
+    "queue_checked_at": "2026-12-05T10:38:22.712901+00:00",
+    "queue_count": 370,
     "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector recovered successfully. Two official results headlines are pre-event placeholders before15UTC prelims, no outcomes inferred.11:00 slot remains held under previously reported typography mismatch with ready factual caption/cleared-photo draft retained; future slots held, no reservations/consumption. Wellmaker–Yannis asset blocker unchanged. No new actionable blocker."
+    "notes": "Manual collector recovery succeeded. ESPN clip is a February2024 recycled result; official Saudi Arabia main-card headline is a pre-event placeholder.11:00 remains unfilled/held and17:00/22:00 advance drafts remain held under previously reported typography mismatch, with factual captions/cleared-photo drafts retained. No Buffer reservations or slot consumption. Wellmaker–Yannis photo blocker unchanged. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T08:08:54.155892+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47497580657",
+    "latest_collector_checked_at": "2026-12-05T10:38:22.712901+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47510391282",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5907,6 +5907,30 @@
     "assessed_at": "2026-12-05T08:09:40Z",
     "status": "advance_results_placeholder",
     "reason": "Official results page published before scheduled event start (prelims10amET/15:00UTC Dec5). No completed bout/result can be inferred from headline. Reassess only on substantive update during/after actual event.",
+    "recheck_on": "Actual event begins and completed results available."
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KeHNfYjN5TGdYSXJaNmFJdmhzWnZGcTg5RXFyU2VyMGdoN3JFSUE1R1ZBR3hRZ3FMb1AzdzR6YnhEUGdQejEwQTlvVzJtWmdFODdwNEt5N1Z4dw?oc=5": {
+    "title": "Nassourdine Imavov defeats Roman Dolidze in main event of UFC Fight Night - ESPN",
+    "published_at": "2026-12-05T07:13:47+00:00",
+    "assessed_at": "2026-12-05T10:42:00Z",
+    "status": "skipped_recycled",
+    "reason": "Decoded ESPN clip metadata gives original publication2024-02-04T03:12:06Z. Official UFC results date this Imavov–Dolidze majority decision to February3,2024. Google RSS2026 timestamp is not a new result.",
+    "sources": [
+      "https://www.espn.com.au/video/clip?id=39454816",
+      "https://www.ufc.com/news/official-judges-scorecards-ufc-fight-night-dolidze-vs-imavov"
+    ],
+    "original_published_at": "2024-02-04T03:12:06Z",
+    "event_date": "2024-02-03"
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YM3dKS0tnUjdWamFrQ05CS3o0dWFqcTI5a196MmFhdTVQcEs1eWlxMWVkOUVVYzI5REF6bkV6MmptdVVtSGIxeGxRRkt3VmZvS1R4eUFERVJRalc5bXpRaWo4bC1wZ3dCMnRyWV9QSTJ0SEJ6RGg5UA?oc=5": {
+    "title": "Main Card Results | UFC Saudi Arabia - UFC.com",
+    "published_at": "2026-12-05T07:08:04+00:00",
+    "assessed_at": "2026-12-05T10:42:00Z",
+    "status": "advance_results_placeholder",
+    "reason": "Official main-card results headline is an advance placeholder before Dec5 prelims15:00UTC/main card18:00UTC. No completed outcome inferred. Same event already tracked; recheck only substantive completed results.",
+    "sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    ],
     "recheck_on": "Actual event begins and completed results available."
   }
 }
