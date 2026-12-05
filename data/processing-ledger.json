@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T16:10:35Z",
+    "checked_at": "2026-12-05T16:57:20Z",
     "local_date": "2026-12-05",
     "queue_checked_at": "2026-12-05T15:37:59.320153+00:00",
     "queue_count": 377,
     "assessed": 0,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": true,
-    "notes": "Collector fresh, no unprocessed URLs or new repository result update. Unchanged assessed items not rechecked.17:00 remains held/unfilled;22:00 advance draft remains held by previously reported typography mismatch, with captions, cleared-photo drafts and sources retained. No Buffer reservations or slot consumption. No new actionable blocker."
+    "editorial_slot_due": false,
+    "notes": "Collector fresh; no unprocessed candidates or material repository updates.22:00PKT slot checked immediately before due time; existing Aldo UFC156 caption, sources and cleared-photo draft retained but typography mismatch remains unresolved under previously reported hold. Slot unfilled/unreserved, consumes_slot false; no Buffer submission. Earlier held slots unchanged. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1861,7 +1861,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
           "prepared_at": "2026-12-04T21:17:15Z",
-          "last_advance_check_at": "2026-12-05T16:10:35Z"
+          "last_advance_check_at": "2026-12-05T16:57:20Z"
         }
       }
     }
