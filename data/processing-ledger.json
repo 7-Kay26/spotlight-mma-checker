@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T18:13:21Z",
+    "checked_at": "2026-12-05T18:47:20Z",
     "local_date": "2026-12-05",
     "queue_checked_at": "2026-12-05T18:11:00.269976+00:00",
     "queue_count": 380,
-    "assessed": 9,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector manually recovered successfully. Brener R2 TKO and source-confirmed Humphrey off-card update verified; captions saved, new uncleared-photo blockers reported once. Other items retrospective/commentary or live-results aggregations.22:00 due slot remains unfilled under existing typography hold. Three prospective Dec6 slots prepared using never-published evergreen drafts, held without reservations pending font match; no backfill. No Buffer submission or slot consumption."
+    "notes": "Collector fresh, no unprocessed queue entries or new material repository update. No unchanged assessed items reverified.22:00 slot remains unfilled under previously reported typography hold; caption, cleared-photo draft and sources retained. Dec6 prospective slots prepared/held without Buffer reservations. Brener and Humphrey newly reported photo blockers unchanged. No new actionable blocker or Buffer submission."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1862,7 +1862,7 @@
           "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
           "prepared_at": "2026-12-04T21:17:15Z",
           "last_advance_check_at": "2026-12-05T16:57:20Z",
-          "last_due_check_at": "2026-12-05T18:13:21Z"
+          "last_due_check_at": "2026-12-05T18:47:20Z"
         }
       }
     },
