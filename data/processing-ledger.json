@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T06:52:01Z",
+    "checked_at": "2026-12-05T08:09:40Z",
     "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-05T05:23:06.317230+00:00",
-    "queue_count": 375,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-05T08:08:54.155892+00:00",
+    "queue_count": 368,
+    "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh/no errors, no unprocessed candidates. Due11:00 current-day editorial remains held under previously reported typography mismatch; ready caption/facts/cleared-photo draft retained, no slot consumption or reservation. Wellmaker–Yannis held for previously reported cleared-photo blocker, no retry/repost. Future slots remain held. No new actionable blocker or safe publishable content."
+    "notes": "Collector recovered successfully. Two official results headlines are pre-event placeholders before15UTC prelims, no outcomes inferred.11:00 slot remains held under previously reported typography mismatch with ready factual caption/cleared-photo draft retained; future slots held, no reservations/consumption. Wellmaker–Yannis asset blocker unchanged. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T05:23:06.317230+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47483539205",
+    "latest_collector_checked_at": "2026-12-05T08:08:54.155892+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47497580657",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5892,5 +5892,21 @@
       "result": "No suitable cleared fighter photo identified; publicly available Getty/press photos not licensed for this task."
     },
     "alert_reported": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0T3pBUmNzLVVoX2FoV3lfMjVfOGx6NHRTeTVmZkVVNGduZlo4T1JLQzZNWjVrdVg3UF9kak1XcU5tWi1OZEpzOUhTOEhZRVJ2dzY1ZUVrLVR5S1FyS0FuRlBuaFphRWtrT2VTdDR3?oc=5": {
+    "title": "UFC Saudi Arabia Results & Highlights - UFC.com",
+    "published_at": "2026-12-05T07:38:05+00:00",
+    "assessed_at": "2026-12-05T08:09:40Z",
+    "status": "advance_results_placeholder",
+    "reason": "Official results page published before scheduled event start (prelims10amET/15:00UTC Dec5). No completed bout/result can be inferred from headline. Reassess only on substantive update during/after actual event.",
+    "recheck_on": "Actual event begins and completed results available."
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXRFT1dLY1VWRExEb1V6YXJKRDdiRDdqdTYycWJKZkFNbThlajhYeUNvRVowbDF5b2Y3RHAxWXcwQ1psa2E5alYxdGZ5SEI2bWdiVkZFcEFhR0JHVHNna04zX0wwUjRhOFkycUlRMmJSZnllNjRndjJDa25nNnhES0xn?oc=5": {
+    "title": "UFC Saudi Arabia Prelim Results | Adesanya vs Kopylov - UFC.com",
+    "published_at": "2026-12-05T07:34:05+00:00",
+    "assessed_at": "2026-12-05T08:09:40Z",
+    "status": "advance_results_placeholder",
+    "reason": "Official results page published before scheduled event start (prelims10amET/15:00UTC Dec5). No completed bout/result can be inferred from headline. Reassess only on substantive update during/after actual event.",
+    "recheck_on": "Actual event begins and completed results available."
   }
 }
