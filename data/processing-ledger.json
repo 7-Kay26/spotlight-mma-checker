@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T16:57:20Z",
+    "checked_at": "2026-12-05T18:13:21Z",
     "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-05T15:37:59.320153+00:00",
-    "queue_count": 377,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-05T18:11:00.269976+00:00",
+    "queue_count": 380,
+    "assessed": 9,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "Collector fresh; no unprocessed candidates or material repository updates.22:00PKT slot checked immediately before due time; existing Aldo UFC156 caption, sources and cleared-photo draft retained but typography mismatch remains unresolved under previously reported hold. Slot unfilled/unreserved, consumes_slot false; no Buffer submission. Earlier held slots unchanged. No new actionable blocker."
+    "editorial_slot_due": true,
+    "notes": "Collector manually recovered successfully. Brener R2 TKO and source-confirmed Humphrey off-card update verified; captions saved, new uncleared-photo blockers reported once. Other items retrospective/commentary or live-results aggregations.22:00 due slot remains unfilled under existing typography hold. Three prospective Dec6 slots prepared using never-published evergreen drafts, held without reservations pending font match; no backfill. No Buffer submission or slot consumption."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T15:37:59.320153+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47537313458",
+    "latest_collector_checked_at": "2026-12-05T18:11:00.269976+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47552149187",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1861,7 +1861,47 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
           "prepared_at": "2026-12-04T21:17:15Z",
-          "last_advance_check_at": "2026-12-05T16:57:20Z"
+          "last_advance_check_at": "2026-12-05T16:57:20Z",
+          "last_due_check_at": "2026-12-05T18:13:21Z"
+        }
+      }
+    },
+    "2026-12-06": {
+      "timezone": "Asia/Karachi",
+      "posts": [],
+      "scheduled_slots": {
+        "11:00": {
+          "status": "held_typography",
+          "source_key": "editorial:rousey-tate-ufc168-first-later-rounds",
+          "due_at": "2026-12-06T06:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
+          "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
+          "prepared_at": "2026-12-05T18:13:21Z",
+          "last_advance_check_at": "2026-12-05T18:13:21Z"
+        },
+        "17:00": {
+          "status": "held_typography",
+          "source_key": "editorial:hughes-penn-ufc63-crucifix-study",
+          "due_at": "2026-12-06T12:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
+          "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
+          "prepared_at": "2026-12-05T18:13:21Z",
+          "last_advance_check_at": "2026-12-05T18:13:21Z"
+        },
+        "22:00": {
+          "status": "held_typography",
+          "source_key": "editorial:aldo-edgar-ufc156-distance-fan-debate",
+          "due_at": "2026-12-06T17:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
+          "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
+          "prepared_at": "2026-12-05T18:13:21Z",
+          "last_advance_check_at": "2026-12-05T18:13:21Z"
         }
       }
     }
@@ -6039,5 +6079,119 @@
       "https://www.mmamania.com/ufc-live-stream-watch-free/488260/ufc-saudi-arabia-live-results-highlights-play-by-play-adesanya-vs-magomedov"
     ],
     "recheck_on": "Substantive new completed results during actual event."
+  },
+  "news:brener-rebecki-riyadh-tko-2026-12-05": {
+    "title": "Elves Brener defeats Mateusz Rebecki by TKO at UFC Saudi Arabia",
+    "content_type": "confirmed_result",
+    "status": "held_assets",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "event_date": "2026-12-05",
+    "publication_date": "2026-12-05",
+    "source_published_at": "2026-12-05T17:31:15Z",
+    "sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/489986/watch-ufc-saudi-arabia-results-video-highlights-paramount-brener-knockout-rebecki"
+    ],
+    "verified_facts": [
+      "Elves Brener defeated Mateusz Rebecki by TKO(strikes), round2,4:01, Riyadh Dec5.",
+      "UFC states consecutive wins and finishes in his last four UFC wins; no rankings/title-shot guarantee."
+    ],
+    "caption": "🥊 Brener gets the finish!\nElves Brener stopped Mateusz Rebecki at 4:01 of R2 in Riyadh (Dec 5).\nhttps://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov\n#UFC #MMA\nWhich lightweight should test his scrambling next?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "blocker": "No authentic cleared Brener real photograph identified in archive or targeted Commons search. UFC/Zuffa press photos not licensed automatically. Existing typography mismatch also remains.",
+    "photo_rights_status": "not_cleared",
+    "alert_reported": true
+  },
+  "news:humphrey-ufc335-debut-off-2026-12-04": {
+    "title": "Ronald Humphrey's UFC335 debut off after no replacement found",
+    "content_type": "source_confirmed_news",
+    "status": "held_assets",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "event_date": "2026-12-12",
+    "publication_date": "2026-12-05",
+    "source_published_at": "2026-12-05T02:15:17Z",
+    "sources": [
+      "https://sports.yahoo.com/mma/articles/ufc-335-gets-shakeup-addition-021517841.html",
+      "https://heavy.com/sports/ufc/ufc-335-gets-short-notice-rematch/",
+      "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-335-adds-two-fights-loses-anticipated-debut-green-vs-gordon/93095648007/"
+    ],
+    "verified_facts": [
+      "Original MMAJunkie report syndicated by Yahoo attributes to person with knowledge: UFC unable to find Veretennikov replacement, Humphrey debut remains on hold.",
+      "New off-card update distinct from Nov30 injury withdrawal; source-confirmed reporting, not official UFC announcement."
+    ],
+    "caption": "🥊 Debut delayed.\nMMA Junkie reports Ronald Humphrey is off UFC 335 after no replacement was found for injured Nikolay Veretennikov.\nhttps://sports.yahoo.com/mma/articles/ufc-335-gets-shakeup-addition-021517841.html\n#UFC #MMA\nWho should welcome Humphrey next?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "blocker": "No authentic cleared Ronald Humphrey real photograph in archive or targeted Commons search; irrelevant same-name mayor results rejected. Existing typography mismatch also remains.",
+    "photo_rights_status": "not_cleared",
+    "alert_reported": true
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzM5bDJCcDllZDd0MzFPbjNWOFJ5YnpzN01rQlUwMmxmVVdlaUF2YlZVODRPVUMtX0JSSUpGUjNDOGpNOHFleVFXUEZPaGRBMHUzUHVzNmFFUmZXdzFBd2pEbVR5RVI4RlA3dzg5Y05PaFpCRTRGQ2xObGtwMk5zYkZELWdmMGRza05EQ2tNYlZIVzgwakJWUkgwMWsyRUVkNFAyOE5neGtMLXh4ZTN4RWlGc0NtYTI0?oc=5": {
+    "title": "Charles Oliveira Reveals He Thought His Career Was Over After Losing UFC Lightweight Title - MMA Sucka",
+    "published_at": "2026-12-05T17:51:21+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "skipped",
+    "reason": "Retrospective career reflection; no current retirement or new competitive development."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWh2SXRudWxwZ09wNFNqV1MzdEVGU0FBMXZxVGdSbGZLQXVJUlpDaFJMZE5SR0Z4ZElMMW9lTGFVem4zVnpkdHR6RUdwUDVwXzVGeGV6TG9kR05OcEhaOEgzanBiRnF4RmFyRzVKNWNmSVJBeGJoN0FlOG1tSlZHaTc1elI3cTVPbDhUVGtlQk14TE45cVlyc2tRYjY?oc=5": {
+    "title": "Ronald Humphrey Pulled From UFC 335 As Nikolay Veretennikov Withdraws - MMA Sucka",
+    "published_at": "2026-12-05T17:46:41+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "verified_held_assets",
+    "story_key": "news:humphrey-ufc335-debut-off-2026-12-04",
+    "reason": "Decoded MMA Sucka article blocked403; original MMAJunkie Yahoo syndication read and dated, corroborated Heavy. New no-replacement off-card update, not recycled Nov30 withdrawal; photo held."
+  },
+  "https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/489986/watch-ufc-saudi-arabia-results-video-highlights-paramount-brener-knockout-rebecki": {
+    "title": "Highlights! Elves Brener smashes Mateusz Rebecki with violent TKO finish | UFC Saudi Arabia",
+    "published_at": "2026-12-05T17:31:15+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "verified_held_assets",
+    "story_key": "news:brener-rebecki-riyadh-tko-2026-12-05",
+    "reason": "Verified primary UFC result and original MMAMania reporting; held for uncleared photo and existing typography mismatch."
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa1pvSENxQmxzbjFnOTlMSHJmS1dDUGxOZld3aUhGTnVwZDZJQ2F2ck5lNVJhb0hQalI3OTNrX1dKMlNJaVhkbmRyaVFwTXREcjdFS2FFZ0p3TFBSNC1yb3luVVFfRTlYYjFCbnl3T2F4QmU2TnFJRTc2a1RlU0NtSnlKZWs?oc=5": {
+    "title": "UFC Saudi Arabia: Adesanya vs. Kopylov results - BVM Sports",
+    "published_at": "2026-12-05T17:14:52+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "live_results_reviewed",
+    "reason": "Current primary UFC prelim results reviewed; Brener finish retained as distinct meaningful story. Other routine prelim results recorded as context; no main-event outcome inferred. Reassess substantive new results only."
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2xONkRzUFU4Ni16Y3VhV0M3WS14X2l4RnNXSHJrUmFRZjBCaXB1cENuZnVwSFExZmdPZEwzR1pzcjROWGJna2g5dTdwMWx2RFZaVGlyelpkWUpKMHBXQ2NtSUpkaTlYM2ppN0VXc1VMOXBCUXhwd1gyb3dDMi02b0M0empialFqZjRMWGFMQzlTUTgzWk9vRlZGOU1QTHlUYklfYWtGMnlCZkhpR0RxRW1R?oc=5": {
+    "title": "UFC Fight Night results, live updates as Israel Adesanya, Roman Kopylov headline fight card in Saudi Arabia - CBS Sports",
+    "published_at": "2026-12-05T17:00:19+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "live_results_reviewed",
+    "reason": "Current primary UFC prelim results reviewed; Brener finish retained as distinct meaningful story. Other routine prelim results recorded as context; no main-event outcome inferred. Reassess substantive new results only."
+  },
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOGVqWnRPeWlRYXZsMzMwQ2ZsVUFhc2VOTU41UEtERVg5amZJQ3VkdXlYQ3dhbzVMRnpRM1VIV1p2aUltRjJ4bmtvVnYybVRYaWR2akt4SzdRdEdDbUhJQmNaelo2OVdnbUVNZWxEWm9qTTRBc0ZuZzBEbFFmbDdTQzdDelNsMVRiTzY3WDRIY0NjV09UMDNldnN4YmVQcXpsUGF6VVZBb0J3VUJYMndwSExnN0lNV0g2VDhlLW9PcjdxWGtPdDB2MTNFLVR3emc?oc=5": {
+    "title": "UFC Saudi Arabia live results, highlights, play-by-play | Adesanya vs. Kopylov - MMA Mania",
+    "published_at": "2026-12-05T15:50:44+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "live_results_reviewed",
+    "reason": "Current primary UFC prelim results reviewed; Brener finish retained as distinct meaningful story. Other routine prelim results recorded as context; no main-event outcome inferred. Reassess substantive new results only."
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wZHFmcWVxdWVlME1nb0Z1SllKLVlqNkc1VmhudHpJcTU4S2lkVTJnSXE3enVVRWRZSUVoRkd1SGFwVllPR0xNQXI0U3d5X2tlelpzZ0V1ZjBfSVVJT29Ma1Ztbmx3d0hQRlhyRzJBbm52T3BRODczbmEwMUo?oc=5": {
+    "title": "UFC Saudi Arabia: Israel Adesanya Vs. Roman Kopylov – Prelim Results And Highlights - LowKickMMA.com",
+    "published_at": "2026-12-05T15:35:08+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "live_results_reviewed",
+    "reason": "Current primary UFC prelim results reviewed; Brener finish retained as distinct meaningful story. Other routine prelim results recorded as context; no main-event outcome inferred. Reassess substantive new results only."
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeEIybmg1Q09oNGFzUEJsZ2lZQlh1WmcwMGt1N2FEazdzaURmaE1vQjVfY0g1UW9wVkVpdWpMdDQycEdEVkNWOUhwZ1ZYcEk5ckdYTEk0SGxkRWhzMlRhQ2Izc01qamh4eTlkTC1UYmJrdkNmXzdCckxmRlhCdmVVck1ucw?oc=5": {
+    "title": "UFC Saudi Arabia live updates: Adesanya vs. Kopylov results, round-by-round coverage - Yahoo",
+    "published_at": "2026-12-05T14:01:36+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "live_results_reviewed",
+    "reason": "Current primary UFC prelim results reviewed; Brener finish retained as distinct meaningful story. Other routine prelim results recorded as context; no main-event outcome inferred. Reassess substantive new results only."
+  },
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObTM0dm9HV3laUWlsRDdGZWlzM0lERzdyQVU3UnJ6czlZbnVNVUNDSl9SazJoTXBYYnhqeTlhTlZUMGJabldZRmp0RFVNOC0zX2d0dlBHYURrWTV1eWJscmJHWnFMNEtEWVdZaDlLLWZRX0Z0aTdVb2wzcVd4SVpmZVc0WlFPVE5najc4VHdkZlN1S1ZUZ3JNVmRyY3dvQ0xlWTRXV085bUo0bVBLc2dNNlY5VXRGcXlvaTRySGUyMzNHeVhRNHVsUmRORkRpZDJYQy1KRmduY25jQUVRa3FiOTJreWRJNG13Unllamd2cFVrcjNtM29yWmd3?oc=5": {
+    "title": "Daniel Cormier thinks coach had no right to tell Israel Adesanya to retire: ‘You’ve got to ride with him until the wheels fall off’ - MMA Fighting",
+    "published_at": "2026-12-05T13:00:00+00:00",
+    "assessed_at": "2026-12-05T18:13:21Z",
+    "status": "skipped",
+    "reason": "Same Cormier coaching/retirement opinion already assessed through direct MMAFighting URL; no new development."
   }
 }
