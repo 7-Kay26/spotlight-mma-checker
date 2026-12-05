@@ -1,25 +1,25 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-05T08:08:54.155892+00:00
+Checked: 2026-12-05T10:38:22.712901+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC Saudi Arabia Results & Highlights - UFC.com
+## Nassourdine Imavov defeats Roman Dolidze in main event of UFC Fight Night - ESPN
 
-Source: Google News MMA discovery | Published: 2026-12-05T07:38:05+00:00
+Source: Google News MMA discovery | Published: 2026-12-05T07:13:47+00:00
 
-https://news.google.com/rss/articles/CBMibkFVX3lxTFA0T3pBUmNzLVVoX2FoV3lfMjVfOGx6NHRTeTVmZkVVNGduZlo4T1JLQzZNWjVrdVg3UF9kak1XcU5tWi1OZEpzOUhTOEhZRVJ2dzY1ZUVrLVR5S1FyS0FuRlBuaFphRWtrT2VTdDR3?oc=5
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KeHNfYjN5TGdYSXJaNmFJdmhzWnZGcTg5RXFyU2VyMGdoN3JFSUE1R1ZBR3hRZ3FMb1AzdzR6YnhEUGdQejEwQTlvVzJtWmdFODdwNEt5N1Z4dw?oc=5
 
-> UFC Saudi Arabia Results & Highlights UFC.com
+> Nassourdine Imavov defeats Roman Dolidze in main event of UFC Fight Night ESPN
 
 Status: needs verification
 
-## UFC Saudi Arabia Prelim Results | Adesanya vs Kopylov - UFC.com
+## Main Card Results | UFC Saudi Arabia - UFC.com
 
-Source: Google News MMA discovery | Published: 2026-12-05T07:34:05+00:00
+Source: Google News MMA discovery | Published: 2026-12-05T07:08:04+00:00
 
-https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXRFT1dLY1VWRExEb1V6YXJKRDdiRDdqdTYycWJKZkFNbThlajhYeUNvRVowbDF5b2Y3RHAxWXcwQ1psa2E5alYxdGZ5SEI2bWdiVkZFcEFhR0JHVHNna04zX0wwUjRhOFkycUlRMmJSZnllNjRndjJDa25nNnhES0xn?oc=5
+https://news.google.com/rss/articles/CBMieEFVX3lxTE9YM3dKS0tnUjdWamFrQ05CS3o0dWFqcTI5a196MmFhdTVQcEs1eWlxMWVkOUVVYzI5REF6bkV6MmptdVVtSGIxeGxRRkt3VmZvS1R4eUFERVJRalc5bXpRaWo4bC1wZ3dCMnRyWV9QSTJ0SEJ6RGg5UA?oc=5
 
-> UFC Saudi Arabia Prelim Results | Adesanya vs Kopylov UFC.com
+> Main Card Results | UFC Saudi Arabia UFC.com
 
 Status: needs verification
