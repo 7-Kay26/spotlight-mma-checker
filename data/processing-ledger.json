@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T18:47:20Z",
-    "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-05T18:11:00.269976+00:00",
-    "queue_count": 380,
-    "assessed": 0,
+    "checked_at": "2026-12-05T20:21:37Z",
+    "local_date": "2026-12-06",
+    "queue_checked_at": "2026-12-05T20:20:23.848297+00:00",
+    "queue_count": 378,
+    "assessed": 6,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": true,
-    "notes": "Collector fresh, no unprocessed queue entries or new material repository update. No unchanged assessed items reverified.22:00 slot remains unfilled under previously reported typography hold; caption, cleared-photo draft and sources retained. Dec6 prospective slots prepared/held without Buffer reservations. Brener and Humphrey newly reported photo blockers unchanged. No new actionable blocker or Buffer submission."
+    "editorial_slot_due": false,
+    "notes": "Collector recovered via successful manual run47564798667. Santos KO0:44R2 and Satybaldiev TKO4:03R2 verified primary UFC. Four Santos-related candidates grouped as one story. Two captions saved; new cleared-photo blockers reported once. Co-main live blog still blank/no decision, no outcome inferred. Dec6 three prospective slots remain held by previously reported typography mismatch, no Buffer reservations or slot consumption. No backfill."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T18:11:00.269976+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47552149187",
+    "latest_collector_checked_at": "2026-12-05T20:20:23.848297+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47564798667",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1879,7 +1879,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T18:13:21Z"
+          "last_advance_check_at": "2026-12-05T20:21:37Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1890,7 +1890,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T18:13:21Z"
+          "last_advance_check_at": "2026-12-05T20:21:37Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1901,7 +1901,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-05T18:13:21Z"
+          "last_advance_check_at": "2026-12-05T20:21:37Z"
         }
       }
     }
@@ -6193,5 +6193,124 @@
     "assessed_at": "2026-12-05T18:13:21Z",
     "status": "skipped",
     "reason": "Same Cormier coaching/retirement opinion already assessed through direct MMAFighting URL; no new development."
+  },
+  "news:mairon-santos-abdullaev-riyadh-ko-2026-12-05": {
+    "title": "Mairon Santos knocks out Akbar Abdullaev",
+    "content_type": "confirmed_result",
+    "status": "held_assets",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "event_date": "2026-12-05",
+    "local_assessment_date": "2026-12-06",
+    "source_published_at": "2026-12-05T19:19:22Z",
+    "sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmafighting.com/ufc/524658/ufc-saudi-arabia-video-mairon-santos-annihilates-super-prospect-akbar-abdullaev-with-head-kick-knockout"
+    ],
+    "verified_facts": [
+      "UFC confirms KO(right head kick),0:44R2, Dec5 Riyadh.",
+      "First UFC lightweight appearance for Santos; fourth consecutive UFC win per UFC results."
+    ],
+    "caption": "🥊 Head-kick statement!\nMairon Santos knocked out Akbar Abdullaev at 0:44 of R2 in Riyadh (Dec 5).\nhttps://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov\n#UFC #MMA\nShould Santos stay at lightweight?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "photo_rights_status": "not_cleared",
+    "blocker": "No authentic cleared real portrait identified in reusable archive or targeted Wikimedia Commons search. Public UFC/Zuffa photos not automatically licensed. Existing typography mismatch remains.",
+    "alert_reported": true
+  },
+  "news:satybaldiev-gnizditskiy-riyadh-tko-2026-12-05": {
+    "title": "Uran Satybaldiev rallies to stop Ivan Gnizditskiy",
+    "content_type": "confirmed_result",
+    "status": "held_assets",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "event_date": "2026-12-05",
+    "local_assessment_date": "2026-12-06",
+    "source_published_at": "2026-12-05T18:26:00Z",
+    "sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/ufc-saudi-arabia-video-uran-satybaldiev-rallies-tko-ivan-gnizditskiy/93103386007/"
+    ],
+    "verified_facts": [
+      "UFC confirms TKO(strikes),4:03R2, Dec5 Riyadh.",
+      "Escaped arm-triangle danger to win; consecutive light-heavyweight wins per UFC results."
+    ],
+    "caption": "🥊 From danger to a finish!\nUran Satybaldiev stopped Ivan Gnizditskiy at 4:03 of R2 in Riyadh (Dec 5).\nhttps://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov\n#UFC #MMA\nWhich light heavyweight should test him next?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "photo_rights_status": "not_cleared",
+    "blocker": "No authentic cleared real portrait identified in reusable archive or targeted Wikimedia Commons search. Public UFC/Zuffa photos not automatically licensed. Existing typography mismatch remains.",
+    "alert_reported": true
+  },
+  "https://www.mmafighting.com/ufc/524597/ufc-saudi-arabia-live-blog-ian-machado-garry-vs-yaroslav-amosov": {
+    "title": "UFC Saudi Arabia live blog: Ian Machado Garry vs. Yaroslav Amosov",
+    "published_at": "2026-12-05T20:17:53+00:00",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "status": "live_results_pending",
+    "reason": "Original co-main live blog read; round text/official decision blank. Primary UFC also lists Garry–Amosov still to come. No result inferred. Recheck only substantive completed outcome.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmafighting.com/ufc/524597/ufc-saudi-arabia-live-blog-ian-machado-garry-vs-yaroslav-amosov"
+    ]
+  },
+  "https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/489988/watch-ufc-saudi-arabia-results-video-highlights-paramount-santos-head-kick-knockout-abdullaev": {
+    "title": "Highlights! Mairon Santos stuns Contender Series star Akbar Abdullaev with vicious head kick knockout | UFC Saudi Arabia",
+    "published_at": "2026-12-05T19:25:06+00:00",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "status": "verified_held_assets",
+    "story_key": "news:mairon-santos-abdullaev-riyadh-ko-2026-12-05",
+    "reason": "Primary UFC result verified. Same story syndicated/highlight candidates grouped; no duplicate submission. Caption retained, publication held for uncleared fighter photograph and existing typography mismatch.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmafighting.com/ufc/524658/ufc-saudi-arabia-video-mairon-santos-annihilates-super-prospect-akbar-abdullaev-with-head-kick-knockout"
+    ]
+  },
+  "https://www.mmafighting.com/ufc/524658/ufc-saudi-arabia-video-mairon-santos-annihilates-super-prospect-akbar-abdullaev-with-head-kick-knockout": {
+    "title": "UFC Saudi Arabia video: Mairon Santos annihilates super prospect Akbar Abdullaev with head kick knockout",
+    "published_at": "2026-12-05T19:19:22+00:00",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "status": "verified_held_assets",
+    "story_key": "news:mairon-santos-abdullaev-riyadh-ko-2026-12-05",
+    "reason": "Primary UFC result verified. Same story syndicated/highlight candidates grouped; no duplicate submission. Caption retained, publication held for uncleared fighter photograph and existing typography mismatch.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmafighting.com/ufc/524658/ufc-saudi-arabia-video-mairon-santos-annihilates-super-prospect-akbar-abdullaev-with-head-kick-knockout"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON29EbldqTGpBMk4wZklRcDBIczdiYzRRRUFHMHZ3VmhzTlBpazJCeUExUDEteXFTYjl0bjI0RjRXR0ZrX1NRYThSeDZ2RjJTbkNDZ2tmYWFTMWdaRVRuaXE5Y1RLb0VSYnZCM0R5andqMlJQWEViVFlRczFfNVRZblY0VHYzS0RKRlVTZVdHUDVET2p4Nk5KSGlaREZ0eE5hS0RwT2lZTVNXamVIa2FVdEFJVG9WLXdYOVNYMUxaYkRPUEZnbDR1TDkyMTRWU0paN0JhOVp2M09JUQ?oc=5": {
+    "title": "UFC Saudi Arabia video: Mairon Santos annihilates super prospect Akbar Abdullaev with head kick knockout - MMA Fighting",
+    "published_at": "2026-12-05T19:19:22+00:00",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "status": "verified_held_assets",
+    "story_key": "news:mairon-santos-abdullaev-riyadh-ko-2026-12-05",
+    "reason": "Primary UFC result verified. Same story syndicated/highlight candidates grouped; no duplicate submission. Caption retained, publication held for uncleared fighter photograph and existing typography mismatch.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmafighting.com/ufc/524658/ufc-saudi-arabia-video-mairon-santos-annihilates-super-prospect-akbar-abdullaev-with-head-kick-knockout"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBraVdySnRpZGNTekVBczdRa0N1Q3NaNWpMejNBNm4wODE3akNuTkFGcUIyakZnS2dMS0tTT1JUVWpmbWljOHZJ?oc=5": {
+    "title": "Mairon Santos Lands Head Kick Knockout In The Second Round | UFC Saudi Arabia - UFC.com",
+    "published_at": "2026-12-05T19:17:21+00:00",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "status": "verified_held_assets",
+    "story_key": "news:mairon-santos-abdullaev-riyadh-ko-2026-12-05",
+    "reason": "Primary UFC result verified. Same story syndicated/highlight candidates grouped; no duplicate submission. Caption retained, publication held for uncleared fighter photograph and existing typography mismatch.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "https://www.mmafighting.com/ufc/524658/ufc-saudi-arabia-video-mairon-santos-annihilates-super-prospect-akbar-abdullaev-with-head-kick-knockout"
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeUVHTTZka1ZNcDNWWl9EQ3JmYTl3WnMyRWZVc0hYVUVKeGVkSXNEVGJUeTVJVkJKUUI1N3ZOUFcxTFdWV0RxR1c0czhCTFlJNkp1ZjByWFhNZnpfTGgzUDhaZEVfSzlCM3d0MU9CUnBiWFZXWU5aYXZHaHQyRHZ0OXQzLU0tQ1loYXhBYV9VZGFHWmlvS1dRQ3JuVkhCQjBJOUZLdmw0eVpsU0x0THFqaWJZVlc5QTRUdlJCQVl3aVlPRHl2UFczWGQ2VlQzVGN1Z3dodFhSRQ?oc=5": {
+    "title": "UFC Saudi Arabia video: Uran Satybaldiev rallies from brink of defeat to TKO Ivan Gnizditskiy - MMA Junkie",
+    "published_at": "2026-12-05T18:26:00+00:00",
+    "assessed_at": "2026-12-05T20:21:37Z",
+    "status": "verified_held_assets",
+    "story_key": "news:satybaldiev-gnizditskiy-riyadh-tko-2026-12-05",
+    "reason": "Primary UFC result verified. Same story syndicated/highlight candidates grouped; no duplicate submission. Caption retained, publication held for uncleared fighter photograph and existing typography mismatch.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/ufc-saudi-arabia-video-uran-satybaldiev-rallies-tko-ivan-gnizditskiy/93103386007/"
+    ]
   }
 }
