@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-05T13:52:00Z",
+    "checked_at": "2026-12-05T15:38:46Z",
     "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-05T12:12:17.998542+00:00",
-    "queue_count": 373,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-05T15:37:59.320153+00:00",
+    "queue_count": 377,
+    "assessed": 8,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector within two-hour freshness threshold; all queued URLs assessed. No unchanged news reverified. Due17:00 slot remains held/unfilled under previously reported typography mismatch with ready factual caption, cleared-photo draft and sources retained.22:00 advance draft also held. No Buffer reservations or slot consumption. No new actionable blocker."
+    "notes": "Collector recovered successfully via manual run47537313458. Eight candidates assessed. Primary UFC and original reporting confirm only routine opening-prelim decision at review, not a qualifying standalone development; other candidates commentary, previews or bare-knuckle boxing. No main-card outcome inferred.17:00 remains held/unfilled and22:00 advance draft held under previously reported typography mismatch; factual captions, cleared-photo drafts/sources retained. No Buffer reservations or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-05T12:12:17.998542+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47510391282",
+    "latest_collector_checked_at": "2026-12-05T15:37:59.320153+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47537313458",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1850,7 +1850,7 @@
           "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
           "prepared_at": "2026-12-04T21:17:15Z",
           "last_advance_check_at": "2026-12-05T11:51:20Z",
-          "last_due_check_at": "2026-12-05T13:52:00Z"
+          "last_due_check_at": "2026-12-05T15:38:46Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1860,7 +1860,8 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Previously reported unmatched typography; reuse of never-published editorial draft proposed for current day, no prior-day backfill, no Buffer reservation.",
-          "prepared_at": "2026-12-04T21:17:15Z"
+          "prepared_at": "2026-12-04T21:17:15Z",
+          "last_advance_check_at": "2026-12-05T15:38:46Z"
         }
       }
     }
@@ -5962,5 +5963,81 @@
     "assessed_at": "2026-12-05T13:28:10Z",
     "status": "advance_results_placeholder",
     "reason": "Pre-event live-results headline before scheduled Dec5 prelims15:00UTC/main card18:00UTC. No completed outcome inferred; event already tracked. Reassess only a substantive completed-result update."
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QUjhrWFBXZi1BOVZpV3d6bGI5VGYtUFQ4OFNsWXNQc1ZMNFo1UXphUU5KZTdXelVGWHFZeVlqVlExWE1xX1dlalNDSTAzSXQyQi1ZLXgtY1hWUkRkNEt0RVJaWVlKdXI3NWk1ODVGN0RGNkp1NWc?oc=5": {
+    "title": "UFC Saudi Arabia results – Adesanya vs. Kopylov - MyMMANews",
+    "published_at": "2026-12-05T15:30:06+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "live_results_reviewed",
+    "reason": "Live event page assessed against primary UFC results and original MMA Mania play-by-play. Only completed bout at check: Anvarbek Danilyalbekov defeated Robert Bryczek by unanimous decision (30-27,30-26,30-27), UFC debut. Routine opening-prelim win without distinctive title/record/major competitive development; not selected as standalone meaningful alert. No main-card outcome inferred. Recheck only substantive new completed results.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "https://www.mmamania.com/ufc-live-stream-watch-free/488260/ufc-saudi-arabia-live-results-highlights-play-by-play-adesanya-vs-magomedov"
+    ],
+    "recheck_on": "Substantive new completed results during actual event."
+  },
+  "https://www.mmamania.com/ufc-live-stream-watch-free/488260/ufc-saudi-arabia-live-results-highlights-play-by-play-adesanya-vs-magomedov": {
+    "title": "UFC Saudi Arabia live results, highlights, play-by-play | Adesanya vs. Kopylov",
+    "published_at": "2026-12-05T15:24:04+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "live_results_reviewed",
+    "reason": "Live event page assessed against primary UFC results and original MMA Mania play-by-play. Only completed bout at check: Anvarbek Danilyalbekov defeated Robert Bryczek by unanimous decision (30-27,30-26,30-27), UFC debut. Routine opening-prelim win without distinctive title/record/major competitive development; not selected as standalone meaningful alert. No main-card outcome inferred. Recheck only substantive new completed results.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "https://www.mmamania.com/ufc-live-stream-watch-free/488260/ufc-saudi-arabia-live-results-highlights-play-by-play-adesanya-vs-magomedov"
+    ],
+    "recheck_on": "Substantive new completed results during actual event."
+  },
+  "https://www.mmafighting.com/latest-news/524608/bare-knuckle-boxer-janusz-magdon-dies-at-event-in-poland": {
+    "title": "Bare-knuckle boxer Janusz Magdon dies at event in Poland",
+    "published_at": "2026-12-05T14:00:00+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "skipped",
+    "reason": "Bare-knuckle boxing-only death report outside the authorized MMA news stream; no MMA development asserted."
+  },
+  "https://www.mmamania.com/latest-news/489723/agree-or-disagree-struggling-israel-adesanya-has-way-more-to-lose-after-ufc-saudi-arabia-main-event-shake-up": {
+    "title": "Agree or disagree? Struggling Israel Adesanya ‘has way more to lose’ after UFC Saudi Arabia main event shake up",
+    "published_at": "2026-12-05T13:55:52+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "skipped",
+    "reason": "Opinion on Adesanya's stakes/coaching/retirement. No confirmed retirement or new booking; underlying camp split and replacement already assessed."
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmNZSExfNDJBaXZ0RTQ0bWNMVE1uU0o2M3NDeHM5emRQZDZldGdiLWhrbkk3X0pkRVJXZlRmVENNa01sbVFYdFZBb0NuM1k4MnB2d0RjYlVxVWtIRTlHbHBJcHl0QVA3ZWc1bVdOOFV4c2VEV2lYeDFTODVtMjk3cTFYOFVGQlF6Yk5EWTJzOVpfTlVLZFE?oc=5": {
+    "title": "UFC Saudi Arabia Live Results: Adesanya vs. Kopylov Updates - BVM Sports",
+    "published_at": "2026-12-05T13:23:50+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "live_results_reviewed",
+    "reason": "Live event page assessed against primary UFC results and original MMA Mania play-by-play. Only completed bout at check: Anvarbek Danilyalbekov defeated Robert Bryczek by unanimous decision (30-27,30-26,30-27), UFC debut. Routine opening-prelim win without distinctive title/record/major competitive development; not selected as standalone meaningful alert. No main-card outcome inferred. Recheck only substantive new completed results.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "https://www.mmamania.com/ufc-live-stream-watch-free/488260/ufc-saudi-arabia-live-results-highlights-play-by-play-adesanya-vs-magomedov"
+    ],
+    "recheck_on": "Substantive new completed results during actual event."
+  },
+  "https://www.mmamania.com/ufc-events-ppv/489773/israel-adesanya-vs-roman-kopylov-odds-full-fight-preview-and-prediction-ufc-saudi-arabia": {
+    "title": "Israel Adesanya vs. Roman Kopylov: Odds, full fight preview and prediction | UFC Saudi Arabia",
+    "published_at": "2026-12-05T13:19:00+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "skipped",
+    "reason": "Odds/prediction/preview content; no new confirmed development."
+  },
+  "https://www.mmafighting.com/ufc/524507/daniel-cormier-thinks-coach-had-no-right-to-tell-israel-adesanya-to-retire-youve-got-to-ride-with-him-until-the-wheels-fall-off": {
+    "title": "Daniel Cormier thinks coach had no right to tell Israel Adesanya to retire: ‘You’ve got to ride with him until the wheels fall off’",
+    "published_at": "2026-12-05T13:00:00+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "skipped",
+    "reason": "Opinion on Adesanya's stakes/coaching/retirement. No confirmed retirement or new booking; underlying camp split and replacement already assessed."
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX01fcndqbFpxMEtXR3p6QkM4R2tadUZLZE94cC1uZjlHWVRoQ0kxWFNjQ2RuR0RyT0U5UkJUZFNYR1NSeG9mUS10SERzNmFVek9TeE1hLXoxVWFESzdIRTRkYXQwVTRCamlVVjNhdURJTXdLNDlyMEE4bWRiZ2xEbTJHOGU4OGFhWXc?oc=5": {
+    "title": "UFC Saudi Arabia live results, highlights, play-by-play - Yahoo Sports",
+    "published_at": "2026-12-05T12:35:00+00:00",
+    "assessed_at": "2026-12-05T15:38:46Z",
+    "status": "live_results_reviewed",
+    "reason": "Live event page assessed against primary UFC results and original MMA Mania play-by-play. Only completed bout at check: Anvarbek Danilyalbekov defeated Robert Bryczek by unanimous decision (30-27,30-26,30-27), UFC debut. Routine opening-prelim win without distinctive title/record/major competitive development; not selected as standalone meaningful alert. No main-card outcome inferred. Recheck only substantive new completed results.",
+    "verification_sources": [
+      "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "https://www.mmamania.com/ufc-live-stream-watch-free/488260/ufc-saudi-arabia-live-results-highlights-play-by-play-adesanya-vs-magomedov"
+    ],
+    "recheck_on": "Substantive new completed results during actual event."
   }
 }
