@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-04T23:09:30Z",
+    "checked_at": "2026-12-05T01:07:55Z",
     "local_date": "2026-12-05",
-    "queue_checked_at": "2026-12-04T23:06:08.953489+00:00",
-    "queue_count": 381,
-    "assessed": 8,
+    "queue_checked_at": "2026-12-05T01:07:16.507126+00:00",
+    "queue_count": 376,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Stale collector refreshed successfully. Eight new URLs assessed: previews, odds, boxing, callout and speculative leak excluded. Oliveira surgery headline traced to Dec3 original dental-veneer repair, no established cancellation/major surgery, minor recycled development excluded. Dec5 advance editorial plans retain verified captions/facts/cleared-photo drafts under unchanged typography hold, no reservations/slot consumption. No new actionable blocker."
+    "notes": "Collector refreshed successfully after stale threshold. Three new URLs excluded as profile, recycled retrospective commentary and advance results placeholder before event start. Dec5 advance editorial plans retain ready verified captions/facts/cleared-photo drafts but remain held on unchanged previously reported typography mismatch, no reservations or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-04T23:06:08.953489+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47443906934",
+    "latest_collector_checked_at": "2026-12-05T01:07:16.507126+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47459189296",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -5785,5 +5785,26 @@
     "assessed_at": "2026-12-04T23:09:30Z",
     "status": "skipped",
     "reason": "Event preview, prediction or betting commentary for existing card; no distinct meaningful confirmed development."
+  },
+  "https://www.mmafighting.com/ufc/524163/modestino-rodrigues-sharing-ufc-saudi-arabia-card-with-one-of-the-men-that-inspired-him-to-fight-mma": {
+    "title": "Modestino Rodrigues sharing UFC Saudi Arabia card with one of the men that inspired him to fight MMA",
+    "published_at": "2026-12-05T01:00:00+00:00",
+    "assessed_at": "2026-12-05T01:07:55Z",
+    "status": "skipped",
+    "reason": "Inspirational fighter profile ahead of existing announced debut; no distinct meaningful confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUNPSGdFeGRBbm9WQzFxcGdQR3pSMzBRNmhMck5KQXp0MVBicElWSTVfZlNWVUhWM1RERklqdmRTWDNTLS1JVDJOLXJqS25DUWNQSU1OYkxDT1hlaHBIaWozUWo1RC1KWWpyNlgza0FxOUJmTTZHVi1yRmI1Sll5ZGNYVTY4eVVrWVRidERVNDlLYjlDVG02dVpTMU8xTWt4aHV4ejhybkU5SlRkeV9V0gG0AUFVX3lxTE5JaF8tVTRkbGZHQTJzWHN6UHpPR0d6V2ZpNXo2OG1WV1ZBbTJGMHRPM09JT1YwMHNMaGpfSjNsdlFCZ0hxQlRrRXBsd1o5anhHd0NzU010aG0zS2Rvc0dyU2k0ME1SYjBMUHlwdU5RY2F4bmg1MEYzTUZSUnYyY1NiRXMxTTdoX2xDSkxMSTVYbFpLYlVZWVBXbHZFMDVyemlCNzhtdG1heVh6bEVHU1lEWVYxMw?oc=5": {
+    "title": "UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring - Sherdog",
+    "published_at": "2026-12-04T23:28:03+00:00",
+    "assessed_at": "2026-12-05T01:07:55Z",
+    "status": "skipped",
+    "reason": "Advance play-by-play/results page before Dec5 event start, not an actual fight result. Do not infer completed outcomes from page title."
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjhySmszbkJuMmYyU0VSWXZLLThZb054RGIxZXZIOG1sYU1veTFWaXBELW1fLUZOZ0RFaW5jWEQyZEtpbHUxWTFhdHlyZkEzYW5LYWpjRDZ1V2hQOVZiSzBwbC1wRmhwM0thd0xfY3V3RU5OV2UxLWV2QUhzWkpqaUhRUm10NVI5M3VtYXdvSHpuTy1wMEplaUU2U2IwSFZwcHppWA?oc=5": {
+    "title": "Conor McGregor’s UFC Comeback Still Haunting Him as Former Champion opens Up - MMA Sucka",
+    "published_at": "2026-12-04T23:26:20+00:00",
+    "assessed_at": "2026-12-05T01:07:55Z",
+    "status": "skipped",
+    "reason": "Recycled retrospective injury/comeback commentary; no confirmed new return booking."
   }
 }
