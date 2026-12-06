@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T10:03:45Z",
+    "checked_at": "2026-12-06T11:16:46Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-06T08:19:34.303318+00:00",
-    "queue_count": 385,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-06T11:15:09.451056+00:00",
+    "queue_count": 382,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector within two-hour freshness threshold; no unprocessed candidates/material updates.11:00 remains held/unfilled for previously reported typography mismatch.17:00/22:00 advance drafts, ready captions, cleared-photo assets and sources retained, but no Buffer reservation or slot consumption. Unchanged assessed news not reverified; existing blockers unchanged. No new actionable blocker or publication."
+    "notes": "Collector recovery succeeded. Two candidates grouped as Adesanya self-reported possible foot injury; sources corroborate statement, no diagnosed fracture/recovery or retirement inference. Qualified caption saved. Licensed Commons image candidate identified, download403 prevents inspection; new asset-validation blocker reported once. One recap duplicate excluded.11:00 unfilled and17:00/22:00 advance drafts remain under prior typography hold. No Buffer submission/reservation or slot consumption."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T08:19:34.303318+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47627275037",
+    "latest_collector_checked_at": "2026-12-06T11:15:09.451056+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47642783772",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1879,7 +1879,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T10:03:45Z",
+          "last_advance_check_at": "2026-12-06T11:16:46Z",
           "last_due_check_at": "2026-12-06T10:03:45Z"
         },
         "17:00": {
@@ -1891,7 +1891,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T10:03:45Z"
+          "last_advance_check_at": "2026-12-06T11:16:46Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1902,7 +1902,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T10:03:45Z"
+          "last_advance_check_at": "2026-12-06T11:16:46Z"
         }
       }
     }
@@ -2596,6 +2596,23 @@
       "status": "candidate_not_validated",
       "reuse_ready": false,
       "required_attribution": "Photo: Oisinvg / Wikimedia Commons / CC BY-SA4.0; indicate edits and distribute adaptation under compatible license."
+    },
+    "adesanya_ufc271_candidate": {
+      "source": "https://commons.wikimedia.org/wiki/File:Israel_Adesanya_UFC_271.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Israel_Adesanya_UFC_271.jpg",
+      "creator": "MMAnytt",
+      "license": "CC BY3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "photo_date": "2022-02-11",
+      "dimensions": [
+        455,
+        571
+      ],
+      "commons_license_review": "The Squirrel Conspiracy,2024-05-16",
+      "download_status": "HTTP403",
+      "reuse_ready": false,
+      "status": "candidate_not_validated",
+      "required_attribution": "MMAnytt / Wikimedia Commons / CC BY3.0; indicate ordinary edits. Archived press-conference photo, not Dec2026 injury image."
     }
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDhMWGFoa2M2SmpBb1pEMHN5S1YzcUVSdDZSQUV2SFRTWV9ZbHhuRG11Q1pMRDhmWldNZ2dwSkFWMjdLa1VsdmVPSHdpNHl2akJNREZPMzVsN3VqcUpEY3Vxb3o0MVpLeGZwRlBCaTRNYkRsY01YemZlVTMyd1MtNUFGOEg0Qnlp?oc=5": {
@@ -6691,5 +6708,76 @@
     "assessed_at": "2026-12-06T08:20:20Z",
     "status": "skipped",
     "reason": "Boxing-only result/callout outside MMA stream."
+  },
+  "news:adesanya-self-reported-foot-injury-2026-12-06": {
+    "title": "Adesanya reports possible foot injury after Kopylov fight",
+    "content_type": "source_confirmed_fighter_statement",
+    "status": "held_asset_validation",
+    "assessed_at": "2026-12-06T11:16:46Z",
+    "event_date": "2026-12-05",
+    "local_assessment_date": "2026-12-06",
+    "source_published_at": "2026-12-06T07:16:26Z",
+    "sources": [
+      "https://sports.yahoo.com/mma/article/israel-adesanya-issues-first-statement-after-suffering-5th-straight-loss-at-ufc-saudi-arabia-071626235.html",
+      "https://www.mmamania.com/ufc-results/490369/disheartened-israel-adesanya-reveals-foot-injury-after-ufc-saudi-arabia-loss-i-kept-throwing-it"
+    ],
+    "verified_facts": [
+      "Adesanya says foot hurt in first or second round and believes it may be broken/cracked.",
+      "Uncrowned/Yahoo and original MMAMania quote same fighter statement.",
+      "No medical diagnosis, fracture confirmation, suspension, recovery timetable, return booking or retirement announced. Do not claim any."
+    ],
+    "caption": "🥊 Adesanya says he hurt his foot against Kopylov; no medical diagnosis confirmed.\nhttps://sports.yahoo.com/mma/article/israel-adesanya-issues-first-statement-after-suffering-5th-straight-loss-at-ufc-saudi-arabia-071626235.html\n#UFC #MMA\nWhat should he change next?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "photo_rights_status": "licensed_candidate_download_unvalidated",
+    "blocker": "Commons-reviewed CC BY3.0 MMAnytt press-conference still identified but downloadHTTP403 prevents local visual/quality inspection. Existing typography mismatch remains. No generative replacement permitted.",
+    "photo_candidate": {
+      "source": "https://commons.wikimedia.org/wiki/File:Israel_Adesanya_UFC_271.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Israel_Adesanya_UFC_271.jpg",
+      "creator": "MMAnytt",
+      "license": "CC BY3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "photo_date": "2022-02-11",
+      "dimensions": [
+        455,
+        571
+      ],
+      "commons_license_review": "The Squirrel Conspiracy,2024-05-16",
+      "download_status": "HTTP403",
+      "reuse_ready": false
+    },
+    "alert_reported": true
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjJEc0J4NmZGSmFXbUpDZmd4S3lSMzhPQ0J5dUY5S1ZLczBsaU5Ra3NSTC1wSjJTa285OU9XLVpwMDhJZlJZdGQtbWRWaHhXWkRXOUdUTE9UOGRHbmRxR3FXb1NfMzV0MjBHaXlqTVlOZHJVN3ZjZXh5RlBMRm5mTDdUUkpOLXctZkNON3dtOGlTQ0FNbGRKUDI2T3dKQmRZVE9ycTRWdlB3UlFTY25Ra3djMmFYV1pQeVRMS1JEQ19nMm1HV1RKX0k4T1dpdWlITE9Ya2p3?oc=5": {
+    "title": "‘Disheartened’ Israel Adesanya reveals foot injury after UFC Saudi Arabia loss — ‘I kept throwing it’ - MMA Mania",
+    "published_at": "2026-12-06T11:00:00+00:00",
+    "assessed_at": "2026-12-06T11:16:46Z",
+    "status": "verified_held_asset_validation",
+    "story_key": "news:adesanya-self-reported-foot-injury-2026-12-06",
+    "verification_sources": [
+      "https://sports.yahoo.com/mma/article/israel-adesanya-issues-first-statement-after-suffering-5th-straight-loss-at-ufc-saudi-arabia-071626235.html",
+      "https://www.mmamania.com/ufc-results/490369/disheartened-israel-adesanya-reveals-foot-injury-after-ufc-saudi-arabia-loss-i-kept-throwing-it"
+    ],
+    "reason": "Self-reported possible foot injury corroborated by original Uncrowned/Yahoo and MMAMania quoting fighter; medical fracture not independently confirmed. Caption qualified, hold for image validation/known typography."
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYlhjTVJ1Ynpwdm04eGdBT1NjSUVwOUUwQkp1cnN4dUdQOEUtdVBISmxmSFo3LWlRLUNyOWZwUmpwMm1WS0kwdk9FUVVVQ2lKNnNrSVJUUGJnNlRvWEJ3bU1sZVJ4bkFTX0RzWjM0UXpzeHpzLVQxRlJxMldPOFF6c2NIczdkblNlQkJsTS1RV2dfcVlJVHpmQUFvZmhGa2RGZ0pOa0dMRmc5TmFPRW9Ca2NSVXgwMGI3WHNfM2tUVnFzZ1Rjamc?oc=5": {
+    "title": "Israel Adesanya reveals the injury he suffered in Roman Kopylov fight, thanks corner at UFC Saudi Arabia - MMA Sucka",
+    "published_at": "2026-12-06T08:26:23+00:00",
+    "assessed_at": "2026-12-06T11:16:46Z",
+    "status": "verified_held_asset_validation",
+    "story_key": "news:adesanya-self-reported-foot-injury-2026-12-06",
+    "verification_sources": [
+      "https://sports.yahoo.com/mma/article/israel-adesanya-issues-first-statement-after-suffering-5th-straight-loss-at-ufc-saudi-arabia-071626235.html",
+      "https://www.mmamania.com/ufc-results/490369/disheartened-israel-adesanya-reveals-foot-injury-after-ufc-saudi-arabia-loss-i-kept-throwing-it"
+    ],
+    "reason": "Self-reported possible foot injury corroborated by original Uncrowned/Yahoo and MMAMania quoting fighter; medical fracture not independently confirmed. Caption qualified, hold for image validation/known typography."
+  },
+  "https://www.mmamania.com/ufc-results/490076/ufc-saudi-arabia-results-sooo-about-last-night-adesanya-vs-kopylov": {
+    "title": "UFC Saudi Arabia results: Sooo … About last night | Adesanya vs. Kopylov",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "assessed_at": "2026-12-06T11:16:46Z",
+    "status": "skipped_duplicate_coverage",
+    "reason": "Direct version of previously assessed retrospective Saudi Arabia recap; no distinct new development."
   }
 }
