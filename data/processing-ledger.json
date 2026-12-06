@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T20:23:53Z",
+    "checked_at": "2026-12-06T21:31:15Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-06T20:22:49.796366+00:00",
+    "queue_checked_at": "2026-12-06T20:41:16.309563+00:00",
     "queue_count": 382,
-    "assessed": 7,
+    "assessed": 1,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector manually recovered successfully. Seven candidates assessed: Hughes knee-procedure update source-confirmed from original report quoting fighter; Q2 2027 target unchanged, no confirmed bout/date/extra postponement inferred. Qualified264-character caption saved; new missing-cleared-photo blocker reported once. Remaining candidates commentary/signing request/civic honor/wrestling/boxing excluded. Dec7 three advance slots retained under existing typography hold, no reservations/consumption or Buffer submission."
+    "notes": "Collector fresh without feed errors. One additional injury recap excluded as unchanged coverage of verified/held Adesanya statement. No existing story reverified. Three Dec7 independent advance drafts/captions/sources retained under prior typography blocker, no reservations or slot consumption. Existing news photo blockers unchanged; no new actionable blocker or Buffer submission."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T20:22:49.796366+00:00",
+    "latest_collector_checked_at": "2026-12-06T20:41:16.309563+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47697260006",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
@@ -1921,7 +1921,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling.",
-          "last_advance_check_at": "2026-12-06T20:23:53Z"
+          "last_advance_check_at": "2026-12-06T21:31:15Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,7 +1932,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T20:23:53Z"
+          "last_advance_check_at": "2026-12-06T21:31:15Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1943,7 +1943,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T20:23:53Z"
+          "last_advance_check_at": "2026-12-06T21:31:15Z"
         }
       }
     }
@@ -7002,5 +7002,13 @@
     "assessed_at": "2026-12-06T20:23:53Z",
     "status": "skipped",
     "reason": "Post-fight backstage/coach reaction commentary; no distinct confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVgwT05PdEFfTzdYSXlyUWxCVHN5WE1FdVhRUFpTTk9JZjJLcnBUb2hoZkZRNHBDYlBZMDVGUm5HUjlJdHdrRHFQN3hJVkgtRHdEMmVaNUZuMDhDZWtuYVRwcmlGNmpNUy1WYndIelpMNTdLS2tJZ3FKZGc5UjlUVjZLYUtqWm5WaVgyU1NiY2lmdERmVzhJNU9sNUs5NlRzZXc?oc=5": {
+    "title": "Israel Adesanya Opens Up On Painful UFC Saudi Arabia Loss, Reveals Injury - LowKickMMA.com",
+    "published_at": "2026-12-06T20:38:19+00:00",
+    "assessed_at": "2026-12-06T21:31:15Z",
+    "status": "skipped_duplicate_coverage",
+    "story_key": "news:adesanya-self-reported-foot-injury-2026-12-06",
+    "reason": "Additional post-loss injury recap of already verified Adesanya statement. Candidate supplies no new confirmed diagnosis, recovery date, retirement or other meaningful change. Existing qualified caption and photo-validation/typography hold retained; no repeat research."
   }
 }
