@@ -243,7 +243,7 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T06:29:00Z",
+    "checked_at": "2026-12-06T06:48:20Z",
     "local_date": "2026-12-06",
     "queue_checked_at": "2026-12-06T05:20:29.390765+00:00",
     "queue_count": 384,
@@ -251,7 +251,7 @@
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Fresh collector, no unprocessed candidates/material updates.11:00PKT slot due and remains held/unfilled by previously reported typography mismatch; ready Rousey UFC168 caption, cleared-photo draft and primary sources retained.17:00/22:00 advance slots held likewise. No unchanged news reverification, Buffer reservation/submission or slot consumption. No new actionable blocker."
+    "notes": "Collector fresh; no unprocessed candidates/material updates.11:00PKT slot remains held/unfilled under previously reported typography mismatch; factual caption, cleared-photo draft and sources retained. Future17:00/22:00 advance drafts held likewise. Unchanged news not reverified. No Buffer reservation/submission, consumed slot or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1880,7 +1880,7 @@
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
           "last_advance_check_at": "2026-12-06T05:21:00Z",
-          "last_due_check_at": "2026-12-06T06:29:00Z"
+          "last_due_check_at": "2026-12-06T06:48:20Z"
         },
         "17:00": {
           "status": "held_typography",
