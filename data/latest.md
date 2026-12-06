@@ -1,115 +1,105 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-05T23:04:35.196960+00:00
+Checked: 2026-12-06T01:21:46.899166+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## ‘He’s becoming Tony Ferguson’ — Fight fans react to ‘washed’ Israel Adesanya’s fifth-straight loss | UFC Saudi Arabia
+## Bonuses! Mairon Santos banks $100K with massive upset knockout over Akbar Abdullaev | UFC Saudi Arabia
 
-Source: MMA Mania | Published: 2026-12-05T22:46:15+00:00
+Source: MMA Mania | Published: 2026-12-06T01:00:00+00:00
 
-https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/490245/hes-becoming-tony-ferguson-fight-fans-react-to-washed-israel-adesanyas-fifth-straight-loss-ufc-saudi-arabia
+https://www.mmamania.com/ufc-bonuses-and-awards/489998/official-ufc-saudi-arabia-post-fight-bonus-winners-adesanya-kopylov-santos
 
-> Former UFC middleweight champion Israel Adesanya has fallen on some really tough times as “Last Stylebender” just dropped his fifth-straight loss in a main event matchup against Roman Kopylov earlier this afternoon (Sat., Dec. 5, 2026) at UFC Saudi Arabia LIVE on Paramount+ from The Venue in Riyadh, Saudi Arabia. Makings matters worse was the fact […]
-
-Status: needs verification
-
-## UFC Fight Night Adesanya-Kopylov Results, Bonuses, Highlights - Forbes
-
-Source: Google News MMA discovery | Published: 2026-12-05T22:09:18+00:00
-
-https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMVdYT1lTa3U4RUFKOHlwNk9uSTdBSVJjSEU2dGFlSVVHWXRORzVGcFV2R2NMcnRsUjE5bXFfWDYxcWVTNzQyVlNCSko1TXB2UTQ4SGNYRWJPSGk2QTF2b0k0WGwxQ0ZUTldZZHdMclBWdnBHT0U5VFMwWURDQVBqTlNCemFFT2RqUjNPNW82eVJhYTBDRm81dE9EVWs2N3VUUDBmUlFTZWl1V1JtRkp5NVhaems5ei1CZlVNdGNjc2U2cTBhX2g1Y0RJVEgyNTV3MVdraXpUQlBla0RVeW5IRU5TaDNGLVdSZ2oxRmVHb2hVejFs?oc=5
-
-> UFC Fight Night Adesanya-Kopylov Results, Bonuses, Highlights Forbes
+> Roman Kopylov scored the biggest win of his career earlier today (Sat., Dec. 5, 2026) at UFC Saudi Arabia LIVE on Paramount+ from The Venue in Riyadh, Saudi Arabia, stepping up on three days notice to outlast former UFC middleweight champion Israel Adesanya in the main event. In the co-headliner, former UFC welterweight title challenger […]
 
 Status: needs verification
 
-## UFC Saudi Arabia results: Roman Kopylov stuns Israel Adesanya on three days' notice - MMA Junkie
+## UFC Saudi Arabia: Magomed Tuchalov Defeats Ion Cutelaba - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-05T21:57:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-06T00:51:19+00:00
 
-https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTUZBZTVyUE9WWXFObXRhaVliUGxaY05DRXpBUVlJUHRTVTFhMy11Ql9nc2p6Q1NNSjdfbDRjUVRGU1AyNndBVDhVelNuYzVkc1hlTksyTlBfcUJFY3dXcF9LbUpzeW5YQjUwbzMtVXduUkxzMENmckFJaGtMRE53aGdqN3VNUXBxT243Q1lDWUhVM3pzSlA5akJHQ1VLYmJhUXdQUEFfUENqcXRtSzRaSHRlMjU5WldWU0QteS12Z2t3RmFqTjRjV2F6blZGaXEzNmtZbnprSHRJSTBZbk1VTEJtaWd6QQ?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1J3OERraEhkU19jVzVBUDV3dDZOeXloVTQ3RnlBdlhfM19EcVhTbDFVRjdGTkZINkdkRnFYbGpYc3MwVUJpdUdvTU5KdE9BWlExeVQyVDNMeXBQM0o0SzNSTEg4dDdwWEtsUjZfaF9qZkRTNkF1clR5eDhtUW8zamVpalFNWUhlZzk4TWpDNDdJZUwzTlpRaFRYQklfRW9qRG5VUDhCQ1JoQnNyTDg3dEJraw?oc=5
 
-> UFC Saudi Arabia results: Roman Kopylov stuns Israel Adesanya on three days' notice MMA Junkie
-
-Status: needs verification
-
-## Roman Kopylov stuns Israel Adesanya, hands him 5th loss in a row in UFC Saudi Arabia main event
-
-Source: MMA Fighting | Published: 2026-12-05T21:55:29+00:00
-
-https://www.mmafighting.com/ufc/524737/roman-kopylov-stuns-israel-adesanya-hands-him-5th-loss-in-a-row-in-ufc-saudi-arabia-main-event
-
-> Roman Kopylov put on a stunning performance on just three days’ notice to take out Israel Adesanya in the UFC Saudi Arabia main event. Replacing Shara “Bullet” Magomedov on short notice, Kopylov didn’t miss a step as he outstruck and outworked Adesanya across five round to get the decision win. When it was over the […]
+> UFC Saudi Arabia: Magomed Tuchalov Defeats Ion Cutelaba MMA Sucka
 
 Status: needs verification
 
-## UFC Saudi Arabia results: Short-notice Roman Kopylov rocks Israel Adesanya multiple times in one-sided win
+## David Benavidez vs. Michael Cieslak live streaming results, video highlights
 
-Source: MMA Mania | Published: 2026-12-05T21:48:07+00:00
+Source: MMA Mania | Published: 2026-12-06T00:49:19+00:00
 
-https://www.mmamania.com/ufc-results/490169/ufc-saudi-arabia-results-short-notice-roman-kopylov-rocks-israel-adesanya-multiple-times-in-one-sided-win
+https://www.mmamania.com/boxing/489807/david-benavidez-vs-michael-cieslak-live-streaming-results-video-highlights
 
-> Israel Adesanya vs. Roman Kopylov squared off in a Middleweight bout earlier tonight (Sat., Dec. 5, 2026) inside The Venue in Riyadh, Saudi Arabia for UFC Saudi Arabia. In a fun kickboxing match, Kopylov emerged victorious after 25 minutes. Adesanya opened with kicks and feints, but he was on his back foot. After a couple […]
-
-Status: needs verification
-
-## Retirement Time? Short-Notice Kopylov Batters Izzy For Five Rounds - MMA Mania
-
-Source: Google News MMA discovery | Published: 2026-12-05T21:48:07+00:00
-
-https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMnZzMGdHSWhkdVVURjAwbG1HdnF5VkNZZ2pzajA4UFdTbUdFbloyME9SQThYWVNhQ0hZZUloUUY3UXc3eEpHRkZ3QkJWRTFmN2wtTHJpX3MweXRFUkFmLUhYYkQ0cGdoaXJQR1MzTnNXZnVES2NWS1pzNHZkbk93SWQ1Q25qZElGVDhWazdDcVZEYW5vbTFhT1BMd0p4UmFwQzMwU0N2aHk2dkFtNDVSalJHOVR5a095Q04tYVdMM1hSVFBZeUlnc1gtQzczMUlTM1BLNU01eTJDVWRmVXI4WnluOA?oc=5
-
-> Retirement Time? Short-Notice Kopylov Batters Izzy For Five Rounds MMA Mania
+> David Benavidez will make his much-anticipated return to the ring this Saturday (Dec. 5, 2026) as he is set to defend his WBA, WBC and WBO cruiserweight belts against interim WBC cruiserweight champion, Michal Cieslak, inside Desert Diamond Arena in Glendale, Arizona live on DAZN PPV in a title unification match. Benavidez has been dominating […]
 
 Status: needs verification
 
-## ‘Ian ducks no fades’: Islam Makhachev, pros react to Ian Machado Garry’s knockout win at UFC Saudi Arabia
+## UFC Saudi Arabia card on significant tape delay amid missile fears in Riyadh - Awful Announcing
 
-Source: MMA Fighting | Published: 2026-12-05T21:15:53+00:00
+Source: Google News MMA discovery | Published: 2026-12-06T00:06:06+00:00
 
-https://www.mmafighting.com/ufc/524694/ian-ducks-no-fades-islam-makhachev-pros-react-to-ian-machado-garrys-knockout-win-at-ufc-saudi-arabia
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWNRRWZab1NXelZxQ2ZyTnJRVjhDQjFVamdXMEdVS0ZUUWNkT1NVR3ZFanZrZnd5YWVqZ3lZYjdMWW5lNDItbTlJcS02X3F2MHlUekwyMHJwQ3U0QUhGLTdRanJyV1ItQ2ZmU204RUQzcmJ5dmNBMjZnLXFHUDJoQ3NYLTVGZEFvbjBJNlR1eWJYeGRfWWhOVW5DRFQ3bHFUTHdiQ181Mmtrc2VIOGc?oc=5
 
-> Ian Machado Garry isn’t afraid of any smoke. On Saturday, Garry returned to the octagon for the first time since losing his welterweight title shot to Islam Makhachev earlier this year, and taking on the former Bellator welterweight champion Yaroslav Amosov in the co-main event of UFC Saudi Arabia. In many respects it’s a nightmare […]
-
-Status: needs verification
-
-## UFC Saudi Arabia results: Ian Machado Garry brutalizes Yaroslav Amosov with statement KO - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-05T21:13:12+00:00
-
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUDNCbGFENWUxakl2RWhDbmlWdnBVSk03aEZqS3J1ZkFrZmkxMS1KWjdaZnhibXh3a3J4YkpPejQ0a3NOYllzR2FfRU5GSnhUN1Z4UU93R3hMTGF1TmJON095NFpDVW10bmc1TUZHZXdkN21yeXpZT3hHN2VBQnBteUJFYkdzR3AwRkZmbFU2SjViSWNneDRSMDF1a1o5bkhUZWJRQjdWa3ZmVFZNQVNZNHBpVk1ySjdDS3U5NGZrM05ic292R2tZMnY1VzVfaFg3UklzU1VR?oc=5
-
-> UFC Saudi Arabia results: Ian Machado Garry brutalizes Yaroslav Amosov with statement KO Yahoo Sports
+> UFC Saudi Arabia card on significant tape delay amid missile fears in Riyadh Awful Announcing
 
 Status: needs verification
 
-## UFC Saudi Arabia results: Ian Machado Garry finishes Yaroslav Amosov with barrage - MMA Junkie
+## After beating Israel Adesanya, Roman Kopylov hopes 2027 leads to UFC title shot - MMA Junkie
 
-Source: Google News MMA discovery | Published: 2026-12-05T21:10:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-05T23:31:00+00:00
 
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYWlUOXlIWFo5QkgtajN4blFIVmhPMFhtdUFkdHQycEJIaGF2UVNVR0VZN1VHdU13T0F0XzlZY05PTDI4V3V1NzVsMS1pNkNPVWNub0VHRjIya213VU5xTVpiTGozejhHYnBUM2N2RmhEdTNxS3E3c3d6MEd5WDR6Z01kRnFCdWZsSHJsSVhPUXY0UnFxcm5NUzBPNDkwMHo3VUM4YkNma2FjTG9uLTd2S09IQ3FsU1FYRUR6MHl1bnBTOHhWeDJXbkpVVGY3c19iZklUQQ?oc=5
+https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1ZMWlBQZW1hYUJuZ1A2aWZpdk00aWUzaGJxUjhrZ2xRaks2T3NBVUtlaVF3T3pERTBZRXBhei13bVVRU1B6VFBlaWFjM3V3Q2VyRV9wTlN2dlVjaWJvZ1NfTVV3WGRQc1JpLWphTmRWbExQY0FLbm05WHlValQwanE5bXJIVTZxbmJ0cUJ2MHIzTGZIWkFLN0xic0s4WjRkSUh1R21SS2ZDVmJNRGhIM25rR0RXWlVZM0d2RVZ3LUZYM01UZXBHUlg1SUxvajMwV01qcEE2QQ?oc=5
 
-> UFC Saudi Arabia results: Ian Machado Garry finishes Yaroslav Amosov with barrage MMA Junkie
-
-Status: needs verification
-
-## Highlights! Ian Machado Garry busts up Yaroslav Amosov with late body kick knockout | UFC Saudi Arabia
-
-Source: MMA Mania | Published: 2026-12-05T21:07:21+00:00
-
-https://www.mmamania.com/ufc-paramount-plus-news-hub-fight-cards-schedule/489990/watch-ufc-saudi-arabia-results-video-highlights-paramount-garry-knockout-amosov
-
-> Ian Machado Garry played spoiler earlier today (Sat., Dec. 5, 2026) at UFC Saudi Arabia LIVE on Paramount+ from The Venue in Riyadh, Saudi Arabia, putting a surprising stop to former Bellator MMA welterweight champion Yaroslav Amosov with a fourth-round TKO (body kick and punches) in a wild co-main event. While Amosov came into this […]
+> After beating Israel Adesanya, Roman Kopylov hopes 2027 leads to UFC title shot MMA Junkie
 
 Status: needs verification
 
-## UFC Saudi Arabia results: Ian Machado Garry outlasts Yaroslav Amosov, turns up heat late in bloody finish
+## UFC Saudi Arabia post-fight show: Reaction to Israel Adesanya’s fifth straight loss, Ian Machado Garry’s big finish
 
-Source: MMA Mania | Published: 2026-12-05T20:57:10+00:00
+Source: MMA Fighting | Published: 2026-12-05T23:24:33+00:00
 
-https://www.mmamania.com/ufc-results/490168/ufc-saudi-arabia-results-ian-machado-garry-outlasts-yaroslav-amosov-turns-up-the-heat-late-in-bloody-finish
+https://www.mmafighting.com/ufc/524805/ufc-saudi-arabia-post-fight-show-reaction-to-israel-adesanyas-fifth-straight-loss-ian-machado-garrys-big-finish
 
-> Ian Machado Garry vs. Yaroslav Amosov squared off in a Welterweight bout earlier tonight (Sat., Dec. 5, 2026) inside The Venue in Riyadh, Saudi Arabia for UFC Saudi Arabia. After three competitive rounds, Garry turned up the heat and stopped his opponent. After a some distance kicking from Garry, Amosov shot into the clinch along […]
+> Israel Adesanya and Ian Machado Garry were the stories of UFC Saudi Arabia, but for much different reasons. The former, two-time middleweight champion faced Roman Kopylov — who accepted the fight on just three days’ notice — and lost a clear-cut unanimous decision, while Machado Garry picked up a stoppage win against former Bellator champ […]
+
+Status: needs verification
+
+## UFC schedule: Every fight announced for 2026 and planned in 2027 - The Independent
+
+Source: Google News MMA discovery | Published: 2026-12-05T23:15:00+00:00
+
+https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUptcFRrd2JRd3FEc1dic1I3MElSajlDd1pvZTVDdURSc19KU1hiaWRieXo4SklFY0F1eXNVeC0waUJGbnNVWUJiLVBWcDJlbkpLc3ZUa1p5cENHOWFnWVF4TlY3Y0VEMWZGZmVVR2xrX3MwUnNPZmo4U3pDQWRlUGdOb2RFaHJ6ZEdOdVI2YVFNbDJvNFM1NktR?oc=5
+
+> UFC schedule: Every fight announced for 2026 and planned in 2027 The Independent
+
+Status: needs verification
+
+## “You’re Done”: UFC Fans Call for Israel Adesanya to Retire After Fifth Consecutive Loss - شبكة تواصل الإخبارية
+
+Source: Google News MMA discovery | Published: 2026-12-05T22:28:41+00:00
+
+https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pN2QtVmJ3NjlLTFdhTWtmWDNvakVBbFNtSjV5LXBhdnRUaTBHS0tabzhOeTRwWXVobnoxbUp6bGpwbnlRdzBNQm51akNPbXd1OFlV?oc=5
+
+> “You’re Done”: UFC Fans Call for Israel Adesanya to Retire After Fifth Consecutive Loss شبكة تواصل الإخبارية
+
+Status: needs verification
+
+## Who Won Adesanya vs. Kopylov? Result, Method and Full UFC Riyadh Results - Around Prague
+
+Source: Google News MMA discovery | Published: 2026-12-05T21:50:15+00:00
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3JnMm1zLTRrSDk2YTBCMHh1YTRLX3NRbG4wSjdYWVpZb254ckYwS3o0R2kya0lDdUxVSzJBcWxhdTBBd0FWZWZsTHdfUU5BdnFiOU1nRk5fLVZuQ1U5N2Q4ZmNrTTRQMXpqYVRfLTY4X2ZLbmFEM0FVZHRucWJQWDJTNUlueFV0eFBrWXU1dFNhS1ZZMFpaVGYwckRNY0NFTDEzdWZ6ZWJqWWc?oc=5
+
+> Who Won Adesanya vs. Kopylov? Result, Method and Full UFC Riyadh Results Around Prague
+
+Status: needs verification
+
+## ‘Ian ducks no fades’: Islam Makhachev, pros react to Ian Machado Garry’s knockout win at UFC Saudi Arabia - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-05T21:15:53+00:00
+
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQUxpQmNxeWlvMW4yd2wtN2U3Z2RVY2dBeFZkYnRuVDRsc0g1OW1ib2p2S3NqQklOTVJaNXZxUTl3R0oyc2tXdXNIcGRycC1BVkNrbVpxblpEOGE0c0Rmd2NhTkRYN05CQm1OMXhWY0RIQ0V0T1ZDbWdybVFtZWVDMG9TbFVRZjZGcG42VmpWR1drVFpWdlZSaXpfVWVvZ2c1Ty1iRHRWWEQxbHNkYkU2SUJ4TW1fSjNJVjgzbXBESk9ONEN5ekZHdHpPVDRsVmlqOG1fdFF3?oc=5
+
+> ‘Ian ducks no fades’: Islam Makhachev, pros react to Ian Machado Garry’s knockout win at UFC Saudi Arabia MMA Fighting
 
 Status: needs verification
