@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T11:46:35Z",
+    "checked_at": "2026-12-06T13:10:55Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-06T11:15:09.451056+00:00",
+    "queue_checked_at": "2026-12-06T12:09:53.025433+00:00",
     "queue_count": 382,
-    "assessed": 0,
+    "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh; no unprocessed candidates/material updates.17:00PKT preflight: Hughes UFC63 caption, cleared-photo draft and sources retained, but previously reported typography mismatch prevents reservation/publication.11:00 held/unfilled;22:00 advance draft held. News/photo blockers unchanged; no unchanged item reverification, Buffer submission, consumed slot or new actionable blocker."
+    "notes": "Collector fresh. Two new URLs are direct/syndicated versions of unchanged Adesanya foot-injury statement already verified/held; no repeat research or publication.17:00PKT due slot remains held/unfilled by previously reported typography mismatch, factual Hughes caption, cleared-photo draft and sources retained.22:00 advance draft held likewise. No Buffer reservation/submission or slot consumption. Existing asset blockers unchanged, no new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T11:15:09.451056+00:00",
+    "latest_collector_checked_at": "2026-12-06T12:09:53.025433+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47642783772",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
@@ -1891,7 +1891,8 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T11:46:35Z"
+          "last_advance_check_at": "2026-12-06T11:46:35Z",
+          "last_due_check_at": "2026-12-06T13:10:55Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1902,7 +1903,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T11:46:35Z"
+          "last_advance_check_at": "2026-12-06T13:10:55Z"
         }
       }
     }
@@ -6779,5 +6780,21 @@
     "assessed_at": "2026-12-06T11:16:46Z",
     "status": "skipped_duplicate_coverage",
     "reason": "Direct version of previously assessed retrospective Saudi Arabia recap; no distinct new development."
+  },
+  "https://www.mmamania.com/ufc-results/490369/disheartened-israel-adesanya-reveals-foot-injury-after-ufc-saudi-arabia-loss-i-kept-throwing-it": {
+    "title": "‘Disheartened’ Israel Adesanya reveals foot injury after UFC Saudi Arabia loss — ‘I kept throwing it’",
+    "published_at": "2026-12-06T11:00:00+00:00",
+    "assessed_at": "2026-12-06T13:10:55Z",
+    "status": "skipped_duplicate_coverage",
+    "story_key": "news:adesanya-self-reported-foot-injury-2026-12-06",
+    "reason": "Direct URL/additional syndication of already verified self-reported possible foot injury. Same original publication time; no confirmed diagnosis, new recovery timetable or other substantive update asserted. Existing caption and asset-validation hold retained; no unchanged-story reverification."
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY205MlpOWnplVHkyU2J4SVhJSFVtcUZwUy1uOWtMdi16RThrZUhkb2g5a2ZaYVY2YWR6cENUNE9zMHl2ZDNtblkzcFJFU0tjUGRGekZmRFpWRWlaSzZyMFI0WkpKWEFDTW5rTE5JZElURS1QTEZLdW9GNzUwdVh6b2NNeFFKMU5FOE55ZlU0NjZ6NEpqYXRvbEh3?oc=5": {
+    "title": "‘Disheartened’ Israel Adesanya reveals foot injury after UFC Saudi Arabia loss — ‘I kept throwing it’ - Yahoo Sports",
+    "published_at": "2026-12-06T11:00:00+00:00",
+    "assessed_at": "2026-12-06T13:10:55Z",
+    "status": "skipped_duplicate_coverage",
+    "story_key": "news:adesanya-self-reported-foot-injury-2026-12-06",
+    "reason": "Direct URL/additional syndication of already verified self-reported possible foot injury. Same original publication time; no confirmed diagnosis, new recovery timetable or other substantive update asserted. Existing caption and asset-validation hold retained; no unchanged-story reverification."
   }
 }
