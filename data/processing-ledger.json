@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T19:07:55Z",
+    "checked_at": "2026-12-06T20:23:53Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-06T17:13:20.303369+00:00",
-    "queue_count": 383,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-06T20:22:49.796366+00:00",
+    "queue_count": 382,
+    "assessed": 7,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector within two-hour freshness threshold; no unprocessed candidates/material updates. Dec7 three independent slots have verified captions, cleared-photo drafts and sources retained but remain held by previously reported typography mismatch, with no Buffer reservations or consumption. Dec6 unfilled slots preserved historically, no backfill. Unchanged news/photo blockers not rechecked; no new actionable blocker or submission."
+    "notes": "Collector manually recovered successfully. Seven candidates assessed: Hughes knee-procedure update source-confirmed from original report quoting fighter; Q2 2027 target unchanged, no confirmed bout/date/extra postponement inferred. Qualified264-character caption saved; new missing-cleared-photo blocker reported once. Remaining candidates commentary/signing request/civic honor/wrestling/boxing excluded. Dec7 three advance slots retained under existing typography hold, no reservations/consumption or Buffer submission."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T17:13:20.303369+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47677775306",
+    "latest_collector_checked_at": "2026-12-06T20:22:49.796366+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47697260006",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1921,7 +1921,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling.",
-          "last_advance_check_at": "2026-12-06T19:07:55Z"
+          "last_advance_check_at": "2026-12-06T20:23:53Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,7 +1932,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T19:07:55Z"
+          "last_advance_check_at": "2026-12-06T20:23:53Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1943,7 +1943,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T19:07:55Z"
+          "last_advance_check_at": "2026-12-06T20:23:53Z"
         }
       }
     }
@@ -6928,5 +6928,79 @@
     "assessed_at": "2026-12-06T17:14:00Z",
     "status": "skipped",
     "reason": "Title hopes/aspirations, no confirmed title shot or new bout; underlying result already verified."
+  },
+  "news:paul-hughes-third-knee-procedure-2026-12-06": {
+    "title": "Paul Hughes reports another knee procedure; Q2 2027 target unchanged",
+    "content_type": "source_confirmed_fighter_statement",
+    "status": "held_assets",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "local_assessment_date": "2026-12-07",
+    "source_published_at": "2026-12-06T20:00:00Z",
+    "sources": [
+      "https://www.mmamania.com/professional-fighters-league-pfl/490443/knee-nightmare-paul-hughes-suffers-third-surgery-as-irish-stars-comeback-plans-take-another-hit"
+    ],
+    "verified_facts": [
+      "Original MMAMania Dec6report quotes Hughes stating another knee surgery last week.",
+      "He describes minor procedure/shorter recovery and still targets Q2 2027.",
+      "Q2target is his hope, not confirmed fight date/medical clearance. No new additional delay inferred from sensational headline.",
+      "Do not repeat article's unrelated speculation about PFL merger, Nurmagomedov UFC future or title vacancy."
+    ],
+    "caption": "🥊 Paul Hughes says he still targets Q2 2027 after knee surgery.\nhttps://www.mmamania.com/professional-fighters-league-pfl/490443/knee-nightmare-paul-hughes-suffers-third-surgery-as-irish-stars-comeback-plans-take-another-hit\n#PFL #MMA\nWho should he face on return?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "photo_rights_status": "not_cleared",
+    "blocker": "No authentic cleared real Paul Hughes fighter photo in reusable archive or targeted Commons search. Same-name military photographer results irrelevant. Existing house typography mismatch remains.",
+    "alert_reported": true
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2RMSTB5Y2N2TzI3SGN0X0hGTjF3MWRMUzJmcVZPUU9oQUVWQzFNYWdWN1JVN0JqTUxmd1Zmd09CdURtbHpCdFhnNWVzcllYVWNOblY5eXMtbW5GSUtwWHY5VzhHWEcwSWhsT2NpV1RFTEtDN21iNHRVVXlENDJvRUd2MXNZVEZrNHNPNmVYS3h0RG43WVRGbTd1YTNfdG83WUlPSElBdzc1ZVBSUm0tUVp6bVZkWVROMDBjN0k0RTBnaFU4?oc=5": {
+    "title": "Ian Machado Garry Urges UFC to Sign Former Training Partner Jason Jackson After Yaroslav Amosov Win - MMA Sucka",
+    "published_at": "2026-12-06T20:06:21+00:00",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "status": "skipped",
+    "reason": "Garry's request to sign JasonJackson is not a confirmed UFC signing/booking."
+  },
+  "https://www.mmafighting.com/ufc/524589/kennedy-blades-defends-raf-title-against-aspen-ladd-at-raf-18": {
+    "title": "Kennedy Blades defends RAF title against Aspen Ladd at RAF 18",
+    "published_at": "2026-12-06T20:00:00+00:00",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "status": "skipped",
+    "reason": "Real American Freestyle wrestling-only title defense, not MMA; do not present AspenLadd as booked in MMA."
+  },
+  "https://www.mmamania.com/professional-fighters-league-pfl/490443/knee-nightmare-paul-hughes-suffers-third-surgery-as-irish-stars-comeback-plans-take-another-hit": {
+    "title": "Knee nightmare! Paul Hughes suffers THIRD surgery as Irish star’s comeback plans take another hit",
+    "published_at": "2026-12-06T20:00:00+00:00",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "status": "verified_held_assets",
+    "story_key": "news:paul-hughes-third-knee-procedure-2026-12-06",
+    "reason": "Original report quotes fighter's minor knee-procedure update and unchanged Q2 2027 target. No confirmed return bout or extra postponement inferred; caption retained, cleared-photo hold."
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxONC1VTkpTd2Z4ZmJCcm1DTWlMREVqUVFCdTZwZDhsYTNlUEN6M2phS1A3cG5keUJhRm1EUFc1SG5qdHZaajB4VWlxd3luZmhYMlQ3MkVxcEtCc0tkTmpFby1RaUNIR2FxY2hCeEFjdHROb1R6RmNUbWJaZGNsV0JhcXlVSVVLQjdvNDI0dDlNVHM0bEhmNjJQRHdWRV9nVTN4WFptWlNoQQ?oc=5": {
+    "title": "What Did Ian Machado Garry Tell Hunter Campbell After His UFC Riyadh Knockout? - MMA Sucka",
+    "published_at": "2026-12-06T18:51:31+00:00",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "status": "skipped",
+    "reason": "Post-fight backstage/coach reaction commentary; no distinct confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMi0yY3NURDFzMUl6RmFnU2gwb0JVZzc3NkdQVzY4TmxReUxOZmJTaERUZl9JNUh2cVI1cDlVNjJiZ0FDcW8yZ1d3THliWHdMcFFpMjJDaTdjaUFPcENlSlZVME1GSklnd0x6ZE95dkVtTnhzdmdMbDJzMFY0NXFOUnVmdlV5OXZUTFZDRVRYcTlIdHNUekl1SUdmY0ZLVnRiblFXdWxybzdQNUY1WktKSmpfaXVoMFU?oc=5": {
+    "title": "UFC Flyweight Champion Joshua Van Honored with Own Day - MMA Sucka",
+    "published_at": "2026-12-06T18:11:24+00:00",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "status": "skipped",
+    "reason": "Previously assessed civic-honor feature, not a new competitive development."
+  },
+  "https://www.mmafighting.com/boxing/524832/video-sean-omalley-n3on-walk-david-benavidez-to-ring-for-lopsided-knockout-of-michal-cieslak": {
+    "title": "Video: Sean O’Malley, N3on walk David Benavidez to ring for lopsided knockout of Michal Cieslak",
+    "published_at": "2026-12-06T18:00:00+00:00",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "status": "skipped",
+    "reason": "Boxing walkout/result coverage outside MMA news stream."
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVZBdXFjZTNSZ05IVEVmN0V1dlpIQ0tZS3BNNGV2TGxXWlp1aU9lX1hWNWx3bTBGNmRpQ3E0QkFVMmgxOXpYRzZMUmRVd1NRb3hrRGNGU2liekMtRVRIUFltQ2dKTjhxamVtaDgwUmxYTXU2bXduRnpmNmpVZHlKcUFtaHZtczZ1OUVBQXlaUQ?oc=5": {
+    "title": "Coach: Israel Adesanya ‘re-found the heart of a champion’ in UFC Saudi Arabia loss - Yahoo Sports",
+    "published_at": "2026-12-06T17:00:00+00:00",
+    "assessed_at": "2026-12-06T20:23:53Z",
+    "status": "skipped",
+    "reason": "Post-fight backstage/coach reaction commentary; no distinct confirmed development."
   }
 }
