@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T04:20:10Z",
+    "checked_at": "2026-12-06T05:21:00Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-06T02:25:45.995726+00:00",
-    "queue_count": 393,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-06T05:20:29.390765+00:00",
+    "queue_count": 384,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector within two-hour freshness threshold; no unprocessed candidates or material repository updates. Unchanged assessed stories not reverified.11:00/17:00/22:00 advance drafts remain held by previously reported typography mismatch; ready factual captions, cleared-photo drafts and sources retained. Existing news/photo blockers unchanged. No Buffer reservation/submission, slot consumption or new actionable blocker."
+    "notes": "Manual collector recovery succeeded. Three new reaction/retirement-speculation candidates excluded; no confirmed retirement inferred or unchanged-result reverification.11:00PKT advance draft and later slots remain held under previously reported typography mismatch; captions, cleared-photo drafts and sources retained. Existing photo holds unchanged. No Buffer reservation/submission, slot consumption or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T02:25:45.995726+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47592677505",
+    "latest_collector_checked_at": "2026-12-06T05:20:29.390765+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47612571088",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1879,7 +1879,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T04:20:10Z"
+          "last_advance_check_at": "2026-12-06T05:21:00Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1890,7 +1890,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T04:20:10Z"
+          "last_advance_check_at": "2026-12-06T05:21:00Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1901,7 +1901,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T04:20:10Z"
+          "last_advance_check_at": "2026-12-06T05:21:00Z"
         }
       }
     }
@@ -6623,5 +6623,26 @@
     "assessed_at": "2026-12-06T02:45:00Z",
     "status": "skipped_duplicate_coverage",
     "reason": "Additional aggregate/live-results coverage of Dec5 Saudi Arabia event. Main/co-main outcomes and meaningful finishes already verified against primary UFC results and retained as distinct held stories; candidate asserts no separate new development. No unchanged outcome reverification or duplicate post."
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43LUpDX3cwR2dzcjdmQjJvTTA5eWwwSXZJcEdOU0t0aWR5ZE5zV1hVa0ZZTTVFN29lTF9BQXlvYzEwTnNneGphT3NyUjh3ZW5QQ2RZMTNNbFNkczdUQzdLVA?oc=5": {
+    "title": "Usman Nurmagomedov Mocks Israel Adesanya After Roman Kopylov Defeat - MMA Sucka",
+    "published_at": "2026-12-06T04:44:47+00:00",
+    "assessed_at": "2026-12-06T05:21:00Z",
+    "status": "skipped",
+    "reason": "Post-fight reaction/retirement speculation about already verified Adesanya–Kopylov result. No confirmed retirement, new booking or distinct meaningful competitive development; no new verification research warranted."
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTm53T2Nfc0pLaS1oMUVNeWxLbWFmYjRfSXYwcjFvcTJiM3daV0dGNGd1Uk9QTUprRUlUX3dMamo1QnhiWlRxUW8wZF96aENNZndrYXhOcTNRTzI0djRNakE1M0RsTDZCUXRHc0IzM2ZiTmNZaHA4Mnp6TGxkbFZwaXhTX3FsOW4zdHlN?oc=5": {
+    "title": "Israel Adesanya Drops Fifth Straight As Retirement Questions Grow After UFC Saudi Arabia - MMANews.com",
+    "published_at": "2026-12-06T03:11:33+00:00",
+    "assessed_at": "2026-12-06T05:21:00Z",
+    "status": "skipped",
+    "reason": "Post-fight reaction/retirement speculation about already verified Adesanya–Kopylov result. No confirmed retirement, new booking or distinct meaningful competitive development; no new verification research warranted."
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkhZaTctLURtZGpJQU5wcUVVQzAxT0dheFJOT1EwdV9qMHJ1WkJ5MnZseExHc1daVWVpaVVadEp1TkoySTduZXpaSmxROVdJS25KdDYtZi12eDRmTTJmN2tTNFNsb2JkcUVDbGtZOVB2Q2VXMzVTdnFkaHJudHJUdF9tRkhrb1NVV0UxOHhrNDJWZm5EY3VLZm9HQk9tV3hOUHg0cW9YZGltZnox?oc=5": {
+    "title": "\"Forever a Legend\": Dillon Danis Defends Israel Adesanya Following UFC Riyadh Defeat - MMA Sucka",
+    "published_at": "2026-12-06T02:56:23+00:00",
+    "assessed_at": "2026-12-06T05:21:00Z",
+    "status": "skipped",
+    "reason": "Post-fight reaction/retirement speculation about already verified Adesanya–Kopylov result. No confirmed retirement, new booking or distinct meaningful competitive development; no new verification research warranted."
   }
 }
