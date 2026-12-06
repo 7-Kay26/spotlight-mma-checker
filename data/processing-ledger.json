@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T06:48:20Z",
+    "checked_at": "2026-12-06T08:20:20Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-06T05:20:29.390765+00:00",
-    "queue_count": 384,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-06T08:19:34.303318+00:00",
+    "queue_count": 385,
+    "assessed": 6,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh; no unprocessed candidates/material updates.11:00PKT slot remains held/unfilled under previously reported typography mismatch; factual caption, cleared-photo draft and sources retained. Future17:00/22:00 advance drafts held likewise. Unchanged news not reverified. No Buffer reservation/submission, consumed slot or new actionable blocker."
+    "notes": "Manual collector recovery succeeded. Six candidates assessed. Original Rebecki report confirms precautionary evaluation only, scan results undisclosed; no diagnosis/serious injury inferred. Other candidates recaps, opinion and boxing. No distinct qualifying news.11:00 slot remains held/unfilled for previously reported typography mismatch,17:00/22:00 advance drafts retained. Existing captions/photos/sources preserved, no Buffer reservations/submissions or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T05:20:29.390765+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47612571088",
+    "latest_collector_checked_at": "2026-12-06T08:19:34.303318+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47627275037",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
       "source": "Google News MMA discovery",
@@ -1879,8 +1879,8 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T05:21:00Z",
-          "last_due_check_at": "2026-12-06T06:48:20Z"
+          "last_advance_check_at": "2026-12-06T08:20:20Z",
+          "last_due_check_at": "2026-12-06T08:20:20Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1891,7 +1891,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T05:21:00Z"
+          "last_advance_check_at": "2026-12-06T08:20:20Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1902,7 +1902,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T05:21:00Z"
+          "last_advance_check_at": "2026-12-06T08:20:20Z"
         }
       }
     }
@@ -6645,5 +6645,51 @@
     "assessed_at": "2026-12-06T05:21:00Z",
     "status": "skipped",
     "reason": "Post-fight reaction/retirement speculation about already verified Adesanya–Kopylov result. No confirmed retirement, new booking or distinct meaningful competitive development; no new verification research warranted."
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc1VCcVhaYzNPaHJiRnY0SnNqTzlDWVFjRkJRVEtZZVllM1Z4M21PSEpCVkxBUGkyS1YyOTl0WUZ0N0VsaHRLVWI0RlRCR1pmRzY5dml6V3c3RzEydHJuTktjajJNN2dnOTJTR0NBclU3TEY4czl5NG5kaXZXTlFjbmFjbHdTdHdSZnVyNjVRZGtOMEx2RXdjOXR3QU5KdVlEQ2RtUUdMRkhXb3RFVW5R?oc=5": {
+    "title": "UFC Saudi Arabia results: Sooo … About last night | Adesanya vs. Kopylov - MMA Mania",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "assessed_at": "2026-12-06T08:20:20Z",
+    "status": "skipped",
+    "reason": "Recap/additional syndication of already assessed Saudi Arabia results, no distinct meaningful new development."
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lUWwyTnJUQ0NoRUpEVVdkamNXQXMxQUlxM1ZrdEpqV0dEeGtOcFRKVlI0cWE4eHlkeWhmS21IWS10Tk9QZklyQjlrY1h5MkNheHFlTWdDM3FkUjZhTUtZcjFHSQ?oc=5": {
+    "title": "Boxing News: UFC Saudi Arabia Results » December 6, 2026 - FightNews",
+    "published_at": "2026-12-06T06:54:56+00:00",
+    "assessed_at": "2026-12-06T08:20:20Z",
+    "status": "skipped",
+    "reason": "Recap/additional syndication of already assessed Saudi Arabia results, no distinct meaningful new development."
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUVYWVJTelNiWU1FVFVhal9CVzNFVVNXR2NFLWFhb1lSSS1xb2F1aEh5ajg5ZUZ0Ry1nWWxfTTJPbHV4T2Y3V2lSZHFWcTNyejNidkxsSWczcV94U0ZqU0hhOXZCWDVzYkxucWdleF9Qb1JSZUVCMGMyNXBlYnZhVGJuUDRJcUlDYlIwY3U3bS1PbUI0Nmc?oc=5": {
+    "title": "Israel Adesanya Suffers Fifth Straight Loss Against Short-Notice Replacement Roman Kopylov at UFC Saudi Arabia - Yahoo Sports",
+    "published_at": "2026-12-06T06:43:00+00:00",
+    "assessed_at": "2026-12-06T08:20:20Z",
+    "status": "skipped",
+    "reason": "Recap/additional syndication of already assessed Saudi Arabia results, no distinct meaningful new development."
+  },
+  "https://www.mmamania.com/ufc-results/490119/one-fighter-transported-to-hospital-again-following-ufc-saudi-arabia": {
+    "title": "One fighter transported to hospital (again) following UFC Saudi Arabia",
+    "published_at": "2026-12-06T06:00:00+00:00",
+    "assessed_at": "2026-12-06T08:20:20Z",
+    "status": "skipped",
+    "reason": "Original MMAMania report dated Dec6 06UTC attributes precautionary post-fight hospital evaluation to promotion officials. Scan results not public; no diagnosed injury, suspension or future-bout change established. Routine precautionary evaluation not selected as meaningful standalone alert; do not infer serious injury.",
+    "verification_sources": [
+      "https://www.mmamania.com/ufc-results/490119/one-fighter-transported-to-hospital-again-following-ufc-saudi-arabia"
+    ],
+    "recheck_on": "Confirmed diagnosis, significant official health update or competitive impact only."
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVV9SVjZYLWp4TkJmRVNsSXVlX0w4c0NLZzZaUW81dTk2cEQxTWVFRWs1bHVLSi1KaWRDbkVBYjZDUDlwVk1fY2hDMUI4Q05iOWRRbHVFMHhVU29BM09BYi0wLUJ2U19hNjBPR2U5SWQtM1htUE5VeWN2cnFPd2VRc3NMOTV2NDFuMVhiQkNHcVJSeHdra1lqczFHNmttQW5vQzdTVWJyMEt5SWZ4Q1BDWjA1QXd5NWhmUWlvRHBGYjZIeThLNVE?oc=5": {
+    "title": "\"You Cannot Take the Fight Out of Him\" - Ian Machado Garry Defends Israel Adesanya After Crushing Defeat - MMA Sucka",
+    "published_at": "2026-12-06T05:46:24+00:00",
+    "assessed_at": "2026-12-06T08:20:20Z",
+    "status": "skipped",
+    "reason": "Post-fight opinion defending Adesanya; no new confirmed competitive development."
+  },
+  "https://www.mmamania.com/boxing/490361/knockout-david-benavidez-annihilates-michael-cieslak-calls-out-jai-opetaia-for-undisputed-title-fight-highlights": {
+    "title": "Knockout! David Benavidez annihilates Michael Cieslak, calls out Jai Opetaia for undisputed title fight | Highlights",
+    "published_at": "2026-12-06T05:20:51+00:00",
+    "assessed_at": "2026-12-06T08:20:20Z",
+    "status": "skipped",
+    "reason": "Boxing-only result/callout outside MMA stream."
   }
 }
