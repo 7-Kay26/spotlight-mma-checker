@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T13:10:55Z",
+    "checked_at": "2026-12-06T14:27:24Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-06T12:09:53.025433+00:00",
-    "queue_count": 382,
-    "assessed": 2,
+    "queue_checked_at": "2026-12-06T14:26:16.400981+00:00",
+    "queue_count": 381,
+    "assessed": 7,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh. Two new URLs are direct/syndicated versions of unchanged Adesanya foot-injury statement already verified/held; no repeat research or publication.17:00PKT due slot remains held/unfilled by previously reported typography mismatch, factual Hughes caption, cleared-photo draft and sources retained.22:00 advance draft held likewise. No Buffer reservation/submission or slot consumption. Existing asset blockers unchanged, no new actionable blocker."
+    "notes": "Collector recovered; initial Google429 resolved with single retry47660823977. Seven new URLs assessed: unchanged injury coverage, civic recognition, BKFC and opinion excluded. FallRiverReporter potential booking article410; exact-headline targeted search could not establish current fighters/event/date, no inference/publication.17:00 remains unfilled under prior typography hold;22:00 held. Dec7 11:00 prospective evergreen draft prepared within24h and held without reservation. No new actionable blocker or Buffer submission/slot consumption."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,14 +360,14 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T12:09:53.025433+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47642783772",
+    "latest_collector_checked_at": "2026-12-06T14:26:16.400981+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47660823977",
     "last_transient_feed_error": {
-      "observed_at": "2026-12-03T15:57:22.294824+00:00",
+      "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
-      "error": "HTTP503",
-      "recovery": "Immediate second collector run47144904701 succeeded; latest feed_errors empty.",
-      "resolved_at": "2026-12-03T15:58:11.413925+00:00"
+      "error": "HTTP429",
+      "recovery": "Single collector retry47660823977 succeeded; feed_errors empty and three additional Google candidates recovered.",
+      "resolved_at": "2026-12-06T14:26:16.400981+00:00"
     }
   },
   "https://www.mmamania.com/mma-prospects/488391/mmamania-coms-prospect-of-the-month-sebastian-oyervidez": {
@@ -1892,7 +1892,7 @@
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
           "last_advance_check_at": "2026-12-06T11:46:35Z",
-          "last_due_check_at": "2026-12-06T13:10:55Z"
+          "last_due_check_at": "2026-12-06T14:27:24Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1903,7 +1903,23 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T13:10:55Z"
+          "last_advance_check_at": "2026-12-06T14:27:24Z"
+        }
+      }
+    },
+    "2026-12-07": {
+      "timezone": "Asia/Karachi",
+      "posts": [],
+      "scheduled_slots": {
+        "11:00": {
+          "status": "held_typography",
+          "source_key": "editorial:rousey-tate-ufc168-first-later-rounds",
+          "due_at": "2026-12-07T06:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
+          "prepared_at": "2026-12-06T14:27:24Z",
+          "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling."
         }
       }
     }
@@ -6796,5 +6812,55 @@
     "status": "skipped_duplicate_coverage",
     "story_key": "news:adesanya-self-reported-foot-injury-2026-12-06",
     "reason": "Direct URL/additional syndication of already verified self-reported possible foot injury. Same original publication time; no confirmed diagnosis, new recovery timetable or other substantive update asserted. Existing caption and asset-validation hold retained; no unchanged-story reverification."
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVlduS3NRcTBKbTdTWTVGenV6cVpWZFA3MlhnTFAtUlZzYzE3SGJ4WWgxS2xTV1c2VEhxTmJ4NDV3STdKdlFUNVFmd2hmSnktRndrUHNLekV4MHd0UGQ1aTFOa182d2MyeF9kdXFFMndNRDhsZURBc3JKRXBPbXBYSkNNLXp3VTdnbHppRkgtRkJ3eUZpYkh6VlprRUgwMk9MUnpwbU1JRHpLUjVOQkpFRGJGRUtYd2xEU0VFR2dR?oc=5": {
+    "title": "Fall River MMA fighter to take 3 fight win streak against UFC vet who has fought for title - Fall River Reporter",
+    "published_at": "2026-12-06T14:02:54+00:00",
+    "assessed_at": "2026-12-06T14:27:24Z",
+    "status": "unverified_source_unavailable",
+    "reason": "Decoded original FallRiverReporter URL returns HTTP410 Gone; targeted exact-headline lookup did not recover article or identify fighters, current booking or event/publication date. RSS discovery timestamp alone does not establish new news. No bout inferred/published. Reassess only if source/current primary details materially change.",
+    "decoded_url": "https://fallriverreporter.com/fall-river-mma-fighter-to-take-3-fight-win-streak-against-ufc-vet-who-has-fought-for-title/"
+  },
+  "https://www.mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia": {
+    "title": "‘I broke my foot’: Israel Adesanya releases first statement after losing fifth straight fight at UFC Saudi Arabia",
+    "published_at": "2026-12-06T14:00:00+00:00",
+    "assessed_at": "2026-12-06T14:27:24Z",
+    "status": "skipped",
+    "reason": "Additional coverage of unchanged Adesanya self-reported possible foot injury already verified/held. No new medical diagnosis, recovery timetable or retirement inferred; no repeat research."
+  },
+  "https://www.mmamania.com/bare-knuckle-boxing-results-rules-ppv/490395/video-sam-alvey-wins-bizarre-bkfc-debut-declares-himself-baddest-man-on-the-planet": {
+    "title": "Video: Sam Alvey wins bizarre BKFC debut, declares himself ‘baddest man on the planet’",
+    "published_at": "2026-12-06T13:53:20+00:00",
+    "assessed_at": "2026-12-06T14:27:24Z",
+    "status": "skipped",
+    "reason": "Bare-knuckle boxing-only result, outside MMA stream."
+  },
+  "https://www.mmamania.com/latest-news/490380/move-over-christmas-ufc-flyweight-champion-joshua-van-gets-his-own-day-in-houston": {
+    "title": "Move over, Christmas! UFC Flyweight champion Joshua Van gets his own day in Houston",
+    "published_at": "2026-12-06T13:00:00+00:00",
+    "assessed_at": "2026-12-06T14:27:24Z",
+    "status": "skipped",
+    "reason": "Civic recognition/proclamation feature, no new MMA booking, title change, result or other meaningful competitive development. Direct/RSS versions grouped; no assumptions about annual status or jurisdiction."
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRF9YUnZEeXdHbGtsMUEtdFV6V016YkdMbWlFXy0zODVVQzhOOFQ4cGpIdTNGSVV0T3dDUkExRl94STY2ZlJpNVQ4RE9PblhoS1Y4YkloRm1CamJ6anZGU2xQMlFVbDlLdVVTM3c2Z0dCNURiNm94SVhuRWw4NXNHek5DVnlJam40WTY5enlRZWQ4anE2LVVyelRqQmh0QU50SEw5WVpNS3RPcGc0eWxyanFjdjRnT1cwUTQxLWJ6RENJeGs?oc=5": {
+    "title": "Move over, Christmas! UFC Flyweight champion Joshua Van gets his own day in Houston - MMA Mania",
+    "published_at": "2026-12-06T13:00:00+00:00",
+    "assessed_at": "2026-12-06T14:27:24Z",
+    "status": "skipped",
+    "reason": "Civic recognition/proclamation feature, no new MMA booking, title change, result or other meaningful competitive development. Direct/RSS versions grouped; no assumptions about annual status or jurisdiction."
+  },
+  "https://www.mmamania.com/ufc-results/490239/ufc-saudi-arabia-results-biggest-winners-loser-from-adesanya-vs-kopylov": {
+    "title": "UFC Saudi Arabia results: Biggest winners, loser from ‘Adesanya vs. Kopylov’",
+    "published_at": "2026-12-06T12:00:00+00:00",
+    "assessed_at": "2026-12-06T14:27:24Z",
+    "status": "skipped",
+    "reason": "Post-event winners/loser opinion recap of already assessed outcomes, no new development."
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm16cldURmhVLWJSdHV1dW9pQ2xIYnNiM1UtZ3h4Z0xoMUF3MkhxWmwtMDcwTG5WNWxWQ09lSXFyUFpjaU5URFo1ZGRvYTBlMFMxVjNjQjlpd09nLXFZU1BkNzExUVdrM2ktT1dDa1NEOHdNbFFsbnh5eFdrRW9tUVEzNWk5RkxROVBnZkoxeGtWcTBMdGtkV1g1OF9Ebkph?oc=5": {
+    "title": "Israel Adesanya Reveals Foot Injury After Fifth Straight UFC Loss - BVM Sports",
+    "published_at": "2026-12-06T07:33:03+00:00",
+    "assessed_at": "2026-12-06T14:27:24Z",
+    "status": "skipped",
+    "reason": "Additional coverage of unchanged Adesanya self-reported possible foot injury already verified/held. No new medical diagnosis, recovery timetable or retirement inferred; no repeat research."
   }
 }
