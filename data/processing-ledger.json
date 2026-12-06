@@ -243,7 +243,7 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T15:36:00Z",
+    "checked_at": "2026-12-06T15:44:35Z",
     "local_date": "2026-12-06",
     "queue_checked_at": "2026-12-06T14:26:16.400981+00:00",
     "queue_count": 381,
@@ -251,7 +251,7 @@
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh; no unprocessed candidates/material update. Unchanged assessed items not reverified.17:00 remains held/unfilled and22:00 advance draft held for existing typography mismatch, ready captions/assets/sources retained. Dec7 11:00/17:00 prospective drafts retained/prepared within24h without Buffer reservation. Existing blockers unchanged, no slot consumption, publication or new actionable blocker."
+    "notes": "Collector fresh; no unprocessed URLs or material changes since prior check. Existing due17:00 slot and advance22:00 draft remain held/unfilled under previously reported typography mismatch; ready captions, cleared-photo drafts and sources retained. Dec7 prospective11:00/17:00 drafts held without Buffer reservations. No unchanged assessment repeated, submission, consumed slot or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1903,7 +1903,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T15:36:00Z"
+          "last_advance_check_at": "2026-12-06T15:44:35Z"
         }
       }
     },
