@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T02:21:35Z",
+    "checked_at": "2026-12-06T02:45:00Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-06T01:21:46.899166+00:00",
-    "queue_count": 394,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-06T02:25:45.995726+00:00",
+    "queue_count": 393,
+    "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector fresh; no unprocessed candidate or material repository update. Unchanged assessed items not reverified. Three Dec6 advance slots remain held under previously reported typography mismatch with factual captions, cleared-photo drafts and sources retained. Existing news asset holds unchanged. No Buffer reservations/submissions, slot consumption or new actionable blocker."
+    "notes": "Fresh collector without feed errors. Two additional aggregate/live-results headlines excluded as duplicate event coverage; meaningful outcomes already verified and held. No unchanged story reverification. Three Dec6 advance editorial drafts retained under previously reported typography hold, no Buffer reservations/consumption. Existing photo blockers unchanged; no new actionable blocker or publication."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T01:21:46.899166+00:00",
+    "latest_collector_checked_at": "2026-12-06T02:25:45.995726+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47592677505",
     "last_transient_feed_error": {
       "observed_at": "2026-12-03T15:57:22.294824+00:00",
@@ -1879,7 +1879,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T02:21:35Z"
+          "last_advance_check_at": "2026-12-06T02:45:00Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1890,7 +1890,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T02:21:35Z"
+          "last_advance_check_at": "2026-12-06T02:45:00Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1901,7 +1901,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T02:21:35Z"
+          "last_advance_check_at": "2026-12-06T02:45:00Z"
         }
       }
     }
@@ -6609,5 +6609,19 @@
     "assessed_at": "2026-12-06T01:22:49Z",
     "status": "skipped",
     "reason": "Reaction, retirement speculation or aggregate recap of already assessed outcomes; no new confirmed development or actual retirement announcement."
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE05c3BYX2tMeUJldHFReUdyS19sNWRQVmVFS2p5RUpLRDMwVXpZdlpUNFBicWhvNGloQ3hvMWFLNjduTTdKSENJUk5pYjJWYTEwS09VZ2haLXk4a250OXlXOTdqeGM1OTYtdks3UVpn?oc=5": {
+    "title": "UFC Fight Night: Adesanya vs Kopylov Fight Results - ESPN",
+    "published_at": "2026-12-06T00:18:31+00:00",
+    "assessed_at": "2026-12-06T02:45:00Z",
+    "status": "skipped_duplicate_coverage",
+    "reason": "Additional aggregate/live-results coverage of Dec5 Saudi Arabia event. Main/co-main outcomes and meaningful finishes already verified against primary UFC results and retained as distinct held stories; candidate asserts no separate new development. No unchanged outcome reverification or duplicate post."
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUk11c014YVhELXg3TWpXajlRb2tIME1mNFRUdlc1cTFobnEyc19Td3VlcHUzRHhlUVdEazU3V0ZKc3owdFVZQXg2YnVmYTdDS2pSS1V5R1FJQ2FxTk1HQVk0Nk0tNUpMdmh5akI3ZXRXZGQ0T1hQS2hTeWNTRWs2S2EwRGpYdw?oc=5": {
+    "title": "UFC Saudi Arabia: Free Live Stream Results & Highlights for Adesanya vs. Kopylov - Yahoo Sports",
+    "published_at": "2026-12-05T11:00:04+00:00",
+    "assessed_at": "2026-12-06T02:45:00Z",
+    "status": "skipped_duplicate_coverage",
+    "reason": "Additional aggregate/live-results coverage of Dec5 Saudi Arabia event. Main/co-main outcomes and meaningful finishes already verified against primary UFC results and retained as distinct held stories; candidate asserts no separate new development. No unchanged outcome reverification or duplicate post."
   }
 }
