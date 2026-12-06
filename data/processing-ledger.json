@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T17:46:25Z",
-    "local_date": "2026-12-06",
+    "checked_at": "2026-12-06T19:07:55Z",
+    "local_date": "2026-12-07",
     "queue_checked_at": "2026-12-06T17:13:20.303369+00:00",
     "queue_count": 383,
     "assessed": 0,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": true,
-    "notes": "Collector fresh; no unprocessed candidates/material updates.22:00PKT due slot remains held/unfilled under previously reported typography mismatch with factual caption, cleared-photo draft and sources retained. Dec7 three advance drafts prepared/held without reservations. Existing news/photo blockers unchanged; no unchanged item reverification, Buffer submission, consumed slot or new actionable blocker."
+    "editorial_slot_due": false,
+    "notes": "Collector within two-hour freshness threshold; no unprocessed candidates/material updates. Dec7 three independent slots have verified captions, cleared-photo drafts and sources retained but remain held by previously reported typography mismatch, with no Buffer reservations or consumption. Dec6 unfilled slots preserved historically, no backfill. Unchanged news/photo blockers not rechecked; no new actionable blocker or submission."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1921,7 +1921,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling.",
-          "last_advance_check_at": "2026-12-06T17:46:25Z"
+          "last_advance_check_at": "2026-12-06T19:07:55Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,7 +1932,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T17:46:25Z"
+          "last_advance_check_at": "2026-12-06T19:07:55Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1943,7 +1943,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T17:46:25Z"
+          "last_advance_check_at": "2026-12-06T19:07:55Z"
         }
       }
     }
