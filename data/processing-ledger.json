@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T22:22:10Z",
+    "checked_at": "2026-12-06T22:50:24Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-06T20:41:16.309563+00:00",
+    "queue_checked_at": "2026-12-06T22:49:24.371409+00:00",
     "queue_count": 382,
-    "assessed": 0,
+    "assessed": 5,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector within two-hour freshness threshold; no unprocessed candidates/material updates. Unchanged stories not reverified. Three Dec7 independent advance drafts, factual captions, cleared-photo assets and sources retained under previously reported typography hold; no reservations, submissions or consumed slots. Existing news asset blockers unchanged; no new actionable blocker."
+    "notes": "Stale collector recovered through existing manual fallback. Five new candidates assessed; Green–Gordon booking verified via two reports and held for cleared portraits; ready caption retained. Other items commentary/callouts/video promotion skipped. All three Dec7 advance editorial drafts remain under previously reported typography hold; no slots consumed or Buffer submissions."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T20:41:16.309563+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47697260006",
+    "latest_collector_checked_at": "2026-12-06T22:49:24.371409+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47712411090",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1921,7 +1921,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling.",
-          "last_advance_check_at": "2026-12-06T22:22:10Z"
+          "last_advance_check_at": "2026-12-06T22:50:24Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,7 +1932,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T22:22:10Z"
+          "last_advance_check_at": "2026-12-06T22:50:24Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1943,7 +1943,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-06T22:22:10Z"
+          "last_advance_check_at": "2026-12-06T22:50:24Z"
         }
       }
     }
@@ -7010,5 +7010,68 @@
     "status": "skipped_duplicate_coverage",
     "story_key": "news:adesanya-self-reported-foot-injury-2026-12-06",
     "reason": "Additional post-loss injury recap of already verified Adesanya statement. Candidate supplies no new confirmed diagnosis, recovery date, retirement or other meaningful change. Existing qualified caption and photo-validation/typography hold retained; no repeat research."
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWmVGZHVGckR4VEJHMHU0U0lXQzRaSHN1QmRtN2lySzV3WVBTajRGMmo1cTZURzJRa1BkNVNNWENtV3FxdTZIc3E3VUxkN3lieU1feE9FZE5Ld0hpaDduMENDeXRFUE12TTM2TV93UEpPMk1rNUt5YU1wai1ZNGdFYXBESVdtN0kySjZHeUhhQ1U1ai1RcFFxOTNBYms?oc=5": {
+    "title": "Islam Dulatov Reveals What He Plans To Change After First UFC Defeat - LowKickMMA.com",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-06T22:50:24Z",
+    "source_published_at": "2026-12-06T22:27:47+00:00",
+    "reason": "Post-loss adjustment commentary, no concrete new booking, withdrawal or consequential confirmed development."
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2Eza3FRUnMzOHViRWJwQzVnY0daX3o5X1ZfanBtdDNMNHNvdEI2V2RPejUxbnc2cEFxRng1ZGt0R1FoeTczc0c3aDNGcEs3TDRYWnUwek41VWdrTTAxYVRId3VRMWd1V3FubXJOTnA4RHlaYWJCeUpvR1dRU3NDNjl2STJyYVE?oc=5": {
+    "title": "Ian Machado Garry Calls for UFC to Sign Ex-Bellator Champion - Yahoo Sports",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-06T22:50:24Z",
+    "source_published_at": "2026-12-06T22:02:35+00:00",
+    "reason": "Duplicate Garry request to sign Jason Jackson; request is not a confirmed UFC signing."
+  },
+  "https://www.mmafighting.com/ufc/524627/king-green-vs-jared-gordon-and-another-short-notice-fight-added-to-ufc-335": {
+    "title": "UFC 335: King Green return among late additions to Charles Oliveira vs. Diego Lopes fight card",
+    "status": "held_assets",
+    "assessed_at": "2026-12-06T22:50:24Z",
+    "source_published_at": "2026-12-06T22:00:00+00:00",
+    "reason": "Green–Gordon catchweight booking source-confirmed by MMA Fighting and Heavy; no cleared real portraits in inventory/targeted Commons search. Photo marked copyright violation/deleted is not reusable.",
+    "story_key": "news:green-gordon-ufc335-2026-12-04"
+  },
+  "https://www.mmamania.com/ufc-videos/490454/watch-countdown-to-ufc-335-full-video-featuring-oliveira-lopes-pereira-pavlovich": {
+    "title": "Watch Countdown to UFC 335 full video featuring Oliveira-Lopes, Pereira-Pavlovich",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-06T22:50:24Z",
+    "source_published_at": "2026-12-06T22:00:00+00:00",
+    "reason": "Promotional video release for existing card, no new bout development; no YouTube access or preparation performed."
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzNibklpN0FDUnk3UmZCM3ZlX3E0eWFnLV92WWJJS3dEQ1Z1eGpzRUpCQy1JY0IybjQ3TVlUdC1laFpxVjZEWW5wbXFaYmhQMjFQSGlaLWZPdTN6YVhJcVNtWG9Fc09VX28xVlBfMmFHeGt4NlI1RzkyUUtIWmRiRHM0SUVOV21ROXI0aWRWbVQ4SG4xNmRrblZjOVZUNVJjUnk3TFNMRGxSTFHSAbABQVVfeXFMT093cl9nOTNHbmZwdFk1ZlVFdWRrdkQzVkEzNlJSVmxTdGJSTF9ydktaN2VuQXRVc2N1VzY2YVg2NkNyVXI2R1I5Q2sxN2Vwb1BYQXRKNldURFBjOFFDa0VuNnpIVVZDdHpIT1lXb1FVRW9Ec3RHTlBqLXFxYWc3YXNaNXhIVVNkQzE3ckt6WGdZUjQ4d1ZwTGJGdkhRb2Jya3VkbWd3Z2l6cV9zTHhRMmc?oc=5": {
+    "title": "Ian Garry offers to step in for interim UFC title fight in Toronto - Sherdog",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-06T22:50:24Z",
+    "source_published_at": "2026-12-06T20:11:13+00:00",
+    "reason": "Unilateral offer/callout, no confirmed replacement booking or interim title fight inferred."
+  },
+  "news:green-gordon-ufc335-2026-12-04": {
+    "title": "King Green–Jared Gordon rematch reported for UFC335",
+    "status": "held_assets",
+    "content_type": "source_confirmed_booking",
+    "assessed_at": "2026-12-06T22:50:24Z",
+    "local_assessment_date": "2026-12-07",
+    "sources": [
+      "https://www.mmafighting.com/ufc/524627/king-green-vs-jared-gordon-and-another-short-notice-fight-added-to-ufc-335",
+      "https://heavy.com/sports/ufc/ufc-335-gets-short-notice-rematch/"
+    ],
+    "source_published_at": [
+      "2026-12-06T22:00:00Z",
+      "2026-12-05T02:26:31Z"
+    ],
+    "verified_facts": [
+      "MMA Fighting independently confirms following Steven Strangles report; Heavy Marcel Dorff also confirms.",
+      "165lb catchweight, UFC335 December12 2026 T-Mobile Arena Las Vegas.",
+      "Source-confirmed reporting; no official announcement claimed. Omit MMA Fighting erroneous fifth fight of2025 reference and unrelated records."
+    ],
+    "caption": "🥊 Green–Gordon II is reported for UFC 335!\nMMA Fighting confirms a 165lb catchweight bout on Dec 12 in Las Vegas.\nhttps://heavy.com/sports/ufc/ufc-335-gets-short-notice-rematch/\n#UFC #MMA\nWho handles the short notice better?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "photo_rights_status": "not_cleared",
+    "blocker": "No cleared authentic Green/Gordon portrait available in reusable inventory or targeted Commons results. Bobby Green UFC291 file copyright violation/deleted, not usable. Existing typography mismatch also unresolved.",
+    "alert_reported": true
   }
 }
