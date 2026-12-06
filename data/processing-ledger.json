@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T05:21:00Z",
+    "checked_at": "2026-12-06T06:29:00Z",
     "local_date": "2026-12-06",
     "queue_checked_at": "2026-12-06T05:20:29.390765+00:00",
     "queue_count": 384,
-    "assessed": 3,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "Manual collector recovery succeeded. Three new reaction/retirement-speculation candidates excluded; no confirmed retirement inferred or unchanged-result reverification.11:00PKT advance draft and later slots remain held under previously reported typography mismatch; captions, cleared-photo drafts and sources retained. Existing photo holds unchanged. No Buffer reservation/submission, slot consumption or new actionable blocker."
+    "editorial_slot_due": true,
+    "notes": "Fresh collector, no unprocessed candidates/material updates.11:00PKT slot due and remains held/unfilled by previously reported typography mismatch; ready Rousey UFC168 caption, cleared-photo draft and primary sources retained.17:00/22:00 advance slots held likewise. No unchanged news reverification, Buffer reservation/submission or slot consumption. No new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1879,7 +1879,8 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T05:21:00Z"
+          "last_advance_check_at": "2026-12-06T05:21:00Z",
+          "last_due_check_at": "2026-12-06T06:29:00Z"
         },
         "17:00": {
           "status": "held_typography",
