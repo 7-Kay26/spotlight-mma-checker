@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-06T15:44:35Z",
+    "checked_at": "2026-12-06T17:14:00Z",
     "local_date": "2026-12-06",
-    "queue_checked_at": "2026-12-06T14:26:16.400981+00:00",
-    "queue_count": 381,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-06T17:13:20.303369+00:00",
+    "queue_count": 383,
+    "assessed": 6,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh; no unprocessed URLs or material changes since prior check. Existing due17:00 slot and advance22:00 draft remain held/unfilled under previously reported typography mismatch; ready captions, cleared-photo drafts and sources retained. Dec7 prospective11:00/17:00 drafts held without Buffer reservations. No unchanged assessment repeated, submission, consumed slot or new actionable blocker."
+    "notes": "Manual collector recovery succeeded. Six candidates are reaction, callout/title hopes or unchanged injury coverage; excluded without repetitive research.22:00PKT due slot remains held/unfilled under previously reported typography mismatch, factual caption, cleared-photo draft and sources retained. Dec7 three prospective drafts now prepared within24h, held without reservations. No Buffer submission/slot consumption or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T14:26:16.400981+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47660823977",
+    "latest_collector_checked_at": "2026-12-06T17:13:20.303369+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47677775306",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1903,7 +1903,8 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "blocker": "Never-published evergreen caption, verification sources and cleared-photo draft retained for this prospective Dec6 slot; existing typography mismatch prevents scheduling. No prior-day backfill or Buffer reservation.",
           "prepared_at": "2026-12-05T18:13:21Z",
-          "last_advance_check_at": "2026-12-06T15:44:35Z"
+          "last_advance_check_at": "2026-12-06T15:44:35Z",
+          "last_due_check_at": "2026-12-06T17:14:00Z"
         }
       }
     },
@@ -1930,6 +1931,16 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation."
+        },
+        "22:00": {
+          "status": "held_typography",
+          "source_key": "editorial:aldo-edgar-ufc156-distance-fan-debate",
+          "due_at": "2026-12-07T17:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
+          "prepared_at": "2026-12-06T17:14:00Z",
+          "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation."
         }
       }
     }
@@ -6872,5 +6883,47 @@
     "assessed_at": "2026-12-06T14:27:24Z",
     "status": "skipped",
     "reason": "Additional coverage of unchanged Adesanya self-reported possible foot injury already verified/held. No new medical diagnosis, recovery timetable or retirement inferred; no repeat research."
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTJwWGc2cUxrMWJXRGlHNHZfV3J1cU5QczVKV04zYmIxenl6c3RUUEstb2tXdlp4Q193ZjdKdVIxZ1BQZWc2Y3FLWTZXZS02em9LbVZtZTJROWlFb1JGQ3BYeWVjVEI3SExRLUliSjZXbWY2djVZc2dKcjNhZ1VjQVBySkV5b0VZb3pqWkxLRXVSdDZRa0RMSDRRVmw4MVVXa0hKSUFlYnpGTm5COEpj?oc=5": {
+    "title": "Israel Adesanya’s Teammate Navajo Stirling Struggles to Process Roman Kopylov Defeat - MMA Sucka",
+    "published_at": "2026-12-06T17:06:20+00:00",
+    "assessed_at": "2026-12-06T17:14:00Z",
+    "status": "skipped",
+    "reason": "Teammate/coach reaction to already assessed Adesanya result; no distinct confirmed competitive development. Direct/RSS versions grouped."
+  },
+  "https://www.mmamania.com/ufc-news/490429/coach-israel-adesanya-re-found-the-heart-of-a-champion-in-ufc-saudi-arabia-loss": {
+    "title": "Coach: Israel Adesanya ‘re-found the heart of a champion’ in UFC Saudi Arabia loss",
+    "published_at": "2026-12-06T17:00:00+00:00",
+    "assessed_at": "2026-12-06T17:14:00Z",
+    "status": "skipped",
+    "reason": "Teammate/coach reaction to already assessed Adesanya result; no distinct confirmed competitive development. Direct/RSS versions grouped."
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYkltNmY0RVlzMk5tVDFkUHpscGhuVU9wSjBUZkVONnhMSk50ME1rZFFkR3p3UDZubmRQdElFQy1tZDh1ZDhqWU9rZ3F1QS1pTG5kLWlINzBhR1lfTDNBU2p4aW41NXMzcHVYdC1FOW9MYTBmUXAzNERlS0FoenVvcEVfa2NvdG43Yk1iWTBHcUh6ZDJiY1NnWWxnbWhKTVVEeVNRZWFWb1dUNWM4Y1FYb0dxRXB4VDVhQy1hOQ?oc=5": {
+    "title": "Coach: Israel Adesanya ‘re-found the heart of a champion’ in UFC Saudi Arabia loss - MMA Mania",
+    "published_at": "2026-12-06T17:00:00+00:00",
+    "assessed_at": "2026-12-06T17:14:00Z",
+    "status": "skipped",
+    "reason": "Teammate/coach reaction to already assessed Adesanya result; no distinct confirmed competitive development. Direct/RSS versions grouped."
+  },
+  "https://www.mmafighting.com/ufc/524641/josh-hokit-makes-peace-with-alex-pereira-until-after-ufc-335-but-promises-im-going-to-take-everything-from-him": {
+    "title": "Josh Hokit makes peace with Alex Pereira until after UFC 335 but promises ‘I’m going to take everything from him’",
+    "published_at": "2026-12-06T16:00:00+00:00",
+    "assessed_at": "2026-12-06T17:14:00Z",
+    "status": "skipped",
+    "reason": "Rivalry/callout commentary, no confirmed Pereira–Hokit booking; do not infer one."
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbm5EZEp3cnA1R2NqdnV0VE5XVGc1bWJ1WHg3WVhhNWdiU01DWE9qLTNpQnBmdGlZWmhsNXJUR3ZQMFItSFRGWmVsdzJCc3FmNGg2WGV0V2hHaV9QcE9FN002NkdtT2w1SGljdWUzWWhBaDJKVFBYY29JTXYzVUI4U08telZPdmpLM09CZVNpdFJjTFhOMUkyd0ExbUVMU05NUEhQRGV4cUlmdlBFRDVjeDhZdkFjOC00VWxVcnpGeF9kRFdscEpyNUhQbzBmQQ?oc=5": {
+    "title": "Israel Adesanya breaks silence after fifth straight UFC loss: Injury revealed as retirement questions intensify - MyMMANews",
+    "published_at": "2026-12-06T15:30:07+00:00",
+    "assessed_at": "2026-12-06T17:14:00Z",
+    "status": "skipped",
+    "reason": "Additional coverage of unchanged self-reported possible foot injury already verified/held; no diagnosis, timetable or retirement announcement."
+  },
+  "https://www.mmafighting.com/ufc/524806/roman-kopylov-wants-to-duplicate-2026-success-in-2027-potentially-fight-for-title-soon-after-beating-israel-adesanya": {
+    "title": "Roman Kopylov wants to duplicate 2026 success in 2027, ‘potentially’ fight for title soon after beating Israel Adesanya",
+    "published_at": "2026-12-06T15:00:00+00:00",
+    "assessed_at": "2026-12-06T17:14:00Z",
+    "status": "skipped",
+    "reason": "Title hopes/aspirations, no confirmed title shot or new bout; underlying result already verified."
   }
 }
