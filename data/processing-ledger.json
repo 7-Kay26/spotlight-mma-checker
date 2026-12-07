@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T12:13:51Z",
+    "checked_at": "2026-12-07T13:33:12Z",
     "local_date": "2026-12-07",
     "queue_checked_at": "2026-12-07T12:07:47.951932+00:00",
     "queue_count": 386,
-    "assessed": 4,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector refreshed through known manual fallback; no feed errors. Four new URLs assessed: bonus headline300k is combined150k-per-fighter already verified, no material change; other items speculative title scenario/pre-fight commentary.11:00/17:00 independent due slots explicitly unfilled under previously reported typography mismatch; captions, cleared-photo drafts and sources retained.22:00 advance draft held separately. No reservations/submissions/consumed slots or new actionable blocker."
+    "notes": "Collector fresh, no feed errors/unprocessed candidates.11:00/17:00PKT independent due slots remain explicitly unfilled under previously reported typography mismatch; ready captions, verified sources and cleared-photo drafts retained.22:00 independent advance draft remains held. No reservations/submissions/consumed slots or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1922,7 +1922,7 @@
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Ready verified caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T05:50:34Z",
-          "last_due_check_at": "2026-12-07T12:13:51Z"
+          "last_due_check_at": "2026-12-07T13:33:12Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1934,7 +1934,7 @@
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Verified Hughes UFC63 caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T11:18:27Z",
-          "last_due_check_at": "2026-12-07T12:13:51Z"
+          "last_due_check_at": "2026-12-07T13:33:12Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1945,7 +1945,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T12:13:51Z"
+          "last_advance_check_at": "2026-12-07T13:33:12Z"
         }
       }
     }
