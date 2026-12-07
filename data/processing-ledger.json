@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T05:50:34Z",
+    "checked_at": "2026-12-07T07:21:26Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-07T05:09:18.079248+00:00",
+    "queue_checked_at": "2026-12-07T07:20:51.482414+00:00",
     "queue_count": 384,
-    "assessed": 0,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
-    "editorial_slot_due": false,
-    "notes": "Fresh collector/no errors; no unprocessed candidates or material changes. 11:00PKT slot due in under10minutes remains explicitly held by previously reported unmatched typography; its verified caption, cleared-photo draft and sources retained. 17:00/22:00 independent advance drafts also held. No safe inspected publishable poster, no reservations/submissions/consumed slots; no new actionable blocker."
+    "editorial_slot_due": true,
+    "notes": "Stale collector refreshed through existing manual fallback with no feed errors. Three new URLs assessed: coach commentary, speculative title scenario and duplicate bonus report; no new qualifying confirmed story.11:00PKT due slot explicitly unfilled under existing typography blocker; factual caption, cleared-photo draft and sources retained.17:00/22:00 remain independent advance holds. No submissions, reservations or consumed slots; no new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-07T05:09:18.079248+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47754156335",
+    "latest_collector_checked_at": "2026-12-07T07:20:51.482414+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47771035689",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1920,8 +1920,9 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-06T14:27:24Z",
-          "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling.",
-          "last_advance_check_at": "2026-12-07T05:50:34Z"
+          "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Ready verified caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
+          "last_advance_check_at": "2026-12-07T05:50:34Z",
+          "last_due_check_at": "2026-12-07T07:21:26Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,7 +1933,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T05:50:34Z"
+          "last_advance_check_at": "2026-12-07T07:21:26Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1943,7 +1944,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T05:50:34Z"
+          "last_advance_check_at": "2026-12-07T07:21:26Z"
         }
       }
     }
@@ -7178,5 +7179,27 @@
     "assessed_at": "2026-12-07T05:09:45Z",
     "source_published_at": "2026-12-07T04:33:00+00:00",
     "reason": "Same previously assessed Garry plea for UFC to sign Jason Jackson. No confirmed signing or matchup; unchanged callout commentary skipped without recurring research."
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SbllSTzVTemJkenhDYkdPLW8yZ3VFN2FXM2RLbW5MUGVaU1g1OW9nZFotR0M4b1l3SEhOZHYwYzlHbHlnZG9KRzZyWTRPSXctazVqdHpCQ0RlTWRqazZZeDZvN2Z5VHh5c0EzekQyaldCRnZXMWlGOA?oc=5": {
+    "title": "Israel Adesanya’s New Coach Stands by Former Champion After Fifth Consecutive Loss at UFC Saudi Arabia - NY Fights",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T07:21:26Z",
+    "source_published_at": "2026-12-07T06:52:48+00:00",
+    "reason": "Coach support after loss is commentary; no new confirmed medical diagnosis, retirement or bout change."
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlNLWU45MUx3V09ZTXE4emhtLUR6NldNdGx0WndfX0sxYjZnYlRScnBiQmV3WlZDSkhLWDJXRzh1MzV4Z25Cd3RUUG5rNUVFcEQ5aC1qTGpHOVA2U0V3LTl4NFJlbElyU3Njd1lHSUFObm1rS0I0NVJSS0pVbzNUVm5hWlNSLXc0Zk9tWjBtb3R4RnJxUTZIMHZLeVo3N1VfSTlLbHN1MjdEWTVJMlE?oc=5": {
+    "title": "UFC Lightweight Explains How Tsarukyan Could lose Title Shot - MMA Sucka",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T07:21:26Z",
+    "source_published_at": "2026-12-07T06:21:23+00:00",
+    "reason": "Hypothetical title-shot scenario/opinion, no confirmed booking or removal of title opportunity."
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVNnMUhaUjd2RmdMbzdFcjF6Rmd5N3FGZHdfLWp2SU9XT1MzWmRWVnRBR092U2pRUHlBWHl5MWV6VXp1QnpBVXYxWl81d0FJRFd2VmNEV0Z4Ylo2c2F1d3FWbGxzcXQyNnFRcktwcTNpeXJmV2VJektuem1lQS1TQWFiNnBrdDFfQ2JxZXNVVDVfbHU3UTlibWoxbHY1OHYtSV9XaDdNYw?oc=5": {
+    "title": "UFC Announces Inaugural $150,000 Fight Of The Year Bonus For 2026 - NDTV Sports",
+    "status": "duplicate",
+    "assessed_at": "2026-12-07T07:21:26Z",
+    "source_published_at": "2026-12-07T05:49:33+00:00",
+    "reason": "Same inaugural150000-per-fighter2026Fight of Year bonus already verified; no new terms or selected winner in candidate.",
+    "story_key": "news:ufc-superfile-fight-of-year-bonus-2026-12-05"
   }
 }
