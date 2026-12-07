@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T00:44:17Z",
+    "checked_at": "2026-12-07T01:42:03Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-06T22:49:24.371409+00:00",
+    "queue_checked_at": "2026-12-07T01:40:55.070141+00:00",
     "queue_count": 382,
-    "assessed": 0,
+    "assessed": 6,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Collector within two-hour freshness threshold; no unprocessed candidates/material updates. Three independent Dec7 advance editorial drafts, verified captions, sources and cleared photos remain under previously reported typography hold. No Buffer reservations/submissions or consumed slots; existing news asset blockers unchanged. No new actionable blocker."
+    "notes": "Collector recovered through known manual fallback. Six new candidates assessed. New UFC150k-per-fighter Fight of Year bonus verified in original reporting, ready factual caption retained under existing typography blocker; no official nominees inferred. Others fan speculation, commentary or grappling-only booking skipped. Three independent Dec7 advance drafts remain held, no reservations/submissions/consumed slots; no new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-06T22:49:24.371409+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47712411090",
+    "latest_collector_checked_at": "2026-12-07T01:40:55.070141+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47730573847",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1921,7 +1921,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling.",
-          "last_advance_check_at": "2026-12-07T00:44:17Z"
+          "last_advance_check_at": "2026-12-07T01:42:03Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,7 +1932,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T00:44:17Z"
+          "last_advance_check_at": "2026-12-07T01:42:03Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1943,7 +1943,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T00:44:17Z"
+          "last_advance_check_at": "2026-12-07T01:42:03Z"
         }
       }
     }
@@ -7073,5 +7073,72 @@
     "photo_rights_status": "not_cleared",
     "blocker": "No cleared authentic Green/Gordon portrait available in reusable inventory or targeted Commons results. Bobby Green UFC291 file copyright violation/deleted, not usable. Existing typography mismatch also unresolved.",
     "alert_reported": true
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMHBhb1JRdnlBaFVXWXNKcHVrRUdLMkx2Rjd1cUo4WWZsYkRFZk9QTUtRMXhfazIyQWlCZnVHY1JBTEd3d1lweVd4Yk1yMXdCLWtLYXFtTW9WY19IUlBEQlNUT1Nxbmt6WWpRN1JFSTdFUHRQaTAwcTdNMTF0anZpNUE5dEZOT3U3ZVRHeFA4WVJ2ZFVGUjdoUEZXeHp5ZkNPSVpXSzk0blZiU2ZINDM2bnZkd2REdDRGVUwxcjFpZkx3a2UycDY1YQ?oc=5": {
+    "title": "UFC announces $150,000 bonuses for 2026 Fight of the Year winners - MMA Junkie",
+    "status": "held_typography",
+    "assessed_at": "2026-12-07T01:42:03Z",
+    "source_published_at": "2026-12-07T00:40:00+00:00",
+    "reason": "Meaningful new bonus program verified via Mike Bohn/MMA Junkie syndicated original report. Ready caption saved in story record; existing typography hold unchanged.",
+    "story_key": "news:ufc-superfile-fight-of-year-bonus-2026-12-05"
+  },
+  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYU40bGVWTGdyQTltLURLRXU5WW44VmhRd252N3Y0NV8wYlpGLXBLMGtpZ1ZscnZ6cGxVSmwzVzhqNUEzY2pIeWthUEx4WE9uemdNOEtQSDBQLVk0VFo1R09nbjNyYmllemNyaXVQUDQyeDRhTV9hd1J4NTJaRi1uQVRFa1NUS21HQjFuSEpBNnVDWTRlZUF2ZWp0bnFIQ1VSVGU0SERxR0lvMFJ0d2JSeXpCMjRBMHVGUlJ6SkdlSmpGZVE5dzRvYkQ1YTl2WGJ2YzM2MmVGVWo2VDlKdUVRZFV2ZlBVbVZzNEVlZjhB?oc=5": {
+    "title": "“Jiri Prochazka has announced his retirement by laying his gloves down on the snow”: Fans React to Former UFC Champion’s Latest Video - LowKickMMA.com",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T01:42:03Z",
+    "source_published_at": "2026-12-07T00:17:51+00:00",
+    "reason": "Fan interpretation of snow/gloves video is not a fighter retirement announcement; do not infer retirement."
+  },
+  "https://www.mmafighting.com/ufc/524462/michael-chiesa-vs-gilbert-burns-announced-for-ufc-bjj-15": {
+    "title": "Michael Chiesa vs. Gilbert Burns announced for UFC BJJ 15",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T01:42:03Z",
+    "source_published_at": "2026-12-07T00:00:00+00:00",
+    "reason": "Grappling-only UFC BJJ booking, not an MMA bout; no MMA booking or new retirement inferred from recap."
+  },
+  "https://www.mmamania.com/ufc-results/490382/rookie-report-card-grading-ufc-saudi-arabias-octagon-newcomers": {
+    "title": "Rookie Report Card: Grading UFC Saudi Arabia’s Octagon newcomers",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T01:42:03Z",
+    "source_published_at": "2026-12-07T00:00:00+00:00",
+    "reason": "Editorial grading/retrospective rookie commentary; no distinct qualifying news."
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaExYTUJpUEtZeEFvbW1jVnZRLWdybDc3a3ZicVBFMjlGeTBPcDlsaW81YkFQZXEyOHVGV0g1eXFGMllFLWRqUmJZT1NnLXhNTXlHMEYtZ2NKN1lka3Z4aHhkaDBNSk9OdEJrbE1oN25yMllXRnlYWFV5LUc1dnBJOTlnTlZXcEpicnhHYmhKSFc2MGZtZEFyeXdGUQ?oc=5": {
+    "title": "Michael Chiesa vs. Gilbert Burns announced for UFC BJJ 15 - MMA Fighting",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T01:42:03Z",
+    "source_published_at": "2026-12-07T00:00:00+00:00",
+    "reason": "Grappling-only UFC BJJ booking, not an MMA bout; no MMA booking or new retirement inferred from recap."
+  },
+  "https://www.mmamania.com/ufc-results/490451/ufc-saudi-arabia-results-matches-to-make-for-adesanya-vs-kopylov-main-card-winners": {
+    "title": "UFC Saudi Arabia results: Matches to make for ‘Adesanya vs. Kopylov’ main card winners",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T01:42:03Z",
+    "source_published_at": "2026-12-06T23:00:00+00:00",
+    "reason": "Speculative matches-to-make opinion, not confirmed bookings."
+  },
+  "news:ufc-superfile-fight-of-year-bonus-2026-12-05": {
+    "title": "UFC adds SuperFile Fight of the Year bonus",
+    "status": "held_typography",
+    "content_type": "source_confirmed_promotion_news",
+    "assessed_at": "2026-12-07T01:42:03Z",
+    "local_assessment_date": "2026-12-07",
+    "sources": [
+      "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/ufc-announces-150k-bonuses-2026-fight-of-the-year-winners/93114921007/",
+      "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html"
+    ],
+    "source_published_at": "2026-12-07T00:40:25Z",
+    "verified_facts": [
+      "Mike Bohn/MMA Junkie original reporting read in full through Yahoo syndication; source article HTTP402.",
+      "Reports UFC officials announced inaugural SuperFile Fight of the Year bonus during Dec5 UFC Fight Night295 broadcast.",
+      "$150000 each to both fighters in the selected2026fight; no official nominees or winner announced in report.",
+      "Do not treat reporter consensus examples as official nominees; no selection mechanism inferred."
+    ],
+    "caption": "💰 MMA Junkie reports a new UFC Fight of the Year bonus: $150,000 for EACH fighter in the selected 2026 bout.\nhttps://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html\n#UFC #MMA\nWhich fight deserves it?",
+    "poster_url": null,
+    "buffer_post_id": null,
+    "consumed_daily_slot": null,
+    "blocker": "Previously reported unmatched Vucenic house typography prevents an inspected publishable poster. No winners chosen; do not imply fighter portraits are recipients or official nominees.",
+    "blocker_already_reported": true
   }
 }
