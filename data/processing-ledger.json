@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T14:30:36Z",
+    "checked_at": "2026-12-07T14:50:53Z",
     "local_date": "2026-12-07",
     "queue_checked_at": "2026-12-07T13:46:14.872798+00:00",
     "queue_count": 388,
-    "assessed": 3,
+    "assessed": 0,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Fresh collector/no errors. Three new URLs assessed as third-party retirement commentary, existing ambition and duplicate result recap; no qualifying new confirmed development. Dec7due11:00/17:00 remain unfilled,22:00 advance draft held separately. Dec8 11:00/17:00 prospective plans prepared within24h using never-published verified captions and cleared-photo drafts; existing typography mismatch prevents reservations. No submissions/consumed slots or new actionable blocker."
+    "notes": "Fresh collector/no errors or unprocessed candidates. Dec7due11:00/17:00 explicitly unfilled;22:00 independent advance draft and Dec8 11:00/17:00 prospective plans remain held by existing typography mismatch. Ready verified captions, source records and cleared-photo drafts retained. No reservations/submissions/consumed slots or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -1922,7 +1922,7 @@
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Ready verified caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T05:50:34Z",
-          "last_due_check_at": "2026-12-07T14:30:36Z"
+          "last_due_check_at": "2026-12-07T14:50:53Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1934,7 +1934,7 @@
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Verified Hughes UFC63 caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T11:18:27Z",
-          "last_due_check_at": "2026-12-07T14:30:36Z"
+          "last_due_check_at": "2026-12-07T14:50:53Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1945,7 +1945,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T14:30:36Z"
+          "last_advance_check_at": "2026-12-07T14:50:53Z"
         }
       }
     },
@@ -1961,7 +1961,7 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-07T14:30:36Z",
-          "last_advance_check_at": "2026-12-07T14:30:36Z",
+          "last_advance_check_at": "2026-12-07T14:50:53Z",
           "blocker": "Prospective Dec8 slot within24h: never-published verified evergreen caption, cleared-photo draft and sources retained. Previously reported unmatched typography prevents scheduling; no prior-day backfill or Buffer reservation."
         },
         "17:00": {
@@ -1972,7 +1972,7 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-07T14:30:36Z",
-          "last_advance_check_at": "2026-12-07T14:30:36Z",
+          "last_advance_check_at": "2026-12-07T14:50:53Z",
           "blocker": "Prospective Dec8 slot within24h: never-published verified evergreen caption, cleared-photo draft and sources retained. Previously reported unmatched typography prevents scheduling; no prior-day backfill or Buffer reservation."
         }
       }
