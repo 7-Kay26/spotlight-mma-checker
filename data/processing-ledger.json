@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T13:33:12Z",
+    "checked_at": "2026-12-07T14:30:36Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-07T12:07:47.951932+00:00",
-    "queue_count": 386,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-07T13:46:14.872798+00:00",
+    "queue_count": 388,
+    "assessed": 3,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector fresh, no feed errors/unprocessed candidates.11:00/17:00PKT independent due slots remain explicitly unfilled under previously reported typography mismatch; ready captions, verified sources and cleared-photo drafts retained.22:00 independent advance draft remains held. No reservations/submissions/consumed slots or new actionable blocker."
+    "notes": "Fresh collector/no errors. Three new URLs assessed as third-party retirement commentary, existing ambition and duplicate result recap; no qualifying new confirmed development. Dec7due11:00/17:00 remain unfilled,22:00 advance draft held separately. Dec8 11:00/17:00 prospective plans prepared within24h using never-published verified captions and cleared-photo drafts; existing typography mismatch prevents reservations. No submissions/consumed slots or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,7 +360,7 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-07T12:07:47.951932+00:00",
+    "latest_collector_checked_at": "2026-12-07T13:46:14.872798+00:00",
     "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47816832685",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
@@ -1922,7 +1922,7 @@
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Ready verified caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T05:50:34Z",
-          "last_due_check_at": "2026-12-07T13:33:12Z"
+          "last_due_check_at": "2026-12-07T14:30:36Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1934,7 +1934,7 @@
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Verified Hughes UFC63 caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T11:18:27Z",
-          "last_due_check_at": "2026-12-07T13:33:12Z"
+          "last_due_check_at": "2026-12-07T14:30:36Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1945,7 +1945,35 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T13:33:12Z"
+          "last_advance_check_at": "2026-12-07T14:30:36Z"
+        }
+      }
+    },
+    "2026-12-08": {
+      "timezone": "Asia/Karachi",
+      "posts": [],
+      "scheduled_slots": {
+        "11:00": {
+          "status": "held_typography",
+          "source_key": "editorial:rousey-tate-ufc168-first-later-rounds",
+          "due_at": "2026-12-08T06:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
+          "prepared_at": "2026-12-07T14:30:36Z",
+          "last_advance_check_at": "2026-12-07T14:30:36Z",
+          "blocker": "Prospective Dec8 slot within24h: never-published verified evergreen caption, cleared-photo draft and sources retained. Previously reported unmatched typography prevents scheduling; no prior-day backfill or Buffer reservation."
+        },
+        "17:00": {
+          "status": "held_typography",
+          "source_key": "editorial:hughes-penn-ufc63-crucifix-study",
+          "due_at": "2026-12-08T12:00:00Z",
+          "consumes_slot": false,
+          "buffer_post_id": null,
+          "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
+          "prepared_at": "2026-12-07T14:30:36Z",
+          "last_advance_check_at": "2026-12-07T14:30:36Z",
+          "blocker": "Prospective Dec8 slot within24h: never-published verified evergreen caption, cleared-photo draft and sources retained. Previously reported unmatched typography prevents scheduling; no prior-day backfill or Buffer reservation."
         }
       }
     }
@@ -7240,5 +7268,26 @@
     "assessed_at": "2026-12-07T12:13:51Z",
     "source_published_at": "2026-12-07T10:16:07+00:00",
     "reason": "Pre-fight fighter/coach power/weakness commentary, no meaningful new confirmed booking/status development."
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWdvRjEwa2kyaEFnR3hLdDB5Mm5BNk4wOGFsVnF1WHdhWUR4YWE1WUhsNktMX3pZSnFSNHBFT0RlRF80S1EyWEYzWTluTjR6bzk0b2NkR1BzcFFsNmxtQXd4ai1zUlBPdkRiZWJtZmdjWk5lelkwMF96T3o1dHVjU1phU2FTYTNsd2tPRC1zbWdqQ1RRV2MxNktuZXJZYTVCRjdzeUQ5enk5ODZ6RDdMMnQ5RQ?oc=5": {
+    "title": "“He Loves It”: Demetrious Johnson Reveals Israel Adesanya’s Real Feelings About Retirement - MMA Sucka",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T14:30:36Z",
+    "source_published_at": "2026-12-07T13:42:37+00:00",
+    "reason": "Third-party account of Adesanya feelings about retirement; no fighter retirement announcement or concrete status change."
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRHE3WXhIbXF6Tk9kTjFka3dhd203eW8wYW5iQm85RlJhVkFIUUlxMk9qaHB3andxSGRPa3NFZGdpelhNUVFZRVQ4S0h2Y184a2RWbzBUNlFwWnlpQVlYOXRINTJRUmM5cWphVkNBUGdVa0hxbjRJREhydjhZVjVtNWlPSU1nZnowRGdGaWotUDBqejdMaVFBblZpV0tkWlNtUm9uWjZOY1EzaFRHQlFwQ0d3QQ?oc=5": {
+    "title": "Alex Pereira Refuses to Give Up on His Dream of Becoming a Three-Division UFC Champion - MMA Sucka",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T14:30:36Z",
+    "source_published_at": "2026-12-07T12:27:02+00:00",
+    "reason": "Existing three-division championship ambition, not new confirmed title booking or material bout change."
+  },
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJM3o2Nml2QmtINWRyNWdldG9EU3R2T3lSTWxWaGFOTjdTbnc4QlVDTi03a0E0YVBVU3NTeEkwWHdzZGtWRUFiRzN4MGJLemM?oc=5": {
+    "title": "Adesanya loses to Roman Kopylov at UFC Saudi Arabia, sixth defeat in seven fights - 懂球帝",
+    "status": "duplicate",
+    "assessed_at": "2026-12-07T14:30:36Z",
+    "source_published_at": "2026-12-07T06:50:00+00:00",
+    "reason": "Recap of Dec5 Kopylov–Adesanya result already verified and held; no new result or material update."
   }
 }
