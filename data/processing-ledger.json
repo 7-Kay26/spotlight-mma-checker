@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T17:09:01Z",
+    "checked_at": "2026-12-07T18:29:54Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-07T16:03:26.712776+00:00",
-    "queue_count": 389,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-07T18:29:11.927514+00:00",
+    "queue_count": 393,
+    "assessed": 8,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Fresh collector/no errors or unprocessed candidates. All three independent Dec7 due slots explicitly unfilled under existing typography mismatch; captions, verified sources and cleared-photo drafts retained. Dec8 22:00 prospective plan added within24h, completing three independent advance holds. No reservations/submissions/consumed slots; Sydney photo blockers unchanged and already reported, no new actionable blocker."
+    "notes": "Collector recovered through known manual fallback; no errors. Eight new URLs assessed as repeated commentary/speculation, result/card aggregates, duplicate bonus or out-of-scope film/boxing; no new qualifying confirmed news. Three independent Dec7 due slots remain explicitly unfilled under existing typography hold. Three Dec8advance drafts retain verified captions, sources and cleared-photo records. No reservations/submissions/consumed slots or new actionable blocker; existing Sydney asset blockers unchanged."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-07T16:03:26.712776+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47861594504",
+    "latest_collector_checked_at": "2026-12-07T18:29:11.927514+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47891142126",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1922,7 +1922,7 @@
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Ready verified caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T05:50:34Z",
-          "last_due_check_at": "2026-12-07T17:09:01Z"
+          "last_due_check_at": "2026-12-07T18:29:54Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1934,7 +1934,7 @@
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Verified Hughes UFC63 caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T11:18:27Z",
-          "last_due_check_at": "2026-12-07T17:09:01Z"
+          "last_due_check_at": "2026-12-07T18:29:54Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1946,7 +1946,7 @@
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Verified Aldo UFC156 caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T16:05:26Z",
-          "last_due_check_at": "2026-12-07T17:09:01Z"
+          "last_due_check_at": "2026-12-07T18:29:54Z"
         }
       }
     },
@@ -1962,7 +1962,7 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-07T14:30:36Z",
-          "last_advance_check_at": "2026-12-07T17:09:01Z",
+          "last_advance_check_at": "2026-12-07T18:29:54Z",
           "blocker": "Prospective Dec8 slot within24h: never-published verified evergreen caption, cleared-photo draft and sources retained. Previously reported unmatched typography prevents scheduling; no prior-day backfill or Buffer reservation."
         },
         "17:00": {
@@ -1973,7 +1973,7 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-07T14:30:36Z",
-          "last_advance_check_at": "2026-12-07T17:09:01Z",
+          "last_advance_check_at": "2026-12-07T18:29:54Z",
           "blocker": "Prospective Dec8 slot within24h: never-published verified evergreen caption, cleared-photo draft and sources retained. Previously reported unmatched typography prevents scheduling; no prior-day backfill or Buffer reservation."
         },
         "22:00": {
@@ -1985,7 +1985,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-07T17:09:01Z",
           "blocker": "Prospective Dec8 slot within24h: never-published verified Aldo UFC156 caption, cleared-photo draft and sources retained. Existing unmatched typography prevents scheduling; no prior-day backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T17:09:01Z"
+          "last_advance_check_at": "2026-12-07T18:29:54Z"
         }
       }
     }
@@ -7416,5 +7416,62 @@
     "assessed_at": "2026-12-07T16:05:26Z",
     "source_published_at": "2026-12-07T13:00:00+00:00",
     "reason": "Technical analysis, pre-fight roundtable or third-party reaction/retirement commentary; no new meaningful confirmed news or fighter retirement announcement."
+  },
+  "https://www.mmafighting.com/ufc/524845/on-to-the-next-one-matches-to-make-after-ufc-saudi-arabia": {
+    "title": "On To the Next One: Matches to make after UFC Saudi Arabia",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T18:00:00+00:00",
+    "reason": "Speculative matchmaking podcast, not confirmed bookings."
+  },
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGk0NEhEYWEtc1lFcHBFcm9EVmxqakxRN0hCX0tlLTJXMUtkNGxySXhtb29jeC1yLW9ucGRIN0pveHB4VUxQVmxuMVNSeFh0UUtEeUNLVWllbXBKQUpNb0hLaEV3YzFWZlh3U1ppLXNNX2pPR0o4aERCMGJoWW8tTmtidG9Ud09aSmowOEFfaDMwSTRMQWVldFhObGZzQjlSd1l5UFZKcHZtTEp5NHctU1l1anhtNktfdU82U3lwdHkycGo1RXltb1M5X1l3YXlBT2RNQ2JLcjVJRHE2Yk5tbTRn?oc=5": {
+    "title": "Ian Machado Garry rips interim UFC title stakes in Carlos Prates vs. Michael Morales - MMA Junkie",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T18:00:00+00:00",
+    "reason": "Repeated Garry criticism of existing Prates–Morales interim stakes; earlier same claim assessed. No newly confirmed title decision or booking."
+  },
+  "https://www.mmamania.com/ufc-videos/490546/watch-road-house-2-teaser-trailer-feat-dustin-poirier-dave-bautista-more": {
+    "title": "Watch Road House 2 teaser trailer feat. Dustin Poirier, Dave Bautista, and more!",
+    "status": "out_of_scope",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T16:45:12+00:00",
+    "reason": "Film/trailer promotion rather than meaningful competitive MMA news; no video platform accessed."
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlNpcVZ4aUpQWklsaFNhbUtqRlh5b3ZUWFlTRm5GVHhYNngweWRvWDJxeVdPQ2o3eHlFRC16NGVSZS1zUm1objhXbXhVZUdHUWs0MkR3UTV2REJCYVhpcUVDeHNfUk1jaE1rWEU2RFdKeW16aklsSm5yXzc1Vl8yN0RmbDdmalFJb0xKSzlvYjdwUEZnZ2FwSkQ0YlRwSVBwd2c?oc=5": {
+    "title": "UFC Saudi Arabia: Results & Bonus Winners - news.bet365.com",
+    "status": "duplicate",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T16:29:07+00:00",
+    "reason": "Post-event result/bonus aggregate, previously assessed Dec5event; no distinct consequential update in candidate."
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EeWxaVXhSdDA2Z1h6SVdCMnBVMFNDcXBYbjB6Q1BTaG1GRjA0RHpXV2xlUDAtcXRfWXQ3R2pES0hSYnZSTEh0OEtyNEpKQ1Y2UDh6LVdLdDFuUS0wVHlZTHdZR25aYnM?oc=5": {
+    "title": "Road House 2 First Trailer Officially Replaces Conor McGregor With More UFC Legends - IMDb",
+    "status": "out_of_scope",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T16:10:27+00:00",
+    "reason": "Film/trailer promotion rather than meaningful competitive MMA news; no video platform accessed."
+  },
+  "https://www.mmamania.com/boxing/490530/tyson-fury-dropped-couple-times-sparring-manager-responds": {
+    "title": "Tyson Fury reportedly ‘dropped a couple of times’ while sparring for Anthony Joshua fight, manager responds",
+    "status": "out_of_scope",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T15:13:51+00:00",
+    "reason": "Boxing sparring rumor outside MMA scope."
+  },
+  "https://www.mmamania.com/ufc-fight-cards/477126/latest-ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira": {
+    "title": "Updated UFC 335 fight card, start time, date and location | Oliveira vs. Lopes",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T14:43:00+00:00",
+    "reason": "Routine existing-card information aggregate, no distinct new booking/change identified in candidate; existing Green–Gordon/Wellmaker–Yannis stories already assessed."
+  },
+  "https://www.mmamania.com/ufc-bonuses-and-awards/490501/ufc-announces-300k-bonus-for-2026s-fight-of-the-year": {
+    "title": "UFC announces $300K bonus for 2026’s ‘Fight of the Year’",
+    "status": "duplicate",
+    "assessed_at": "2026-12-07T18:29:54Z",
+    "source_published_at": "2026-12-07T12:01:56+00:00",
+    "reason": "Direct URL of already-read MMAMania Dec7bonus article;300kcombined150kperfighter, no distinct news.",
+    "story_key": "news:ufc-superfile-fight-of-year-bonus-2026-12-05"
   }
 }
