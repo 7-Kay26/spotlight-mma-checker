@@ -1,55 +1,65 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-06T22:49:24.371409+00:00
+Checked: 2026-12-07T01:40:55.070141+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Islam Dulatov Reveals What He Plans To Change After First UFC Defeat - LowKickMMA.com
+## UFC announces $150,000 bonuses for 2026 Fight of the Year winners - MMA Junkie
 
-Source: Google News MMA discovery | Published: 2026-12-06T22:27:47+00:00
+Source: Google News MMA discovery | Published: 2026-12-07T00:40:00+00:00
 
-https://news.google.com/rss/articles/CBMinAFBVV95cUxPWmVGZHVGckR4VEJHMHU0U0lXQzRaSHN1QmRtN2lySzV3WVBTajRGMmo1cTZURzJRa1BkNVNNWENtV3FxdTZIc3E3VUxkN3lieU1feE9FZE5Ld0hpaDduMENDeXRFUE12TTM2TV93UEpPMk1rNUt5YU1wai1ZNGdFYXBESVdtN0kySjZHeUhhQ1U1ai1RcFFxOTNBYms?oc=5
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMHBhb1JRdnlBaFVXWXNKcHVrRUdLMkx2Rjd1cUo4WWZsYkRFZk9QTUtRMXhfazIyQWlCZnVHY1JBTEd3d1lweVd4Yk1yMXdCLWtLYXFtTW9WY19IUlBEQlNUT1Nxbmt6WWpRN1JFSTdFUHRQaTAwcTdNMTF0anZpNUE5dEZOT3U3ZVRHeFA4WVJ2ZFVGUjdoUEZXeHp5ZkNPSVpXSzk0blZiU2ZINDM2bnZkd2REdDRGVUwxcjFpZkx3a2UycDY1YQ?oc=5
 
-> Islam Dulatov Reveals What He Plans To Change After First UFC Defeat LowKickMMA.com
-
-Status: needs verification
-
-## Ian Machado Garry Calls for UFC to Sign Ex-Bellator Champion - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-06T22:02:35+00:00
-
-https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2Eza3FRUnMzOHViRWJwQzVnY0daX3o5X1ZfanBtdDNMNHNvdEI2V2RPejUxbnc2cEFxRng1ZGt0R1FoeTczc0c3aDNGcEs3TDRYWnUwek41VWdrTTAxYVRId3VRMWd1V3FubXJOTnA4RHlaYWJCeUpvR1dRU3NDNjl2STJyYVE?oc=5
-
-> Ian Machado Garry Calls for UFC to Sign Ex-Bellator Champion Yahoo Sports
+> UFC announces $150,000 bonuses for 2026 Fight of the Year winners MMA Junkie
 
 Status: needs verification
 
-## UFC 335: King Green return among late additions to Charles Oliveira vs. Diego Lopes fight card
+## “Jiri Prochazka has announced his retirement by laying his gloves down on the snow”: Fans React to Former UFC Champion’s Latest Video - LowKickMMA.com
 
-Source: MMA Fighting | Published: 2026-12-06T22:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-07T00:17:51+00:00
 
-https://www.mmafighting.com/ufc/524627/king-green-vs-jared-gordon-and-another-short-notice-fight-added-to-ufc-335
+https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYU40bGVWTGdyQTltLURLRXU5WW44VmhRd252N3Y0NV8wYlpGLXBLMGtpZ1ZscnZ6cGxVSmwzVzhqNUEzY2pIeWthUEx4WE9uemdNOEtQSDBQLVk0VFo1R09nbjNyYmllemNyaXVQUDQyeDRhTV9hd1J4NTJaRi1uQVRFa1NUS21HQjFuSEpBNnVDWTRlZUF2ZWp0bnFIQ1VSVGU0SERxR0lvMFJ0d2JSeXpCMjRBMHVGUlJ6SkdlSmpGZVE5dzRvYkQ1YTl2WGJ2YzM2MmVGVWo2VDlKdUVRZFV2ZlBVbVZzNEVlZjhB?oc=5
 
-> King Green wants a merry Christmas. Following an initial report from Steven Strangles Kick Stream, MMA Fighting confirmed that Green (36-18-1) has been added to UFC 335 on short notice, taking on Jared Gordon (21-10) in a 165-pound catchweight contest. This is Green’s fifth fight of 2025. The longtime veteran started the year with three […]
-
-Status: needs verification
-
-## Watch Countdown to UFC 335 full video featuring Oliveira-Lopes, Pereira-Pavlovich
-
-Source: MMA Mania | Published: 2026-12-06T22:00:00+00:00
-
-https://www.mmamania.com/ufc-videos/490454/watch-countdown-to-ufc-335-full-video-featuring-oliveira-lopes-pereira-pavlovich
-
-> Ultimate Fighting Championship (UFC) returns to Las Vegas, Nevada on December 12th, 2026 for their final event of the year, UFC 335: Oliveira vs. Lopes. With just a week before the event, the UFC has released the full Countdown to UFC 335 episode for all to watch in the YouTube embedded below. Charles Oliveira and […]
+> “Jiri Prochazka has announced his retirement by laying his gloves down on the snow”: Fans React to Former UFC Champion’s Latest Video LowKickMMA.com
 
 Status: needs verification
 
-## Ian Garry offers to step in for interim UFC title fight in Toronto - Sherdog
+## Michael Chiesa vs. Gilbert Burns announced for UFC BJJ 15
 
-Source: Google News MMA discovery | Published: 2026-12-06T20:11:13+00:00
+Source: MMA Fighting | Published: 2026-12-07T00:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzNibklpN0FDUnk3UmZCM3ZlX3E0eWFnLV92WWJJS3dEQ1Z1eGpzRUpCQy1JY0IybjQ3TVlUdC1laFpxVjZEWW5wbXFaYmhQMjFQSGlaLWZPdTN6YVhJcVNtWG9Fc09VX28xVlBfMmFHeGt4NlI1RzkyUUtIWmRiRHM0SUVOV21ROXI0aWRWbVQ4SG4xNmRrblZjOVZUNVJjUnk3TFNMRGxSTFHSAbABQVVfeXFMT093cl9nOTNHbmZwdFk1ZlVFdWRrdkQzVkEzNlJSVmxTdGJSTF9ydktaN2VuQXRVc2N1VzY2YVg2NkNyVXI2R1I5Q2sxN2Vwb1BYQXRKNldURFBjOFFDa0VuNnpIVVZDdHpIT1lXb1FVRW9Ec3RHTlBqLXFxYWc3YXNaNXhIVVNkQzE3ckt6WGdZUjQ4d1ZwTGJGdkhRb2Jya3VkbWd3Z2l6cV9zTHhRMmc?oc=5
+https://www.mmafighting.com/ufc/524462/michael-chiesa-vs-gilbert-burns-announced-for-ufc-bjj-15
 
-> Ian Garry offers to step in for interim UFC title fight in Toronto Sherdog
+> Michael Chiesa and Gilbert Burns competed in the same weight class for years in the UFC, calling each other out in multiple occasions, but retired without ever meeting under the bright lights. That changes Jan. 21, when “Maverick” and “Durinho” finally clash under UFC BJJ rules, with the bowl being the stage rather than the […]
+
+Status: needs verification
+
+## Rookie Report Card: Grading UFC Saudi Arabia’s Octagon newcomers
+
+Source: MMA Mania | Published: 2026-12-07T00:00:00+00:00
+
+https://www.mmamania.com/ufc-results/490382/rookie-report-card-grading-ufc-saudi-arabias-octagon-newcomers
+
+> You only get one Ultimate Fighting Championship (UFC) debut! Four rookies made their first walks to the Octagon this weekend (Sat., Dec. 5, 2026) at UFC Saudi Arabia inside The Venue in Riyadh, Saudi Arabia. The newcomers went 1-3 overall, with the most hyped prospect of the bunch getting brutally knocked out. It was nasty. […]
+
+Status: needs verification
+
+## Michael Chiesa vs. Gilbert Burns announced for UFC BJJ 15 - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-07T00:00:00+00:00
+
+https://news.google.com/rss/articles/CBMimwFBVV95cUxNaExYTUJpUEtZeEFvbW1jVnZRLWdybDc3a3ZicVBFMjlGeTBPcDlsaW81YkFQZXEyOHVGV0g1eXFGMllFLWRqUmJZT1NnLXhNTXlHMEYtZ2NKN1lka3Z4aHhkaDBNSk9OdEJrbE1oN25yMllXRnlYWFV5LUc1dnBJOTlnTlZXcEpicnhHYmhKSFc2MGZtZEFyeXdGUQ?oc=5
+
+> Michael Chiesa vs. Gilbert Burns announced for UFC BJJ 15 MMA Fighting
+
+Status: needs verification
+
+## UFC Saudi Arabia results: Matches to make for ‘Adesanya vs. Kopylov’ main card winners
+
+Source: MMA Mania | Published: 2026-12-06T23:00:00+00:00
+
+https://www.mmamania.com/ufc-results/490451/ufc-saudi-arabia-results-matches-to-make-for-adesanya-vs-kopylov-main-card-winners
+
+> UFC Saudi Arabia went down yesterday (Sat., Dec. 5, 2016) inside The Venue in Riyadh, Saudi Arabia, which saw Roman Kopylov defeat Israel Adesanya via unanimous decision after taking the fight on super-short notice (recap here). In the co-main event, Ian Garry stopped Yaroslav Amosov via fourth round technical knockout win (watch highlights), while Mairon […]
 
 Status: needs verification
