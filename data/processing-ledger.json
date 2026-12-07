@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T03:37:59Z",
+    "checked_at": "2026-12-07T05:09:45Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-07T02:39:39.044813+00:00",
+    "queue_checked_at": "2026-12-07T05:09:18.079248+00:00",
     "queue_count": 384,
-    "assessed": 0,
+    "assessed": 2,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": false,
-    "notes": "Fresh collector and no unprocessed candidates since previous completed assessment. Three independent Dec7 advance drafts remain under existing reported typography hold with captions, sources and cleared photos retained. No reservations, submissions or consumed slots; no new actionable blocker."
+    "notes": "Stale collector refreshed via known manual fallback; feed errors empty. Two additional URLs repeat Garry signing plea, no actual signing confirmed, unchanged commentary skipped. All three Dec7 independent advance drafts with captions, verified sources and cleared-photo records remain held by existing typography mismatch. No reservations, submissions, consumed slots or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-07T02:39:39.044813+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47730573847",
+    "latest_collector_checked_at": "2026-12-07T05:09:18.079248+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47754156335",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1921,7 +1921,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/1c0fcee0e6049319018524457051b6cbde3f13aa/assets/posters/rousey-tate-ufc168-history-DRAFT.png",
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Prospective slot within24h: never-published verified evergreen caption/cleared-photo draft retained, no prior-day backfill; previously reported typography mismatch blocks scheduling.",
-          "last_advance_check_at": "2026-12-07T03:37:59Z"
+          "last_advance_check_at": "2026-12-07T05:09:45Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,7 +1932,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
           "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T03:37:59Z"
+          "last_advance_check_at": "2026-12-07T05:09:45Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1943,7 +1943,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T03:37:59Z"
+          "last_advance_check_at": "2026-12-07T05:09:45Z"
         }
       }
     }
@@ -7164,5 +7164,19 @@
     "source_published_at": "2026-12-07T00:40:00+00:00",
     "reason": "Same Mike Bohn/MMA Junkie syndicated bonus report already verified; no new terms, nominees or winner.",
     "story_key": "news:ufc-superfile-fight-of-year-bonus-2026-12-05"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV2tHcXdad1llNDhiUWUxZk9pdldib3dfS1daWXRlaFg1LUlNejJUcjRTamk3NWx5U0wwQWVYTFlhWm5yZVl1cXdHdi03ZnlwWlhtamdBSGtTVzZrS2hXdThCbU9Fdms3LWJmTXpHRlVDMjVEejZLOWNzWVJRWVF5aFJpeWdPTzV3eEljQW9EQ2dsTndaekHSAZsBQVVfeXFMTnNhaHVyY0VNbWdZZllsVlJ0cUJsY0UwVjl6WktndFZxMnJUN0FXT2g0eWJmUHNKMGVMQ0NHR0wwTmU0eHpwcWNDM0lSeU1WdFk5U1g0R01seWxQSFoyR2I3M0k0enhhRlQ4blJyVmMybmRhOXkwSlh4Y19GbkdxQ0R3MW1NSlFCRVNsMXdFX2tGV295SlNhYTJxT00?oc=5": {
+    "title": "Ian Garry makes UFC signing plea for Jason Jackson - Sherdog",
+    "status": "duplicate_commentary",
+    "assessed_at": "2026-12-07T05:09:45Z",
+    "source_published_at": "2026-12-07T04:39:04+00:00",
+    "reason": "Same previously assessed Garry plea for UFC to sign Jason Jackson. No confirmed signing or matchup; unchanged callout commentary skipped without recurring research."
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUF9VWUM2b3hMVGlzak9KRE13bFJRY1pxVW9qY1JNdHhLdi1FVnJjbUpnVEdPWGlkdjFmUkJva2V2NTE5cTZKMlBJdGpyMnVNWVVaWEthMmtFWl9JbWJBMmZfaWM1VWtsanhzenlhbFduWGZENzBMTklURXQtT3RESVZ4Ungwa2c?oc=5": {
+    "title": "Ian Garry makes UFC signing plea for Jason Jackson - Yahoo Sports",
+    "status": "duplicate_commentary",
+    "assessed_at": "2026-12-07T05:09:45Z",
+    "source_published_at": "2026-12-07T04:33:00+00:00",
+    "reason": "Same previously assessed Garry plea for UFC to sign Jason Jackson. No confirmed signing or matchup; unchanged callout commentary skipped without recurring research."
   }
 }
