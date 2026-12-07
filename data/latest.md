@@ -1,45 +1,35 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-07T12:07:47.951932+00:00
+Checked: 2026-12-07T13:46:14.872798+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC announces $300K bonus for 2026’s ‘Fight of the Year’ - MMA Mania
+## “He Loves It”: Demetrious Johnson Reveals Israel Adesanya’s Real Feelings About Retirement - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-07T12:01:56+00:00
+Source: Google News MMA discovery | Published: 2026-12-07T13:42:37+00:00
 
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUl9XeE4zZ0tvRl95ZEVyekVzbmZIcE9hWlVqMllIS0NMTUhYei1XSVlvZkNFdEg1UXd1Z0k3QmpMRG1qU19JS09aTXFCc3Rwb0c5c1RyR29NUDIwLWpITTBISlMwMnc3ZDg5a1p0MGh6MGIwVklVNXNldkp4Rkh0S1pWdXlWVkhxSU9hazN1TzZ5SU5kTExxMHVhZHNsNmh1dVFFVzA0OHctVDQ?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWdvRjEwa2kyaEFnR3hLdDB5Mm5BNk4wOGFsVnF1WHdhWUR4YWE1WUhsNktMX3pZSnFSNHBFT0RlRF80S1EyWEYzWTluTjR6bzk0b2NkR1BzcFFsNmxtQXd4ai1zUlBPdkRiZWJtZmdjWk5lelkwMF96T3o1dHVjU1phU2FTYTNsd2tPRC1zbWdqQ1RRV2MxNktuZXJZYTVCRjdzeUQ5enk5ODZ6RDdMMnQ5RQ?oc=5
 
-> UFC announces $300K bonus for 2026’s ‘Fight of the Year’ MMA Mania
-
-Status: needs verification
-
-## UFC Lightweight Names Only Fighter Who Could Trump Arman Tsarukyan for a Title Shot - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-07T10:16:10+00:00
-
-https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmpZTHJYVFJ4eWFQbkRyT0d2WVZKektmM1F0aVZ3UVhlZDNEZWJ0ZWhMMFR6cjhhYS1tQVRneFJtcWpmaU9aMHl1SVZzYUpTaXFyUGFyOUZBc1FQOUFWSmtHM3ZVWEdfeVF0WS1LTVZGSlFhcVhpU1dKcmp1YlQ2V2c0WWg5ZnphamZ5S19RbnBkdGdhZHpGWlBoSjkxM1lVZ01KNzNKWC1Fa1NJU2dv?oc=5
-
-> UFC Lightweight Names Only Fighter Who Could Trump Arman Tsarukyan for a Title Shot MMA Sucka
+> “He Loves It”: Demetrious Johnson Reveals Israel Adesanya’s Real Feelings About Retirement MMA Sucka
 
 Status: needs verification
 
-## Sergei Pavlovich’s Coach Questions Alex Pereira’s Knockout Power at Heavyweight - MMA Sucka
+## Alex Pereira Refuses to Give Up on His Dream of Becoming a Three-Division UFC Champion - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-07T10:16:08+00:00
+Source: Google News MMA discovery | Published: 2026-12-07T12:27:02+00:00
 
-https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWd6NmU2Z05mcktjV3RfcThOLTdkdzk0elJ1enlsVFo0OVpTa0V5Z3J4YkNaRVJYV1RVdWpSTWhuLXNVa3NrMWk4NUh4cV93d1RpYXVoVk5KaksxN19oZjd2U0NtYW9nSi1PR2NJVlByMFpyMko1LU5Vd0o2NGQybXBKU0IwNkRUM1hWbDVHVHFxRFBGN1BJMW04NFF5UnkyVm16OUdXcw?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxQRHE3WXhIbXF6Tk9kTjFka3dhd203eW8wYW5iQm85RlJhVkFIUUlxMk9qaHB3andxSGRPa3NFZGdpelhNUVFZRVQ4S0h2Y184a2RWbzBUNlFwWnlpQVlYOXRINTJRUmM5cWphVkNBUGdVa0hxbjRJREhydjhZVjVtNWlPSU1nZnowRGdGaWotUDBqejdMaVFBblZpV0tkWlNtUm9uWjZOY1EzaFRHQlFwQ0d3QQ?oc=5
 
-> Sergei Pavlovich’s Coach Questions Alex Pereira’s Knockout Power at Heavyweight MMA Sucka
+> Alex Pereira Refuses to Give Up on His Dream of Becoming a Three-Division UFC Champion MMA Sucka
 
 Status: needs verification
 
-## Alex Pereira Sees a Major Weakness Behind Sergei Pavlovich’s Dangerous Knockout Power - MMA Sucka
+## Adesanya loses to Roman Kopylov at UFC Saudi Arabia, sixth defeat in seven fights - 懂球帝
 
-Source: Google News MMA discovery | Published: 2026-12-07T10:16:07+00:00
+Source: Google News MMA discovery | Published: 2026-12-07T06:50:00+00:00
 
-https://news.google.com/rss/articles/CBMisAFBVV95cUxNTW9LS3lQVEVsRXY3QzRxZmowYl9SZWZFdVZ1V2hpYzE1eEF1N0NtY0VsZVdnUkpsNUt3NW10U0c5SlY4Y2pPdkZkR2JHTWhURHhLNl9yUHlxRHRSS3k1SHBfdEhjVmJLTS1rWTFQQ0QzMDM4YldtajloWUNWaGFxdnRKbE5mY0Fsbi13VlVXQmNIOFlZN25Oc3I3Tzkta2swb0tXblVDOGZjWDNST2N4Qw?oc=5
+https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJM3o2Nml2QmtINWRyNWdldG9EU3R2T3lSTWxWaGFOTjdTbnc4QlVDTi03a0E0YVBVU3NTeEkwWHdzZGtWRUFiRzN4MGJLemM?oc=5
 
-> Alex Pereira Sees a Major Weakness Behind Sergei Pavlovich’s Dangerous Knockout Power MMA Sucka
+> Adesanya loses to Roman Kopylov at UFC Saudi Arabia, sixth defeat in seven fights 懂球帝
 
 Status: needs verification
