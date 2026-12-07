@@ -243,15 +243,15 @@
     "published_links": {}
   },
   "_last_check": {
-    "checked_at": "2026-12-07T11:18:27Z",
+    "checked_at": "2026-12-07T12:13:51Z",
     "local_date": "2026-12-07",
-    "queue_checked_at": "2026-12-07T09:37:31.747196+00:00",
-    "queue_count": 383,
-    "assessed": 0,
+    "queue_checked_at": "2026-12-07T12:07:47.951932+00:00",
+    "queue_count": 386,
+    "assessed": 4,
     "published": 0,
     "feed_errors": [],
     "editorial_slot_due": true,
-    "notes": "Collector within two-hour freshness threshold, no feed errors/unprocessed candidates.11:00PKT remains explicitly unfilled; upcoming17:00 and22:00 independent advance drafts held by previously reported typography mismatch. Ready verified captions, source records and cleared-photo drafts retained; no safe inspected publishable poster. No reservations/submissions/consumed slots or new actionable blocker."
+    "notes": "Collector refreshed through known manual fallback; no feed errors. Four new URLs assessed: bonus headline300k is combined150k-per-fighter already verified, no material change; other items speculative title scenario/pre-fight commentary.11:00/17:00 independent due slots explicitly unfilled under previously reported typography mismatch; captions, cleared-photo drafts and sources retained.22:00 advance draft held separately. No reservations/submissions/consumed slots or new actionable blocker."
   },
   "https://www.mmamania.com/ufc-odds/488471/2026-was-ufcs-year-of-the-upset": {
     "story": "2026 was UFC’s Year of the Upset",
@@ -360,8 +360,8 @@
       "bytes": 130152,
       "scope": "Health-only live fetch; no independent candidate publication"
     },
-    "latest_collector_checked_at": "2026-12-07T09:37:31.747196+00:00",
-    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47791839767",
+    "latest_collector_checked_at": "2026-12-07T12:07:47.951932+00:00",
+    "latest_manual_recovery_run": "https://github.com/7-Kay26/spotlight-mma-checker/actions/runs/47816832685",
     "last_transient_feed_error": {
       "observed_at": "2026-12-06T14:25:35.138862Z",
       "source": "Google News MMA discovery",
@@ -1922,7 +1922,7 @@
           "prepared_at": "2026-12-06T14:27:24Z",
           "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Ready verified caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
           "last_advance_check_at": "2026-12-07T05:50:34Z",
-          "last_due_check_at": "2026-12-07T11:18:27Z"
+          "last_due_check_at": "2026-12-07T12:13:51Z"
         },
         "17:00": {
           "status": "held_typography",
@@ -1932,8 +1932,9 @@
           "buffer_post_id": null,
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/731d0823ad3e40306a0830e06cba88c44c7df01b/assets/posters/hughes-ufc63-crucifix-study-DRAFT.png",
           "prepared_at": "2026-12-06T15:36:00Z",
-          "blocker": "Prospective slot within24h: never-published Hughes UFC63 caption, verified sources and cleared-photo draft retained; prior typography mismatch prevents scheduling. No backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T11:18:27Z"
+          "blocker": "Due slot remains unfilled: previously reported visibly unmatched Vucenic typography prevents inspected publishable poster. Verified Hughes UFC63 caption, cleared-photo draft and sources retained in source_key; no Buffer reservation/submission, no consumed slot.",
+          "last_advance_check_at": "2026-12-07T11:18:27Z",
+          "last_due_check_at": "2026-12-07T12:13:51Z"
         },
         "22:00": {
           "status": "held_typography",
@@ -1944,7 +1945,7 @@
           "draft_poster_url": "https://raw.githubusercontent.com/7-Kay26/spotlight-mma-checker/a8efb5e83cb075be2519aa3de5980ad285d875d4/assets/posters/aldo-ufc156-fan-debate-DRAFT.png",
           "prepared_at": "2026-12-06T17:14:00Z",
           "blocker": "Prospective slot within24h: never-published verified Aldo UFC156 evergreen caption, cleared-photo draft and sources retained. Existing typography mismatch blocks scheduling; no backfill or Buffer reservation.",
-          "last_advance_check_at": "2026-12-07T11:18:27Z"
+          "last_advance_check_at": "2026-12-07T12:13:51Z"
         }
       }
     }
@@ -7126,7 +7127,8 @@
     "local_assessment_date": "2026-12-07",
     "sources": [
       "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/ufc-announces-150k-bonuses-2026-fight-of-the-year-winners/93114921007/",
-      "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html"
+      "https://sports.yahoo.com/mma/articles/ufc-announces-150-000-bonuses-004025531.html",
+      "https://www.mmamania.com/ufc-bonuses-and-awards/490501/ufc-announces-300k-bonus-for-2026s-fight-of-the-year"
     ],
     "source_published_at": "2026-12-07T00:40:25Z",
     "verified_facts": [
@@ -7208,5 +7210,35 @@
     "assessed_at": "2026-12-07T09:37:59Z",
     "source_published_at": "2026-12-07T08:56:26+00:00",
     "reason": "Post-fight knockout-experience analogy/commentary; no meaningful new confirmed booking, injury diagnosis or competitive development. Do not treat analogy as medical explanation."
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUl9XeE4zZ0tvRl95ZEVyekVzbmZIcE9hWlVqMllIS0NMTUhYei1XSVlvZkNFdEg1UXd1Z0k3QmpMRG1qU19JS09aTXFCc3Rwb0c5c1RyR29NUDIwLWpITTBISlMwMnc3ZDg5a1p0MGh6MGIwVklVNXNldkp4Rkh0S1pWdXlWVkhxSU9hazN1TzZ5SU5kTExxMHVhZHNsNmh1dVFFVzA0OHctVDQ?oc=5": {
+    "title": "UFC announces $300K bonus for 2026’s ‘Fight of the Year’ - MMA Mania",
+    "status": "duplicate",
+    "assessed_at": "2026-12-07T12:13:51Z",
+    "source_published_at": "2026-12-07T12:01:56+00:00",
+    "reason": "Read original Dec7 12:01:56UTC:300k is combined total,150k to each fighter; same bonus already verified. No official candidates, selection method or winner announced; no material update.",
+    "verification_source": "https://www.mmamania.com/ufc-bonuses-and-awards/490501/ufc-announces-300k-bonus-for-2026s-fight-of-the-year",
+    "story_key": "news:ufc-superfile-fight-of-year-bonus-2026-12-05"
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmpZTHJYVFJ4eWFQbkRyT0d2WVZKektmM1F0aVZ3UVhlZDNEZWJ0ZWhMMFR6cjhhYS1tQVRneFJtcWpmaU9aMHl1SVZzYUpTaXFyUGFyOUZBc1FQOUFWSmtHM3ZVWEdfeVF0WS1LTVZGSlFhcVhpU1dKcmp1YlQ2V2c0WWg5ZnphamZ5S19RbnBkdGdhZHpGWlBoSjkxM1lVZ01KNzNKWC1Fa1NJU2dv?oc=5": {
+    "title": "UFC Lightweight Names Only Fighter Who Could Trump Arman Tsarukyan for a Title Shot - MMA Sucka",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T12:13:51Z",
+    "source_published_at": "2026-12-07T10:16:10+00:00",
+    "reason": "Repeated hypothetical title-shot scenario/opinion, not confirmed title booking or removal."
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWd6NmU2Z05mcktjV3RfcThOLTdkdzk0elJ1enlsVFo0OVpTa0V5Z3J4YkNaRVJYV1RVdWpSTWhuLXNVa3NrMWk4NUh4cV93d1RpYXVoVk5KaksxN19oZjd2U0NtYW9nSi1PR2NJVlByMFpyMko1LU5Vd0o2NGQybXBKU0IwNkRUM1hWbDVHVHFxRFBGN1BJMW04NFF5UnkyVm16OUdXcw?oc=5": {
+    "title": "Sergei Pavlovich’s Coach Questions Alex Pereira’s Knockout Power at Heavyweight - MMA Sucka",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T12:13:51Z",
+    "source_published_at": "2026-12-07T10:16:08+00:00",
+    "reason": "Pre-fight fighter/coach power/weakness commentary, no meaningful new confirmed booking/status development."
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTW9LS3lQVEVsRXY3QzRxZmowYl9SZWZFdVZ1V2hpYzE1eEF1N0NtY0VsZVdnUkpsNUt3NW10U0c5SlY4Y2pPdkZkR2JHTWhURHhLNl9yUHlxRHRSS3k1SHBfdEhjVmJLTS1rWTFQQ0QzMDM4YldtajloWUNWaGFxdnRKbE5mY0Fsbi13VlVXQmNIOFlZN25Oc3I3Tzkta2swb0tXblVDOGZjWDNST2N4Qw?oc=5": {
+    "title": "Alex Pereira Sees a Major Weakness Behind Sergei Pavlovich’s Dangerous Knockout Power - MMA Sucka",
+    "status": "skipped_editorial",
+    "assessed_at": "2026-12-07T12:13:51Z",
+    "source_published_at": "2026-12-07T10:16:07+00:00",
+    "reason": "Pre-fight fighter/coach power/weakness commentary, no meaningful new confirmed booking/status development."
   }
 }
