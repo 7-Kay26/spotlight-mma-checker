@@ -1,85 +1,205 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-07T18:29:11.927514+00:00
+Checked: 2026-12-08T03:37:52.316211+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## On To the Next One: Matches to make after UFC Saudi Arabia
+## BJJ great Demian Maia addresses Charles Oliveira's training for Diego Lopes BMF title fight at UFC 335 - MMA Sucka
 
-Source: MMA Fighting | Published: 2026-12-07T18:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-08T03:11:31+00:00
 
-https://www.mmafighting.com/ufc/524845/on-to-the-next-one-matches-to-make-after-ufc-saudi-arabia
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDFjTEhkSVhjcHRwVVM1aDFaYkx0SUVSVmxJb3B3Y216TVFGb1BnOFBBM2JpOHdSdVVRNlp1YmNIR0hxZWpBd2hvSzdCQ1gtNGRkYWxJVHc5SGV4NEttS2t1aGtSblM5OGViX3JTNldvQ1hQNFJWTmF0UnBRRzhwWndXZW8tWjE3VURfUHNIS3VQeXJ4TnhMWFdVcmlGNG9aSlhfVndMN21yenVnUVFpZkNOdHNhd085WHlkZ0FLZHBhdw?oc=5
 
-> Roman Kopylov picked up the biggest win of his career on just three days’ notice, and handed former champion Israel Adesanya his fifth straight loss in the main event of UFC Saudi Arabia. With his 3-0 2026 under his belt, yet having fought a lot of the ranked middleweights in the UFC already, what’s next […]
-
-Status: needs verification
-
-## Ian Machado Garry rips interim UFC title stakes in Carlos Prates vs. Michael Morales - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-07T18:00:00+00:00
-
-https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGk0NEhEYWEtc1lFcHBFcm9EVmxqakxRN0hCX0tlLTJXMUtkNGxySXhtb29jeC1yLW9ucGRIN0pveHB4VUxQVmxuMVNSeFh0UUtEeUNLVWllbXBKQUpNb0hLaEV3YzFWZlh3U1ppLXNNX2pPR0o4aERCMGJoWW8tTmtidG9Ud09aSmowOEFfaDMwSTRMQWVldFhObGZzQjlSd1l5UFZKcHZtTEp5NHctU1l1anhtNktfdU82U3lwdHkycGo1RXltb1M5X1l3YXlBT2RNQ2JLcjVJRHE2Yk5tbTRn?oc=5
-
-> Ian Machado Garry rips interim UFC title stakes in Carlos Prates vs. Michael Morales MMA Junkie
+> BJJ great Demian Maia addresses Charles Oliveira's training for Diego Lopes BMF title fight at UFC 335 MMA Sucka
 
 Status: needs verification
 
-## Watch Road House 2 teaser trailer feat. Dustin Poirier, Dave Bautista, and more!
+## Islam Dulatov Has No Regrets After UFC Defeat in Riyadh - MMA Sucka
 
-Source: MMA Mania | Published: 2026-12-07T16:45:12+00:00
+Source: Google News MMA discovery | Published: 2026-12-08T02:56:30+00:00
 
-https://www.mmamania.com/ufc-videos/490546/watch-road-house-2-teaser-trailer-feat-dustin-poirier-dave-bautista-more
+https://news.google.com/rss/articles/CBMifEFVX3lxTFBwSW54RUJkRzFEaTFMYkVYLUFWZ1hYbzR5b0tnZWRzdU5mWEpRMnFyWHItQ25FZW44elhERlp0VzlIMnpMZ2ZSWFBsNXhqbGhWOHVRUEpJc3lKLXhjZG04OXdZS1MzNjRSdEhVR2plRkpHV2RkenZpOUlYTHk?oc=5
 
-> The Road House remake for Amazon Prime was such a big hit they went and made another one, though Conor McGregor does not appear to be involved with the 2027 sequel. Can’t imagine why. Replacing Connie is retired UFC fighter Dustin Poirier, who will join fellow combat sports stars Michael Chandler, Stephen Thompson, Michael Page, […]
-
-Status: needs verification
-
-## UFC Saudi Arabia: Results & Bonus Winners - news.bet365.com
-
-Source: Google News MMA discovery | Published: 2026-12-07T16:29:07+00:00
-
-https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlNpcVZ4aUpQWklsaFNhbUtqRlh5b3ZUWFlTRm5GVHhYNngweWRvWDJxeVdPQ2o3eHlFRC16NGVSZS1zUm1objhXbXhVZUdHUWs0MkR3UTV2REJCYVhpcUVDeHNfUk1jaE1rWEU2RFdKeW16aklsSm5yXzc1Vl8yN0RmbDdmalFJb0xKSzlvYjdwUEZnZ2FwSkQ0YlRwSVBwd2c?oc=5
-
-> UFC Saudi Arabia: Results & Bonus Winners news.bet365.com
+> Islam Dulatov Has No Regrets After UFC Defeat in Riyadh MMA Sucka
 
 Status: needs verification
 
-## Road House 2 First Trailer Officially Replaces Conor McGregor With More UFC Legends - IMDb
+## Loudmouth prospect who got jumped (and flatlined) on Contender Series wins violent rebound fight
 
-Source: Google News MMA discovery | Published: 2026-12-07T16:10:27+00:00
+Source: MMA Mania | Published: 2026-12-08T01:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EeWxaVXhSdDA2Z1h6SVdCMnBVMFNDcXBYbjB6Q1BTaG1GRjA0RHpXV2xlUDAtcXRfWXQ3R2pES0hSYnZSTEh0OEtyNEpKQ1Y2UDh6LVdLdDFuUS0wVHlZTHdZR25aYnM?oc=5
+https://www.mmamania.com/regional-mma-news-results/490645/loudmouth-namo-fazil-jumped-and-flatlined-contender-series-wins
 
-> Road House 2 First Trailer Officially Replaces Conor McGregor With More UFC Legends IMDb
-
-Status: needs verification
-
-## Tyson Fury reportedly ‘dropped a couple of times’ while sparring for Anthony Joshua fight, manager responds
-
-Source: MMA Mania | Published: 2026-12-07T15:13:51+00:00
-
-https://www.mmamania.com/boxing/490530/tyson-fury-dropped-couple-times-sparring-manager-responds
-
-> Tyson Fury would rather be retired, but can’t seem to find a way to keep himself busy outside of the ring. That’s why the 38-year-old “Gypsy King” will return to the “sweet science” to throw hands with fellow ex-champion Anthony Joshua this Sat. night (Dec. 12, 2026) on Netflix from inside Principality Stadium in Cardiff, […]
+> One brutal knockout loss wasn’t enough to shut Namo Fazil up. The colorful Kurdish Welterweight prospect returned to action at Tuff-N-Uff 159 last Friday (Dec. 4, 2026), stopping John Simon in the second round of their main event inside The Theater at Virgin Hotels Las Vegas. Fazil immediately returned to his usual approach, marching forward […]
 
 Status: needs verification
 
-## Updated UFC 335 fight card, start time, date and location | Oliveira vs. Lopes
+## Chael Sonnen cites worrisome signs from Alex Pereira before UFC 335 fight with Sergei Pavlovich - MMA Sucka
 
-Source: MMA Mania | Published: 2026-12-07T14:43:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-08T00:36:29+00:00
 
-https://www.mmamania.com/ufc-fight-cards/477126/latest-ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira
+https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVNfdUZzeElCNkRyZVFaS0tkUHptRlEtVDhJcnJLZmZWenpwNFY3eXUwNXVoYTFySG1xTjR4S2VUQjhSTWRQUHk2VDUwRHdYM0prdHZtTkxMbkI3a1h5X3pXVUMyWjh1R1RseUNnNzh4YXJYc01aeEdIYzFNdlpUQ3R5RERZMUtGVzhhTXJxaDZXVGhWQTlvMThpNUx4QmREMTFYazdWYVlveU5nTks3dTFSeU50ZEVlUFhmcWtiUQ?oc=5
 
-> Event: UFC 335: “Oliveira vs. Lopes”Date: Sat., Dec. 12, 2026Location: T-Mobile Arena in Las Vegas, NevadaStart times: Prelims Card Start Time at 5 p.m. ET | Main Card Start Time at 9 p.m. ETStreaming platform: Paramount+ (watch here) UFC 335 Main Event on Paramount+: 155 lbs.: BMF Champion Charles Oliveira vs. Diego Lopes UFC 335 Main […]
+> Chael Sonnen cites worrisome signs from Alex Pereira before UFC 335 fight with Sergei Pavlovich MMA Sucka
 
 Status: needs verification
 
-## UFC announces $300K bonus for 2026’s ‘Fight of the Year’
+## Pic! UFC 336 poster drops for ‘Van vs. Kape’ title fight in Toronto
 
-Source: MMA Mania | Published: 2026-12-07T12:01:56+00:00
+Source: MMA Mania | Published: 2026-12-08T00:17:55+00:00
 
-https://www.mmamania.com/ufc-bonuses-and-awards/490501/ufc-announces-300k-bonus-for-2026s-fight-of-the-year
+https://www.mmamania.com/ufc-strikeforce-posters/490633/pic-ufc-336-poster-drops-for-van-vs-kape-title-fight-in-toronto
 
-> The UFC will be giving away an extra $300,000 in bonus money to the fighters involved in 2026’s Fight of the Year. 2026 was a big year for bonuses in the sport. The UFC increased Fight of the Night and Performance bonuses from $50,000 to $100,000 for every event. On top of that, they added […]
+> Double championship stakes in “The Six.” Ultimate Fighting Championship (UFC) Flyweight champion Joshua Van will defend his title for the third time against knockout artist Manel Kape in UFC 336’s main event on Sat., Jan. 30, 2027, inside Scotiabank Arena in Toronto, Ontario, Canada. In the co-main event, Brazilian finisher Carlos Prates collides with undefeated […]
+
+Status: needs verification
+
+## Pic! UFC 336 poster drops for ‘Van vs. Kape’ title fight in Toronto - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-08T00:17:00+00:00
+
+https://news.google.com/rss/articles/CBMigwFBVV95cUxPR2RXZGMzaWpzV3VPVmNYMWlveEQ1V3hjYnc5OFdDWTdHZzh1LW91SjdzdkxubE5uaW80MUdrZlBVa3g1RmU5M0dFRS1XcTNNWWxaQlJjQTVDSnp2UFNxdEVOREllRjB4UGVJbWRTOVoyc0NSUGw3WGl4UFpacE42Q1JFTQ?oc=5
+
+> Pic! UFC 336 poster drops for ‘Van vs. Kape’ title fight in Toronto Yahoo Sports
+
+Status: needs verification
+
+## Chris Weidman vs. Brendan Allen booked for RAF 17 in Charlotte
+
+Source: MMA Fighting | Published: 2026-12-08T00:00:00+00:00
+
+https://www.mmafighting.com/ufc/525016/chris-weidman-vs-brendan-allen-booked-for-raf-17-in-charlotte
+
+> Former UFC middleweight champion Chris Weidman seeks his first win back on the wrestling mats when he faces current 185-pound contender Brendan Allen at RAF 17 in Charlotte on Jan. 23. Promotion officials announced the matchup on Monday with Weidman vs. Allen joining a lineup that includes a main event with Olympic gold medalist Henry […]
+
+Status: needs verification
+
+## Chris Weidman vs. Brendan Allen booked for RAF 17 in Charlotte - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-08T00:00:00+00:00
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxPVHNZLXZGZW9PZWZlcjljZFJFcm1TRXBVbnp3RGViU2ZQZGtKQlpzNW1GLXlSanBZeF81T3l1eXJnTGVOOEJSclVLOG1oUlNuSGlKLUhBemgwaFNqSG52cmZrRXBva2lFNzZSWXZMN0s2Z0g3ejNhY0ZKQ3NVUWtzZThya1VVckVxS1MzVHJySURpS0s1cjZhc3BmVkJ4MGJvSnc?oc=5
+
+> Chris Weidman vs. Brendan Allen booked for RAF 17 in Charlotte MMA Fighting
+
+Status: needs verification
+
+## Yaroslav Amosov reacts to TKO loss at UFC Saudi Arabia – ‘Not a bad day’
+
+Source: MMA Mania | Published: 2026-12-07T23:19:09+00:00
+
+https://www.mmamania.com/ufc-results/490622/yaroslav-amosov-reacts-to-tko-loss-at-ufc-saudi-arabia-not-a-bad-day
+
+> “Dynamo” says he’ll be back … soon. Former Bellator Welterweight champion Yaroslav Amosov suffered his first Ultimate Fighting Championship (UFC) loss this past weekend (Sat., Dec. 5, 2026), falling to Ian Machado Garry via fourth-round technical knockout (TKO) in the UFC Saudi Arabia co-main event inside The Venue in Riyadh, Saudi Arabia. Amosov struggled to […]
+
+Status: needs verification
+
+## Henry Cejudo urges Israel Adesanya to retire after 5th loss in a row: Something is 'just missing' - MMA Junkie
+
+Source: Google News MMA discovery | Published: 2026-12-07T22:10:00+00:00
+
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM3BKZzJfS0o2RXRZSTJmcmY3SWZBZjhKdENWS2VpR21TYVB4ZHc2NGFfMTFGeWE0Ui0tbHJlbWpQMjJsYzJyZVFvT3UtVHhGc0RDcWtnaG5KdmpCeFV0SUIyVEtibFpEdG5UVmpBc3VkRlNIcUhXWnJvM3JiS3AwUXFpTzF4YlpFWVlueGx4RkVMSklyMWtQdkI1Wnp1RWVubXM5dUl5d2JVRTgwbWNhR3lNaVRzdExiVUwwUnIxS2pibEh4V0dKNVNub0pLRmhyeXhoMw?oc=5
+
+> Henry Cejudo urges Israel Adesanya to retire after 5th loss in a row: Something is 'just missing' MMA Junkie
+
+Status: needs verification
+
+## Face off! Tyson Fury, Anthony Joshua stare down outside Cardiff Castle ahead of ‘Battle of Britain’
+
+Source: MMA Mania | Published: 2026-12-07T22:03:03+00:00
+
+https://www.mmamania.com/boxing/490615/face-off-tyson-fury-anthony-joshua-stare-down-outside-cardiff-castle-ahead-of-battle-of-britain
+
+> Yes, it is actually happening. Tyson Fury and Anthony Joshua came face-to-face outside Cardiff Castle earlier today (Mon., Dec. 7, 2026), officially kicking off fight week for their long-awaited all-British Heavyweight showdown. The two former Heavyweight champions approached from opposite sides before meeting in the center for a brief, intense staredown. Fury used his considerable […]
+
+Status: needs verification
+
+## Khamzat Chimaev will grapple Michael Page on Christmas Day because ALF League is stupid
+
+Source: MMA Mania | Published: 2026-12-07T21:11:14+00:00
+
+https://www.mmamania.com/ufc-news/490602/khamzat-chimaev-grapple-michael-page-christmas-day-alf-league-stupid
+
+> I’ve seen some pretty dumb matchups at RAF, like the Arman Tsarukyan vs. Urijah Faber main event last April in Philadelphia, but ALF League is once again proving there are levels to this (pointless) game. At least Fight Circus is still in on the joke. Former UFC middleweight champion, Khamzat Chimaev, is set to grapple […]
+
+Status: needs verification
+
+## Video: ‘UFC 335 Countdown’ full episode
+
+Source: MMA Fighting | Published: 2026-12-07T20:00:00+00:00
+
+https://www.mmafighting.com/ufc/524905/video-ufc-335-countdown-full-episode
+
+> The final UFC event of the year is upon us. On Saturday, at the T-Mobile Arena in Las Vegas, UFC 335 takes place, headlined by a BMF title fight between reigning champion Charles Oliveira and fan-favorite Diego Lopes. It’s a matchup of two action fighters that will hopefully bring some of the luster back to […]
+
+Status: needs verification
+
+## ‘Dana White privilege’: Lynch fears UFC could give Lopes title shot if he beats Oliveira - Boxing Social
+
+Source: Google News MMA discovery | Published: 2026-12-07T19:53:41+00:00
+
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEpvTjRRTG9YQzRSZlBzaU5XNHFKRGtBc0lMVm5wNkF4MWJUR0htUmlWWW9nOVBacWgzdm9YSUtKNVhnSTQwVU5XVExlc3Y2d19GdE5uYVBoaWYxTWRfSFJ1dlh4NXJZUWFtOVRCVS04WTNwZkxBNU1NNkJ6clJnWEZCRzBGakxrRFVHd0R5N082QWI5dHhnVnVxaGJ4bEdOeG9sMjgybG5jaWRUVVFFNTlmYkx4Q3BD?oc=5
+
+> ‘Dana White privilege’: Lynch fears UFC could give Lopes title shot if he beats Oliveira Boxing Social
+
+Status: needs verification
+
+## Ian Machado Garry Backed to Become UFC Champion After Huge UFC Saudi Arabia Win - Sports Illustrated
+
+Source: Google News MMA discovery | Published: 2026-12-07T19:37:27+00:00
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxQSlp1aWdEeEt0NGZ3YWlySEdmaTgzdDQtMlprSXplN2RWeUFoeEZ0Y3FqNnJYLXR5b2FJWm1zc1UwazU5ay0tVjU5ZWtGTnJBcWtqZG0yUm45SEIxMG5aZmE3cmRNUzI2OVRqSHdXazdfcDU2SEFmTnVyM093Z3NENEY2WnZpTkltSjA1bkZyZUk3N2xEeUFLRl9JSDF3OGNvcUJwVEY4ZWdOcXd6UXAxNQ?oc=5
+
+> Ian Machado Garry Backed to Become UFC Champion After Huge UFC Saudi Arabia Win Sports Illustrated
+
+Status: needs verification
+
+## BKFC champ who beat trio of UFC stars vacates title, defects to BKB
+
+Source: MMA Mania | Published: 2026-12-07T19:13:21+00:00
+
+https://www.mmamania.com/bare-knuckle-boxing-results-rules-ppv/490589/bkfc-champ-who-beat-trio-ufc-stars-vacates-title-defects-bkb
+
+> The bare knuckle boxing wars are heating up. Britain Hart abruptly vacated her BKFC women’s strawweight title and signed a multi-fight, multi-year agreement with BKB Bare Knuckle Boxing. This marks the latest high-profile fighter to exit the BKFC talent pool, which recently saw the departure of “King of Violence,” Mike Perry. “I’ve won world titles […]
+
+Status: needs verification
+
+## BKFC champ who beat trio of UFC stars vacates title, defects to BKB - MMA Mania
+
+Source: Google News MMA discovery | Published: 2026-12-07T19:13:21+00:00
+
+https://news.google.com/rss/articles/CBMiygFBVV95cUxOUDIzdkZQemNrQzN5RzNUdEVxZlBIY2xYUEF5MjFWMkdZdzNubUxnNXNSWmJzZTdmc2VOZXNPaHJWWktWWkhHUTZNN2JZcG44V294ai1tb09BQzdnLUhoZWNGVF9MLUpoVk5iMHQ4TzU2eEJNaE5DMDFWSjhFa0FkTVIyS29VY3VGa1pDaEtSME9PdW5kR3dYN18tNWEyWjFyN2pkNUV0WlpDN0Ztb3BGVElHVTd5TlVkeDBQSVppOElvTWF0MVhrUGdR?oc=5
+
+> BKFC champ who beat trio of UFC stars vacates title, defects to BKB MMA Mania
+
+Status: needs verification
+
+## Ex-UFC Champion Khamzat Chimaev Set to Grapple Released UFC Star on Christmas Day - Sports Illustrated
+
+Source: Google News MMA discovery | Published: 2026-12-07T18:51:15+00:00
+
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQcjB4czZMcEZubXotYTJnMTZwSHhTdTE4WHQ2REJ6WWlNTEZ6M2FTRnllc3lOMUtFT215clVfUUpJeGllTGZzb2xyd3BPejVGT2hrUzZCT013dkV5TXFDUEpZd0xCamlnSmw1R3lwZ1ZxdUNaMXZEX3ZmbEVlTlR3TExSYzBtanl1aUpVZ0NmSXRMY1k4M2VqZXFhc0JXR3dOSzZsb184NzM0QTFTOHc?oc=5
+
+> Ex-UFC Champion Khamzat Chimaev Set to Grapple Released UFC Star on Christmas Day Sports Illustrated
+
+Status: needs verification
+
+## UFC 335 Roundtable: Is anyone still interested in the BMF title? - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-07T14:00:00+00:00
+
+https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXNIVXd1TklNS0JPdmFrdERlUjJyYjZfS3JadUxvSXM5MXlaUnlESXBIRmxacVoxTjZSamFkVWJyM2ZENFN0ZUF5d2ZieHFLUjVHUDFRYVVZeUZwcHo5YVRWc3JvQzZBRnpCRE9iQmV6UHpuU1NkcFpvanp2azhkWjZuQU55ZXoxaXlIM1A5QU9HSXFtTF80Z2NjRTR5RUhsU3Mw?oc=5
+
+> UFC 335 Roundtable: Is anyone still interested in the BMF title? MMA Fighting
+
+Status: needs verification
+
+## UFC announces $300K bonus for 2026’s ‘Fight of the Year’ - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-07T12:01:56+00:00
+
+https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzNLNU9uSGltMkJ3dFRicFk0TFcwOS1YcXlPb0JEenhzNnZrNk1xMXZBYXNyM0sxdE01UTNmU01vck1fb2J5UWdfT3drTHdvMFRFckhBSEtPeC1lZUNyWGVMdmpnSVFkcEpVS1N0OFh1U2RadU1VTFZBZUlwcW10dGNzYks5ZlU5Z3c?oc=5
+
+> UFC announces $300K bonus for 2026’s ‘Fight of the Year’ Yahoo Sports
 
 Status: needs verification
