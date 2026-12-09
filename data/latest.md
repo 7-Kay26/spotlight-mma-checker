@@ -1,235 +1,105 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-09T01:55:56.001242+00:00
+Checked: 2026-12-09T15:02:03.407007+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## TUF 28 winner Macy Chiasson indicates MMA retirement: 'Flame is dimming' - MMA Junkie
+## Fury vs. Joshua final press conference video, LIVE stream updates
 
-Source: Google News MMA discovery | Published: 2026-12-09T01:30:00+00:00
+Source: MMA Mania | Published: 2026-12-09T14:27:43+00:00
 
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOHRaaV9kNmtDR3FWUlhmOEpzMG5ZX3RtUnRjS3VLM0FCX3BBWkowVU9TWllqalpJNVRDRHgyMWs3NDZKOGdMdkpYb01CT0Q0MFBfVFVJbU1mT1djd1BEMnpGem9xOWR4SHhNQzl0LS1vVUJpLVZuUklPMERPSHN5UGZPX2w2NFJkaGo2d19XTlkzT0hMOER5OXNzZkpuQlRaMjA4UllkeklWbTZINWVMWkducWpCWElpaGN5Tmtad1VCdw?oc=5
+https://www.mmamania.com/boxing/490877/fury-vs-joshua-final-press-conference-video-live-stream-updates-boxing
 
-> TUF 28 winner Macy Chiasson indicates MMA retirement: 'Flame is dimming' MMA Junkie
-
-Status: needs verification
-
-## Who dis?! Top-ranked UFC Lightweight contender Arman Tsarukyan shockingly shaves head, transforms into Khamzat Chimaev
-
-Source: MMA Mania | Published: 2026-12-09T01:25:55+00:00
-
-https://www.mmamania.com/ufc-mma-social-media-videos-memes/490821/who-dis-top-ranked-ufc-lightweight-contender-arman-tsarukyan-shockingly-shaves-head-transforms-into-khamzat-chimaev
-
-> Stop the presses. We have significant breaking news in the Ultimate Fighting Championship (UFC) Lightweight division. Top contender Arman Tsarukyan shaved his head. Yes, we’re covering a haircut. It’s Dec. 9, there’s only one UFC event left this year, and content isn’t going to create itself. Let us cook. Tsarukyan revealed his shocking new look […]
+> Former heavyweight boxing champions Tyson Fury and Anthony Joshua are set to collide atop a Netflix- streamed fight card on Fri. night (Dec. 11, 2026) at Principality Stadium in Cardiff, Wales. Both pugilists will be on hand for today’s final press conference, streaming LIVE on the The Ring Magazine YouTube channel (embedded above) at 9: […]
 
 Status: needs verification
 
-## Payback! Eddie Hearn signs Shakur Stevenson after shocking Zuffa Boxing departure
+## Brandon Moreno vs. Charles Johnson: Odds, full fight preview and prediction | UFC 335
 
-Source: MMA Mania | Published: 2026-12-09T00:37:36+00:00
+Source: MMA Mania | Published: 2026-12-09T13:55:00+00:00
 
-https://www.mmamania.com/boxing/490794/payback-eddie-hearn-signs-shakur-stevenson-after-shocking-zuffa-boxing-depature
+https://www.mmamania.com/ufc-events-ppv/490741/brandon-moreno-vs-charles-johnson-odds-full-fight-preview-and-prediction-ufc-335
 
-> Score one for Eddie Hearn. Undefeated four-division world champion Shakur Stevenson has officially signed a multi-fight co-promotional agreement with Matchroom Boxing and his own company, Shakur Stevenson Promotions. Stevenson’s future fights will stream live on DAZN, with his return expected during the first quarter of 2027. Matchroom announced the signing today (Tues., Dec. 8, 2026) […]
-
-Status: needs verification
-
-## Brendan Schaub Certain Ian Machado Garry will be UFC Welterweight Champion One Day - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-09T00:31:37+00:00
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxOUDlBNnRLSm5JcnFtUFFKdVRKYnVqRjRGeWZIYWFrckVISkdBczJoRHJRT3JYYkZhSC1RdDl6M2c3WWZ5MnloX1EzZ1g2dVhWUVBGeHVfTFoycGFnenA3Sk93N2x2MFdhS1lRRlA3ZTA3WUc4aDZhaWRJTlo4ZjRJZXF4VF9DdUQ2aU92UlJlVnNlQ1Rqc2wzRzNVenl5d1JBTkM0NG1sZDZzYTJ3SFdMZDJsV1ZiNXpaeE5XdWIwLWxBckpJb1E?oc=5
-
-> Brendan Schaub Certain Ian Machado Garry will be UFC Welterweight Champion One Day MMA Sucka
+> Ultimate Fighting Championship (UFC) Flyweight veterans Brandon Moreno vs. Charles Johnson will throw down this weekend (Sat., Dec. 12, 2026) inside T-Mobile Arena in Las Vegas, Nevada, for UFC 335. Since losing his Flyweight crown for the second time, Moreno’s career has been plagued by inconsistency. Not only has he evenly split his last six […]
 
 Status: needs verification
 
-## Diego Lopes Reveals Who He Wants to Present Him With BMF Title if He Beats Charles Oliveira at UFC 335 - MMA Sucka
+## Top-Ranked UFC Contender Announces MMA Retirement After 15-Fight UFC Run - Sports Illustrated
 
-Source: Google News MMA discovery | Published: 2026-12-09T00:26:38+00:00
+Source: Google News MMA discovery | Published: 2026-12-09T13:02:20+00:00
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxONXNNaU92V1MyYWdJV0U0ZzI5SzB2TndrazlhTjBFR0p1QXVTTXN2ZDBValRSYUw5Zk5LMFRGaC16MmlabnpzNU1iXzVXdXdvTHJGTjdnakNqMWJqUU0tZFdKb0R1Y3RHa2dWR01OcXpGTUx3Sk1VSThwZC1IakNlaE1IdDQwYnladFJqMlhLbFRXWExIdE1hMXBRVkI3VWVZVElmb3N1MkQySEpBc0dGaS1qZ0NrbFZGQlE?oc=5
+https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEptRktjdkphWWl3RGRETnZjQVlEekN5VzB3UWk2N2FvTk9HSExSLVdTc3d5WnNGREpQTmZaSUgzclBka3RIc2JpMFpNOS01MThJWFlNYkJtalFxOFJOak92OUNFaTlRVEphVDVOc2s1ekZYeThpTzFKaFQzT09OMDBEZkhBUlBNWFpidDV0Tl84MU1iT2pkZ0tyeGR6R0FyYmE5X0pHZW03c2U2WGIw?oc=5
 
-> Diego Lopes Reveals Who He Wants to Present Him With BMF Title if He Beats Charles Oliveira at UFC 335 MMA Sucka
-
-Status: needs verification
-
-## Chris Weidman Heartbroken After Akbar Abdullaev's Knockout Loss - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-09T00:06:48+00:00
-
-https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEgwWnN0cFduMkppaWNfYjRTYWtwMXJ5cXhNZ1QyN3k5VXc4R3RlRlZnUGtvS2Y2eW9ESU1ycFhsVlFUMDREVm9kZ2VRbFY5REMzZ0ltNUhLN2JFYVRieFVoSmJtM0gzcmM0SXBfZjctTm5SUlhoRzZDOTUtXzlkSTJES1B1RnhaTUU1RzZ2V1FmUlU?oc=5
-
-> Chris Weidman Heartbroken After Akbar Abdullaev's Knockout Loss MMA Sucka
+> Top-Ranked UFC Contender Announces MMA Retirement After 15-Fight UFC Run Sports Illustrated
 
 Status: needs verification
 
-## Israel Adesanya continues to tumble outside of the Top 10 in latest UFC rankings update
+## Morning Report | Sean O’Malley picks Diego Lopes to win BMF title: ‘Diego Lopes is STARVING’
 
-Source: MMA Mania | Published: 2026-12-08T23:09:47+00:00
+Source: MMA Fighting | Published: 2026-12-09T13:00:00+00:00
 
-https://www.mmamania.com/ufc-mma-rankings/490798/israel-adesanya-continues-to-tumble-outside-of-the-top-10-in-latest-ufc-rankings-update
+https://www.mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving
 
-> “The Last Stylebender” is out of the Top 10. In the main event of UFC Saudi Arabia, former two-time Ultimate Fighting Championship (UFC) Middleweight champion Israel Adesanya suffered his fifth consecutive loss to short-notice opponent Roman Kopylov via unanimous decision. In the high-stakes co-main event, former Welterweight title challenger Ian Garry cooled the hype on […]
-
-Status: needs verification
-
-## Khamzat Chimaev reveals extent of injuries before fighting Sean Strickland
-
-Source: MMA Fighting | Published: 2026-12-08T23:00:00+00:00
-
-https://www.mmafighting.com/ufc/525099/khamzat-chimaev-reveals-extent-of-injuries-before-fighting-sean-strickland
-
-> Khamzat Chimaev says he was severely compromised heading into his fight with Sean Strickland. In May, Chimaev dropped his middleweight title against Strickland in the main event of UFC 328, falling by split decision. And Chimaev apparently has no one but himself to blame, because he revealed to Magomed Ismailov that he was seriously compromised […]
+> Sean O’Malley believes we’ll hear ‘And new!’ this weekend. On Saturday, Charles Oliveira defends his BMF title against Diego Lopes in the main event of UFC 335. Lopes earned his shot at the title with a thrilling knockout win at UFC White House this summer, but that bout came at 145 pounds. Lopes is moving […]
 
 Status: needs verification
 
-## Sergei Pavlovich Aims To Keep Train Moving On Title Track - UFC.com
+## Diego Lopes Reveals He Would Defend the BMF Title Across Three UFC Weight Classes - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-08T22:48:08+00:00
+Source: Google News MMA discovery | Published: 2026-12-09T11:21:53+00:00
 
-https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1F5Qzd1dU9tRFNSVkxsVHFoTEktMDZ6YVFTOTlSNUtrQnBMUzJoeHdZNVllU1d5Q0NsdnN2dVZWbnBieEtsVXhFSlNFaE1fSXkxc0p1WS1yX2hQSDE2MExlQUN6VHMya2RPWEhUdkF3TGhGMjlxaDNpWVNONkh2aVl6UVdYT3lJbW9TVHBUSlVmZXA2?oc=5
+https://news.google.com/rss/articles/CBMirAFBVV95cUxQaVcySjVNQ0xfZGd4Yl9ZMEhkZ3BrYnJyaHFvR1NyUEhkdHJzM0pKU05ES2s3ZDJPUkJ6bXJJZG9rY3lpTTFNTWYxLWcyalQ5cE5fcjdSdEJxdVZLYzhYVFlwYU9Ya3lCQ0RVSUhnbzZUY1F0c1U5R2hTa1VkMkZxUEwtcXBBY0ZkSXMydk0tMnEzaVoyYmtqYWY5OFFURGJJUFRkQVQ2QWJYQnJk?oc=5
 
-> Sergei Pavlovich Aims To Keep Train Moving On Title Track UFC.com
-
-Status: needs verification
-
-## Dana White thought Israel Adesanya was going to retire after UFC Saudi Arabia loss – ‘Everyone loves him’
-
-Source: MMA Mania | Published: 2026-12-08T22:12:28+00:00
-
-https://www.mmamania.com/latest-news/490791/dana-white-thought-israel-adesanya-was-going-to-retire-after-ufc-saudi-arabia-loss-everyone-loves-him
-
-> The boss was waiting for Israel Adesanya to leave his gloves inside the Octagon. The former two-time Ultimate Fighting Championship (UFC) Middleweight champion suffered his fifth consecutive loss at UFC Saudi Arabia last weekend (Sat., Dec. 5, 2026), dropping a unanimous decision to late-notice replacement Roman Kopylov inside The Venue in Riyadh. Kopylov accepted the […]
+> Diego Lopes Reveals He Would Defend the BMF Title Across Three UFC Weight Classes MMA Sucka
 
 Status: needs verification
 
-## Dana White thought Israel Adesanya was going to retire after UFC Saudi Arabia loss - ‘Everyone loves him’ - MMA Mania
+## Charles Oliveira Has No Problem With UFC Taking Away His BMF Title - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-08T22:12:28+00:00
+Source: Google News MMA discovery | Published: 2026-12-09T11:16:56+00:00
 
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZzR5LTlieWxCNTBHTXZIRzhEUzhNMndhdlE3UU0wQTJneHRYLXg5d0pTd0FHd3VrMXVVTm1mWi1xMFltdTBmeE9RdnVLVkkyQlJhQThHQUhtUGR0Rl8xNWpoWU90c1d0R2JfdWNUVEtadkl5RmlaOHVEVl9MeHdiRTR3ZWNLLXU4NmZkVTQ1WVh5NVZzZ1pKeHllSEo0RjU5cl9RSHJGbHl5YVg3TkNJMlVCQWthM0k0VXQ2ODJrMWRFUm9rMkNYeHBNR3NfTjhGTUZKb2h3TVBlZHNiUGc?oc=5
+https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTQyc3hqdnVoUUxjYmw3T2x0VDZuRjVnZnpMSzlvSnVyZ0loSkVKZVpBWW1nVVZNV0VnQzRzTmNhWkZ3dU0xZHREcnFmUzROZDQ5ZHo3Q0UyRkZRVXdVM0IzdGV0b2JsLXdYLS05ZncxNnNkTkFsRnJGcXEyMmhQZk5LWE5UemZ5VDd3SHctTkVXRFdBVnVWZw?oc=5
 
-> Dana White thought Israel Adesanya was going to retire after UFC Saudi Arabia loss - ‘Everyone loves him’ MMA Mania
-
-Status: needs verification
-
-## Glover Teixeira’s New Book Details His Journey to UFC Stardom - BVM Sports
-
-Source: Google News MMA discovery | Published: 2026-12-08T22:12:20+00:00
-
-https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJaU3o4SU1GMmE4aDhxSndaWklBZDBhb3d3ajQ3WWN1QmhRdkZWLWxNTDBHMDJjV0FhZ2ZvUVNDaG1CcHg1NU13Y0RFVGpkWlJQNzdqcGV0Um1iVXVIVTk4N3Fxdml3UUcydTNYNXBWQjVmX0c0RE5UTEdjbHhKcHBIc2JpSFAwNUVsVnlLN3NySGZyeXJza0R3?oc=5
-
-> Glover Teixeira’s New Book Details His Journey to UFC Stardom BVM Sports
+> Charles Oliveira Has No Problem With UFC Taking Away His BMF Title MMA Sucka
 
 Status: needs verification
 
-## King Green vs. Jared Gordon 2: Odds, full fight preview and prediction | UFC 335
+## UFC Books Their Former Security Employee for Debut After Winning at Dana White’s Contender Series - شبكة تواصل الإخبارية
 
-Source: MMA Mania | Published: 2026-12-08T21:45:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-09T09:52:32+00:00
 
-https://www.mmamania.com/ufc-events-ppv/490625/king-green-vs-jared-gordon-2-odds-full-fight-preview-and-prediction-ufc-335
+https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUUnRIeUFlWEd2RVF5WlJYeE1oLXFoa1pObzhOTHFGVXFyVHVnQXl4Vlcway1OVDBDZXBwMlJ1bGhDMTRzVzFsYm1qeXlqUDU2R2Nv?oc=5
 
-> Ultimate Fighting Championship (UFC) Lightweight strikers King Green vs. Jared Gordon will rematch this weekend (Sat., Dec. 12, 2026) inside T-Mobile Arena in Las Vegas, Nevada, for UFC 335. It’s been three years since the first collision of these two Lightweight veterans — back when King was still Bobby — and for those who don’t […]
-
-Status: needs verification
-
-## Dana White surprised Israel Adesanya didn't retire after UFC Saudi Arabia - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-08T21:20:00+00:00
-
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVTgydzdkQVBReU5zYnp4SjVLamFRbU5aanFYUDRFNzJxYk1PLVhkT2lNNHVFWkdvall1a2E1MDR0SHZmZ2pYUnVBblJrMGU5bExxR3owZTV1UGplSTI3RDhhQm1WSll3aFhiVTVnaHlueENsa1Faalh0eFdSWktkZzlwNVZ4a0lZZkZCcmV5YXBfTG9pekNQWjhCSDgyaVZXUEl6ckxpZDRPYVZpaVJoS3FFdnJ1RE5VRHo3aFhrWjZaS05hYzRsUkVDczRBNTRVY1E?oc=5
-
-> Dana White surprised Israel Adesanya didn't retire after UFC Saudi Arabia MMA Junkie
+> UFC Books Their Former Security Employee for Debut After Winning at Dana White’s Contender Series شبكة تواصل الإخبارية
 
 Status: needs verification
 
-## Joe Rogan set to call final UFC event of 2026 with UFC 335 broadcast team set
+## MMA: UFC Freedom 250 – Weigh-Ins - Awful Announcing
 
-Source: MMA Fighting | Published: 2026-12-08T20:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-09T09:44:05+00:00
 
-https://www.mmafighting.com/ufc/525118/joe-rogan-set-to-call-final-ufc-event-of-2026-with-ufc-335-broadcast-team-set
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzh1d0VfMjZoTWR2TWdxYTRENDRNYUtuYWJkTnZtem4xd0ppTXpaNi1jendabHpEV3RhQWlYTUtzMlZQOHN4Nkx5TWdvek53Q3dUWEJXZF9ERFFoRzRVdEUzdFhuUEdTWlY0a0t6OWdhSzV1aVBlcm0yQWs4REZyblBmX3RfWUwxRlFYQnhBT29qM2M0UFpWQ0RoMmFkdzBrU2VnTVo4QUhrQkhuamw4aUFWXzhTVlplXzVrVjFJNTVqWFVBVmMtbk84TzVBb1NUWExSYg?oc=5
 
-> Joe Rogan will call the final fights of 2026 with the podcaster and comedian as part of the commentary team for UFC 335 in Las Vegas on Saturday at the T-Mobile Arena. On Tuesday, UFC officials confirmed broadcast plans to MMA Fighting with Rogan providing color commentary alongside UFC Hall of Famer Daniel Cormier and […]
-
-Status: needs verification
-
-## Alex Pereira '100% certain' UFC 335 win will earn him a title shot - Sherdog
-
-Source: Google News MMA discovery | Published: 2026-12-08T19:57:34+00:00
-
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUpZMTVtVFYxeXdBeVdBTUZIVlUxV0hBUmMxRnJiUTFYNTFISmFEcllBN2Q1NUZkT1ZXU3N2ZkFnMmhaejRKREd0QkNPbTZ1bjQ4cG82cDR2ZEpzOEw4VGNMSzRtQVo4dlhWMHR6eGprc0JBekVjWmNsLUo1N21mcll3VWNVcXpRSW8waVV5bWcyR0stbU1oSHZlWGZJTU16MHYtSnZ5OTRyZ9IBrwFBVV95cUxPWkFqY0JVY3B5d3lEY2dGWjcxS0pyOHJwTUR5bGVnYTU0S3JSMXBILVJseWxtcXpya1BRUzZEbVpDSlplb1lNMkI0R3lLbTNUbkFmbmRzOVY1RTJ3eDd0UXpqblFDRE5MV0lJSnNJQ3VhaHlGeDN3LTZFMHNvZkpXZTVrR0M4MFlLTHIyWDFOWnpTcHlFbldacFRuOW1LQjIyR2JMb1ZTejV1UlNZUFFj?oc=5
-
-> Alex Pereira '100% certain' UFC 335 win will earn him a title shot Sherdog
+> MMA: UFC Freedom 250 – Weigh-Ins Awful Announcing
 
 Status: needs verification
 
-## Alex Pereira '100% certain' UFC 335 win will earn him a title shot - Yahoo Sports
+## Khamzat details extensive injuries prior to Sean Strickland loss: ‘I couldn’t use my legs’
 
-Source: Google News MMA discovery | Published: 2026-12-08T19:53:00+00:00
+Source: MMA Mania | Published: 2026-12-09T08:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2pQcHE2MkgxcHI5MFU0ZWJ4aGllVmwxN1E3akpkQnhjR0dSYVZ5cUlJc1hLbUNyZEFCWGNMSkFFOHU3QmdqLWtGLUNwa28wMFNPTWhxRzkzODJheHNIYzdTWVZOUWJSbi1rSktsZWtvSmpXeVlpc2dHZ0p2UHhIenpXeTVsWmha?oc=5
+https://www.mmamania.com/latest-news/490833/khamzat-details-extensive-injuries-prior-to-sean-strickland-loss-i-couldnt-use-my-legs
 
-> Alex Pereira '100% certain' UFC 335 win will earn him a title shot Yahoo Sports
-
-Status: needs verification
-
-## TKO, Florida announce partnership to bring WrestleMania, Royal Rumble and UFC events to state through 2031 - Florida’s Voice
-
-Source: Google News MMA discovery | Published: 2026-12-08T19:31:00+00:00
-
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS01GWlVISmVLbWpXcmhjbEVTUnd3U1JmUHJWTGJGM2VsUjd0WTIxcFNodjdDYUk1SGI4NUo4YUtocm1Idzc0dXZXd04tOENtbHdEVkk1aHZGV21ublBBdmtUUTRvUWlzS3pFVzBCSXp0MzVoSWtkV3MyV1IwMHFoeko4bEo5dGtqRWtFWFpKeTkyX3k1dVRxSUZQV2Q1Unl2dzcweDFUeFdvS1ZYclVBR0czTWZ1Vm1LSTl2VHBkS0FYLUl0bDJQcQ?oc=5
-
-> TKO, Florida announce partnership to bring WrestleMania, Royal Rumble and UFC events to state through 2031 Florida’s Voice
+> Khamzat Chimaev trains hard. The former champion is known for destroying his opposition in the gym, and for a while, he found that exact same success in the Octagon without issue. It’s now been more than six years since Khamzat first burst onto the scene, however, and much has changed. Since catching a severe case […]
 
 Status: needs verification
 
-## Jake Paul vs. Cedric Doumbe full fight card announced
+## Charles Oliveira Is Defending A Belt At UFC 335 That Isn't A World Title, Against A Man Making His Lightweight Debut - Yahoo Sports
 
-Source: MMA Fighting | Published: 2026-12-08T18:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-09T03:32:00+00:00
 
-https://www.mmafighting.com/boxing/525090/jake-paul-vs-cedric-doumbe-full-fight-card-announced
+https://news.google.com/rss/articles/CBMikgFBVV95cUxOcVczWkJBX1FzUHk5SjFLY3dwVXpQRXF4eEdWd2x0TlRFX0VfZU13a2VkTTFOOExYLVhHdE55Q2FLd2toblc1VHA1UmRJSTlId25aMm4wZk8yb1lRd1l4U3ZncHBDTmN0M055aU9GN0hsS1prR29MU282WHl2YlNCME5NZUpGVEswOTFXRVo0OElQZw?oc=5
 
-> The Jake Paul vs. Cedric Doumbe undercard has plenty of gold up for grabs. In an announcement Tuesday, MVP has added four more world titles to make six gold belts on the line for the 14-fight card on Dec. 24 at the Coca-Cola Arena in Dubai. The event airs on pay-per-view on Prime Video and […]
-
-Status: needs verification
-
-## Recently-Retired UFC Veteran to Serve as Desk Analyst for Year-Ending UFC 335 Card - Sports Illustrated
-
-Source: Google News MMA discovery | Published: 2026-12-08T16:31:46+00:00
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHMzZkpGMXJzaTRyNlA3VHZVa05rQWozS2pfbC16QXQxMWVBZlZ3SHo4Y29ZRDVLSUxvRmFqYW9NSHptb0NBNzN2bEJfMzJGbGo3Z0hhZjU2QjI1RXYyazJLM3JJZHpva0VSZ2NHaVZmQzNVVjJaWjZtaGphVnZtSjRzYVNCS2E1dVNYSWJJVkoxSHZEMURyTVRCb3VzQkRfdWp2bkRwUQ?oc=5
-
-> Recently-Retired UFC Veteran to Serve as Desk Analyst for Year-Ending UFC 335 Card Sports Illustrated
-
-Status: needs verification
-
-## Khamzat Chimaev Books Unexpected Wrestling Match Against Former UFC Star Michael 'Venom' Page - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-08T16:05:45+00:00
-
-https://news.google.com/rss/articles/CBMimwFBVV95cUxOOW5nRFdON0M1bEZlYTdESER6LWlWczdSUHllS1lKYVlRU29NZTFtTW5uaHRRdWZRU21tejdlUnJuVjVnYWk0WXd6QW41OXNWNEFUYmRiMHJ6aUttODJNMUx5Uk5rRmszRUZZcXQ4M29VeTRQaG5OVW80WlVCUHM5d1pSSVZxRzZHQ1pZb3FqNFVRd25kSVVkZmtuOA?oc=5
-
-> Khamzat Chimaev Books Unexpected Wrestling Match Against Former UFC Star Michael 'Venom' Page Yahoo Sports
-
-Status: needs verification
-
-## Ian Machado Garry hopes UFC Saudi Arabia knockout win impressed Dana White, but ‘he controls the narrative’
-
-Source: MMA Fighting | Published: 2026-12-08T16:00:00+00:00
-
-https://www.mmafighting.com/ufc/525020/ian-machado-garry-hopes-ufc-saudi-arabia-knockout-win-impressed-dana-white-but-he-controls-the-narrative
-
-> Ian Machado Garry made his own statement at UFC Saudi Arabia after recently being criticized by Dana White. The UFC CEO had harsh words for Garry following the Irishman’s title fight loss to Islam Makhachev at UFC 330, criticizing him for not showing a “killer instinct,” and Garry has now responded with emphatic knockout victory […]
-
-Status: needs verification
-
-## Ian Machado Garry hopes UFC Saudi Arabia knockout win impressed Dana White, but ‘he controls the narrative’ - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-08T16:00:00+00:00
-
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGt6Y2MyYmFqSTBJLUVzdDFINU9HSVA5M0JEYzdXTEw5VnJDbS04N2Z1ZUJ0a20yal9jbGYyZlFiNFlhN1RlamVGSFF2a28zbTZBdGVYd3I1MlBUOURuLXFPZFp2QmZRZFJyVkRKS0owOUtIa0tRNTBvNUppelJEN2pqcnVHUExpczBZa1dlYVNwY0c1bVJ5cG90SlpiLXVqeXZTaXdJXzZTRldadTBBbjR6ZUFJT0FsZTI3NzRGTmYtV1g2MWZFWEwzcmxCYW9rcXJGUllSdHRRT2c?oc=5
-
-> Ian Machado Garry hopes UFC Saudi Arabia knockout win impressed Dana White, but ‘he controls the narrative’ MMA Fighting
+> Charles Oliveira Is Defending A Belt At UFC 335 That Isn't A World Title, Against A Man Making His Lightweight Debut Yahoo Sports
 
 Status: needs verification
