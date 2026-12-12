@@ -1,345 +1,295 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-12T05:57:08.310003+00:00
+Checked: 2026-12-12T22:26:11.360874+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC 335 Results: Oliveira vs. Lopes - MMA Fighting
+## UFC 335: Charles Oliveira Vs. Diego Lopes – Prelim Results And Highlights - LowKickMMA.com
 
-Source: Google News MMA discovery | Published: 2026-12-12T05:00:30+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T22:03:54+00:00
 
-https://news.google.com/rss/articles/CBMifEFVX3lxTFBWY2c3TzdxNzZEY3RxVHpzUG9rbmZKUS00aTA4cWVKdXFKeGJGSzVPNzdQQlg4dmtITkxpRGxfa1FPWV9rSVZoVF9vUW9oeFB2d2FvNHBpWFhYendMTmlfM3dJeFZiU3owRWFnbFlVcjNQRXpua2lPQXZwY08?oc=5
+https://news.google.com/rss/articles/CBMibkFVX3lxTE1NUFNTRk5lSlhZanpua18xOVdWbVdvVXpTOC1Ra2dEMDU2cXB2MGhya1loTTRjNVhzUWpHVlgyOTlQRHo1WUVmTk1VSDlvQXF6VUxtWlFuSi1fN2JTYkVOd0szZ04tOVU5WEoySC1R?oc=5
 
-> UFC 335 Results: Oliveira vs. Lopes MMA Fighting
-
-Status: needs verification
-
-## UFC 335 Results: Oliveira vs. Lopes
-
-Source: MMA Fighting | Published: 2026-12-12T05:00:00+00:00
-
-https://www.mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes
-
-> MMA Fighting has UFC 335 results for the Oliveira vs. Lopes fight card, live blogs for the entire main card, from T-Mobile Arena in Las Vegas on Saturday night. In the main event, BMF champion Charles Oliveira puts his belt on the line against Diego Lopes in a lightweight contest. Oliveira and Lopes have both […]
+> UFC 335: Charles Oliveira Vs. Diego Lopes – Prelim Results And Highlights LowKickMMA.com
 
 Status: needs verification
 
-## Final Results & Scorecards | Fury vs Joshua - UFC.com
+## UFC 335 streaming results: Live Oliveira vs. Lopes-led updates, video highlights
 
-Source: Google News MMA discovery | Published: 2026-12-12T04:19:27+00:00
+Source: MMA Mania | Published: 2026-12-12T22:00:00+00:00
 
-https://news.google.com/rss/articles/CBMicEFVX3lxTE1BWDV3NExKclIyY2JqQVdxQTBZbF9hd010TUY0dkY2NWM3bFZUcjBBZkoyRlp5X1RERENneHVnM1lBdVNmRzdhWG04cmxtTHRJeDlDQjZEYmVIQ1kxRFBieXZQLWVTZl9lUFBTUmgzdVo?oc=5
+https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/490816/ufc-335-streaming-results-live-oliveira-vs-lopes-led-updates-video-highlights
 
-> Final Results & Scorecards | Fury vs Joshua UFC.com
-
-Status: needs verification
-
-## ‘$200 million hugging contest’: Pros condemn Anthony Joshua’s decision over Tyson Fury
-
-Source: MMA Fighting | Published: 2026-12-12T03:36:24+00:00
-
-https://www.mmafighting.com/boxing/525887/200-million-hugging-contest-pros-react-to-anthony-joshua-decision-over-tyson-fury
-
-> Anthony Joshua and Tyson Fury finally get into the ring together, and a lot of fans feel that it wasn’t worth the wait. For over a decade, Fury and Joshua circled each other as potential opponents. Both were British heavyweight boxing champions, and perfect foils to one another, but somehow the bout never materialized. That […]
+> NEW YORK, NEW YORK - NOVEMBER 13: (L-R) Charles Oliveira of Brazil and Diego Lopes of Brazil face offf during the UFC 335 & UFC 336 Press Conference at Infosys Theater at Madison Square Garden on November 13, 2026 in New York City. (Photo by Cooper Neill/Zuffa LLC) Charles Oliveira vs. Diego Lopes: Odds, full fight preview and prediction | UFC 335 UFC 335 start time, full fight card details | Oliveira vs. Lopes Last time at 155? Charles Oliveira endures yet another disturbing weight cut ahead of UFC 335 main event | Video LIVE! Watch UFC 335 ceremonial weigh ins video stream | Oliveira vs. Lopes UFC 335 early weigh ins video results, LIVE stream updates | Oliveira vs. Lopes UFC 335 predictions, preview, and analysis Ethyn Ewing rejects brainless brawls ahead of UFC 335 — ‘Where is the skill set?’ Alex Pereira all but confirms another Heavyweight title shot with a win at UFC 335 — ‘It’s written’ UFC 335’s Charles Oliveira tells BMF purists to unwad their panties: ‘The BMF is a complete 
 
 Status: needs verification
 
-## UFC 335 Staff Picks: BMF Title at Stake Saturday Night - MMA Sucka
+## Prelim Results | UFC 335: Oliveira vs Lopes - UFC.com
 
-Source: Google News MMA discovery | Published: 2026-12-12T03:07:36+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T21:56:15+00:00
 
-https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzgyY3UzTTNJeVZEVU1SVWtZRjNaYmJFZVJkNC1zcms2MTYwWGlQSHZHMEd5dm52RkFQU3BJWG9sR3JiLWxESFU5b1g2VFFuZFlBWnpKN1ZkR1AteXJDc2FyNWk1cnVWOTc0bEJXYlBWazNtQTVBWmRCeXl5MTVNU3h5a0ZHdkRydlE?oc=5
+https://news.google.com/rss/articles/CBMic0FVX3lxTE1QNVQtNnNtNHB2Mi04aUFEMENaTkU3WmtJQjdvVDBYT0pINmNLdzRQdWVOajNxZG01TEFXb3paNE5tZFgxS1I5dU5SWTEyQURzaTRBMlhpdnNFZzBZYVFtdlZaZWdVSDdhOEpJS2Zac0tIZVk?oc=5
 
-> UFC 335 Staff Picks: BMF Title at Stake Saturday Night MMA Sucka
-
-Status: needs verification
-
-## Former Ultimate Fighting Championship (UFC) athletes and a coach were charged with allegedly participating in match-fixing schemes to benefit sports bettors, according to an announcement on Dec. 11, 2026. Link to the full story in comment section. - Facebook
-
-Source: Google News MMA discovery | Published: 2026-12-12T03:01:01+00:00
-
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWjEtbUxfM0pSdWpuODNsaE5nUWFCME1NUDRnNGVDVWlaU0dQM1ZXZVhxeE1qVllMRjIyVnBuUHlCNDdyaWFhd1lTY0dqd2EtdnEzMFZHZDlSa210eUVGcTZaR3UyYk9wc21EZ21Ld29LRzFBY3RFMnFLSDJFRHI0cEpSRDdIS05saVpZa3d2UlF0bzBSX2lyUklzc2d0bzF4RVVNQ2Fhek5oakxsLUpvOUpzV3dWYjdLN095X3dIZDBpUERxbzVYam92MUpxMEN5NzlPSXAxZDZQbF8wNWhR?oc=5
-
-> Former Ultimate Fighting Championship (UFC) athletes and a coach were charged with allegedly participating in match-fixing schemes to benefit sports bettors, according to an announcement on Dec. 11, 2026. Link to the full story in comment section. Facebook
+> Prelim Results | UFC 335: Oliveira vs Lopes UFC.com
 
 Status: needs verification
 
-## Tyson Fury vs. Anthony Joshua live streaming results, Netflix video highlights
+## UFC 335: Oliveira vs. Lopes live results - Yahoo Sports
 
-Source: MMA Mania | Published: 2026-12-12T02:59:27+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T21:45:21+00:00
 
-https://www.mmamania.com/boxing/490746/tyson-fury-vs-anthony-joshua-live-netflix-streaming-results-video-highlights
+https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTE2VEZYS01iVlFNemwybWcxYkw5d3JhUHdZbWlUclI2Vk1JVUp3NHQ3cldDeU01OGIyZ0RsS3o1d0ZaODJUd2kyR0VsNDNlM3hrMHFqUzJjOXJZQmlqZHVGYmsyYW1DY1ljd3AtWDllSm9nNXlPZzRxUTBWWHpwV09leFI?oc=5
 
-> Tyson Fury vs. Anthony Joshua will finally collide in a highly-anticipated title fight later TONIGHT (Fri., Dec. 11, 2026) for WBA’s Super Heavyweight strap inside Principality Stadium in Cardiff, Wales, streaming LIVE on Netflix. It’s a fight years in the making. And while many may say it’s a few years too late, we will take […]
-
-Status: needs verification
-
-## Greatest dud ever? Anthony Joshua outlasts sluggish Tyson Fury in Netflix snoozer as British crowd boos | Highlights
-
-Source: MMA Mania | Published: 2026-12-12T02:58:55+00:00
-
-https://www.mmamania.com/boxing/491323/watch-video-highlights-results-boxing-fury-joshua-netflix-wales
-
-> The greatest heavyweight fight in British boxing history was supposed to happen earlier tonight (Fri., Dec. 11, 2026) LIVE on Netflix from Principality Stadium in Cardiff, Wales, as former world champions Tyson Fury and Anthony Joshua finally met inside of the ring. Instead, fight fans got 12 rounds of exhausting heavyweight action that led to […]
+> UFC 335: Oliveira vs. Lopes live results Yahoo Sports
 
 Status: needs verification
 
-## UFC 335 full card final faceoffs: BMF title, Pereira vs. Pavlovich, King Green more - MMA Junkie
+## UFC 335 live results, highlights, play-by-play | Oliveira vs. Lopes
 
-Source: Google News MMA discovery | Published: 2026-12-12T01:49:10+00:00
+Source: MMA Mania | Published: 2026-12-12T21:20:00+00:00
 
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemZJYUxYenRHLWloSWpTREdFSGlnU3JvSFp4MWEtWFY4UDR2MC1CLXpPNUhCWHkyM0NHUFktMnBhLW1JSTAzYndfa1ZZQjE0VUVPRmdGZE5Ndk05N3NjQ21rTzhiSTRFTmtxZEVTZGhsWWJqLWE5dmNzaE4yMzZHdkUtTWREMGJ1NUl1d0EyR20yRXBtLUtUZmpvREFONWNnZXRaRjZvSTgtSHNlaVVMSVZyc2NBWkdtVzBTbHBRQXZURFBhb1NJT2JDRWR1U1c2T1dpWElmOGlVYTg4NTZVazVEZnhQTmc?oc=5
+https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes
 
-> UFC 335 full card final faceoffs: BMF title, Pereira vs. Pavlovich, King Green more MMA Junkie
-
-Status: needs verification
-
-## UFC 335 video: Charles Oliveira vs. Diego Lopes final faceoff for BMF title clash - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-12T01:48:00+00:00
-
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVl9SWnFmYnVsTTRHSjZmU01odXZPWmFKSTFoRUFSWVNXZTN1SjBsRERaa3hxRWJxQUQwd1A4LWNObjA4cC15MHZSWW9LVlQxTGJfa3JhV3h4anA1cEhXOHA5MDg5dHJiNkdTRGlaLWRKNGJvX1RFUWZHZmpacDZyVkhuSUhGdHBWMTlhZ2RfTjZxcWlTcUVPbGMwS1pDZWxCdzJyQ2hRSHcwTE1uYlhkb2t5ZWpnMk90NWdrYVBkRUltMW9tcFRQSF9sYmh6WW44UVBDMkV0elU?oc=5
-
-> UFC 335 video: Charles Oliveira vs. Diego Lopes final faceoff for BMF title clash MMA Junkie
+> Ultimate Fighting Championship (UFC) is live TONIGHT (Sat., Dec. 12, 2026) with UFC 335, taking place inside T-Mobile Arena in Las Vegas, Nevada, streaming exclusively live on Paramount+. The “BMF” is on the line tonight in this, UFC’s final event of 2026. It will be Charles Oliveira vs. Diego Lopes fighting it out for that […]
 
 Status: needs verification
 
-## Video: UFC 335 full card final faceoffs with BMF title, Pereira vs. Pavlovich, more - MMA Junkie
+## UFC 335 live results, highlights, play-by-play | Oliveira vs. Lopes - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2026-12-12T01:46:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T21:20:00+00:00
 
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXdiYy11MFVXOHZNYzRwM3ZjYjl2LVdWVVRJRWVETWNjUGl3LS1DWWdGeGpoUDdJX2p4ZFp2U2kyRG1PVWRBcmJZeTZHcUVEanJOa0NaV19uNUpvWjczVWtvVWVhUFhCbjEyeks0UU80NldXMjZDSXZnTFVCMmFDT0VfTHAxbG5vWldXVkJ6LVBMSlpTOTVtQi1BZkwzb2Z6TXE3ajJWUTY5ZWRJRVFnVzJOYjl4WnJPTkVYdjdnSHlCUVBON0YxNG00cjl1UllpLVdz?oc=5
+https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVQ3Q1F6NlRhbUpQLUJqZllaUjJUUTh0bDB4QzVVVklfT2ZoLS10ZDdwWHBYYVZub0FqdUVmMm5lYlhsaFhEUWw5SGFTakd1cFNVN3MtUjFTMmV1QTFKa0xHbmpqdWZGbGhVdUlUM0VWYlNZalVLSTNxOEFDLXFQZlQ4bVV1UW8xS3M3ZA?oc=5
 
-> Video: UFC 335 full card final faceoffs with BMF title, Pereira vs. Pavlovich, more MMA Junkie
-
-Status: needs verification
-
-## Highlights! Martin Bakole sparks completely washed Deontay Wilder with vicious faceplant knockout | Fury vs. Joshua
-
-Source: MMA Mania | Published: 2026-12-12T01:36:36+00:00
-
-https://www.mmamania.com/boxing/491216/watch-video-highlights-results-boxing-fury-joshua-netflix-wales-wilder-bakole-knockout
-
-> Heavyweight knockout artist Deontay Wilder returned to the boxing ring earlier tonight (Fri., Dec. 11, 2026) at “Fury vs. Joshua” LIVE on Netflix from Principality Stadium in Cardiff, Wales, only to get viciously finished by a Martin Bakole third-round knockout. Wilder, who came into Friday night looking to prove he’s still a threat at 41 […]
+> UFC 335 live results, highlights, play-by-play | Oliveira vs. Lopes Yahoo Sports
 
 Status: needs verification
 
-## Video: Martin Bakole demolishes Deontay Wilder with brutal 3rd round knockout in Fury vs. Joshua co-main event
+## UFC 335 live results, highlights, play-by-play | Oliveira vs. Lopes - MMA Mania
 
-Source: MMA Fighting | Published: 2026-12-12T01:24:15+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T21:20:00+00:00
 
-https://www.mmafighting.com/boxing/525753/video-martin-bakole-demolishes-deontay-wilder-with-brutal-3rd-round-knockout-in-fury-vs-joshua-co-main-event
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2hBZk1jdlFDdk10NXBIc3VBaU5TbHBaQ015QmtOMFFtV1hzWGdZeVdlLWw3TF9LNTVkX2hpcmlfcHp1X2hlN3Jsb19OTDRnQTNtTGxmczZLWmt5NTVtYnViZVViNDQyZmxjS01SVktndExSWjd0VjZISTEtYUNZZU9KZWI3TTk4dDFUQmtBYl9DQzEzTEtOQjROd0JQV29vRkxKYWYyVUdGUQ?oc=5
 
-> Martin Bakole delivered a devastating knockout against Deontay Wilder despite taking the fight on short notice after Jai Opetaia was forced off the card due to injury. From the start of the fight, Bakole was head hunting and looking for the finish as Wilder was constantly on his back foot, trying to find an opening […]
-
-Status: needs verification
-
-## Live Results & Scorecards | Fury vs Joshua - UFC.com
-
-Source: Google News MMA discovery | Published: 2026-12-12T01:16:46+00:00
-
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kY25DZDY5RmpDRzhUa09wNGl6cHJncnVpbGhudUp3aEFvV2kydXNfYkRPb2NGem5DbjNKMVNhdEJkTGk0TVR2STdHV3hTTEdxWmt2WG5WOVpDNTA?oc=5
-
-> Live Results & Scorecards | Fury vs Joshua UFC.com
+> UFC 335 live results, highlights, play-by-play | Oliveira vs. Lopes MMA Mania
 
 Status: needs verification
 
-## UFC 335 ‘Oliveira vs. Lopes’ play-by-play, results & round scoring - Sherdog
+## UFC 335 live updates: Oliveira-Lopes BMF results, round-by-round coverage - MMA Junkie
 
-Source: Google News MMA discovery | Published: 2026-12-12T00:00:10+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T21:01:00+00:00
 
-https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFpkU3hQMEY2T2h1SFd2V2RTeWs1S3NfdVRFSDlyMl9DMFJSeDctT09wUm1RbGtMQW9kTzZHX29pSTFpSVR5Rkw1ZmJDbThlTWdRUWtQT25HOHFFaU1pX0dHM1JmbnhlekxMWVpxcEZteU1ObnlCUTl4OTlBTmtxQk1xMnVmTG42dzQyd2RuS1FiTjZUb3E4M2VmWm5ZUkdO?oc=5
+https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1UxMFVsQ1BIS0NidlhQc2xMLUFOR1VzWDJWVG53U2pJNmp4N3RSMWNQV3VzUkhXOTFNVVdYcGpSS3VzMDF3aXl6NWhFOUY5UUFyRFlJa0RaNndqQ3RfaWxfWmtyaUZfWVA5ano4QjRXUnVsQ3oybnUzaW9hX1N4YmJ5V0lMMDlrQjlUaWJqQmljSW1SV1p6WHFvRkJoSDl6cFVZWVNQeEtOaVVFLUwxX3JjZi1iVjFQa0J6TU1nRWFidFJZVHRfRGNMbW91ZnZWXy1aaUJieFloWTJ2bHdRdWlOVGwxQ0paRC1FYk1jYzhOS3c?oc=5
 
-> UFC 335 ‘Oliveira vs. Lopes’ play-by-play, results & round scoring Sherdog
-
-Status: needs verification
-
-## LIVE! Watch UFC 335 ceremonial weigh ins video stream | Oliveira vs. Lopes
-
-Source: MMA Mania | Published: 2026-12-12T00:00:00+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491326/live-watch-ufc-335-ceremonial-weigh-ins-video-stream-oliveira-vs-lopes-bmf-pereira
-
-> The final UFC event of the year goes down tomorrow night (Sat., Dec. 12, 2026) as UFC 335 unfolds LIVE on Paramount+ from inside T-Mobile Arena in Las Vegas, Nevada. It will be headlined by a lightweight scrap between BMF champion Charles Oliveira and two-time UFC featherweight title challenger Diego Lopes. In addition to the […]
+> UFC 335 live updates: Oliveira-Lopes BMF results, round-by-round coverage MMA Junkie
 
 Status: needs verification
 
-## UFC 335: Oliveira vs. Lopes Preview Show: Who ends 2026 as BMF Champion?
+## UFC 335 full card predictions and expert picks for Charles Oliveira vs. Diego Lopes BMF title fight tonight - CBS Sports
 
-Source: MMA Fighting | Published: 2026-12-11T23:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T21:00:00+00:00
 
-https://www.mmafighting.com/ufc/525724/ufc-335-oliveira-vs-lopes-preview-show-who-ends-2026-as-bmf-champion
+https://news.google.com/rss/articles/CBMifkFVX3lxTE1aQzQ2dldiX2FqRmZjQlNZNDlzVVlybTVkVEI0NFJWS1psUUFDTC1HNG5nNEhOX2dxS2RhOGhRcDI3TldBWk43MzlMMVFzOExDby1uN0dXVTVTWTFBZmU3TGU2bHpjSXQxSzdzRjAtUnlaaW9ZR3Y3SWYtSUJuZw?oc=5
 
-> The final UFC event of the year is here. On Saturday, the UFC ends 2026 in style when UFC 335 goes down in Las Vegas, headlined by a BMF title fight between Charles Oliveira and Diego Lopes. For Oliveira, it’s a chance to defend his title and make a case for another lightweight title shot. […]
-
-Status: needs verification
-
-## Tyson Fury vs. Anthony Joshua streaming results: Live Netflix fight updates, video highlights
-
-Source: MMA Mania | Published: 2026-12-11T23:00:00+00:00
-
-https://www.mmamania.com/boxing/491286/tyson-fury-vs-anthony-joshua-streaming-results-live-netflix-fight-updates-video-highlights
-
-> NEWPORT, WALES - DECEMBER 09: Tyson Fury looks on as Anthony Joshua reacts after facing off after the press conference at the ICC Wales on December 09, 2026 in Newport, Wales ahead of their highly anticipated Heavyweight fight between Tyson Fury and Anthony Joshua, streaming live on Netflix on Friday, December 11. (Photo by Richard Pelham/Getty Images for Netflix) Wait, what?! Anthony Joshua gets absolutely hosed on official Tyson Fury scorecard with inexplicable 114-114 ruling | Pic Greatest dud ever? Anthony Joshua outlasts sluggish Tyson Fury in Netflix snoozer as British crowd boos | Highlights Highlights! Martin Bakole sparks completely washed Deontay Wilder with vicious faceplant knockout | Fury vs. Joshua Watch Fury vs. Joshua free live stream, Netflix ‘Prelims’ fights online Tyson Fury vs. Anthony Joshua: Odds, full fight preview and prediction Eddie Hearn boasts he ‘destroyed’ Dana White on Piers Morgan: ‘What do you want me to do? Play nice?’ Tyson Fury vs. Anthony Joshua sta
+> UFC 335 full card predictions and expert picks for Charles Oliveira vs. Diego Lopes BMF title fight tonight CBS Sports
 
 Status: needs verification
 
-## UFC 335: Oliveira vs. Lopes Preview Show: Who ends 2026 as BMF Champion? - Yahoo Sports
+## Arman Tsarukyan thought his UFC career was over after late withdrawal against Islam Makhachev - CBS Sports
 
-Source: Google News MMA discovery | Published: 2026-12-11T23:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T19:38:04+00:00
 
-https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHlXTE1tajhlNXhDc0xlVkhQYkV1VE85OFg3MlRZQ1drTlBRVGNQQ1RkaGI5MkdJQnhhUTBHajFNbmcwS2NCUnU0VDlPeVFJa2swald6Q1V1aERtTDM1RmxVWHNzUjVCa2RUMFVqT0NoSlVyX1JLUG5sdzNwQ3FwNVJzeWI?oc=5
+https://news.google.com/rss/articles/CBMipgFBVV95cUxOVVlKT2tLLU1XWnpnYTFabWpPWTAydTZGWUFHeXp1eHp3SW93a052ckJvcW9KVWc3eEJjTUU2eWtXNEhpMW9lQnJuMVZqREVYd1JDZFdiWjIxOTdzX05NZ1lacmxneHJwWE5ueTRmejhMUURKeWJGTVdXNDluS2VkMnVTYXp3YmZUeTlwLXBoYm9UM1BCQkUwOXlHS2Njb3JIbmtmdzBn?oc=5
 
-> UFC 335: Oliveira vs. Lopes Preview Show: Who ends 2026 as BMF Champion? Yahoo Sports
-
-Status: needs verification
-
-## Here’s MMAmania.com’s UFC 335 betting odds ‘Weekend Lock’ … what’s yours?
-
-Source: MMA Mania | Published: 2026-12-11T22:20:00+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491135/heres-mmamania-coms-ufc-335-betting-odds-weekend-lock-whats-yours
-
-> UFC 335 is less than 24 hours away … It all goes down this weekend (Sat., Dec. 12, 2026) inside T-Mobile Arena in Las Vegas, Nevada. In the main event, former Ultimate Fighting Championship (UFC) Lightweight champion Charles Oliveira defends the “BMF” title against all-action Diego Lopes in what should be a fun fight to […]
+> Arman Tsarukyan thought his UFC career was over after late withdrawal against Islam Makhachev CBS Sports
 
 Status: needs verification
 
-## GLORY’s Antonio Plazibat likes Alex Pereira’s chances against Sergei Pavlovich, eyes boxing match with Rico Verhoeven
+## Arman Tsarukyan Reveals His $300 Million UFC Retirement Plan - MMA Sucka
 
-Source: MMA Fighting | Published: 2026-12-11T21:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T19:22:38+00:00
 
-https://www.mmafighting.com/ufc/524987/glorys-antonio-plazibat-likes-alex-pereiras-chances-against-sergei-pavlovich-eyes-boxing-match-with-rico-verhoeven
+https://news.google.com/rss/articles/CBMie0FVX3lxTE1kekxfTGltRFZFN3RnM19OaGV0MjZtNFY5WGFhdUY0blhnT2Myc3h2aVlucGFsSXJaXy16QU94cVdLcFhDSzVxRjBTYUdoWWNPWVloTWZWSmhfS2FBRm1lQ1hiT1ZoSHFweWVESWhnQlFCN3dITFJXdGdIYw?oc=5
 
-> Alex Pereira called on GLORY heavyweight contender Antonio Plazibat to be part of his camp for Sergei Pavlovich at UFC 335, and the Croatian knockout artist feels his fellow kickboxer is set for success in a third weight class. Plazibat and Pereira have big matches booked for Dec. 12, with “Poatan” taking on the Russian […]
-
-Status: needs verification
-
-## Main Card Results | UFC 335: Oliveira vs Lopes - UFC.com
-
-Source: Google News MMA discovery | Published: 2026-12-11T20:44:10+00:00
-
-https://news.google.com/rss/articles/CBMiakFVX3lxTE4ydmE4cXlKWE9DTC1QNW1fRlA1OXcxRHNPRFkxMTV6NEh2ZEUxSWtzTEpCS2UwZTU0ODVUZTU5UGdlSHE2SDZCdW52QWNTWTN4YmloRE9nOW81NGluOFZKN3hLbFpsVmp6U0E?oc=5
-
-> Main Card Results | UFC 335: Oliveira vs Lopes UFC.com
+> Arman Tsarukyan Reveals His $300 Million UFC Retirement Plan MMA Sucka
 
 Status: needs verification
 
-## Caio Borralho, Gregory Rodrigues agree to middleweight clash at UFC 337
+## UFC 335 live results: Oliveira vs. Lopes updates, round-by-round scoring for tonight's BMF fights - Yahoo Sports
 
-Source: MMA Fighting | Published: 2026-12-11T20:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T19:15:00+00:00
 
-https://www.mmafighting.com/ufc/525684/caio-borralho-gregory-rodrigues-agree-to-middleweight-clash-at-ufc-337
+https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcVh1bW9MUEZsV0RINFpIaFc1d2Judk9IVEp5SnNXVF9FYmlFbl8tS3pfTmJWQmJ3WjU5R2dhT0ZyY2JUM0NxdzBxTy1LLUE4ZnNjUlo1UG1PLVdmdER5bDI5NjVRM0NpZGg2VlkwbUpQa1NYWERmTGxDS0ZzZnItWDU4WXM3eVd5eHpmZkNJeXJpWTRiU3RKWUhPSnVzYkJzcG9ZYTFXcWRSMG1RNTZsNTNZbEVHNWI2ZExrc1N1THRWYnZoY2h4cmRDeTktSkxTVXV1SkxuSUxrdw?oc=5
 
-> Brazilian middleweight talents Caio Borralho and Gregory Rodrigues will face off at UFC’s upcoming numbered event on Feb. 20, multiple people with knowledge of the situation confirmed the news with MMA Fighting following a report from Laerte Viana. The promotion has yet to officially announce the card and its headlining attraction, but UFC 337 is […]
-
-Status: needs verification
-
-## Max Holloway ready to ‘move on’ from Conor McGregor, targets Justin Gaethje rematch — ‘I want that title back’
-
-Source: MMA Mania | Published: 2026-12-11T19:36:34+00:00
-
-https://www.mmamania.com/ufc-news/491352/max-holloway-ready-move-on-conor-mcgregor-targets-justin-gaethje-rematch-ufc
-
-> Max Holloway’s “ultimate goal” for 2027 is to “be back in a title fight.” That’s not gonna happen if the former featherweight champion spends the first half of the year sitting on his ass, waiting for Conor McGregor to get cleared for his UFC return. Even when he’s healthy and motivated to compete, “Notorious” has […]
+> UFC 335 live results: Oliveira vs. Lopes updates, round-by-round scoring for tonight's BMF fights Yahoo Sports
 
 Status: needs verification
 
-## Max Holloway ready to ‘move on’ from Conor McGregor, targets Justin Gaethje rematch — ‘I want that title back’ - MMA Mania
+## “This Guy Is Faking”: Arman Tsarukyan Claims UFC Doctor Dismissed His Injury Before Islam Makhachev Rematch - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-11T19:36:34+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T19:07:37+00:00
 
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVFAxZFkzLXE3QjF6bTV3ZkR6bjYyclJ4UFc2cFp2Z1EydWNaaVhtOTJyNlJDWk5RRkx6Qk5TWkpaT2VwZ184clNSeDB0Y18zTzE0N0szRUlldkZoZHlhVGN6T1RULVFCLXAtTU4xbFFIX3owTm90QXdtZTA4cF9qc1o1Umc2TlFNZkZhUmFnWUp3WHgyd0t3WWwwU2dtSDI4NnJaRmN2YTkzQ0RZMW5uNmN6ZVJXRllk?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxQQlJXYnRoMkJ5YlFwVG4yTzRWN19HZXc2Wl9Ld2ZDVVh3VC1WMF81bGhGZHNrRVRrblo3eXQ3UVNfVU1wdU1QRDY3UUVBcjRzejIzNnZsY1VVYVk0NXQtMEplc1pXLVFvOEU5VUYzS1IzeGdmb1RBT2wtbGxMVF9Qc1g1NlpNT0V1MjZaVmR6VnkwVGphaE9YVHBwU0FsaVR0TXVuR0pUdWNLSm56Z01aMVhIbEVhU1BNR3ppUGFkMG5ieWpMZmc?oc=5
 
-> Max Holloway ready to ‘move on’ from Conor McGregor, targets Justin Gaethje rematch — ‘I want that title back’ MMA Mania
-
-Status: needs verification
-
-## UFC 335 weigh-in video: Charles Oliveira, Diego Lopes lock in BMF title bout - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-11T19:17:00+00:00
-
-https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXA3eTluTllsbWtDMTg3N29ONlhFMU9oYXdYV3B1OHRlM0JqNVlsTjRKZzVubkRHU082NFg0R2c0bGl0YjMzR2VoTWZ5T0RRU243QUM3Z1k3b09SZWd6TE9DejFISUFyeXpvbk5lS2NXZlVNNjBQSHNpSFlIcU5wcy1oY1Z4czdsdGxzMmlUN2UzQmlHRHVhLUtscUNHaHRVNE04VHhVQXpyUkd5ZGx4SFp3WTZBcE1DZGlhMFk5Tk1IWWVvanNld2NMSmIzVmh5WjUzbk5DVQ?oc=5
-
-> UFC 335 weigh-in video: Charles Oliveira, Diego Lopes lock in BMF title bout MMA Junkie
+> “This Guy Is Faking”: Arman Tsarukyan Claims UFC Doctor Dismissed His Injury Before Islam Makhachev Rematch MMA Sucka
 
 Status: needs verification
 
-## UFC 335 official weigh-in results: No misses for 2026 finale - MMA Junkie
+## “They Said Mauricio Ruffy”: Arman Tsarukyan Didn’t Care Who Replaced Charles Oliveira After UFC Fight Fell Apart - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-11T19:13:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T19:02:36+00:00
 
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTU2U2kwMVd4SDBYM1JmODYtc0xIMm5hTTByVllPamt6MEUxNlhQTXU1R2JGNEs0bG9CSThXNjYwREc5bDYtaVo0LUU4WWhIdmVKU0ZwTU9lSjhpNmtrSlpjRTkxMUc5dklZQjlkU2kxc2VTRTV3eUpsdFBjajBUejNwSTh3dlV1RmozR3dLcXVVd2YzTTNBZHBUYXh4UVl4S0w4VmJRRkNkMDlpR2xDNGlEWTdXNlBoVnZHLXhVM3pKRmI4cEh6bFBHWXdVVG1tZFE?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxORndfdTR6ak1UX3hKZ0VLanJpLVpBZml4OG5Wb2R4eWpwVXl4SlcyOUZMa3BmYWlBQkM1OGNQbWh2VjN3UXFxWHNtbnh3M1ZRMzZwNjNNdTFvenU5Q3Y0RVZlTjBPS3NKRHFsUDctRHlaY1hwWGVoNjg5Q05RclJKLUlCeTJXemN5MmMxbHY0ZGF4SnExbmtSWF95Q2lpU3h2VEdlY1lTcEFCcC1wdDRidzdVNnExam1ZbmM0Zkp3TkgyV0tLSEE?oc=5
 
-> UFC 335 official weigh-in results: No misses for 2026 finale MMA Junkie
-
-Status: needs verification
-
-## UFC 335 weigh-in results: UFC fighter accepts huge punishment to make catchweight bout happen - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-11T19:03:11+00:00
-
-https://news.google.com/rss/articles/CBMiywFBVV95cUxPYTliSlJZa2hSdXpRcG16YUNUUl9Lb0VKeURjTG5CWExuUUg3QU5ySzZQVDBlSmtVLUp2S1lDdTF6MW8xVzFmMVlsUWROQ3l1UG9rcXF4bTZia3RDRDdWdUVwZ2kwSWhScFd3YllrWVZ6YVBILWhieUtZeVYwVFROLUYwdVZjcTJsY3hnblJhdkE1YXpEazNmVUVzNmw4R2U3eXY3blVQTGNhdGpZaVBNbHIxMjJBYTN0Y2NpaTNKWkc5V2hpZTVpaGxxWQ?oc=5
-
-> UFC 335 weigh-in results: UFC fighter accepts huge punishment to make catchweight bout happen MMA Fighting
+> “They Said Mauricio Ruffy”: Arman Tsarukyan Didn’t Care Who Replaced Charles Oliveira After UFC Fight Fell Apart MMA Sucka
 
 Status: needs verification
 
-## UFC 335 weigh-in results: 'BMF' title set; 1 fighter fined 40% of purse - Sherdog
+## UFC 337 locked in? Middleweight champion Sean Strickland announces he’s back in camp: ‘Time to cut 40 pounds’
 
-Source: Google News MMA discovery | Published: 2026-12-11T18:49:09+00:00
+Source: MMA Mania | Published: 2026-12-12T19:00:00+00:00
 
-https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2Q2ZC1EWU9NSnBvNXFlMXJYRzhzNGlDZ2t1c2loLUdwUUZ1c0pTVU5DV3ViSkxrNzY4OWdTOEFwRjhJQmxSVzVkQ29wWFN4OUtud2t5Q3dhR0tNZkU2MnJEZkN0dTNYckNtTnYxS1NGc3FlOFMtWVlMbEhMS3ZBMlM4WktvYmFYR1FSeV91TkM0RkQ4cVJHSHFCcTFWUFd1N3BCUGJXakJGbkZF0gGyAUFVX3lxTE1KY0VRS3hRcFFiUXlYUFJDOFpXV2E4cGhJTk1JdlFmQWw2azBvVjYzZVU3MDMwQ21SQUptdnRGZVNpbzNxVVNGNlZKNGJpM2lkNEJJb1JkQkV2STBmSWlmWmkyV3R0QzlmbXNYNGNObUZvREhhUGR5ZmpzbnlTVnRRVmdRSTdLaEt5ZEtLc1BkU2NGcDVjSG1jZTFmR21aUHAtN1dGWjlUZGt2NzJ4Q3kyOHc?oc=5
+https://www.mmamania.com/latest-news/491820/ufc-337-locked-in-middleweight-champion-sean-strickland-announces-hes-back-in-camp-time-to-cut-40-pounds
 
-> UFC 335 weigh-in results: 'BMF' title set; 1 fighter fined 40% of purse Sherdog
-
-Status: needs verification
-
-## Official Weigh-In Results | UFC 335: Oliveira vs Lopes - UFC.com
-
-Source: Google News MMA discovery | Published: 2026-12-11T17:09:19+00:00
-
-https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFVUVjdqM1VDWGtyS2pOaFBfeTJqYjdzUjVyZC02dE5XS0pLQ3ZyMDRsbUd3MkkzNUJNYjFjZEJsejBMbkpibkhPb2dSaVZkYUl1MVJiUjZtRXA4NTUydVloMF8xenZSVTVYTlljX0dQT0VZbzhDeUxYVExFaGxQOG1B?oc=5
-
-> Official Weigh-In Results | UFC 335: Oliveira vs Lopes UFC.com
+> Nothing is official at this time, but it appears Sean Strickland is gearing up for his next trip to the Octagon. Earlier this month, UFC CEO Dana White accidentally leaked a matchboard for UFC 337 this coming February that showed Strickland atop the card in a middleweight title fight against No. 1 contender Nassourdine Imavov. […]
 
 Status: needs verification
 
-## LIVE! UFC 335 Early Weigh Ins Results! - Yahoo Sports
+## UFC 335 Results & Highlights - UFC.com
 
-Source: Google News MMA discovery | Published: 2026-12-11T16:55:40+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T18:32:50+00:00
 
-https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkRiTWNUZjY5LUZrQjZfWGs0VDRBaGVmQXJrTmpfTmZSbUUteFV6MDRmdnV2VHlwMVUwU1RFNWdFNDIzWERtX01pRlJqUFpBR2pKUzNzWkdNUUNtcDdkdW5Eak9nTTNReFNxdUZWSVhLTE1odzBWSi0xYlUyOFdtb3ZNOA?oc=5
+https://news.google.com/rss/articles/CBMib0FVX3lxTE9rYWJsS0o1X1VDV1pSek5PMWl2VmsxNEo5YzJhU2t0MUFWRkRlSTFzSUJrUFVTMG9rZ1ZzUnBlamE4dUVPSVU5LThMd3lWcVlHcDBQRHFBbHBtcGtNRUxvM2Jsa0FWVGxxdWpmT1o1cw?oc=5
 
-> LIVE! UFC 335 Early Weigh Ins Results! Yahoo Sports
-
-Status: needs verification
-
-## UFC 335 DFS Breakdown: Model, Preview, Picks for the BMF Title Fight, More Saturday Fights - FantasyLabs
-
-Source: Google News MMA discovery | Published: 2026-12-11T16:53:21+00:00
-
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxNby1hYlJ0d3VhY3lVYXFucWNyaHlBam1WLTE4ODlsN2ZkSHk5QkR2ekxCck16VVVGQ3czMnJDSllQNjhyYUx1c1gtQ0pselhJdjl6dlVLUW5zYmtqOWNXNUI5b29qc1NNaVpaMFkwaGkwNjhfTVVicmpINThaLWlRakVSTmVoNVAtZm9UelhLdTdIV1lqdVZQTWhIa09tR1k3UEh3QVVGQjNteEhWN3NheXpCRk10UkdMbzkyMWNhVXh2QQ?oc=5
-
-> UFC 335 DFS Breakdown: Model, Preview, Picks for the BMF Title Fight, More Saturday Fights FantasyLabs
+> UFC 335 Results & Highlights UFC.com
 
 Status: needs verification
 
-## Suspended UFC coach, 2 fighters charged in alleged scheme of match fixing - Global News
+## UFC vet wants Dan Hooker to test Diego Lopes for BMF title - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-11T15:55:55+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T18:27:39+00:00
 
-https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnRnVGVDWTViTWdfc0hsY21BSC1ReTRsa2NYOFJKTGppRWMxd1F0MW9xcmZHZGtqQkJ0d2ItZHliVVBaYUtxR2VHN05xaE1fTkVmd1pVWVFXa240SGc3ZHdOZXA3R3g5TjJSd1R5S0JJdHAxcXVSNWh3M2JKaTVxcF9peUoxa2FmdTZFSThzLUNoak1lQlpBREUwNGZPMnZTelhr?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxOb280N0d5TTN0UUNqSkdNOUJiM1p1VTJTQ2tuSzByS3Z6MXlESnNyUEZTczVmM21COG5McDlmcGVRQmFLbWt2Wm5nbG5ocGJmMzZvUHliejN0aU1MaUhmeGZmYVVYdDAyZ0xjNDl5ejlRbFNUbGxRNEhaVVl6cXVoQXBKOGNVdzBwNlZtc1d1S2lXZERtUmc?oc=5
 
-> Suspended UFC coach, 2 fighters charged in alleged scheme of match fixing Global News
+> UFC vet wants Dan Hooker to test Diego Lopes for BMF title MMA Sucka
 
 Status: needs verification
 
-## Morning Report: Dricus du Plessis reveals he turned down UFC light heavyweight title shot - MMA Fighting
+## Arman Tsarukyan Reveals Injury Behind His UFC 311 Withdrawal - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-11T13:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-12T18:12:44+00:00
 
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnFiWjR0QnhKUDRCZ3FmRENFa0JzMkZyQkNzR05TaFVmeTRLSXJZdW9FSlRhR1doX0lKaGJ0MUhUcEsyVnhJQXcyTlVwQ211TWVPSEFYQnVDNmYxbXF5V1Z4czI3WG5YNEZFbDc3elRfR0VhbjVNa3l5MmJQWV84bGlOdUgtM3pnQmtKblpfVG1vVmlRWFR1WmZfaFVOT1RQSFNHZkJDU0RqVTJmQnAzMzVMSEdYTnIzaXdxd1o5bmc?oc=5
+https://news.google.com/rss/articles/CBMitwFBVV95cUxQVlA3VFpsaVcxVFdvTWtVZ1RPZ1V2U0IzeGF2MFdzWDN4bFNLUURReXVXQmNmNTdReFRZbjRBanI4d0lNWS1YbzJfandGX2xEcjNMcGV5RU5Ga2pvd01jWmZWUEp1dVJ6UFVZX2VKY3BQTWdheDEtT3NmY3lTOU90eW55cWI3bE1KMUgzODU1MnREck0xOXE0bGJpZXU3eXB3UTRfUEhBR2ItSm9WMHF6Y0RpekNCUE0?oc=5
 
-> Morning Report: Dricus du Plessis reveals he turned down UFC light heavyweight title shot MMA Fighting
+> Arman Tsarukyan Reveals Injury Behind His UFC 311 Withdrawal MMA Sucka
+
+Status: needs verification
+
+## Jorge Masvidal defends Charles Oliveira’s style in ‘BMF’ title fight against Max Holloway
+
+Source: MMA Fighting | Published: 2026-12-12T18:00:00+00:00
+
+https://www.mmafighting.com/ufc/525748/jorge-masvidal-defends-charles-oliveiras-style-in-bmf-title-fight-against-max-holloway
+
+> Charles Oliveira is about to defend the “BMF” title for the first time at UFC 335 but he faced a massive amount of criticism for the way he won the belt with a grappling heavy style to defeat Max Holloway. But as he prepares to face Diego Lopes on Saturday, the first ever “BMF” champion […]
+
+Status: needs verification
+
+## UFC 335: Free Live Stream Results & Highlights for Charles Oliveira vs. Diego Lopes - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-12T17:30:01+00:00
+
+https://news.google.com/rss/articles/CBMigwFBVV95cUxNdzc4MVFQeG9GX3hpSVdzbUpCQnpzX3JvOURxUEpoV2UzLWtvTEJPUE9TWlJLMmlzOFotX2c0YUxqYVhyNjJReDEzRnBEN2RNcFhFYjhrY05HNFR2OEU4LVlfTW9XWUtLTGNpakZzSkxFVzVaTGUtOGt5enVJVmJLMDdYQQ?oc=5
+
+> UFC 335: Free Live Stream Results & Highlights for Charles Oliveira vs. Diego Lopes Yahoo Sports
+
+Status: needs verification
+
+## Charles Oliveira vs. Diego Lopes: Odds, full fight preview and prediction | UFC 335
+
+Source: MMA Mania | Published: 2026-12-12T17:12:00+00:00
+
+https://www.mmamania.com/ufc-events-ppv/491387/charles-oliveira-vs-diego-lopes-odds-full-fight-preview-and-prediction-ufc-335
+
+> Ultimate Fighting Championship (UFC) Lightweight standouts Charles Oliveira vs. Diego Lopes will clash TONIGHT (Sat., Dec. 12, 2026) inside T-Mobile Arena in Las Vegas, Nevada, for UFC 335. Ignore the BMF silliness for a moment (seriously, okay?) — this is an awesome fight regardless of any gimmicks or trinkets. Oliveira is a legend of the […]
+
+Status: needs verification
+
+## UFC 335: Charles Oliveira vs. Diego Lopes LIVE stream watch party
+
+Source: MMA Fighting | Published: 2026-12-12T17:00:00+00:00
+
+https://www.mmafighting.com/ufc/525031/ufc-335-charles-oliveira-vs-diego-lopes-live-stream-watch-party
+
+> MMA Fighting has a live stream watch party for UFC 335, the promotion’s final event of 2026 this Saturday at T-Mobile Arena in Las Vegas. In the main event, Charles Oliveira puts the BMF title on the line against Diego Lopes — who makes the move up to lightweight after a long run at featherweight. […]
+
+Status: needs verification
+
+## UFC 335 start time, full fight card details | Oliveira vs. Lopes
+
+Source: MMA Mania | Published: 2026-12-12T15:29:00+00:00
+
+https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/490542/ufc-335-start-time-full-fight-card-details-oliveira-vs-lopes
+
+> Ultimate Fighting Championship (UFC) is back in Las Vegas, Nevada, to close out 2026 with a banger as UFC 335 goes down inside T-Mobile Arena featuring a “BMF” title fight between Charles Oliveira vs. Diego Lopes, streaming only on Paramount+. In the co-main event of the evening, former Light Heavyweight and Middleweight champion, Alex Pereira, […]
+
+Status: needs verification
+
+## UFC fans make their UFC 335 BMF title prediction - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-12T15:22:33+00:00
+
+https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXRIRnFFWWFZbGdqX0xTV0FLSWFpUkdLVXlrOE5WalV6NU1UZFFjRUMtNVNhT3pHZGNkSE1UTnpGRWpFclNxdjFZYTdxejVHejZuSTV5dDlBakFyMTBhbWRMU1JHMEF0dUVKRzhEZnZjUWpHc3cxZWhkWFRIeDd2Rg?oc=5
+
+> UFC fans make their UFC 335 BMF title prediction Yahoo Sports
+
+Status: needs verification
+
+## Arman Tsarukyan thought UFC was ‘going to cut me’ after pulling out of Islam Makhachev title fight
+
+Source: MMA Fighting | Published: 2026-12-12T15:00:00+00:00
+
+https://www.mmafighting.com/ufc/525733/arman-tsarukyan-thought-ufc-was-going-to-cut-me-after-pulling-out-of-islam-makhachev-title-fight
+
+> Arman Tsaryukan is confident the UFC has big plans for him, but he didn’t always feel like he had the strongest job security. Back in January 2025, Tsarukyan was a day away from stepping into the octagon to fight Islam Makhachev in the main event of UFC 311 for the lightweight title. Makhachev had previously […]
+
+Status: needs verification
+
+## Last time at 155? Charles Oliveira endures yet another disturbing weight cut ahead of UFC 335 main event | Video
+
+Source: MMA Mania | Published: 2026-12-12T15:00:00+00:00
+
+https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491479/last-time-at-155-charles-oliveira-endures-yet-another-disturbing-weight-cut-ahead-of-ufc-335-main-event-video
+
+> Charles Oliveira will be back in action to defend his BMF title against Diego Lopes later this evening (Sat., Dec. 12, 2026) at UFC 335 LIVE on Paramount+ from inside T-Mobile Arena in Las Vegas, Nevada, but “Do Bronx” had to suffer through yet another grueling weigh cut to get here. Fans have grown accustomed […]
+
+Status: needs verification
+
+## Arman Tsarukyan thought UFC was ‘going to cut me’ after pulling out of Islam Makhachev title fight - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-12T15:00:00+00:00
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYTBhcUhSbGVSZmlFcTEyOVNVc29QU2lCR056clh3N290ZmJuU05rZ2s0cUlXbDVwVHFqdjNOald1SU9BNnVwVEpLMmJPQ1FnYWtkVG9wcHUxMURyMnJFbjJ4Y3RkM1ZqZ3ViWGs5djczeWJRbTZYbk9JX1F4eGdjYmJCNnhpTlZTdXBzQ0FwSEgxeDllREVZalJxd3VXYVI5dnNQQTd3M1Nic2lMOHpDU1d5MGV6OUZUVE5CdkVrOEJSUHl0SmFjSWpJTHBtbGlv?oc=5
+
+> Arman Tsarukyan thought UFC was ‘going to cut me’ after pulling out of Islam Makhachev title fight MMA Fighting
+
+Status: needs verification
+
+## Eddie Hearn rips Dana White’s early Fury vs. Joshua exit: ‘The arrogance is unbelievable’
+
+Source: MMA Fighting | Published: 2026-12-12T14:00:00+00:00
+
+https://www.mmafighting.com/boxing/525920/eddie-hearn-rips-dana-whites-early-fury-vs-joshua-exit-the-arrogance-is-unbelievable
+
+> Eddie Hearn got the last word in his Dana White feud Friday night. After Anthony Joshua won a majority decision against Tyson Fury to win the WBA super heavyweight title, Hearn offered his opinion on White’s early exit from his front row seats at the Principality Stadium in Cardiff, Wales. “I think the jet had […]
+
+Status: needs verification
+
+## Arman Tsarukyan shows Joe Rogan footage of life-changing back surgery: ‘I wake up and don’t feel pain’
+
+Source: MMA Mania | Published: 2026-12-12T08:00:00+00:00
+
+https://www.mmamania.com/latest-news/491767/arman-tsarukyan-shows-joe-rogan-footage-of-life-changing-back-surgery-i-wake-up-and-dont-feel-pain
+
+> Top-ranked UFC Lightweight contender Arman Tsarukyan just went under the knife. On December 1, 2026, Tsarukyan underwent a procedure on his back, which has been a chronic issue for the wrestler. In fact, back issues flared up during his weight cut for his Islam Makhachev rematch, derailing his would-be title shot and permanently affecting the […]
 
 Status: needs verification
