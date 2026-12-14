@@ -1,445 +1,365 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-13T10:03:04.043625+00:00
+Checked: 2026-12-14T01:59:39.974215+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Was Charles’ Oliveira’s head in the game at UFC 335?
+## Jiri Prochazka Has 2-Word Message for Alex Pereira After UFC 335 Knockout - MMA Sucka
 
-Source: MMA Mania | Published: 2026-12-13T08:07:58+00:00
+Source: Google News MMA discovery | Published: 2026-12-14T01:57:53+00:00
 
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492288/was-charles-oliveiras-head-in-the-game-at-ufc-335
+https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkY1a3lNWHpiclZiald4ZzdFalZaWEJrcTIzYU94WlFNdHhHTDR2LU9BdTdKMnZuTFRWQ2l0Z0Z6eG94bXBSZG5neWJRbUJ4NjViZTdzTGpNWnlpeGFpNzhfS1N2QklXSUtzRGFtWXlDMU9uYmJQYnhZTW5uT0pJZjRvTEVDSUxTM2J0cGFNTFIwZ0dCQ0dER2t3NGJ5UmR0aUE?oc=5
 
-> If you thought Charles Oliveira looked a bit off on his way to the cage for his UFC 335 BMF title fight against Diego Lopes, you aren’t alone. UFC CEO Dana White was right there with you. “I thought it was a little weird when Oliveira was walking out,” White said at the UFC 335 […]
-
-Status: needs verification
-
-## UFC 335 results: Sooo … About last night | Oliveira vs. Lopes
-
-Source: MMA Mania | Published: 2026-12-13T08:00:00+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491979/ufc-335-results-sooo-about-last-night-oliveira-vs-lopes
-
-> Last night (Sat., Dec. 12, 2026), Ultimate Fighting Championship (UFC) ventured forth to T-Mobile Arena in Las Vegas, Nevada, for UFC 335. The promotion’s final event of 2026 wasn’t the best numbered event of the year but still carried a certain intrigue. Even without a UFC title, Alex Pereira remains “Poatan,” one of the sport’s […]
+> Jiri Prochazka Has 2-Word Message for Alex Pereira After UFC 335 Knockout MMA Sucka
 
 Status: needs verification
 
-## Alex Pereira showcases his knockout power once again at UFC 335 - Yahoo Sports
+## Ciryl Gane to become first active UFC champion to compete in RAF - ESPN
 
-Source: Google News MMA discovery | Published: 2026-12-13T07:55:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-14T01:52:21+00:00
 
-https://news.google.com/rss/articles/CBMirgFBVV95cUxPRXhvejFWYmRNR1NSU09HQVJDUW1hdkxNREFYb2V4N296WWEtSzZHdjJMSWZHeWgwSS1hOGhuZ2k2c0w4TFFyTl9qempVQWlodkxMcFdvMU9QZlprNGN1OG9hS3hMdWM1ZVpnMEFnUDBfcmFUQmlfZ09lUU1fZ1BMcU1rcUdob1BrTlZZMFd2a2g1UFVNVXRlYTdZY3Q2YVphM1dkYklzdnJseVJxUFE?oc=5
+https://news.google.com/rss/articles/CBMinAFBVV95cUxPV014eHBQMnZMLThGbGlqTEVFQjhwcFh1NWd1NklITlY4RmZscjhXYThHZ1h5dDE5TS1wdENMWlJtWngwM3d4LXcwLVpIS0N2M3lMUTdwX0FEUDlVY2xtUnptMHBWZzVrMHg5ajhlOWg3cTYwMjUwWktyeE00Q203dlVqUG5teUdmTHh1eVd4ZmtYQTIzTDFqb1E4RnE?oc=5
 
-> Alex Pereira showcases his knockout power once again at UFC 335 Yahoo Sports
-
-Status: needs verification
-
-## UFC 335 results: Diego Lopes violently knocks out Charles Oliveira quickly to win BMF title - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-13T07:32:00+00:00
-
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa1p5dEdnYlVKRExMSUlkYWJSSGF5UkFLQ2hhSUF2NTNQMjY1VDBfNkhxSUM0cGtGdGlXdGtqUlJ2bEF0WTJKVUdXcE9pamdtb1RzUFNnMUNJSl8wX0hUa1gxRUNMc1hJMDVkd01zZFh0MUg5N3ZobWJyVUtZSnpHQkhQejF2aklUcFRPb3ZtNmpZNTl3WkdDa3Nsbzl3ejlmazZHU01uTGk1NWFVcFpqX0ZvcEdDbTUyWGhxcmtEN3JJWXVPYzFNM0ZranprRGZT?oc=5
-
-> UFC 335 results: Diego Lopes violently knocks out Charles Oliveira quickly to win BMF title MMA Junkie
+> Ciryl Gane to become first active UFC champion to compete in RAF ESPN
 
 Status: needs verification
 
-## 'Ilia next': Fighters react to Diego Lopes' UFC 335 BMF title KO of Charles Oliveira - MMA Junkie
+## Sean Strickland to Defend Middleweight Title Against Nassourdine Imavov at UFC 337 - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-13T07:32:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-14T01:17:55+00:00
 
-https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV1VDdEh2ZHpPaWczTzhRb04xNlRDOGNleE5BTjNOUnNOejhfaVAwOFVQejRTbnZhM0ZiTTVsMG9qYXd5WHFPSGJ2dkJicGZMdzZFb3lCV3ZpRk9OU0pBdlVRdGlHZHYwVmF5ams3QlJnXzN5YWQxcG5xdzFaSnZMVFhVZ21hSzB4b3ZvRjFxbzVwTG9vWm1BVVRYN1hRVWx2Z2k5MGxNT0M5UVp0MXB0ZHZNTGRyc2FlYWhCcW5LaWdFWW4xeXJOc0UwSm13ck1rdUtoVEZiOE1NM2trN1JLUkg3NA?oc=5
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkdqZzFyNHloS3p0Yk5rc1FJT3BZSXdPUmJMSEZCcFBVVXR5eENnZmlpZEl5YW1HUVZ2Nl92WmR2c3NHVXRCMGt5T09oNzViRXhvay1SRU9nRXJpYXZSaXMwWi1TUV9SZTVoUVV6cURNWnhMZXBxaWFYRVpHOXpuYkRZWXZmcGZ3b3AxN3BQdXh1WVJyMFM3dFdXQl9RNk9VSEEzM1dBc3UybERmS1E?oc=5
 
-> 'Ilia next': Fighters react to Diego Lopes' UFC 335 BMF title KO of Charles Oliveira MMA Junkie
-
-Status: needs verification
-
-## UFC 335 post-fight show: Reaction to Alex Pereira, Diego Lopes’ eye-opening knockouts
-
-Source: MMA Fighting | Published: 2026-12-13T07:21:34+00:00
-
-https://www.mmafighting.com/ufc/526307/ufc-335-post-fight-show-reaction-to-alex-pereira-diego-lopes-eye-opening-knockouts
-
-> The UFC’s 2026 ended on a high note with two of the most brutal knockouts of the year taking place in the final bouts of the year at UFC 335. Diego Lopes captured the BMF title with a 58-second destruction of Charles Oliveira, while Alex Pereira silenced the doubters with a brutal stoppage of Sergei […]
+> Sean Strickland to Defend Middleweight Title Against Nassourdine Imavov at UFC 337 MMA Sucka
 
 Status: needs verification
 
-## Diego Lopes welcomes all comers for BMF title after UFC 335 win - Yahoo Sports
+## UFC 336 main card announced
 
-Source: Google News MMA discovery | Published: 2026-12-13T07:10:00+00:00
+Source: MMA Fighting | Published: 2026-12-14T01:00:00+00:00
 
-https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzI1dHF0cmdtTTZzbVBZTFcxRHJSaUR2WXJYem1wUmJFTGliNjNRV0FRQ1NCTy1ZRVdTT3loZ1laQ1pLYzdHRjh0NXcxano1ajJJUDdGNXhvUDgyUmNvUi1aU2U5MDVPN2tsUGRwMHhlR3VvUWZYQ21PLXV5NEM5SVJwWWhOS3BCbTQ1NjRrMA?oc=5
+https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced
 
-> Diego Lopes welcomes all comers for BMF title after UFC 335 win Yahoo Sports
-
-Status: needs verification
-
-## UFC 335 takeaways: Lopes claims BMF title, Pereira earns title shot - Sportsnet.ca
-
-Source: Google News MMA discovery | Published: 2026-12-13T06:45:00+00:00
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxQSTBoMEFLa3RnMnB4RlJObU8taW40Z3I2bllBWDdYdFd3bjA4TFdhOVJqM0t0M3pzTkY0UlVWNVI3aXF0RGZTUFhQblc2VlA4RU5EZHBDUEVoMkI2RHJFTHJBOHhCYjV3c2ZhZWpadTdDa3VxaDUwMkI3YVR1TTRhUkNIRlB4Qi1iM1pPendCc1o3MGQ0b2xvUUs2Y2o3QWF3SnBUZUNn?oc=5
-
-> UFC 335 takeaways: Lopes claims BMF title, Pereira earns title shot Sportsnet.ca
+> The UFC 336 main card has some big title fights. In the main event at Scotiabank Arena in Toronto, Ontario, Canada, UFC flyweight champion Joshua Van faces rival Manel Kape in a pivotal showdown. Van has won eight consecutive fights, while Kape has reeled off four straight victories. Carlos Prates and Michael Morales collide in […]
 
 Status: needs verification
 
-## UFC 335 results, highlights: Diego Lopes scores quick knockout of Charles Oliveira to capture BMF title - CBS Sports
+## UFC 336 main card announced - MMA Fighting
 
-Source: Google News MMA discovery | Published: 2026-12-13T06:10:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-14T01:00:00+00:00
 
-https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVV2MHNHdUlHUzlOejFtV0hYa3hUV1F2b2h0M3QxUVY1MFhRaVoyMm05eDdVYUhWVXdrbllKUEN0Sk5SR1N4T3o0bWxWNEIyLVBYUFg3X2tRc0gtNGtlcWoxTEhOeGFQZGhmbHNEdVBwOE85UFJkWW9FUGVBdVIyd0tfbnc5WURMUzV0X21QbXNuSzJqemxzczBHQWxnQVU?oc=5
+https://news.google.com/rss/articles/CBMidEFVX3lxTE5QM0pQNGx0RUc3Y0ZmMmRjaWhoY1NqdC1XY3lHYWQzYnVfeERqUFI2b3RvM010XzZuQi0wc1c5OS1kMnFuVGRIcG9BdkF1Q3R0NDE3bzhlZDZYOFFuVGxxaHU3UjhpTE9iNmM2aTl5Vng1QmNx?oc=5
 
-> UFC 335 results, highlights: Diego Lopes scores quick knockout of Charles Oliveira to capture BMF title CBS Sports
-
-Status: needs verification
-
-## Jorge Masvidal to Come Out of Retirement, Fight Mike Perry at UFC 337 - Bleacher Report
-
-Source: Google News MMA discovery | Published: 2026-12-13T06:06:29+00:00
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWJ4dFg2MzJFM01OQ1pYRHliRFhnNVNMZkJHNEotYmYwQWUxLXlQUm5NVEJGUUxhY29wVG9YRlpLSk9FdENKOVU1V0R1c2t4T1FjWURNV2gwODYzQ1FIUFpGUS1VTTd0a2pNX1RucWlHNmhVWGxwVlFCRmhNN2dUSnpHUEwzblVKQ2g4X21SU21BYnpIQVF5NzZWNEQ4ZXFRSGZ0M3o4SQ?oc=5
-
-> Jorge Masvidal to Come Out of Retirement, Fight Mike Perry at UFC 337 Bleacher Report
+> UFC 336 main card announced MMA Fighting
 
 Status: needs verification
 
-## Josh Hokit reacts to Alex Pereira’s UFC 335 knockout win, calls for BMF title fight
+## Dana White Hints Arman Tsarukyan Is Next in Line for UFC Lightweight Title Shot - MMA Sucka
 
-Source: MMA Fighting | Published: 2026-12-13T06:03:47+00:00
+Source: Google News MMA discovery | Published: 2026-12-14T00:42:16+00:00
 
-https://www.mmafighting.com/ufc/526268/josh-hokit-reacts-to-alex-pereiras-ufc-335-knockout-win-calls-for-bmf-title-fight
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzVlczgyMWQ1VzJRcElKWEdWU0FqSWxrSENManNEOXBLRFhCUWV4b0lYYVhOeXMwQV84NjZMVGIyVkdva3k1TW5GUFNtOGhVSVkxaVZzYjhFODlZeWRpQzFEdlgyUVh3Vk5Jb1BVUHZpNE14X1h5M2YwME1YTHEwQkFUcllPOUotSjJHS1lfVDJVdjY4QXQ0RWhCemo2YkRWYWR0SHVGZlF4UQ?oc=5
 
-> Josh Hokit is loving Alex Pereira at heavyweight, especially if it means he gets to share the octagon with the three-time UFC champion. Pereira proved he’s a legitimate threat to the division with a powerful second-round knockout over Sergei Pavlovich in the UFC 335 co-main event Saturday at T-Mobile Arena in Las Vegas. While Pavlovich […]
-
-Status: needs verification
-
-## Josh Hokit reacts to Alex Pereira’s UFC 335 knockout win, calls for BMF title fight - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-13T06:03:00+00:00
-
-https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUYxLTdWbE5USktOcDR0cUFOdEV6dDZ1cXJlMkFsTEhXMmp2dUpGeU1tRnRLd05vX0RsRW4tTEx0SUpXa3NwVHh4ZjlDeml4RFZnUEFycEJIUFkyTF9CallhYWVrVUo0LUJtZWxIdnZrajloUHpCdWpuSUxULW5kV2FqSTU4WU1FbUZrb2JJNVlkeDB3M2htMmU5OTN6RXFqY25WRVV5MHJtUGxsdTJOSjBFUkstNzZ4SEhXcg?oc=5
-
-> Josh Hokit reacts to Alex Pereira’s UFC 335 knockout win, calls for BMF title fight MMA Fighting
+> Dana White Hints Arman Tsarukyan Is Next in Line for UFC Lightweight Title Shot MMA Sucka
 
 Status: needs verification
 
-## Charles Oliveira, Diego Lopes' Next Best Fights After UFC 335 Results - Bleacher Report
+## Israel Adesanya Wants Title Shot for Alex Pereira after UFC 335 KO Win - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-13T05:44:04+00:00
+Source: Google News MMA discovery | Published: 2026-12-14T00:42:12+00:00
 
-https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWl1WExWWW16cFVHeGx0MUhtWjU4M0c3MTdZak9scGJlanUxZWpjUV9sV3R3c1BkRHpBQ216UXpYN3BRT3BabHdFdzlCUEQtZjdacEJTNXJ3cXFEVGxFOTJFN3J3MERTc1ZOLWg2V210NkJrSmlSeWRNelI3Um5nem9ySGhnZHpwODNOUmpZcVNzT0JHa1hoMFg1cW9LczVIczVaQnVLdDBMTW5KMGI5RHVR?oc=5
+https://news.google.com/rss/articles/CBMingFBVV95cUxPYXh2Tms2dFNsWHlDVEptYkhuRWZPWjgzRkpSeUtKLW1UODA1TTN6dEROUWQ1MGJJNzR5WWNTRjJIS3JGN2Z3dmRIdjZoOTF0TnNUU01vWkJISVlFYlJSYXM5QWpPZDc4UUpEdzhaZllOczNpV3I3aEllN1d6cUc2Q3NBTjU4TlNEUTBNckZqeklUQ0dPOEU3SVhhd1JIZw?oc=5
 
-> Charles Oliveira, Diego Lopes' Next Best Fights After UFC 335 Results Bleacher Report
-
-Status: needs verification
-
-## UFC Makes Major 2027 Announcement - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-13T05:39:00+00:00
-
-https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDNEdGhjVzh5b20tSl9nT1I3aXU0MGNVM0RJcURsckVqcTNGSkpMcjhqaFp6cFljTHdWc3l0LUJRZWdVYzlaMUZEM0k4LW01TEFWVExsLWJnTlFmbEctMFZjTF9EX1Q1SHdTT1hLbzlaRURDVFFPZ1hpTWNnN2dsQU9NbTh5MkxQSDZXTDA5UQ?oc=5
-
-> UFC Makes Major 2027 Announcement Yahoo Sports
+> Israel Adesanya Wants Title Shot for Alex Pereira after UFC 335 KO Win MMA Sucka
 
 Status: needs verification
 
-## Laughing Josh Hokit reacts to Alex Pereira knockout at UFC 335, challenges ‘Poatan’ to ‘BMF’ title fight
+## Alex Pereira Claims UFC Title Shot Is Already Agreed Upon After Brutal Sergei Pavlovich Knockout - MMA Sucka
 
-Source: MMA Mania | Published: 2026-12-13T05:37:12+00:00
+Source: Google News MMA discovery | Published: 2026-12-14T00:42:09+00:00
 
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492198/josh-hokit-reacts-alex-pereira-knockout-ufc-335-challenges-poatan-bmf-title-fight
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXJadlM1bGpjX3VySkhWQWZ5OE1YaHJhaDdla1dOSUpWNVUtUFI3MWY5ZGxiTnhLTUwtVC1MM2hpTDliazlPZ2x6aElfU2VzUk04ODF5LTVObzVfb1U2RlVnb0pEQkRwNU5sWkFYYkR5X0w3SXJDTHd1YUl1OEZ0SmhCaWhOU0IyMDA2WC1RQ0xWQkJfNUhiY1lQLWlrMmtaQ0R3c255by01bEFUa2RnZzBULW5Zc3phYmFjNjk4RTI?oc=5
 
-> Alex Pereira justified his heavyweight ranking by knocking out No. 4-ranked Sergei Pavlovich in the UFC 335 co-main event last Sat. night (Dec. 12, 2026) at T-Mobile Arena in Las Vegas, Nevada. After tenderizing the Russian’s lead leg, “Poatan” uncorked a pair of brain-scrambling punches that left Pavlovich stiff as a board. Watch the video […]
-
-Status: needs verification
-
-## Laughing Josh Hokit reacts to Alex Pereira knockout at UFC 335, challenges ‘Poatan’ to ‘BMF’ title fight - MMA Mania
-
-Source: Google News MMA discovery | Published: 2026-12-13T05:37:00+00:00
-
-https://news.google.com/rss/articles/CBMijAJBVV95cUxQV0FpZjJoUVNuWlZhVmpabGJWOWhfMS14eFh5ZllEY3FPdUNtd1NLZGVkVjcwYnBJUDdDTEZaaFlib2ltTkJkU3ppMzhnQUFibHhXbTFPakVXb0ppcEtDY2VHYTZJVVFJOHJfdmRnX040RVFuNHhyMFM3LTR2QXhzV2htOFVZbE5lV0NvdElubllHV0hPM0FXbUhLX3d5U0RxVF95ei1TUklJUnNfb3pXdlJqVDYyeElPSmxYQVVsSE1ORDB2NGVmSnlTZkFNT0lDMDdlS1V6eno5ZXl0NlZJQ2ZDYzE1TlVONzBrME5VcERzWFdBQmNiTlpDdGtCTC04WWlXWVlJTUNXYUFT?oc=5
-
-> Laughing Josh Hokit reacts to Alex Pereira knockout at UFC 335, challenges ‘Poatan’ to ‘BMF’ title fight MMA Mania
+> Alex Pereira Claims UFC Title Shot Is Already Agreed Upon After Brutal Sergei Pavlovich Knockout MMA Sucka
 
 Status: needs verification
 
-## Laughing Josh Hokit reacts to Alex Pereira knockout at UFC 335, challenges ‘Poatan’ to ‘BMF’ title fight - Yahoo Sports
+## UFC to start main cards an hour earlier in 2027 as Skydance courts more viewers - Awful Announcing
 
-Source: Google News MMA discovery | Published: 2026-12-13T05:37:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T23:08:35+00:00
 
-https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHlrU1hDbDFSSFcwZmR1VzR4dldYS3J5dUt0ZTVkOEUzX0RZZnMwdmY0R2JLcWh6eUJmQnFkWlkxRHEtcE94bUs0aGlVZExCNDYyVUdzMHJvMURSR0x5ZnBPcXFYcDlDY19LVlM2T2NJd0w3c096VXFkSl9DanBUOVhyODJEUVAwc2o4eg?oc=5
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNdGdQRXF2MmRmOWkyRjFuR0tSazA1c3RrX3oxaDFRTXAtWE5fS3BuTy01QmVjNXlmZnZQd0JkcVlqTUZNcWlTZUZ2elNtMW13bWJKdFFKTkR2MHhuR0ZvbHhabi0xQVBKbVloOVA2Z0RHQ3Fma2QtZGZfeEZfel9KVzVRZ0d1VXBXTEVSSjE0OEJ2ZDZpcHhPLWZXaVhNREk?oc=5
 
-> Laughing Josh Hokit reacts to Alex Pereira knockout at UFC 335, challenges ‘Poatan’ to ‘BMF’ title fight Yahoo Sports
-
-Status: needs verification
-
-## Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event - Fox News
-
-Source: Google News MMA discovery | Published: 2026-12-13T05:35:03+00:00
-
-https://news.google.com/rss/articles/CBMivwFBVV95cUxObDd0R0VaMnJyZllFUEpHR3ZCSXppVC1uQU9veUFqREh0SWRGWVkzNUllLVVpNXJQUVl1ZVYzNk9JN0l1VjY0U2Z3b21uNTdZQ0tRaTJmNnZNWGNWdGJxYS1xQ2xkSjVZX1FMeHljS0NRUGtLYzVwQWJrTlNYdEhPb0pwU0Myalk1Tnl6aXpwemd6RklNNGhpX09DT2w2UXBlWkg5Z2xXY3FxSGY0VHFqNHBTcXFvMnNKQ21HMkdtSQ?oc=5
-
-> Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event Fox News
+> UFC to start main cards an hour earlier in 2027 as Skydance courts more viewers Awful Announcing
 
 Status: needs verification
 
-## Diego Lopes Knocks Oliveira Out, Claims BMF Title | UFC 335 - UFC.com
+## UFC announces return to Japan after nearly 10-year absence - MMA Fighting
 
-Source: Google News MMA discovery | Published: 2026-12-13T05:32:23+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T23:00:27+00:00
 
-https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CS1JzYmp2OWtzQXNTT19GOGpVNnA3TXFUMi1VNEVhQWtYVW5tSDNDMGg5bmpSb2pTYmUzS0tZRlU3TFpjWktV?oc=5
+https://news.google.com/rss/articles/CBMingFBVV95cUxNZnhJUmFKSlEtbXhGT3BSaG5yeTI5a3Y3TXVYZzBfdGMwajFGODlENTk1eFN1MHlZMGNHOU1rQ2x0RlpuRjQxbE0zTFNGNHZid1lDbmtsNDEycU8tb1JLcVRkQ0RybTE3VE93TUpVQzBYMjRwS1FsekZ4cFpzYVVnRUZyWjlFWVZBNGY5UXBjQWlvd3VyX3ZiMkdySkN3Zw?oc=5
 
-> Diego Lopes Knocks Oliveira Out, Claims BMF Title | UFC 335 UFC.com
-
-Status: needs verification
-
-## Bonuses! Pereira, Lopes each bank $100K for show-stopping knockout finishes | UFC 335
-
-Source: MMA Mania | Published: 2026-12-13T05:32:22+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491856/bonuses-pereira-lopes-each-bank-100k-for-show-stopping-knockout-finishes-ufc-335-results-paramount-post-fight
-
-> Diego Lopes closed out 2026 in fashion last night (Sat., Dec. 12, 2026) at UFC 335 LIVE on Paramount+ from inside T-Mobile Arena in Las Vegas, Nevada, stunning Charles Oliveira and the thousands of fans in attendance with a menacing 58-second knockout finish in the main event. In the co-headliner, former UFC champion Alex Pereira […]
+> UFC announces return to Japan after nearly 10-year absence MMA Fighting
 
 Status: needs verification
 
-## UFC 335 -- Charles Oliveira vs. Diego Lopes: Results, winners, highlights from fight card in Las Vegas - CBS Sports
+## UFC announces return to Japan after nearly 10-year absence
 
-Source: Google News MMA discovery | Published: 2026-12-13T05:29:00+00:00
+Source: MMA Fighting | Published: 2026-12-13T23:00:00+00:00
 
-https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGRpa2JKT3dLcFZDcHFxZTYwdTA4Z1Rza1JOSW5kQVE4NXJ1WkVqeG1EZkF6THljemV4WmRNZzVVOFlJaXpLUDBITWdwcXlEMXZ2aGgtQVJJWG5TbVVOME02ODVZMUZLclFodWJZVDFhbC1zcm1kUklHNlZHRzBVbTFnc3BUekNYU09QZEZmMEV6ZE5kZjNycnFlckhPTGoy?oc=5
+https://www.mmafighting.com/ufc/526319/ufc-announces-return-to-japan-after-nearly-10-year-absence
 
-> UFC 335 -- Charles Oliveira vs. Diego Lopes: Results, winners, highlights from fight card in Las Vegas CBS Sports
-
-Status: needs verification
-
-## Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 - ESPN
-
-Source: Google News MMA discovery | Published: 2026-12-13T05:24:00+00:00
-
-https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjFjenczNjJQZHUwWXV1eUdpVEV5LTRnaGIyRUtZNkhuU3ZhZTByWXZSVlhRQV9GUnNkdlJaOUczcGFMNXkxb0U0RUYwSElpMUdlbVdKamViT1NleG5wRUs4eEpFdHBCRm53YjBncEVVX2pyMW9yckNpWV9JVFFZbVVuenhDdTFOWTdVMjM5YkpyNE8wYkpRRm1rRzZWUUhV?oc=5
-
-> Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335 ESPN
+> For the first time in nearly a decade, the UFC is heading back to Japan. On Saturday, during UFC 335, the promotion announced it will be returning to Japan on March 28 for a Fight Night event at the IG Arena in Nagoya. The UFC’s return to Japan is not just one event, though. UFC […]
 
 Status: needs verification
 
-## ‘Diego vs. Ilia’: Pros react to Diego Lopes destroying Charles Oliveira to win BMF title at UFC 335
+## UFC 335 results: Matches to make for ‘Oliveira vs. Lopes’ main card winners
 
-Source: MMA Fighting | Published: 2026-12-13T05:17:42+00:00
+Source: MMA Mania | Published: 2026-12-13T23:00:00+00:00
 
-https://www.mmafighting.com/ufc/526218/diego-vs-ilia-pros-react-to-diego-lopes-destroying-charles-oliveira-to-win-bmf-title-at-ufc-335
+https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492375/ufc-335-results-matches-to-make-for-oliveira-vs-lopes-main-card-winners
 
-> Diego Lopes just announced himself as a contender in a new division with an unbelievable UFC 335 main event performance. The longtime featherweight contender moved up to lightweight to challenge BMF champion Charles Oliveira in Saturday’s headliner and he didn’t just defeat the future UFC Hall of Famer, he left Oliveira out cold on the […]
-
-Status: needs verification
-
-## UFC 335: Oliveira vs. Lopes results, analysis - theScore
-
-Source: Google News MMA discovery | Published: 2026-12-13T05:11:49+00:00
-
-https://news.google.com/rss/articles/CBMijAFBVV95cUxPWTIyT0hrUnZaOTlnTVpJbFIwVWFDaEQ3QVA4aXJyOXBiMXFHTlBZSG40bjgxWWtPbm9aQjJtZVFSRU50UE5PVUVTYTMwMkxTRG40UHFPZXE1RFJCTVB4anduZkJzVnB1Xy10Q0otZURoVjg3cUYzUV9DVlNGbW05SFJla0JHS3U2eWF5dg?oc=5
-
-> UFC 335: Oliveira vs. Lopes results, analysis theScore
+> UFC 335 went down last (Sat., Dec. 12, 2026) from inside T-Mobile Arena in Las Vegas, Nevada, which saw Diego Lopes knockout Charles Oliviera in just 58 seconds to become the fifth “BMF” champion for the promotion (highlights here). In the co-main event of the evening, Alex Pereira brutally ended Sergei Pavlovich in round two […]
 
 Status: needs verification
 
-## Diego Lopes demolishes Charles Oliveira in just 58 seconds to win ‘BMF’ title in UFC 335 main event
+## UFC 335 post-event facts: Alex Pereira's enters history books with brutal KO - MMA Junkie
 
-Source: MMA Fighting | Published: 2026-12-13T05:09:38+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T23:00:00+00:00
 
-https://www.mmafighting.com/ufc/526168/diego-lopes-demolishes-charles-oliveira-in-just-58-seconds-to-win-bmf-title-in-ufc-335-main-event
+https://news.google.com/rss/articles/CBMizwFBVV95cUxONWpxUjd0OUhOSzRQWWhWQzAwaG85alphWjRiUktWWTU0al9QbTdyRjFGM29VeFhLVmZmdDlNek4zTFpYOTVnLUUzRVhId3lmT2VCZWE0TktpQkhMQ1lfaGx5UlhzNjZDeTZ4OXBoVVBRQ3gxQU4zLV9BaHByM0U5Y1pRLVpTWnZ2dWU3WGVBY09mN3pMQlh5bkVHajlQY0NSTWwxNVZJUTY1WjE5YnVPYTFmMnJVZE1PMDZjQXR3N2hwNzdTdi0teXNIRkY0WFU?oc=5
 
-> Diego Lopes is the new “BMF” champion after he unleashed a jaw-dropping left hook that put Charles Oliveira away in the first round in the UFC 335 main event. It was a stunning finish after Lopes had his right hand blocked and he followed with the left hand behind it, slipping through Oliveira’s defense and […]
-
-Status: needs verification
-
-## Highlights! Diego Lopes stuns Charles Oliveira with epic 58-second knockout, wins BMF title to close out 2026 | UFC 335
-
-Source: MMA Mania | Published: 2026-12-13T05:07:52+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491848/watch-ufc-335-video-highlights-results-las-vegas-paramount-oliveira-lopes-knockout-bmf
-
-> Diego Lopes scored one of the biggest wins of 2026 last night (Sat., Dec. 12, 2026) at UFC 335 LIVE on Paramount+ from inside T-Mobile Arena in Las Vegas, Nevada, putting a violent stop to former UFC lightweight champion Charles Oliveira with a 58-second knockout to walk away with the BMF title. It may have […]
+> UFC 335 post-event facts: Alex Pereira's enters history books with brutal KO MMA Junkie
 
 Status: needs verification
 
-## UFC 335 live blog: Charles Oliveira vs. Diego Lopes
+## UFC Announces New Start Time for All Numbered Events Beginning in 2027 - Sports Illustrated
 
-Source: MMA Fighting | Published: 2026-12-13T05:01:51+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T21:50:16+00:00
 
-https://www.mmafighting.com/ufc/525942/ufc-335-live-blog-charles-oliveira-vs-diego-lopes
+https://news.google.com/rss/articles/CBMingFBVV95cUxNRElEMklya1hrcUtGOXBlVE1QR1B1UmltekowSUJvcmE2bm5OdnFuOVRnN0dzaXZZc2pkcTNnVW5PRUxQUFdBZnVkYWpHd2JremhxRUVueVh3NFQyanFXLXVjN2FDVWVfeU5NUlBVZXA2dEItc0M1WUJUb1d1R3d1WDk0VXNLTlh5eE55R2tacjB0MmxkdTQ1dTJYdkt6Zw?oc=5
 
-> This is the UFC 335 live blog for Charles Oliveira vs. Diego Lopes, the BMF championship lightweight main event Saturday at T-Mobile Arena in Las Vegas. Oliveira (37-11, 1 NC) is currently tied for the No. 16 spot in the MMA Fighting Pound-for-Pound Rankings. The former lightweight champion claimed the BMF belt at UFC 326 […]
-
-Status: needs verification
-
-## Diego Lopes stuns Charles Oliveira with crushing first round knockout to claim BMF belt | UFC 335
-
-Source: MMA Mania | Published: 2026-12-13T04:59:18+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492034/charles-oliveira-vs-diego-lopes-live-streaming-updates-full-fight-results-ufc-335
-
-> Charles Oliveira vs. Diego Lopes put their reputations on the line tonight (Sat., Dec. 12, 2026), meeting in UFC 335’s “BMF”-themed main event inside T-Mobile Arena in Las Vegas, Nevada, with the promotion’s Olympic-style title hanging in the balance. Seriously. For Oliveira, this was another opportunity to remind the Lightweight division that there is still […]
+> UFC Announces New Start Time for All Numbered Events Beginning in 2027 Sports Illustrated
 
 Status: needs verification
 
-## UFC 335 full event results & video highlights for Oliveira vs Lopes - Yahoo Sports
+## UFC, Paramount announce new start time for numbered events - MMA Fighting
 
-Source: Google News MMA discovery | Published: 2026-12-13T04:55:48+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T21:02:43+00:00
 
-https://news.google.com/rss/articles/CBMihgFBVV95cUxNeV9pMkRwT0paelVwVE84dmI4OC12OVFRWkFVcUxsRHl0bEZ4YTFtWHg5SkFqTDg1RG1fVXQ0SVEwUG5sYzg0YkpEbG9LS2YxaF94SG5mREhNcUFPWnU5T3JIeFlEcEFpVk92SmJBYmthMENxd25BUVNKYjEwTkVsNVAtZms5Zw?oc=5
+https://news.google.com/rss/articles/CBMinAFBVV95cUxNWEpYc3RXN3Q4cGxXWXZDSExQb1lkdmVaeEpocFpfYktjakt4ZTdnS3U0d3BaSi1sQjJQRE04aTFka1U5N28tOWUxblEwQW92b3FQQmppUlY0UTBDb1hITkFrSmNIbVJKRkVQc0hMTl9EU2E5SmRpWWlwdDl0cjRSelNmVnpMTGsyZm9Kek9XbXUxLW0wWktYOE9iMjc?oc=5
 
-> UFC 335 full event results & video highlights for Oliveira vs Lopes Yahoo Sports
-
-Status: needs verification
-
-## Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt - ESPN
-
-Source: Google News MMA discovery | Published: 2026-12-13T04:55:00+00:00
-
-https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVh2NlllS2ZfZGsybEJHd25QWU5QaHd2bzZEZnlUS014SXZEamV6RzhzNUJSRThpX2ZrSEFvM0hkalQ3eGZwTVB2RFFqRW1kb2Vnc2JOa1NZeng5SGNGSTduZ1JzTW5wb1lvbXhZalpLTjJFeTNOSEEteHJJZ0JpZlY1VXMtbUVLNzlDdEJSeDN3bTVvTEtwQ0phcmo5RjA?oc=5
-
-> Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt ESPN
+> UFC, Paramount announce new start time for numbered events MMA Fighting
 
 Status: needs verification
 
-## 'Poatan is back': Pros react to Alex Pereira's terrifying knockout of Sergei Pavlovich at UFC 335 - Yahoo Sports
+## UFC, Paramount announce new start time for numbered events
 
-Source: Google News MMA discovery | Published: 2026-12-13T04:53:00+00:00
+Source: MMA Fighting | Published: 2026-12-13T21:00:00+00:00
 
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWRfM3lqTHdhYVVwN3ZJV0VmSTRYSUZmNmc3b1dtXzJjNzMydjB3N2Z5SVE5cERZdDdkTUFsMGROc0lrNmpXZHJvWmdtQmFiRy1PSUMtdFd5YUE0Ri1wN05PMDFfTkZ6V3dNckpZbW9ScXpYZDFWSWYyaHRNLUtaSV82cFRmT09JTjV4Q1JWSG54ZXJ5UHZwX3JxdDRlQXdxY0FoWU53TkhhR29Ca3JvbmNXbVlTaS1vQ3VmT0dNSmVwVzdDMjJNLWJTVjl2VHlDWEdHNWNmQi1YcVU4dWc?oc=5
+https://www.mmafighting.com/ufc/526272/ufc-paramount-announce-new-start-time-for-numbered-events
 
-> 'Poatan is back': Pros react to Alex Pereira's terrifying knockout of Sergei Pavlovich at UFC 335 Yahoo Sports
-
-Status: needs verification
-
-## Alex Pereira Stuns Pavlovich, Earns Round 2 Knockout Win | UFC 335 - UFC.com
-
-Source: Google News MMA discovery | Published: 2026-12-13T04:52:17+00:00
-
-https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGaVZNMVJ2VVJEX1BvNmVHM1NTOFkwaS1Db1o3b24yeHp0XzNGRlBIR0IxMzlyNHQ1cWZ0WE9zWFhkQ2NIZGpR?oc=5
-
-> Alex Pereira Stuns Pavlovich, Earns Round 2 Knockout Win | UFC 335 UFC.com
+> UFC fans can look forward to their fight nights beginning and ending a little earlier next year. During Saturday’s UFC 335 broadcast, the promotion and streaming partner Paramount announced that starting with UFC 336 on Jan. 30 in Toronto, all numbered events taking place in North America and South America will now start an hour […]
 
 Status: needs verification
 
-## UFC 335 results: Alex Pereira smokes Sergei Pavlovich with toe-curling knockout blow - MMA Junkie
+## Kayla Harrison defends controversial celebration after teammate snaps opponent’s arm at UFC 335
 
-Source: Google News MMA discovery | Published: 2026-12-13T04:48:34+00:00
+Source: MMA Mania | Published: 2026-12-13T20:44:05+00:00
 
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHg4NlFkRUhZX3dRUVFXTEJ6RHA5NzhjVE8zMmZTajNZMW05clRpcUFWb1VOM3BlbGpVVG1fNjFGSGFqVkFSdnpja1BzZDdIcmNTcnJ6WTVZVHp5MTVIOWR1Xzl4NDZ6VzBkVENlQjRIVG5ZMGlFa0ROQ0x4dl9OTkNCc29sQzI0RkptWUQ1MlkzMWRyXzBmdWQyZF9kcFRYcXo1Ry1JSm1OLVd1YjRTbEtxWEl0VGlQUUhkcmlEXzYxWTZMTGt4RlhzbzBjYUVM?oc=5
+https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492389/kayla-harrison-defends-controversial-celebration-after-teammate-snaps-opponents-arm-at-ufc-335
 
-> UFC 335 results: Alex Pereira smokes Sergei Pavlovich with toe-curling knockout blow MMA Junkie
-
-Status: needs verification
-
-## ‘Poatan is back’: Pros react to Alex Pereira’s statement knockout over Sergei Pavlovich at UFC 335
-
-Source: MMA Fighting | Published: 2026-12-13T04:45:18+00:00
-
-https://www.mmafighting.com/ufc/526130/poatan-is-back-pros-react-to-alex-pereiras-statement-knockout-over-sergei-pavlovich-at-ufc-335
-
-> Alex Pereira answered any questions about how his power would translate at heavyweight. Six months after a disappointing heavyweight debut against Ciryl Gane at UFC White House, Pereira put on a vintage performance, knocking out perennial contender Sergei Pavlovich with a series of walloping punches in the second round of the UFC 335 co-main event […]
+> UFC women’s bantamweight champion Kayla Harrison has found herself mired in a bit of controversy after her teammate Michelle Montague broke her opponent Jacqueline Cavalcanti’s arm during the early prelims of UFC 335. You can literally hear Cavalcanti’s arm snap in the second round of her fight with Montague as the American Top Team prospect […]
 
 Status: needs verification
 
-## ‘Poatan is back’: Pros react to Alex Pereira’s statement knockout over Sergei Pavlovich at UFC 335 - MMA Fighting
+## Sean Strickland defends UFC title in rematch with Nassourdine Imavov - Sherdog
 
-Source: Google News MMA discovery | Published: 2026-12-13T04:45:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T20:36:45+00:00
 
-https://news.google.com/rss/articles/CBMizgFBVV95cUxNTFVFNmk3Zm9EZWZQY0tKYUx0bFFGUE1CaEkweUtvajQ2Z3MySFBWSWlzVG9CRXlKYlhINlR2dDJXandGWGpzMDY3eGdtRFE2NWRWRmVXZVVwQWVtMDhHV2N2SW8tWEhHaWZyT0U3amZtUjNTUXUtVTlpcUhYUDhOcXpCVktGRGxIWml4RHNwUkNNekVoQVROS3phWFRDTGhSTlR4VUxwaWtMcG5OdUZuaGM3TjQ0QWJiOUlIUktSc0trRmZEQVBwLXJjWTNQUQ?oc=5
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXE0TTZVbzI1T3lQTWlISlVEOGZlWUIzNW1DUDJpX3VSSXYxdnBjZDBGWHczVzRlbTYxTGpURlZDN3dZLTdINUVfLXJlSU54NnVvNktXbzBKZ09QVE9yMTdhWWFETlpfeXdDY3dSRWFQdEJJRW8ybWFlYk0wRVowQTdjYVdIb25mcGVnVllpWENyZWtSTTVsRm5JcHh0el9VTURBNmhEWGU1OTNnZkHSAbMBQVVfeXFMUGhiWjFoc0pHaHRmZ25TSXMzV0c5Y3pFaEQxZGF4NThuUkJIbWRQd1ZRNjN4XzdkSEx3VnlqdXBVZnBhU0VGOVlQREZ2d2VMQkJ4MGtJZzNKQmhQQ3ZzTU1QM2JZUTFNdmt1bnpnSS1zZXlNRWs2aFY2Vkt0SkxyS1ZDRk9XMVNiSmk2MmFKRTdISm43TjBGQUVTMGljTy1NYmlsNE5CX3dvckhHZE1PSG92WFE?oc=5
 
-> ‘Poatan is back’: Pros react to Alex Pereira’s statement knockout over Sergei Pavlovich at UFC 335 MMA Fighting
-
-Status: needs verification
-
-## UFC 335 results: Alex Pereira scores brutal KO of Sergei Pavlovich to announce himself as title contender - CBS Sports
-
-Source: Google News MMA discovery | Published: 2026-12-13T04:42:00+00:00
-
-https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUNLYU9aaXVUTTEwd3pCNGVHTGdGVEIzNGtnREtURzEyakpSUU41UXhkY0lJaFRfbG1BTENLNUs4aWVqUGVTcUNzTWdpckl1VjViRTBJQ0FtdEJfSUZBemJtc2tOV1h5WkZWdXVJUVBKaW9lY0NaYnIya3E0allNOVpISjRDRk9jN1JwS0hOYV9MOU4y?oc=5
-
-> UFC 335 results: Alex Pereira scores brutal KO of Sergei Pavlovich to announce himself as title contender CBS Sports
+> Sean Strickland defends UFC title in rematch with Nassourdine Imavov Sherdog
 
 Status: needs verification
 
-## UFC 335 video: Alex Pereira puts Sergei Pavlovich to sleep with vicious knockout in 2nd round
+## Charles Oliveira issues statement after UFC 335 knockout loss - MMA Junkie
 
-Source: MMA Fighting | Published: 2026-12-13T04:38:29+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T20:30:00+00:00
 
-https://www.mmafighting.com/ufc/526037/ufc-335-video-alex-pereira-puts-sergei-pavlovich-to-sleep-with-vicious-knockout-in-2nd-round
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXU5NURiQWUySndpVEpQLWR1b0N3VGUxMmNPdDRoeGQ1SUxnUkZYUUZJTnlBQmJ0Q3Q3bGZMOThjRU83MXIybEF2ZTJlbnNHeWNQc29wNS1DNWNCdGZnNGJDNldMaVlSZkw4akMtbGNoU1Z6VVpRSVVTVG5LdTdIQUt2NFZzNXc1bGdYUzB0U0JEOGJmUmJkTjhpNkJwTzVmbU9iZUg4WVg3LUtpVER5VGxaZ0d1NEhKQy0zYlItNzIzS285ZkZDMFpWVlBNdlNvSkppVjN3?oc=5
 
-> Alex Pereira is back in the win column in a big way. At UFC 335 on Saturday, “Poatan” recovered from being rattled in the second round before unloading a punch that put Sergei Pavlovich down and out in a terrifying manner. Pereira already had Pavlovich hurt when he threw a left hook that absolutely flattened […]
-
-Status: needs verification
-
-## Highlights! Alex Pereira reignites chase for third UFC belt, starches Sergei Pavlovich with terrifying comeback knockout | UFC 335
-
-Source: MMA Mania | Published: 2026-12-13T04:37:36+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491845/watch-ufc-335-video-highlights-results-las-vegas-paramount-pereira-knockout-pavlovich
-
-> Alex Pereira likely punched his ticket to a rematch with UFC heavyweight champion Ciryl Gane after putting together a violent knockout finish over Sergei Pavlovich last night (Sat., Dec. 12, 2026) at UFC 335 LIVE on Paramount+ from inside T-Mobile Arena in Las Vegas, Nevada. While UFC 335 was built around the main event BMF […]
+> Charles Oliveira issues statement after UFC 335 knockout loss MMA Junkie
 
 Status: needs verification
 
-## UFC 335 live blog: Alex Pereira vs. Sergei Pavlovich
+## Highlights! Lara destroys Tszyu to retain WBA title, Charlo sleeps Jarvis in Australia | video
 
-Source: MMA Fighting | Published: 2026-12-13T04:34:49+00:00
+Source: MMA Mania | Published: 2026-12-13T19:52:12+00:00
 
-https://www.mmafighting.com/ufc/525944/ufc-335-live-blog-alex-pereira-vs-sergei-pavlovich
+https://www.mmamania.com/boxing/492377/highlights-lara-destroys-tszyu-to-retain-wba-title-charlo-sleeps-jarvis-in-australia-video
 
-> This is the UFC 335 live blog for Alex Pereira vs. Sergei Pavlovich, the heavyweight co-main event bout Saturday at T-Mobile Arena in Las Vegas. Pereira (13-4), a three-time UFC champion across two divisions, currently stands as the No. 9-ranked fighter in the MMA Fighting Pound-for-Pound Rankings, though he is still seeking his first win […]
-
-Status: needs verification
-
-## Title shot next? Alex Pereira scores scary, toe-curling comeback knockout over Sergei Pavlovich | UFC 335
-
-Source: MMA Mania | Published: 2026-12-13T04:30:45+00:00
-
-https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492004/alex-pereira-vs-sergei-pavlovich-live-streaming-updates-full-fight-results-ufc-335
-
-> Ultimate Fighting Championship (UFC) Heavyweight sluggers Alex Pereira vs. Sergei Pavlovich are set to go to war for five, five-minute rounds tonight (Sat., Dec. 12, 2026) inside T-Mobile Arena in Las Vegas, Nevada, at UFC 335. Pereira is looking to rebound from a disastrous (perhaps controversial?) attempt to capture a third divisional title against Ciryl […]
+> While all of the attention was on Tyson Fury vs. Anthony Joshua throwing down in Cardiff, Wales — which turned out to be a snooze fest for the ages this past Friday (Dec. 11, 2026) — there was some rather exciting action that went down the following day in Australia. Headlining a card in Queensland, […]
 
 Status: needs verification
 
-## Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337 - ESPN
+## Sean Shelby's Shoes: What's next for Diego Lopes after UFC 335 BMF title win? - MMA Junkie
 
-Source: Google News MMA discovery | Published: 2026-12-13T04:26:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T19:40:00+00:00
 
-https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXJLWmlpQlpkODZiVk90aXV3STdWaDFaYWpRS0R0a2JaZTktWERTZ1RwZzVDU09YblZ1Q3RwdURLWDdUV1QwSlRJMHMyNGxKTHhxbDY2UEQ5enBhcFV2V3JlR2lxa1NVcmV2Nlo0c0I4dXpteUkwbTdOekpGb2N6OEp6X3VBRzVDVm9JTV9nVnZRNmR6X0ljNktKQ2I2V3hVUmVIRExn?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkMxcWFZNXkwYmR0VVhoOGtzb1NKbzVsM0xDR2h2WnlickVMRDZJX0plZWhCdXVPYVJEazRvOGJTOU5VTG1wSkh1NWh0b2lWN1Z0UHl0VmlOc0djUHlSd2hsZzMwcFQ3eFlUaEVNZHNydFBfNFlNRHFwNTdVd0xNQ2I0YTZFa3pjUkhyVU9HX2JHbVFydzlLaDZRRW1WTVJpZG1lTk5kemZkNFc5Y1FJc19GUUJIejIxNEl3dEdBM2FwejROX3c?oc=5
 
-> Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337 ESPN
-
-Status: needs verification
-
-## Mike Perry vs. Jorge Masvidal booked for UFC 337 - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-13T04:02:27+00:00
-
-https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzhwby1pRjdyNU9wcFBGZGFIY05FbE1uVy1PZGpuVFN2Q1NLQVZCYnR0NXRobHVFVGhySnN0bHlYQWQtOXRPN1ZzVlV6anpPQ3lxaVdBbi1ZOXJnNzNka19nTy02N1d1MTJGU1pXT080VmVWemMxcXFNTUQ3U3V5M0lnQW9Ub0ZvX25kUWdUYw?oc=5
-
-> Mike Perry vs. Jorge Masvidal booked for UFC 337 MMA Fighting
+> Sean Shelby's Shoes: What's next for Diego Lopes after UFC 335 BMF title win? MMA Junkie
 
 Status: needs verification
 
-## Sean Strickland Defends Middleweight Title Against Nassourdine Imavov In Orlando, Jorge Masvidal And Mike Perry Return To Octagon - UFC.com
+## Alex Pereira explains the Round 2 adjustment behind his UFC 335 knockout - Sherdog
 
-Source: Google News MMA discovery | Published: 2026-12-13T04:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T19:33:30+00:00
 
-https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmtxVFFDSG5ETVhmYk9GY1VLdEV2bmhoUy0xc3Bkb3lHRDhTbThGdEJESy1LTmVqVFFyVDZsQlNyaXExNHBRVGRoOXdVdW1qM1R0b2theVh0YlJMRzBEbjhCRThjN21GYm1GQkdNRUcxUXVJQnJtRzhleWFJNlpFY3JsYzQtdkY4OWVZeXkyRGNWd2NZRWJiV3FCWWlJeTQ1cm1PSkE4SWdLNWNNaXlOa05HYUQySk9JQWs1b0VCbXdJdUE2ekxr?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEw4NHBFcWNwTTFPYkI1NF96ZWZFczFpTXFLSFgzazl3Ml9Tal9BMVpVMDhvR2dfSW8tcVdDeE5pQS0yeVZtY3FWWXI0ZDd1c3J0SExheTNrREQ4WnQxQUNTX3pxa0tSUFZ0TEhoRzNPSzl5d3NpZFRiWmhERjZscktjOUxTaWRHM0NUckotTlZYMzNTRHI3bDRUT3ZBRGxfUG1WbHZ5MkdzSi03aG9NZTE2RdIBuAFBVV95cUxNUmdkX0FQYURNanNTek96UGpkWjlZS3lzRkFma1hxcTdJeTlkOU55Sl9WNWRwWEFoOG0xR2RNZW5QTWpMQnppU1dnYzYwWFJ6SmRCUHNWRGUtdEFxWE0tdGZ1c0J3X2pnS2d3ajNERFpYcXFzRGFTMlNyZ2RONXpjR2p4QlZNX2NmQ2dvVGV6Z29Hd2RpLXQwTGJTMjJTeFlyZGFPTUw2bEltX2huNTJGVjBhSUtkWE1r?oc=5
 
-> Sean Strickland Defends Middleweight Title Against Nassourdine Imavov In Orlando, Jorge Masvidal And Mike Perry Return To Octagon UFC.com
+> Alex Pereira explains the Round 2 adjustment behind his UFC 335 knockout Sherdog
 
 Status: needs verification
 
-## UFC 335 Results: Oliveira vs. Lopes - Yahoo Sports
+## Mike Perry Books Return Fight Against Jorge Masvidal at UFC 337 - Cageside Press
 
-Source: Google News MMA discovery | Published: 2026-12-13T01:32:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-13T19:31:10+00:00
 
-https://news.google.com/rss/articles/CBMihwFBVV95cUxNUldfaDBxOHpEeWwxOXFjQzNCeGNKWHNXdWczN2Nmb2NlMEhKaUVoWHJ1TVBCbThUVndVQVZBZTdiRzVVRnBPLXBrYzh4ZHdZT19zWkdBckZRLXVnVktXaU5hRDVNM0daQVA4TDRGN0ZKODAyY0ZVS0ZUQmZIU0ZyRlNJSy04SzA?oc=5
+https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlpGR25rNElDaEF1S3JaM2kwSDQ3X1F1WGxvNFJKeGNYaHNhempHd1V2RnhfZ0pOcW5qYV9GV3N1Vmt2bU5Qekg3Qi00TW54bkFaaFRaMTFwVmVKRTdWUHBPUmxkQ3BoNkRETjFvUzhWTjdvZ3FKaE1aQmM3SExIRVVqRVBySHM?oc=5
 
-> UFC 335 Results: Oliveira vs. Lopes Yahoo Sports
+> Mike Perry Books Return Fight Against Jorge Masvidal at UFC 337 Cageside Press
+
+Status: needs verification
+
+## Charles Oliveira releases first statement since BMF loss to Diego Lopes at UFC 335
+
+Source: MMA Fighting | Published: 2026-12-13T19:00:00+00:00
+
+https://www.mmafighting.com/ufc/526354/charles-oliveira-releases-first-statement-since-bmf-loss-to-diego-lopes-at-ufc-335
+
+> Charles Oliveira is doing OK. On Saturday, Oliveira defended his BMF title for the first time against Diego Lopes in the main event of UFC 335; it didn’t go well. Less than a minute into the fight, Lopes connected with a left hook, brutally knocking Oliveira out. It’s a tough loss for “Do Bronx,” who […]
+
+Status: needs verification
+
+## Charles Oliveira issues first statement after suffering scary UFC 335 knockout loss - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-13T18:54:23+00:00
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbXZQVmVpdElqdTl1X2RzeWl0RV8xcGNkY3JWUkJFZkV0dDZic0FCR1Q3czVQRGZVSWw0SURYMnNSVHVNeXZ1LXEyM2pDWE5PNFVYQjl5aWlNNDdWNlY2b2drT3RkeVg5M1VhSzl3ZDFWYml1NmpIRlh0UlNPYnpjbzZ2SDExVHEtZW9iU0YzNEFfUzM5QVM4c0xpdWtxd2xYUkpIa3llLU1Fcy1XTlVTVWVsdUI3YVAtMUhkQnl4dXpBMzhMX3dCX1pHTWFxQW03?oc=5
+
+> Charles Oliveira issues first statement after suffering scary UFC 335 knockout loss Yahoo Sports
+
+Status: needs verification
+
+## Best BJJ run in years? Pawel Jaworski caps legendary 2026 with more double gold | IBJJF No Gi Worlds Results
+
+Source: MMA Mania | Published: 2026-12-13T17:01:00+00:00
+
+https://www.mmamania.com/bjj-news/492039/best-bjj-run-in-years-pawel-jaworski-caps-legendary-2026-with-more-double-gold-ibjjf-no-gi-worlds-results
+
+> Polish Brazilian jiu-jitsu (BJJ) star Pawel Jaworski showcased his skills again at the 2026 IBJJF No Gi World Championships and continued a legendary run that we have not seen in a very long time. Jaworski was MMA Mania’s male breakthrough grappler of 2025, after he burst onto the scene winning both CJI Trials and ADCC […]
+
+Status: needs verification
+
+## Alex Pereira ‘ready for another fight,’ UFC 335 ‘was almost like a sparring session’
+
+Source: MMA Mania | Published: 2026-12-13T16:05:58+00:00
+
+https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492351/alex-pereira-ready-for-another-fight-ufc-335-was-almost-like-a-sparring-session
+
+> Alex Pereira proved the doubters wrong at UFC 335, surviving some big shots from Sergei Pavlovich and returning fire to knock his Russian opponent out (highlights here). With that win, “Poatan” established himself as a legitimate threat at heavyweight, and potentially secured himself the next heavyweight title shot. Pereira spoke about the high stakes surrounding […]
+
+Status: needs verification
+
+## UFC 335 main event winner Diego Lopes eyes ‘dream fight’ with Max Holloway, also likes Justin Gaethje matchup
+
+Source: MMA Fighting | Published: 2026-12-13T16:00:00+00:00
+
+https://www.mmafighting.com/ufc/526326/ufc-335-main-event-winner-diego-lopes-eyes-dream-fight-with-max-holloway-also-likes-justin-gaethje-matchup
+
+> Diego Lopes has the BMF championship and a world of options ahead of him. UFC 335 closed with Lopes capturing the symbolic title with a blistering 58-second knockout over Charles Oliveira. It was a crowning moment for the longtime favorite, who fell short in two featherweight title bouts against Alexander Volkanovski, but now has new […]
+
+Status: needs verification
+
+## UFC 335, The Morning After: Forget Alex Pereira vs. Ciryl Gane 2, Josh Hokit vs. ‘Poatan’ is the move
+
+Source: MMA Mania | Published: 2026-12-13T15:30:00+00:00
+
+https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492265/ufc-335-the-morning-after-forget-alex-pereira-vs-ciryl-gane-2-josh-hokit-vs-poatan-is-the-move
+
+> With his back against the wall, Alex Pereira delivered one of the year’s greatest knockouts in the second-to-last UFC bout of the year. The Brazilian erased Sergei Pavlovich. A heavy right hand sent him wobbling in the wrong direction, allowing for the signature “Poatan” left hook to crash into his jaw from a completely blind […]
+
+Status: needs verification
+
+## Sean Strickland vs. Nassourdine Imavov 2 announced for UFC 337 main event - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-13T15:00:32+00:00
+
+https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhYbFZNY0dvSGpzMkZNTVByeFFzSVBKTGR5U0ZoZ3FrSWVkUmRTMUJRSzQtWDg3bDdaWDU0czhJTmg5aUM0Z1lNRXBac2N0VkhrejI1Nm5ad1ZCaDBBX0dCWkdWMHJaWVVtWWNCVUM4OVVsMjZfZ2VSb2FmVGZtSFltMi0tWG9XWkU4a0xPb2xZZ0ZydVZtUExRcFp6SHpfNDBCTXFSSkl3eXlELVFyeQ?oc=5
+
+> Sean Strickland vs. Nassourdine Imavov 2 announced for UFC 337 main event MMA Fighting
+
+Status: needs verification
+
+## Sean Strickland vs. Nassourdine Imavov 2 announced for UFC 337 main event
+
+Source: MMA Fighting | Published: 2026-12-13T15:00:00+00:00
+
+https://www.mmafighting.com/ufc/526292/sean-strickland-vs-nassourdine-imavov-2-announced-for-ufc-337-main-event
+
+> Sean Strickland and Nassourdine Imavov are running it back at UFC 337. The UFC announced Saturday that Strickland vs. Imavov 2 is set to serve as the middleweight championship headliner for the Feb. 20 event, which takes place at Kia Center in Orlando, Fla. This is a rematch of their January 2023 encounter, which Strickland […]
+
+Status: needs verification
+
+## UFC 335: Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title - Sky Sports
+
+Source: Google News MMA discovery | Published: 2026-12-13T14:39:35+00:00
+
+https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmlEX3R5cGVFT1JFU1VIVkxTeFhBWDM5WkEwRHM4VUxBSlZId3c1ekJUeDZLLUFmM0dmaHJjWGwtd283eFNqQ2N5TnRaSXVRTWRRUUxOYnplTjRCMTZzMHk4S194Sk1tbHRKQ3pDSG5IQ2lHTFFSanFUNk9EMDhKaDQ1aTM3S3dmUDllVVpxbnE5djlETGpxWjN6MlYtOGRHdVlhV01EZ1FMQmUwQ1JQRnM1ckd5UC1WbDRNR0FXYWVwalVD?oc=5
+
+> UFC 335: Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title Sky Sports
+
+Status: needs verification
+
+## Alex Pereira explains UFC 335 speech aimed at Brazilian haters: ‘People need to be more united’
+
+Source: MMA Fighting | Published: 2026-12-13T14:00:00+00:00
+
+https://www.mmafighting.com/ufc/526303/alex-pereira-explains-ufc-335-speech-aimed-at-brazilian-haters-people-need-to-be-more-united
+
+> Alex Pereira silenced many of his critics at UFC 335, but he wants to move on from the negativity. The former two-division champion scored his first heavyweight win Saturday, cracking perennial contender Sergei Pavlovich with a knockout left hand to end their co-main event contest in the second round. Afterwards, “Poatan” used his post-fight microphone […]
+
+Status: needs verification
+
+## Alex Pereira dismisses Josh Hokit fight, reveals heavyweight title talks with UFC brass after UFC 335 - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-13T13:00:00+00:00
+
+https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMUt0SFdXU1RIcW16WjBlUlRIWHdsUVBBbkhUNy1CSzlxb1dqRlU5VGhTLS1IODc4LVQzbTNkUXV3QTk5aDVMMTZrOHJiclZsNGk0cHJMaFBIYS1iV0RqMGlXd0ZpQXhIV2xzczFHMHVJc0xzQzVldjFzS0tBWWZjc3MzTlJrZHBmclBTRzlnTk51QTRJbTd2UTkwTTZKaWxvSVppWDdpOXZBeHVBd2E0b1ZVWGp0UjY3VkNDV3JZUHB0SGhaYmJFUVAxUXFFV0hrTjQ3QUYwNVFFQTg2Tm5XMF82czhPbjQ?oc=5
+
+> Alex Pereira dismisses Josh Hokit fight, reveals heavyweight title talks with UFC brass after UFC 335 Yahoo Sports
+
+Status: needs verification
+
+## UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira - Al Jazeera
+
+Source: Google News MMA discovery | Published: 2026-12-13T10:43:06+00:00
+
+https://news.google.com/rss/articles/CBMitwFBVV95cUxNZU9YSG5kMHh2QVJxUVlLVkV6Tkx4UGJEZHZZdXNjdlJOSE5MZUtHWlBwT1NsVE93UDU2R2lOQzZ4d2xnQnZ4bjhjWDZNY0JGeF9fbnFScVh5anFuTVZlMDlmQm1Ucm02WVJna3g2X1cxa2ExemxtYlFqWDNmSXFzOGQyWU05RXk2cG0tX1JfbHFkV1phMm84U2lXMlZLQmF0bXFYWVVHTE5fcE4zNEd5SVdLMURKQjjSAbwBQVVfeXFMT2VOZ1dQanBkZkt5dlN6Qjl5RGFpOWdqNVRLODc5cUdBdV94NGZCZXA4ODQwOTQxR1dNa19YcUtsX3dGUE0tSDNrTXdiOC1Rc1d3NmlIMmVPdHZ3cUtHbmdMSjdoWW5SNUkxT0tPblFPa3c2ajJCdVMtbFF4UFRVbk5RQXBicm5Jck0tY0plalNjMjMtRXEyWDBWVFNaS3E2cm1CZjlVdnZpZTh1dnhLOHJVRjFQOU5LdmNxNnc?oc=5
+
+> UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira Al Jazeera
+
+Status: needs verification
+
+## UFC 335 results: Sooo … About last night | Oliveira vs. Lopes - MMA Mania
+
+Source: Google News MMA discovery | Published: 2026-12-13T08:00:00+00:00
+
+https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMlFqNTNFdm1vVDhPbS1jS0Z4aHNRM0RHV09MRXlMN1VMX0ttUGhGUTcyUTVwTG5VRVBZR2xUeVhkdFhnQnhVbXZvNXdRcnBwdXNlSDFjQzlyZEZobkVSNmlCMjRaWjNSRFUxVVdJaFVyWF8xdUxxdzdlcDA3aUFkalpOZTNEeWFkTTFOM3p3WlZVZ0FRT0diRUZ4clFWLXNUSHZ4VG9jNFlINThQUXZQc3BfOHdaX1hQV0diQVZZdnJCLXJEcDJLS0liMmRVNm5rZWpXdmJSb0c4ZUtJLXRTbVp4Q3dTLXRVb2c?oc=5
+
+> UFC 335 results: Sooo … About last night | Oliveira vs. Lopes MMA Mania
 
 Status: needs verification
