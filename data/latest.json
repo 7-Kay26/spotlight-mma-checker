@@ -1,229 +1,349 @@
 {
-  "checked_at": "2026-12-15T14:06:49.428522+00:00",
-  "new_count": 28,
+  "checked_at": "2026-12-16T07:01:42.979569+00:00",
+  "new_count": 43,
   "stories": [
     {
-      "title": "UFC Cleveland Adds Huge Fight Featuring Former UFC Title Challengers - Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUh4OXZrT092aTJ4XzdFcmJfQ2s5Mkg4OGpIcURhOGhnanJ6WU81STRnR1I2a0g4LXJJUkdtWkJoV1h4M2FfYmxnWVQ0VVk3dzBReXlLZWRZUmxGMnJ3MEdQZjdWb202LWF5SVU1Nm1LMFFoQ1AyZmVRemFta1huZUtqbHY5aldkMG9kQm9UcWN3UmI1eVdPeVFTTE1fVVNZTDdwTzJUUWJtdw?oc=5",
-      "published": "2026-12-15T14:02:23+00:00",
-      "summary": "UFC Cleveland Adds Huge Fight Featuring Former UFC Title Challengers Sports Illustrated",
+      "title": "UFC staple cites eerie commonality between Charles Oliveira's and his knockout losses - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUZWTk9VS0VodnNyMFFZblJITnJJSzBlN3V2LUxrVnp1VU51NmJHek5fWENva0I1bXFYcXBLV2VrenZZMl9QSE9TbFg2b0dYb3ktWjBZTWVhS29GemlTWUpfYnQtdEFaUm01bVp3cUZuMGIzZl9iaVI5MDRqSHlCYnNCRjJHVnFuOWotMWhPS0VFX1pWTHVOSjduY1A2VzdmdEFfMXRvMUJyc2wxWHRxcA?oc=5",
+      "published": "2026-12-16T05:53:06+00:00",
+      "summary": "UFC staple cites eerie commonality between Charles Oliveira's and his knockout losses MMA Sucka",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Matt Brown argues Alex Pereira looked \u2018great\u2019 but \u2018didn\u2019t see anything to make me think he\u2019s beating Ciryl Gane\u2019",
-      "url": "https://www.mmafighting.com/ufc/526502/matt-brown-argues-alex-pereira-looked-great-but-didnt-see-anything-to-make-me-think-hes-beating-ciryl-gane",
-      "published": "2026-12-15T14:00:00+00:00",
-      "summary": "Alex Pereira bounced back from a disappointing heavyweight debut by putting one-time interim title challenger Sergei Pavlovich to sleep in devastating fashion in the UFC 335 co-main event. The win has Pereira convinced he\u2019s getting a title shot next with hopes that he\u2019ll face reigning heavyweight champion Ciryl Gane in a rematch in 2027. Of [\u2026]",
+      "title": "UFC Signee Suspended and Fined After Testing Positive for Banned Substance - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4NTFpOGpBUWNpSDRxbFZBandFc3dNSTJUNUlLVW56VmpmNHRQWEJ0ZmdGOWxzZTJhYzZjM0JWMUI3Qy1XYVZnaWw5a1FabmtmWFhB?oc=5",
+      "published": "2026-12-16T05:27:44+00:00",
+      "summary": "UFC Signee Suspended and Fined After Testing Positive for Banned Substance \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Mike Malott Ready to Step In at UFC 336 as Backup for Carlos Prates vs. Michael Morales Title Fight - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV24xcWVDTEJEeW85YXU2c09kb2h0STJ3a19pSEtfQVFYeEVYMmNrdHVWQUVoNVhJN2dSUW9pR0Vha3doSno5U04xTVZtTHFBRzNkRGp5TndQVWMybW1IUm04Y29kdjVJcFhlZEZFU2s1TXJRMjRjb21xczhxNVIwUGVidUxqYzlOa3dYZTdvbWxSVnM0OFY0RmpiQVdETkp0cTZBVWJHYTJpTHdIVUNoZGZLbFAzTG0walhHWFZCSlgzWTg?oc=5",
+      "published": "2026-12-16T04:52:51+00:00",
+      "summary": "Mike Malott Ready to Step In at UFC 336 as Backup for Carlos Prates vs. Michael Morales Title Fight MMA Sucka",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Ian Garry Challenges Shavkat Rakhmonov for Rematch as Dana White Confirms UFC Event in Kazakhstan - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wbWhONTI1WWdIamZTenRWektJMTJMRFlSaUhWMzEyUjg3SDJ6MTltM0dLMzJzSTZjclpuaHZTY1k2ZjRQWjJxWUpCZUNNN2lidE93?oc=5",
+      "published": "2026-12-16T04:30:44+00:00",
+      "summary": "Ian Garry Challenges Shavkat Rakhmonov for Rematch as Dana White Confirms UFC Event in Kazakhstan \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC Announces Historic First Fight Night Event in Kazakhstan for 2027 - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS25lMzZ4c0YyMWp6NE5FYW0zdUZWSEl0MHozZm9aMk5oSEFWanZrWTNrSFVQdktCT2NMV0otVWw4ZGdfdm1VVXZ2MWUyU2dVVGZQdUVBSk5UUTNzS09ad2N0a0o4dS1MRE5pWmRNbTBfekNWV0t3X2EteDEyVmx2RkRqaGlfVFNCWU5kU1ppVUZnUlJCZGJxZThBQ0w?oc=5",
+      "published": "2026-12-16T04:07:50+00:00",
+      "summary": "UFC Announces Historic First Fight Night Event in Kazakhstan for 2027 MMA Sucka",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Geoff Neal reveals how Muslim Salikhov fight fell apart before Chris Curtis booking for UFC Dallas - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVW5qOUt6VXZlekpORlp5RzMtZ3l0b0k0Q1VEb01MaEpLeVQ0YS1NRkQ0R01vYkZpVzI0YkJTczRNRGFqQk5XUEJZRDZ0cm91X1BKYnhzTFJLRFBaT1RmWE1NWmFaOHZlLTQ1ZHVQbG9vNDhsWmk0eGxzbTZYRWlWMnVJc2w1Q09QUFNfMkpNeXgyWVlIbXNLdEVFLS1wUVJicHg0UW9YZTVPVndCQmdnT0g5QThPOWJPaTVxanEzbmpZSDQ?oc=5",
+      "published": "2026-12-16T03:37:50+00:00",
+      "summary": "Geoff Neal reveals how Muslim Salikhov fight fell apart before Chris Curtis booking for UFC Dallas MMA Sucka",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Chael Sonnen mocks Jorge Masvidal\u2019s hair after UFC 337 announcement - Sherdog",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzlmZVBiOWhVMG5yZmw0TzZXNzFYYlk3TUtJWUdPMTB0TmRZWElEY0VsWEtYdC1fRTdzbFVkMEhLS2s1NkctR09Xck9GdGd2NVhJaEdjS1I3eU9zNEFLMTVjazlZbS1qcTM5Z2xaRTNfdzBQcmVsSWN4UFg4NWVrZ1ljTHNQdF8tN29hZndfcUJfOFdEZy1QWEJQNV9KblRiMWNkaXJqYk55RlXSAbABQVVfeXFMTjhoUVNOQVJqTUVhSWJuVGNuODYxWmx0NEdZS3FRX1J1djlkb3NUajJnU2ZqT2hpaDIxQWpKYUxnbUtYaFhtUWtiNmdJX2ZGRkRiZ2ZoMi0wLWc4bFRIMjNlSHExWGZ5dVpodGs0V19YWGwwS1UtT1dqVGJ3b0xKWUd3SVdFQldMZzV5UFJmRjB6elpFeWt0UEEyYkR4QU03dnBlZEpiR1B6VWU5ek9uQTk?oc=5",
+      "published": "2026-12-16T02:52:12+00:00",
+      "summary": "Chael Sonnen mocks Jorge Masvidal\u2019s hair after UFC 337 announcement Sherdog",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Bo Nickal thinks beating Joe Pyfer would lead to Khamzat Chimaev or UFC title shot - MMA Junkie",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXJiWllreDhld0JsS3dSaWNhd2Y1cW04c1BDeWRqalRldkczSWd3clVKMHV4eUlWaFJDeVBMdXZ3YkY5LUZzNFZEVXA3UmZjbU5vSjVpanJldWY3NUtKRGxMcWtiSmdPbFloUmc3WXJGdDNPRTBibGM1Y090allkc2sxcVIzSDJBT1dvSHF5S3kyZXlWUk1pd093RGJId0NsWXpMTEhyajJZb0NRMDd2SnNrS1ZsbU11ZTl2VUIzZE4xWjZiRkxoQ0Z3Uks?oc=5",
+      "published": "2026-12-16T02:20:00+00:00",
+      "summary": "Bo Nickal thinks beating Joe Pyfer would lead to Khamzat Chimaev or UFC title shot MMA Junkie",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "GFL 1 fight card, start time, how to watch | Miami Monsters vs. Buenos Aires Gauchos",
+      "url": "https://www.mmamania.com/gfl-global-fight-league/492684/gfl-1-fight-card-start-time-how-to-watch-miami-monsters-vs-buenos-aires-gauchos",
+      "published": "2026-12-16T02:00:00+00:00",
+      "summary": "Remember when Urijah Faber and Renan Barao were supposed to complete their highly anticipated trilogy that absolutely nobody asked for? Well, a little more than a year and a half after Global Fight League (GFL) canceled its first two events in Los Angeles, Calif., following an incredibly bizarre inaugural draft that featured just about every [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Bo Nickal Wants Either Khamzat Chimaev Fight or Title Shot after Potential Joe Pyfer Win at UFC Cleveland - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQjNmeEpXN3JXd2NUTmNtUE1UMjlwTHpuVDBab1lCeXpGUldTRFkxNjFSVG1Bb3lWVzFlLVBxeGxCMUNualEyMEpkMExEVnVkeENQcVFWc05Ud1FRV2JSRk4tZVUzalFzN1piSTF4OFVFS3pOaGFqMXQ4Wi1RSnJObDE5MkN5TE8weExsdlFXOGhqRUt2eEdKSGxubDYyY1Itd0s5aTVOT2I3eG9rZE9pWVJSRXNvZw?oc=5",
+      "published": "2026-12-16T01:59:02+00:00",
+      "summary": "Bo Nickal Wants Either Khamzat Chimaev Fight or Title Shot after Potential Joe Pyfer Win at UFC Cleveland MMA Sucka",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Trump Signs Boxing Overhaul, Opening Door to UFC-Style Business Model - The South Shore Press",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkpHN1hlSHZkbkhucUZtejJQVDQtNkFqZjB0d0FpWW9fY0NTamo0N014QjJjYlJiLUlUdFh3Ui1EYkVwU1BtN1BYMFIxNE5RYnMzdnk1R3JYZ2dCbnpJOFI1b2JMVURvWC1YVGVIc3VLRjV2QjU5RjJydTRhUkdmdmMxa0FfZXZObklaYlVIX2dhZUtYcEN1NE9mLXpzb1I0WTZ5TU5TNWZtVWs2dG1DdjdGVWZUVDA?oc=5",
+      "published": "2026-12-16T01:58:48+00:00",
+      "summary": "Trump Signs Boxing Overhaul, Opening Door to UFC-Style Business Model The South Shore Press",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Huh? Junior Tafa insists he didn\u2019t miss weight at UFC 335 despite weighing 15.5 pounds over original limit",
+      "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492677/huh-junior-tafa-insists-he-didnt-miss-weight-at-ufc-335-despite-weighing-15-5-pounds-over-original-limit",
+      "published": "2026-12-16T01:21:22+00:00",
+      "summary": "Well, that\u2019s certainly one way to look at it. Ultimate Fighting Championship (UFC) Light Heavyweight Junior Tafa potentially saved his job this past weekend (Sat., Dec. 12, 2026) at UFC 335 when he brutally knocked out previously undefeated promotional newcomer Quentin Pasley in the first round inside T-Mobile Arena in Las Vegas, Nevada (watch highlights). [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC Star Charles Oliveira Spotted Making Surprising Stop Days After Brutal UFC 335 Knockout Loss - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlRRVTdtMFlQV0p6eEo3NndKcU92cWVZd3h6NmlmTjUwdldiT2RENm11SHpkVXoyb1NjUjhsMzNrZW5lMU5DRURGcmdCblBfRXlaVkZxeWtGM2RKbUlJWlVJSWNETF9odHFkV19IbUtta2x4Y3FGMkt3SzY4UXJ1Nnhicjd2QW85bldnVzJvYkJTd1k?oc=5",
+      "published": "2026-12-16T01:12:48+00:00",
+      "summary": "UFC Star Charles Oliveira Spotted Making Surprising Stop Days After Brutal UFC 335 Knockout Loss MMA Sucka",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "\u201cI Can Confirm\u201d: Henry Cejudo Claims Sean O\u2019Malley Is Getting the Next UFC Title Shot - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE9MVzJ1QkN5UjQxejJldDI1c1VWek9NUTNLZ1VCb2N6NmhjOVo1bHVGR1IwaVphLWQwM29URnZSQjFQejl1aTIySDhVaXM5QnpFWGxoNHBEdkloV24yNk1IWndCX0FPTEdjOWJRUXNBTVlvX1FpWFZCWU5JaHNUbmZpbmtreGFYN3Rrc2tSVEpEMUJRQXJfcFg1R2x6ZXdoakZaZVNISkNzMFVt?oc=5",
+      "published": "2026-12-16T00:56:24+00:00",
+      "summary": "\u201cI Can Confirm\u201d: Henry Cejudo Claims Sean O\u2019Malley Is Getting the Next UFC Title Shot MMA Sucka",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC 337: Strickland vs. Imavov 2 adds battle of bantamweight veterans",
+      "url": "https://www.mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
+      "published": "2026-12-16T00:00:00+00:00",
+      "summary": "Charles Jourdain and Rob Font look to kick off their 2027 campaigns on a winning note at UFC 337. The UFC announced Tuesday that Jourdain (18-9-1) vs. Font (22-10) will take place at the Feb. 20 event at Kia Center in Orlando, Fla. See the announcement below. The bantamweight veterans are both in need of [\u2026]",
       "source": "MMA Fighting",
       "status": "needs_verification"
     },
     {
-      "title": "Report: UFC\u2019s secret sponsor tied to Russian mafia",
-      "url": "https://www.mmamania.com/latest-news/491172/report-ufcs-secret-sponsor-tied-to-russian-mafia",
-      "published": "2026-12-15T14:00:00+00:00",
-      "summary": "The UFC reportedly signed a deal that they never publicly announced, with a company that has deep ties to the Russian mafia and organized crime. In 2022, Russian bookmaker \u201cWinline\u201d announced a multiyear deal with the UFC. The partnership centers on broadcast and sponsorship, with every UFC event streaming for free on the Winline app, [\u2026]",
+      "title": "UFC bound? Usman Nurmagomedov teases \u2018good news\u2019 following Merab attack \u2013 \u2018Never wanted you to like me\u2019",
+      "url": "https://www.mmamania.com/latest-news/492668/ufc-bound-usman-nurmagomedov-teases-good-news-following-merab-dvalishvili-attack-never-wanted-you-to-like-me",
+      "published": "2026-12-16T00:00:00+00:00",
+      "summary": "Mixed martial arts\u2019 (MMA) newest villain has some news. Professional Fighters League (PFL) Lightweight champion Usman Nurmagomedov has been the hottest free agent in the sport since fighting out his contract this past July, with many anticipating his eventual arrival in Ultimate Fighting Championship (UFC). Well, we might finally have an answer soon. Earlier today [\u2026]",
       "source": "MMA Mania",
       "status": "needs_verification"
     },
     {
-      "title": "Morning Report | Alex Pereira admits Sergei Pavlovich had him rocked at UFC 335: \u2018I was out on my feet\u2019",
-      "url": "https://www.mmafighting.com/ufc/526443/morning-report-alex-pereira-admits-sergei-pavlovich-had-him-rocked-at-ufc-335-i-blacked-out-standing-up",
-      "published": "2026-12-15T13:00:00+00:00",
-      "summary": "Sergei Pavlovich had Alex Pereira on the ropes. At UFC 335, Pereira and Pavlovich squared off in a five-round heavyweight co-main event. After a good opening round for \u201cPoatan,\u201d Pavlovich rallied in the second, blitzing Pereira with a series of right hands that seemed to hurt the former two-division champion. It all proved for naught, [\u2026]",
+      "title": "UFC\u2019s championship picture could get ugly in 2027 following the latest rankings update - MARCA",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY3RlWUR3MERGYW1zRW1adUd5LXRrWWFsMzJJMlJNbVROMXo4Qkh4NjlZV2txWENfN0t1U211amd2cDJuMEtzSlZiel9BR2lYd19wLXY1VFJYS2h3ZmFubFEwTVNOWV9wWWF3YWpUMEl4emJtUW9NUTZxVm1vOVJ3U0NmVldia0FOZE1wODVfcTlwQW9oR3RwS25Pc1JuU0U1M0lIdW9DblJHUjhySjA2YWUwRHVHSHZmQjZiSnVNb2hnaFBBUmpUNDAzONIBywFBVV95cUxQVWFtMWlsN3JsS0pXa0dFOEtIYVR5LUdsRW1DMG14Rklfdk40SzkwX3NkVzB2R0h4T3BtMEdVQlBNd1dBdUVnaXk2T3ZKU0JsU2k2WjFrcGNSQnY0UGtDQ0lhR2wyYU5SN3RyYWFtbzVZLTlwVmdGWkx4RXhVcFVDdFo5VjExblo2eDBCSkdueEZWMEZEa2lsY2lFUXN5VS16QjhpTGx2d2VLQnBSRHNDYzlXR29FN2hacmhqcWdMaFlxNkJtRDlMOExUaw?oc=5",
+      "published": "2026-12-15T23:58:48+00:00",
+      "summary": "UFC\u2019s championship picture could get ugly in 2027 following the latest rankings update MARCA",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Ex-champ sees path to BMF Diego Lopes winning UFC lightweight title - MMA Junkie",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVpuTHpFeW1HbWhuVHpfZ1c4N1B2MVJJaVNvOXpZSHd6bno1Z1lKaU1KSDFscmtFck5ISElwSkc2UnFGQ19qMzhvcnZVZmxVU3ZRVHJfWjB1MFZBMGQ3UG9mSnBQQldoVlh0Q3R2RTExclB4OFZvX2dwNXFobnN1b2g0NFlKUnM0WXlsSFFKLUllZ3VEUk9WRDBWM3NyZi1lSkpGVExXenZjU0l2aWVsTjNUWndhTVNUdlY5X01lYW9BRFd2WlVjSDZZaWlWLUVtRmF2cFhMdw?oc=5",
+      "published": "2026-12-15T23:50:00+00:00",
+      "summary": "Ex-champ sees path to BMF Diego Lopes winning UFC lightweight title MMA Junkie",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC Rankings: The Brutal Truth Behind Title-Shot Decisions - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFdRLVBBY1phRnJfSEMtWHhyZ0p1eW51d1I0UG1PcHZJRlFsMU1NbHhMc2tJQ0F3TmRsT01vUjlmeXE1SXVFYlp0ZHhTY3JOcHh3T0tiVnpKSUFuc1ZXY2NORTZWUGQ4NzhJb0xibGppc1VBNTFZd2hIZC11YjNBMHE4eXB2NUJJQmtPTWRB?oc=5",
+      "published": "2026-12-15T23:19:34+00:00",
+      "summary": "UFC Rankings: The Brutal Truth Behind Title-Shot Decisions Yahoo Sports",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "On To the Next One: What\u2019s next for Alex Pereira, Diego Lopes after UFC 335?",
+      "url": "https://www.mmafighting.com/ufc/526450/on-to-the-next-one-whats-next-for-alex-pereira-diego-lopes-after-ufc-335",
+      "published": "2026-12-15T23:00:00+00:00",
+      "summary": "Diego Lopes knocked out Charles Oliveira in under a minute to win the BMF title and close the year for the Ultimate Fighting Championship in the main event of UFC 335. Now that Lopes has a UFC title wrapped around his waist, and is in the incredibly-exciting lightweight division, what could be next for rising [\u2026]",
       "source": "MMA Fighting",
       "status": "needs_verification"
     },
     {
-      "title": "UFC And U.S. Army Announce Official Marketing Partnership - UFC.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTJUSjRVVW1FRlZTbnROZzJWcVo2c3hQMkFSeWRGYnEyX0JGX2N5dlZxbDZ1YU1xZ2R0LVlzbDc3SUl6X3JnQlRtYUdmT0RPWHByYUtrLVNfY0xYRUs0RTJMTlJ3eHltMy11MVBCQ09FU3d1STNzc3Y4V0NkSy1kTnVvYVdaazQ?oc=5",
-      "published": "2026-12-15T13:00:00+00:00",
-      "summary": "UFC And U.S. Army Announce Official Marketing Partnership UFC.com",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "UFC Kazakhstan Debut Confirmed for Almaty in 2027 - The Times Of Central Asia",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tdGFlYWhEZXRuQWhwazNnSHF0SF94YXZYX2tNbDhaWktzWFFFMjdZQWFUV0N2cWppby1vTXZGSU1RRVZEVjNTLTBWNlIyTUw0RHdYZTJLV1BFYjR3UlYxYjl0WQ?oc=5",
-      "published": "2026-12-15T11:44:43+00:00",
-      "summary": "UFC Kazakhstan Debut Confirmed for Almaty in 2027 The Times Of Central Asia",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "UFC schedule: Every fight announced for 2027 - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmktVTNrdTNiTTliN0RPY3Vrd2dZTVhlNFd4RE8xNmVQMXkzNm1uMDhvemJVaVdNRHJiLTljal9KV2duSkh5ekZkdVhsbmMyek5fczJJUmI2WnJQejBMa2FyQldROVJEUl9DYmRxRGZzT1doZUVNNTdDTHV1dTNvTGhzU3lHZHhsSGFWZlFB?oc=5",
-      "published": "2026-12-15T09:16:00+00:00",
-      "summary": "UFC schedule: Every fight announced for 2027 The Independent",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Alex Pereira admits Sergei Pavlovich briefly knocked him out at UFC 335: \u2018I blacked out\u2019",
-      "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492595/alex-pereira-admits-sergei-pavlovich-briefly-knocked-him-out-at-ufc-335-i-blacked-out",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Alex Pereira entered UFC 335 in a must-win position. Okay, sure, the Brazilian legend has a guaranteed title shot whenever he\u2019d like to return to 205 pounds, but it\u2019s clear the 39-year-old knockout artist is much more interested in a third title. After his disastrous Heavyweight debut versus Ciryl Gane (highlights here), however, his only [\u2026]",
+      "title": "Diego Lopes crashes Lightweight, snags No. 1 spot in latest UFC rankings update",
+      "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492669/diego-lopes-crashes-lightweight-snags-no-1-spot-in-latest-ufc-rankings-update",
+      "published": "2026-12-15T23:00:00+00:00",
+      "summary": "There is a new No. 1 ranked Lightweight. In the main event of UFC 335, former two-time Ultimate Fighting Championship (UFC) Featherweight title challenger Diego Lopes knocked former Lightweight kingpin Charles Oliveira unconscious in just 58 seconds (watch highlights). In the explosive co-main event, former two-division champion Alex Pereira scored his first Heavyweight win by [\u2026]",
       "source": "MMA Mania",
       "status": "needs_verification"
     },
     {
-      "title": "Chael Sonnen saw troubling signs in Alex Pereira's spectacular UFC 335 knockout win - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTENlUENQN2lHVzlaOWxiaC1DQ1pmOFc1c0YydmZILW9OSmp5T0tSTU9feVl3Q1RmMVctVnBmSUN6a0I1QUlpSzlKMHc5TkdUX1JhY0wxbUhxRDU3QW5vR05OU0hwMWEyeFpvSGVmd0QtRThSWmRJdU5XS21ESXlwTlRVRC1xcDZqNlVFcmVET053czB6VEowdG1uWFg3c25mVm5vNWxKcWZIMFI2ckpzOU0ySHBUR1FkZ25KMnFfYVc0UmZ6R0RPV3BvX1FQczg?oc=5",
-      "published": "2026-12-15T05:42:00+00:00",
-      "summary": "Chael Sonnen saw troubling signs in Alex Pereira's spectacular UFC 335 knockout win Yahoo Sports",
+      "title": "Charles Jourdain Apologizes for Last Performance, Books Date with Rob Font at UFC 337 - Cageside Press",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVkwSlVSQ2Nmay1uV1FpS1Q0d0NJNmEwZjNzTHBOaEpxYXJsQlctNkotRUdRTGtlSXhjZERfdUhvWnNLeVY5aWlWck5iQ0lKTWhxaXA5b1RSOEN3YjlSYUlSbzJrX0h0b21jQjN5QlZnNnM3M3U2cEdRbmw3MUJLcUlybGZfZVJmdFByX0VBSDJ2Mk55T0d6aHFlcUhPVGc?oc=5",
+      "published": "2026-12-15T22:01:16+00:00",
+      "summary": "Charles Jourdain Apologizes for Last Performance, Books Date with Rob Font at UFC 337 Cageside Press",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Sergei Pavlovich Breaks Silence After Scary UFC 335 Knockout, Thanks Fans for Support - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzlfcEQ4MTBiV01JQlRsMzk1bzh3cU4yU1RxUVdJaldXTzlIdlRTM2ppbmtfODB3bmdVaWtlUDFxS1NwcDU0b3NXc0dRMXBYVm9lZk9VQ1dQQjN5UDE1cjBZeUJTYjdBM0ZVS0swRk1wVFN4SGJCbllYMFM0VElkeEFrcUFxdV9HVDZWbnlEb0h1NU4x?oc=5",
-      "published": "2026-12-15T05:40:55+00:00",
-      "summary": "Sergei Pavlovich Breaks Silence After Scary UFC 335 Knockout, Thanks Fans for Support Yahoo Sports",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Dana White Questions Charles Oliveira\u2019s Mindset After Diego Lopes\u2019 Stunning UFC 335 Knockout - MMA Sucka",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2o0RG9QSVBLcEFSajhSUkJKMENKV2VFZDV6VWtnckU5WUM4TDd3YXdNWjVwdlN5VTBDWEdwYTZheFdHUC1PQm93OVdkX3YyTkZWTVRNSlc3TFNKNGt6dlIzNko1RWFkcW9FVkJYNk02OUVMTmYzVUlxa0hTU3dRMFJsS0cteWp6YW9jNFcwUlAzY3M3MjFfVFhmM09ZaFFRWDRyMGt5c0RabWRtMGY4RGFXbzBMalJB?oc=5",
-      "published": "2026-12-15T04:28:52+00:00",
-      "summary": "Dana White Questions Charles Oliveira\u2019s Mindset After Diego Lopes\u2019 Stunning UFC 335 Knockout MMA Sucka",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "\u201cHe\u2019s the Perfect BMF Champion\u201d \u2013 Daniel Cormier Makes His Feelings Clear on Diego Lopes After UFC 335 - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3psaEh1YVJOa25EWTF2OW9QSFUycWJzNTdzbFM4NXhjLXFScXYzSWVrY1hBelFVNnRJNE1RWVAtWWpyamZKS1Z0a0Q1UGFyWEFobnFPM0pNcXE1MEhTSFhtS0dFeFIzWUM4bS1fZUJqSHNaMGhHUGhSZlBwdmhjazc5d3lvd2Z3YTg5XzcwdDBMZw?oc=5",
-      "published": "2026-12-15T04:15:29+00:00",
-      "summary": "\u201cHe\u2019s the Perfect BMF Champion\u201d \u2013 Daniel Cormier Makes His Feelings Clear on Diego Lopes After UFC 335 Yahoo Sports",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Robert Whittaker reveals hilarious reason he missed Diego Lopes' UFC 335 knockout - Sherdog",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEF6N2luN2RpWjRLNFcwTFBwdXV5TEhqb2lYSDZwZnQ2c1FDMUdibWJ5bzBJeDBpdDRNYUZRT2hQVjBSZUZCd29qSnhaRnItaDlIM09hVkZTcTMwMjVnYjY4azJXUXVBTEg3ZGlWRlhKN0RUSzRSOTVBMFVmWm0yYmJiLXdKQUg5b1UwZGQyOXU0VVpTdzNIdVhTNUlrbjlzOVVrZUxDalNkY0dGNnZlMHdKemNYNHQ3a2ZCNElB0gHDAUFVX3lxTE1wTk5GbDhfVFY4YXZ4TkdhaW0tLTNjSzJ3SXBFbGV0RGpjV3JsRHZTUWNpM1ZtbmVpM01odVg2LXA1YWUzUTN0Rk03MFNDV2MwQXBwcFI4YTRfWDdKUG1QakdMZ3VjczFtelZhdGFJSFRRQmFGTUxpenhlaUNlbHJJUnhLU2FqMWFFOVFPR2tPZzBqWUR4d1FGQ1dXa1VCa1dzQmxXVGsyci1mNzR2MVNaajZlTUtfeTZScG1OWWtoaDdTSQ?oc=5",
-      "published": "2026-12-15T04:14:11+00:00",
-      "summary": "Robert Whittaker reveals hilarious reason he missed Diego Lopes' UFC 335 knockout Sherdog",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Damian Pinas targets Jiri Prochazka after fourth straight UFC knockout - Sherdog",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ01fN1phdVJNckYzS3ktOWJxWkNJV29BNTBaQjJOM3dCY25kNUg5V1QxYVEyQ3VCVTFMX1NuMGp3NjYzbE1Qb2tyVTk1TFdnTFRhRTB1SHhTUFJpSUZXSFV1RFpMZTdJcWE2WlFsemZhak9ra1BmaHZzODV6R2tlX2txbEY5OUptRG94SkpIbU1rdDExam1QSnNWeGEzUFl2NldaQ3pfX21RYk42cVNxONIBtgFBVV95cUxOWEhZQXhwaTkxZjB2dGhXTzdyalBVVm5YMFNlcUdLYlJWUTBkcl9mSVZhaGVEcFVLZThWY3NkYm1oaEgzWGdrNFdZR25VblpmazM2ZzloczdtdDF3YlR4NVFncWpGbGdxelM4QVJlWlAzTkxBRnJ1RUNyM3hFamF4dTFTWkJIVTB2YUdwRFBBVEk0ZF9zTHhsWWMwZXJIQU5kdktQR1RIUVRYV3Y3eVRRM2VMT1hHQQ?oc=5",
-      "published": "2026-12-15T03:56:16+00:00",
-      "summary": "Damian Pinas targets Jiri Prochazka after fourth straight UFC knockout Sherdog",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Jorge Masvidal vs. Mike Perry Confirmed for UFC 337 Co-Main Event as Both Make Their UFC Return - MMA Sucka",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdExuNWVycjl6cGdIdzRKVXFoLUswc3dMaTl5bjlVS0E4ai1lMWI1WXM0eFJWMUk5ZkJ4MWliNWdtNzNSZE5jRzA1TVZsMjZqQk5JQkdmS3BlRS0zYnlUYzN1bzhfWHQxTDhzVW9YNDJxZ1VULWxBcmlSYnJWQkplam9EMHFfTDhDQ0tkS3k0bHZielRYYllYbzd3VW5fWUZVSENVQlJwVTVFeHpoLTh4d1BJODN6RmI4OVJkVXBR?oc=5",
-      "published": "2026-12-15T03:04:13+00:00",
-      "summary": "Jorge Masvidal vs. Mike Perry Confirmed for UFC 337 Co-Main Event as Both Make Their UFC Return MMA Sucka",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Mike Malott expects UFC 336 call, reveals backup plan for interim title fight - Sherdog",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEZiMjNibVVaZUFVSTVxSVowbmJzNEw3Vm9GcktnaHpFUUVRUXlnaG9JWDNEYXVoUmJZQmFvT2RiN0dURXV4NXZBNnI4dzhwNlRVLVpqekx6MTNtUExSekN1LXo5OGZFTjA1c0Jqa1dOTWQ4OHR0SG56bjlCakxOQ2s2aWowemhUa0JSUFJyS3JFazBCYU5JX3ZfSl9aT0ZOMTZ3R2xwRW9fRnRGdHoxd2RhODY2Njk10gG-AUFVX3lxTE4yU3Z6NHZXRUtFUHRJSzJ2M19TaS12RHByTllzWG1ISDdzYl9IRGVKVkN1VWJ4emZET0ttNlJMYU1ubHNsOXAybDBQN21WczVxeUhSMWhMYUZPa2FmbF91bUhkemdNM2xwWmlOWS1jTnJPRXJPalMzX3ZHbU1XSHZHSG5ERktiTC10N0VjNXJZSFE5aGRObkRIWm1MZ1U0LWdUSmxILTY2dzFyWlBFSk5GQXp5bl9zaDVzZjkyalE?oc=5",
-      "published": "2026-12-15T02:53:39+00:00",
-      "summary": "Mike Malott expects UFC 336 call, reveals backup plan for interim title fight Sherdog",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Mike Malott expects UFC 336 call, reveals backup plan for interim title fight - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2xtQXhSbUthSF9ocFVYdnlCSjRmcXYtbmpxdHo3VVFFY01YcUU3NHcwWlAyY2c2Y2lPMk1KR0NkX2lzdUdxSDRJd3FaSWVNdzhacGhaVzhDMGs2T1g1cDZRZG9mU0p4V1M1eGVPZWNHX1hZMjdBOGJxNi1ycmFyWmpuZ3FYZFk?oc=5",
-      "published": "2026-12-15T02:49:00+00:00",
-      "summary": "Mike Malott expects UFC 336 call, reveals backup plan for interim title fight Yahoo Sports",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "UFC returns to Japan on March 27, headed to Kazakhstan later in 2027",
-      "url": "https://www.mmamania.com/latest-news/492565/ufc-returns-to-japan-on-march-27-headed-to-kazakhstan-later-in-2027",
-      "published": "2026-12-15T01:00:00+00:00",
-      "summary": "Finally! Ultimate Fighting Championship (UFC) announced during the UFC 335 broadcast that it will return to Japan for the first time in nearly a decade, staging a Fight Night event inside the new IG Arena in Nagoya. For North American viewers, the card will air Sat., March 27, 2027. Locally, the event takes place Sunday [\u2026]",
-      "source": "MMA Mania",
-      "status": "needs_verification"
-    },
-    {
-      "title": "UFC announces Road to UFC, Fight Night for IG Arena, Nagoya, in March 2027 - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9veWxBOGhOd0szdDVjdGVIRkt0UFUzbVpfbExMeENIVTZoOVVIcmVnVU9XR3dKVVVzUy1VUVlvMU9uWXFyN3JfNUZ6cW41U0swOXg0SUd2MlJINWNseWYtemRLU1VKcFBHS0k0MFlRbC1FdnU0RzNr?oc=5",
-      "published": "2026-12-15T00:28:00+00:00",
-      "summary": "UFC announces Road to UFC, Fight Night for IG Arena, Nagoya, in March 2027 ESPN",
-      "source": "Google News MMA discovery",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Video: Fired-up Diego Lopes unloads on UFC 335 doubters, accidentally drills Renato Moicano with flying headset \u2014 \u2018F\u2014k you all!\u2019",
-      "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492535/video-fired-up-diego-lopes-unloads-on-ufc-335-doubters-accidentally-drills-renato-moicano-with-flying-headset-f-k-you-all",
-      "published": "2026-12-15T00:05:00+00:00",
-      "summary": "Diego Lopes had a heartfelt message for his parents\u2014and a much different one for everyone who doubted him. The former two-time Ultimate Fighting Championship (UFC) Featherweight title challenger became the new \u201cBaddest Motherf\u2014ker\u201d champion by brutally knocking out Charles Oliveira in the UFC 335 main event this past weekend (Sat., Dec. 12, 2026) inside T-Mobile [\u2026]",
-      "source": "MMA Mania",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Diego Lopes discusses show of respect for Charles Oliveira after brutal UFC 335 knockout: \u2018Trust me, I know this feeling\u2019",
-      "url": "https://www.mmafighting.com/ufc/526463/diego-lopes-discusses-show-of-respect-for-charles-oliveira-after-brutal-ufc-335-knockout-trust-me-i-know-this-feeling",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "Diego Lopes has nothing but respect for Charles Oliveira. At UFC 335 on Saturday, Lopes won the BMF title by knocking Oliveira out in just 58 seconds. The finish was so brutal that Oliveira was out of it for several minutes after the fight had been stopped, even attempting to grapple referee Jason Herzog. Lopes [\u2026]",
+      "title": "UFC Kazakhstan announced for 2027",
+      "url": "https://www.mmafighting.com/ufc/526495/ufc-kazakhstan-announced-for-2027",
+      "published": "2026-12-15T22:00:00+00:00",
+      "summary": "The UFC is coming to Kazakhstan next year. On Monday, the promotion announced the first UFC Kazakhstan event will take place in Almaty in 2027, with a specific date and location to be determined. See the announcement below. Per a press release, this is a multi-year agreement that includes both the UFC and Zuffa Boxing. [\u2026]",
       "source": "MMA Fighting",
       "status": "needs_verification"
     },
     {
-      "title": "Diego Lopes discusses show of respect for Charles Oliveira after brutal UFC 335 knockout: \u2018Trust me, I know this feeling\u2019 - MMA Fighting",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcVZROENlQVk1LVFHWWZwQzRaMG9KZ0R1anVtYkw0YmpwWlF6WUYyX3dhLWkzM3U4LUtuV1VTUmstODJKSWIzQXF5ZXBWWTh0X1VVU0lxOFBNcnhzNUJ4NnJjU3lRcFJVb0JvSzBFelFNU05idEdDRm9BOUJLNmhEM0xnSU1mQ0JLM0ktTEJ1ckRXVDVIZldsNVBjRmRRZEJ3d2dlZHRGNmZuTzdJMUNBU0hYUTRidnlpS2wtTUdFTlZ6TElMUFdXcTJhVFk1MVRfM3JhQnRMMFdCR2M2ZndhYVk2UFNoY21SUUhQTg?oc=5",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "Diego Lopes discusses show of respect for Charles Oliveira after brutal UFC 335 knockout: \u2018Trust me, I know this feeling\u2019 MMA Fighting",
+      "title": "UFC Kazakhstan announced for 2027 - MMA Fighting",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4teGxhcXkxRlNKaW94dVhxZXdsak9lUVZqaTY4UXRleWNBQTY4ZGJUWFVIR3VmWTBuZUZYUVdRUm5ULXh2N2RKMzBsVHd3RTdLMjlQbEpya1ZmMVV0TjdBbW9uRnlrcG5tUVFRUHF5cjVrd01jM19mWnpxeG4?oc=5",
+      "published": "2026-12-15T22:00:00+00:00",
+      "summary": "UFC Kazakhstan announced for 2027 MMA Fighting",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Video: \u2018Dumbass\u2019 UFC veteran James Krause leaves court, pleads not guilty to federal fight-fixing charges",
-      "url": "https://www.mmamania.com/latest-news/492556/video-dumbass-ufc-veteran-james-krause-leaves-court-pleads-not-guilty-to-federal-fight-fixing-charges",
-      "published": "2026-12-14T23:05:41+00:00",
-      "summary": "James Krause is ready for the fight of his life \u2026 quite literally. The former Ultimate Fighting Championship (UFC) fighter and coach pleaded not guilty in Brooklyn federal court earlier today (Mon., Dec. 14, 2026) to charges stemming from an alleged fight-fixing and sports-betting scheme. Krause was released on a $100,000 bond following the hearing. [\u2026]",
-      "source": "MMA Mania",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Jacqueline Cavalcanti slams Michelle Montague, team for celebration after suffering broken arm; Kayla Harrison responds",
-      "url": "https://www.mmafighting.com/ufc/526484/jacqueline-cavalcanti-slams-michelle-montague-team-for-celebration-after-suffering-broken-arm-kayla-harrison-responds",
-      "published": "2026-12-14T23:00:00+00:00",
-      "summary": "Jacqueline Calvalcanti was none too happy to see Michelle Montague and her team celebrating a win just seconds after she suffered a broken arm in their fight at UFC 335. The freak injury occurred after Cavalcanti slipped on the canvas and Montague took full advantage by going for a submission. A moment later as the [\u2026]",
-      "source": "MMA Fighting",
-      "status": "needs_verification"
-    },
-    {
-      "title": "How Diego Lopes became new UFC BMF champion, friend to Oklahoma State wrestling team - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSk4xby1DZ3R0cGhEWE5IOVc0XzFVMnIzMGE0NnlmTHZtSjBoTEpnRFhoTUVnYVhUaUhNZ2NCa2RpQ3MyYXFTUXpHS3huVG9iWkxycTc5S3pmQXg0R1JqRFhweTMwTUktVlVOTUswZVNmYUR0VUlPdGdad2kzRHhSZXA5VmwtZw?oc=5",
-      "published": "2026-12-14T22:31:15+00:00",
-      "summary": "How Diego Lopes became new UFC BMF champion, friend to Oklahoma State wrestling team Yahoo Sports",
+      "title": "UFC, US Army announce marketing deal with service member walkouts - Sherdog",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVE12cUN2WHplYkd5ZkFKMXNHWUxDaS1GdTg4UjVYUVhtdzZfR0xLYzctMXhIYjJMUlFrQTJDS1pQdFZqS1lPd1dueUVmX0tQVnVRaThOYkFwcXpZVU9pR0dPdE9KV1JjR2lZdTExMWlBbDU0SFpReW1uUDlDZFMyWHZMYktMVmhvX09QUC11Mk1sNHlfMDFESUVhTGsyX2JwUl9mWnliYkXSAa4BQVVfeXFMT1dXOUp0YW1XYVRNQXlhendIdTM3Y05YX01HWmRXR0ZrTm1yZUhKMlpINDV3Vm5LdGhCX0UyVXZPanlWMFJEaHhKWHJjZjRpMGdWNWdlWURzbTB0Z0s2V2FRUDN6OENuZHhpVmRSRS02RExjZmpndkxuamd6TDQtZXpWSXFPZVhYbmRxbjcwNE9VYS1wSHk5cW9xang3ODdWcWZhN21FRFFUVmRKM0xB?oc=5",
+      "published": "2026-12-15T21:08:20+00:00",
+      "summary": "UFC, US Army announce marketing deal with service member walkouts Sherdog",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Finalized RAF 16 card, start time, date and location | Khamzat vs. Evans",
-      "url": "https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/492550/finalized-rraf-16-card-start-time-location-chimaev-vs-evans",
-      "published": "2026-12-14T22:03:59+00:00",
-      "summary": "Event: RAF 16: \u201cChimaev vs. Evans\u201dDate: Sat., Dec. 16, 2026Location: Nassau Coliseum in Uniondale, New YorkBroadcast: FOX NationStart Time: 8 p.m. ET RAF 16 Main Event 215 lbs.: Khamzat Chimaev vs. Rashad Evans \u2013 RAF Light Heavyweight Crossover Championship RAF 16 Co-Main Event Catchweight: Bo Nickal vs. Yoel Romero \u2013 Crossover RAF 16 Main Card [\u2026]",
-      "source": "MMA Mania",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Devin Haney vs. Liam Paro start time, full DAZN PPV fight card details | Collision Course",
-      "url": "https://www.mmamania.com/boxing/492532/devin-haney-vs-liam-paro-start-time-full-dazn-ppv-fight-card-details-collision-course",
-      "published": "2026-12-14T22:00:00+00:00",
-      "summary": "Event: Devin Haney vs. Liam ParoDate: Sat., Dec. 19, 2026Location: Chase Center in San Francisco, California Start Time: DAZN PPV start time at 8 p.m. ET (stream here) Haney vs. Paro Main Event on DAZN PPV 147 lbs.: (C) Devin Haney (33-0) vs. Liam Paro (28-1) for WBO and IBF Welterweight title Haney vs. Paro [\u2026]",
-      "source": "MMA Mania",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Mike Perry on his showdown against Jorge Masvidal at UFC 337: \u2018We\u2019re looking to spill some blood\u2019",
-      "url": "https://www.mmafighting.com/ufc/526315/mike-perry-on-his-showdown-against-jorge-masvidal-at-ufc-337-were-looking-to-spill-some-blood",
-      "published": "2026-12-14T18:00:00+00:00",
-      "summary": "Mike Perry became the king of bare-knuckle fighting after leaving the UFC but he\u2019s looking to earn a similar moniker now that he\u2019s back with his return booked against Jorge Masvidal on Feb. 20 in Orlando. On Saturday, the Perry vs. Masvidal fight was made official with both fighters returning to the UFC for the [\u2026]",
+      "title": "Contender Series UFC contract winner receives 6-month suspension for failed drug test",
+      "url": "https://www.mmafighting.com/ufc/526650/contender-series-ufc-contract-winner-receives-6-month-suspension-for-failed-drug-test",
+      "published": "2026-12-15T21:00:00+00:00",
+      "summary": "Igor Cavalcanti\u2019s UFC dreams are on hold. The recent Dana White Contender Series winner and UFC signee has received a six-month suspension after testing positive for 19-Norandrosterone following his first-round knockout win over Oscar Ravello on Sept. 15. MMA Fighting confirmed the news of the punishment, which was handed down at a Tuesday meeting of [\u2026]",
       "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Manon Fiorot, Cong Wang booked for UFC Cleveland flyweight bout - Sherdog",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1QydUxMMHRJN0RMbGhnRHcwazBaZkstcDZXSzAzaVJQYmJrY1VWMkFhbXYyOGlkM2tlZEdXU1RieUtDZ0lScW5TRW81aWR2eUh2MzFRd1ZRZmxPSEViT0tSUWdxbVhlMzRsT1ltNm1PZ0twd0UzRTZ3ck9XZ2ZqZkZWY2lSQVlJLUxSVVNyYU1WNnJxNWJreDQtTUVsRGg2NjJDeGtR0gGrAUFVX3lxTFBhUWtCRWFVQ1dzc2I3cTBQeV9PMWlVbUN6RDhQQ3ZQd0w3VGNreXpJbmczbkl2T3kxZjhjN0w0YUl5V0NFYnFCMEwtVE5uVTF0ZGZVR0ZLd19KVHF4QkRQcF9jNUJBQ0ZmN09Iakc1NVZQLWpJY0YzWXJUdHhKMjBaeVVQZHlLdXVqVXFKZlA3RGFfMnFBSlphX29ZQUhDMXVSZ09kQnRLNGFHbw?oc=5",
+      "published": "2026-12-15T20:21:07+00:00",
+      "summary": "Manon Fiorot, Cong Wang booked for UFC Cleveland flyweight bout Sherdog",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Damian Pinas likes Israel Adesanya matchup even though \u2018I feel sad for the man\u2019",
+      "url": "https://www.mmafighting.com/ufc/526462/damian-pinas-likes-israel-adesanya-matchup-even-though-i-feel-sad-for-the-man",
+      "published": "2026-12-15T20:00:00+00:00",
+      "summary": "Damian Pinas capped off a breakout year with a huge knockout at UFC 335 and is poised for an even bigger 2027 campaign. After being signed off of the Contender Series, Pinas made his official UFC debut in February with a first-round knockout over Wes Schultz. That set the tone for a sensational 10-month stretch [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "50 Cent mocks \u2018broke\u2019 Floyd Mayweather as $15 million debt deposits \u2018Money\u2019 into potential bankruptcy",
+      "url": "https://www.mmamania.com/boxing/492636/50-cent-mocks-broke-floyd-mayweather-15-million-debt-deposits-money-potential-bankruptcy",
+      "published": "2026-12-15T19:53:00+00:00",
+      "summary": "Floyd Mayweather Jr. banked $100 million for beating up Conor McGregor back in 2017 and more than double that amount when he defeated Manny Pacquiao just two years prior. Heck, the undefeated pugilist even took home $20 million to mail it in against John Gotti III in summer 2024. Despite a career that reportedly generated [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Usman Nurmagomedov hints at upcoming \u2018good news\u2019",
+      "url": "https://www.mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
+      "published": "2026-12-15T19:00:00+00:00",
+      "summary": "Usman Nurmagomedov had an eventful year both in and out of the cage, and it sounds like he\u2019s aiming to have an even bigger 2027. The former PFL champion and current free agent shared a comment to Instagram stories on Tuesday, hinting at his next move. Nurmagomedov has been frequently been talked about as a [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "WRESTLEMANIA RETURNS: DeSantis announces massive WWE, UFC expansion in Florida - wtwcfox",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTW13cHFSOTFzT1ZtNVhfMEZReWNlU3laaTJUUDQ0bkMtaC1WUlpLTEVsbTBQNm8zYkJBdmg0aG9RYnhSWU9CQVRlT3UyczBzaGpEQUZ0NjdpWUI2Y2p1b1NVYTBDWlZVYXNLcmo5XzRQNDVncWV4QnRxMVF1M1dNemJmLVUxY0dKYTBVOXQtQ3kxa3BOVy0wb0wyQ1ZLUVFOZzQ0ZTBpaw?oc=5",
+      "published": "2026-12-15T18:11:13+00:00",
+      "summary": "WRESTLEMANIA RETURNS: DeSantis announces massive WWE, UFC expansion in Florida wtwcfox",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Manon Fiorot vs. Wang Cong added to UFC Cleveland",
+      "url": "https://www.mmafighting.com/ufc/526604/manon-fiorot-vs-wang-cong-added-to-ufc-cleveland",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "Manon Fiorot and Wang Cong look to stay in the mix at 125 pounds when they fight at UFC Cleveland. The UFC announced Tuesday that Fiorot (13-3) and Wang (10-2) are set to clash at the Feb. 13 event at Rocket Arena. Fiorot and Wang are currently No. 4 and No. 15, respectively, at flyweight [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Recent flyweight title challengers clash at UFC Cleveland - MMA Fighting",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUpYVUg0TjNQU09aa2J1dDlZSXdvN2trR1BaUVQtZlFjSjdUUmFEcXBKa0tlb2JRSjhUSk5yTkNIbkRLNTBnUldzYzBQT2xlOTFXaHRWbmFXeUNrVDdmLVhSYURNdXppck5Ib0NJaHRaSndfSGNna0pxUUhfaXJSS3dkR1EyZWRvbWhWMzBzdVU?oc=5",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "Recent flyweight title challengers clash at UFC Cleveland MMA Fighting",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC signee Igor Cavalcanti suspended; DWCS win overturned - MMA Junkie",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd1NWSWdwWTRHUjZrTmI5V1l3M2VzOXEwaF9LbDNzSHRfOGRwYjJaZ0szWDA0RXJMaDUwY1dwcUVuaS14V1l5OUFrdnl5aVhsZS16OTlpdGViTkJ5M1ZBUjZFdGZvWmJXY2lIcDBYYmtXaTYweDNjMHI3N0JhQk9jS0I4aW52anZuTkRPZXJRTzk4dDBSa0VLNlFKTmltTlNUSXMwNnRFekxWQVZ2VDhFNTBIQXpmRWR3VjRLOW5QUUNEMlBST2c?oc=5",
+      "published": "2026-12-15T17:47:00+00:00",
+      "summary": "UFC signee Igor Cavalcanti suspended; DWCS win overturned MMA Junkie",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Ian Machado Garry calls out Shavkat Rakhmonov after UFC Kazakhstan announcement - Boxing Social",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFxY1d1Tk5mRExQWXQzdUthRUQyd0s3VDF3Q2dadncyZnJ1U24ySEMtaDRQaVdXZHJmR29tN09vTGE1UDY0Y1ZDTGl2NElhZ0JrcllHc0tObVZxVXZpM2pWdmpWNWd2RndLaXBjLWFVX2pFaG9SY1ZsZDNITzNQY1c5M2xnTDM0eHhUTjRKTFZ1blVvOVQ5SEEtZTJrM20xelRSRUJ5UkFHN21MSnN1Qg?oc=5",
+      "published": "2026-12-15T17:42:23+00:00",
+      "summary": "Ian Machado Garry calls out Shavkat Rakhmonov after UFC Kazakhstan announcement Boxing Social",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Manon Fiorot vs. Wang Cong Title Challenger Battle Announced for UFC Cleveland - Cageside Press",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMUY0NUZkSEtHVjZBQnZmYVoyQURZd3JoUjJ5aTh3VWxhRXJ6UEJmVHEyR0g1SEJGczBKRzliRW5GSDA1SmhNcUMwdVVtbEk0ZEJldVhJYU5BRnlkSGpvWFlXWkctbW4xMnBNejE3c1oySjlyeXJBVFQzd2lNb2gwQ1dQWFBiNkNlVjJneQ?oc=5",
+      "published": "2026-12-15T17:30:22+00:00",
+      "summary": "Manon Fiorot vs. Wang Cong Title Challenger Battle Announced for UFC Cleveland Cageside Press",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Angela Hill calls out Jessica Andrade for a UFC women\u2019s BMF title fight - MMA Junkie",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1BhTkpLcEhaenhRZHA0clY2c1Bld01IdGkyVXJ6TWxRcjdHd2FIeGJrZ2NDajMwbVA2RHRKS2JxRXk2MVZvN3ZPUE9KWUJuLW9oaVV1Qk41NXdTYmhSdVJhanlWeU1ZVVA1VHJFZlpWV08wdUo0MDdwRlJJUmM0b0YwSFI3YkhTSWpKN1FuOHRyNm9za0FVaE9jTFQ1dkliZXBXd1hnb2JFVjdlMVVGNWlpZEp4aV80cmxaWDJqdUhLNnRJMnNTOXkzRzRrWFBYbU1r?oc=5",
+      "published": "2026-12-15T17:10:00+00:00",
+      "summary": "Angela Hill calls out Jessica Andrade for a UFC women\u2019s BMF title fight MMA Junkie",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Between the Links: Alex Pereira, Diego Lopes shine at UFC 335, RAF 16, more",
+      "url": "https://www.mmafighting.com/ufc/526616/between-the-links-alex-pereira-diego-lopes-shine-at-ufc-335-raf-16-more",
+      "published": "2026-12-15T16:30:00+00:00",
+      "summary": "Diego Lopes and Alex Pereira not only picked up massive wins at UFC 335, but they delivered two of the best knockouts of the year in the sport. With Lopes winning the BMF title, and making a huge statement in his new division, and Pereira eyeing a heavyweight title shot following his first divisional win, [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Former UFC Champion Andrei Arlovski Challenges Chase DeMoor for Misfits Title - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelZSZDNWTEU3MjY5MU83Z1hQcGktMng2TU5FLWxGY1FuSDB3eE1hOXdzM3BNS0JCbjBLbjR5d1MyTWNTTGVkby1BUjlzQlI2WkFfbGtIYVBXS0VtLWhKbUs1MkxjTkdiRmdJVVVMaHcwdzFsQ3BwSkFXYktqTVpwc2ItNVQ5Y2NuUU1aN3J3dUhKcDFScEE?oc=5",
+      "published": "2026-12-15T16:06:00+00:00",
+      "summary": "Former UFC Champion Andrei Arlovski Challenges Chase DeMoor for Misfits Title Yahoo Sports",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC 335 Stars Lined Up for Potential Title Fights in Latest UFC Rankings Update - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFFPdE1EbTY0SEJIQlg3elF2d0hXR01UdVBmNldGQ0xXWWllNTlJdjJIUXl1dmp1WVpKUjlkTzdOT2txTmhtdXFkX1lpZWszMjN0N1hQQkI1amFkcjBIejFua1dWc0Y4LWluUHQyeUIyWTFGNUozWnY3bXhfYkMxbzZlTmdFcHdIUl9ZYUxPckJzSDNhYVcwLUZxMXNHcll3Umc?oc=5",
+      "published": "2026-12-15T15:31:55+00:00",
+      "summary": "UFC 335 Stars Lined Up for Potential Title Fights in Latest UFC Rankings Update Sports Illustrated",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "California approves rule change for knees to the head of a grounded opponent on trial basis",
+      "url": "https://www.mmafighting.com/ufc/526516/california-approves-rule-change-for-knees-to-the-head-of-a-grounded-opponent-on-trial-basis",
+      "published": "2026-12-15T15:00:00+00:00",
+      "summary": "The California State Athletic Commission voted on Monday to approve rules changes for knees to the head of a grounded opponent on a trial basis. The unanimous vote confirmed to MMA Fighting by California State Athletic Commission executive director Andy Foster was approved for four events for Scott Coker\u2019s new Ki MMA, the UFC and [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Kazakhstan to Host Seven World Championships and First UFC Events in 2027 - The Astana Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObkkzLWJSVjRyQzlGMmRLenM1V3N4TkdHOEtUTXZURjl4VG9PWjBMTFpJNmtpTVBBMEFOMmRmWUwxUHdzWGNxbkhsQ3hGbVh5TXRkMWFRNVZrRnhJeUgtZ1BubWpYYWFnUUxMZS1LWDVXaUZCaUpoX0d2S3pIeXVlSVVNNEhTTmhPejZFVEtjRGE3dGpnWW1oY3I0RUJHUjFtcjN3cTFiUklOQQ?oc=5",
+      "published": "2026-12-15T14:45:01+00:00",
+      "summary": "Kazakhstan to Host Seven World Championships and First UFC Events in 2027 The Astana Times",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC Cleveland lands fight between former women's title challengers - MMA Junkie",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVU1tSUdpY3hHTVg4SUFtWGdBeUJDcXNJT25uZ29zVnRvNHZiV2FQSklYYUo1eEpsRDRORGo3aWhFVmVuUGpGb3hvT1BHcHpLSmhWY3FJTDNyaTRjN29uNmx3dTU3a2RpOXVOckd3T3pjNHcwRVpoMXAtQ2pSekQ1Tk9WeXktc3JZUjRwVWlVa01qVlFRUTIxTER1OXBlelRndDVLRk96MjNvS3lSNUtnNTdwUzdhdldjNVE?oc=5",
+      "published": "2026-12-15T14:31:00+00:00",
+      "summary": "UFC Cleveland lands fight between former women's title challengers MMA Junkie",
+      "source": "Google News MMA discovery",
       "status": "needs_verification"
     }
   ],
