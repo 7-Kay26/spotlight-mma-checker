@@ -1,95 +1,165 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-19T01:24:06.774553+00:00
+Checked: 2026-12-19T08:03:00.222618+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Henry Cejudo Stumps for Diego Lopes UFC Lightweight Title Shot - Heavy.com
+## Merab Dvalishvili Reignites Usman Nurmagomedov Feud Amid UFC Signing Rumors - Last Word On Sports
 
-Source: Google News MMA discovery | Published: 2026-12-19T01:08:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-19T07:54:44+00:00
 
-https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VVB1dEphdEhvV2RySU56NUdxYnVZZzE4S05PcDRvX01BS2xxSjBpRTZ6UzkxZ1JTUno1RnVjT3FFZjlHaTFHdU14dDVOcjRkdnFhV3EyMnZEcno5QWdrdUFESklHWWZ3R21CaHZLNkZyWGNIYjlxMjBvV20?oc=5
+https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWXVOZl93bXl3OFFrR0taX0FTeVp3YXBudzhKRm15N29QcW1iWFl6a1NTT0JwclRsYWFVVEx2TjBOUkx3cGpnZG9FeXNfM0J4a3c5aGhCek5QOXpnQ0FSenlHUEgxTWxzaDlGQy1zWlFLOUloeXc?oc=5
 
-> Henry Cejudo Stumps for Diego Lopes UFC Lightweight Title Shot Heavy.com
-
-Status: needs verification
-
-## LIVE! GFL Results: Martinez vs. Cook
-
-Source: MMA Fighting | Published: 2026-12-19T01:06:54+00:00
-
-https://www.mmafighting.com/gfl/526999/gfl-results-martinez-vs-cook
-
-> MMA Fighting has GFL results for the Martinez vs. Cook fight card and more from Antonio Rotili Microstadium in Buenos Aires, Argentina, on Friday night. GFL is putting on its first event in the promotion’s history as the Buenos Aires Gauchos battle the Miami Monsters. Gauchos have home country advantage. In the main event, Ryan […]
+> Merab Dvalishvili Reignites Usman Nurmagomedov Feud Amid UFC Signing Rumors Last Word On Sports
 
 Status: needs verification
 
-## Conor McGregor says he’s targeting a UFC comeback after his ACL injury, but Dana White doubts he can regain his fighting mindset: 'We have to see' - Yahoo Sports
+## RAF 16 Results: Khamzat vs. Evans
 
-Source: Google News MMA discovery | Published: 2026-12-19T00:15:00+00:00
+Source: MMA Fighting | Published: 2026-12-19T06:00:00+00:00
 
-https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTFUM1AtSG1hVmZDcUFEODhHSTNxU2phWEJpWElSazJNT2Y5MHRldW5nOVl2MDlHeG1VZlRNYUVJN3MxNU5lVXFwMnB2UlFuRnl5UXRXS2tiNlpMdU9FdWJOdFc2Z3NRUV9BMmQ1dEhiT3dNOWpkWTg4UUdFN2xPeUJLZHNHNFFsYldvdXhvcw?oc=5
+https://www.mmafighting.com/raf-wrestling/527023/raf-16-results-khamzat-vs-evans
 
-> Conor McGregor says he’s targeting a UFC comeback after his ACL injury, but Dana White doubts he can regain his fighting mindset: 'We have to see' Yahoo Sports
-
-Status: needs verification
-
-## Misfits Boxing live streaming results, video highlights | DeMoor vs. Arlovski
-
-Source: MMA Mania | Published: 2026-12-19T00:00:00+00:00
-
-https://www.mmamania.com/boxing/493021/misfits-boxing-live-streaming-results-video-highlights-demoor-vs-arlovski
-
-> Misfits Boxing is back again with another round of celebrity and fighter collisions. Their latest showcase event will go down tonight (Fri., Dec. 18, 2026) from inside Municipal Stadium in Nashville, Tennessee and will stream live on DAZN. The “Prelims” have already started and can be watch for free right here. As is usually the […]
+> MMA Fighting has RAF 16 results for the Khamzat vs. Evans match card, live blogs of the top fights, and more from Nassau Veterans Memorial Coliseum in Uniondale, N.Y., on Saturday night. In the main event, UFC star and RAF light heavyweight crossover champion Khamzat Chimaev defends his title against former UFC champion Rashad Evans, […]
 
 Status: needs verification
 
-## UFC books heavyweight clash for Las Vegas - MMA Junkie
+## Highlights! Former UFC, WWE star Matt Riddle returns to combat sports with thunderous KO | Misfits Boxing
 
-Source: Google News MMA discovery | Published: 2026-12-18T23:55:00+00:00
+Source: MMA Mania | Published: 2026-12-19T06:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVlwVDRpdkhScVB6Tl9kZWZ5WkN3eVZDbmlMdjBjZlA5NWFvbVlFZHBENnQtTWpkMF9sbkZOZzljMlVrS1ZfbGZXaWxpQmFEV1gxaEZYVmMtMzRINjhSUUdXVVpOVVdlcmVBUVBXc0FoMlZ1ZldHbHdOQ3FSRnl3a08xRnRlMldsS3VHRlNvcUl1QThraUJZZFBZZVppLW5uMGVYY2NUZXg1cjg?oc=5
+https://www.mmamania.com/boxing/493099/highlights-former-ufc-wwe-star-matt-riddle-returns-to-combat-sports-with-thunderous-ko-misfits-boxing
 
-> UFC books heavyweight clash for Las Vegas MMA Junkie
-
-Status: needs verification
-
-## UFC’s future champions: Predicting every titleholder by end of 2027 - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-18T23:19:57+00:00
-
-https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3JhMnE2SU5UOU8xaE1mcWVNdk9JUm1iVmdBdGo2WXgzWUozVXhNTHJ1NURjTm5MSk5KVzVDY3BrTkNTTUgzeUtZOEszRk9LakQxUWgyTUJxU3NKZFNGbFp5WjZqZURBSjFKcUZsNW5MQjE0ZHV0Sl8yUjlFaDVMZEtycE9rNHhDeEVlTGhFdEJOS1Nw?oc=5
-
-> UFC’s future champions: Predicting every titleholder by end of 2027 Yahoo Sports
+> 40-year-0ld Matt Riddle just scored a tremendous knockout win in the Misfits Boxing ring. Who is Matt Riddle? There are a lot of angles to the unique career of “Chipper.” For instance, he’s the guy who beat Jon Jones twice in high school wrestling. Riddle also snuck on The Ultimate Fighter (TUF) with zero professional […]
 
 Status: needs verification
 
-## Kayla Harrison, Islam Makhachev favored to finish 2027 as UFC champions - The Sporting Tribune
+## UFC legend Andrei Arlovski loses to Chase DeMoor in Misfits Boxing heavyweight title fight - Bloody Elbow
 
-Source: Google News MMA discovery | Published: 2026-12-18T09:31:24+00:00
+Source: Google News MMA discovery | Published: 2026-12-19T05:29:53+00:00
 
-https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXpsSFE1NnZWSjBMM2dSdTlZZW5SZnppLWxKQWhpTDZhbXYzQjQ3OVF3ZmF5aTZhclNRVW5NeHo3V3ByWUhJaGFqUXVrcmw0NXFxNXlXcTVNZ1VTdGFrUU1LMGNjNnNoMGUxa3N6V0Vnb3ZVZERTbTlLbWNKdUlzUmtBYW9FZHZ2dkNVaW9xb3VRVjZFLTJLcTM3ZmVWbTNf?oc=5
+https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWJ0dm8za0xDbHN3SlMyRHZxODUtUDJNcWpBVklydGZTS1cxV0JwMzNhckdkVVFHZlJ2VlBZOXVMYTdiOHN1T1RlNXdMSkJIRkJacTF3cGtiZGVlY01jRXFQemlkVk1sY3J2eHpWNFhFNDZNYlFqOVEyRy00T3h2cUJxRU5TeERpRS1DbENiTE42Vll2M1VJek9UUHF1Nkh4czFfazBublhPekxWZU9KUUlMNnRsTnBrZTdlM3lZZFR1ZmdK?oc=5
 
-> Kayla Harrison, Islam Makhachev favored to finish 2027 as UFC champions The Sporting Tribune
-
-Status: needs verification
-
-## Khamzat Chimaev Won’t Be Backup Fighter for UFC 337 Title Fight - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-18T02:49:33+00:00
-
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXZ2OWNRcUxRWTJHajhTVFZLUmVDaTljdUxBb3JXN2JJbUFEb0s1WTBBNnA2eDBKUVlpUHBVNXN6RGpPWHVvNWdLaldJM0s4YTFnczNYRlRxdGxLSG82S204Nm5na0s5R3pHTnFIMndxbGtDblFKTHVKM0JDeFF3ZndXWWJDbXh1?oc=5
-
-> Khamzat Chimaev Won’t Be Backup Fighter for UFC 337 Title Fight Yahoo Sports
+> UFC legend Andrei Arlovski loses to Chase DeMoor in Misfits Boxing heavyweight title fight Bloody Elbow
 
 Status: needs verification
 
-## Former Champ Stumps for Alex Pereira UFC Title Shot - Yahoo Sports
+## Islam Makhachev Signs With RAF While His UFC Title Defense Awaits - EssentiallySports
 
-Source: Google News MMA discovery | Published: 2026-12-18T02:01:04+00:00
+Source: Google News MMA discovery | Published: 2026-12-19T05:25:00+00:00
 
-https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkFBYlBTTUZMbmJ0dEdsTFhTWFRrejNBUE1SSllaUEY0VFV5RnVaaVdweE9TaGV1WHBzS2xrM2RrbkdwVlJXdzg5eVJwSjAtSWRvcmR4MndGQlcxb2o1RVZBTGFuNjVsYjVZSWM1blRuZDZIbzdOTC1TbEltUFFvRlJGZF9La0NaZExFSE1n?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3djM3kwVTNHNktfVXVycjVqNTRNaUxzcF9JQ1c3S3ZhVUp4VG0xVnFnTUt5MFF2ckFIanNHZ3NQZEVEQXIyZWZfWTY4bFoydVB6NnlBQ3RpRWk4ZUl2WnYyTzIweU9VVUxkVXg5WnlhNTB6Q1VfMGpWOFZ6aXR5aXNuVk55Q185cHIxb2E0Mm1idmRFSVVfanBmQ2UwNXAwV2xKdlI1dnZiUGoxYU9EZG0tcw?oc=5
 
-> Former Champ Stumps for Alex Pereira UFC Title Shot Yahoo Sports
+> Islam Makhachev Signs With RAF While His UFC Title Defense Awaits EssentiallySports
+
+Status: needs verification
+
+## Misfits Boxing results: Chase Demoor wins thin split over ex-UFC champ Andrei Arlovski, vacates title - MMA Junkie
+
+Source: Google News MMA discovery | Published: 2026-12-19T05:18:00+00:00
+
+https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT1Vkc2Vfd0ZmNV9QbDZfLW9UbHZHSEljQkdLbHF1OUkzVDl5bFNIQTc1MV9GbUVGN2tMNThqUjhPemltQy12Y3BaTnBvWTcxcGdfOGYycXdSWkxiVGZKLXFiQVR5MWhDeWI4VmVoeXR6eEtHM2NvV1hubFhiZ3FETXlwbVRqS2xRNVdHam5wbXI5MlhaRkFhUzhjMkVZRTBrY19RRndjQUdnaEE2cUsxT2dtWWxfWWZ3dWZ0TWhaUlMtMTlvT1g1QWdhaUZRVGdDX1FEeTZtUUNtYVFXOF84?oc=5
+
+> Misfits Boxing results: Chase Demoor wins thin split over ex-UFC champ Andrei Arlovski, vacates title MMA Junkie
+
+Status: needs verification
+
+## Chase DeMoor ekes out split decision over Andre Arlovski at Misfits Boxing
+
+Source: MMA Fighting | Published: 2026-12-19T05:12:58+00:00
+
+https://www.mmafighting.com/boxing/527098/chase-demoor-ekes-out-split-decision-over-andre-arlovski-at-misfits-boxing
+
+> Chase DeMoor remains the Misfits heavyweight champion by the skin of his teeth. On Friday night, DeMoor defended his heavyweight title against the 47-year-old Andrei Arlovski in the main event of the latest Misfits Boxing show at Municipal Stadium in Nashville, Tenn. And after eight rounds of action, DeMoor was able to retain his title, […]
+
+Status: needs verification
+
+## Shara Bullet’s Coach Unveils Real Reason Behind Withdrawal From Israel Adesanya’s UFC Fight With Medical Update - EssentiallySports
+
+Source: Google News MMA discovery | Published: 2026-12-19T04:57:00+00:00
+
+https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMDl5elJmd3hCVFBLQWgtQVFwQlgxVWJrSGxDSDAxRUdyQ2ZPNnp0SnlsMnNPVFM3UjkzNDQwWW9hMXprRnRMOFY5UFhSVnBDRUVrbU1nSE1KMlBzN2tGVnlQWGlmVk5iYm91RVZyUjdqU2pFNWlZeFFndTduTnA3UThUX2VheHhtZHhBM1F6ckFpWGo2RTBSOFdBM3FHUFJTREt5NGprS1c3aWFxVkZJZkhmZjdyQVJBXzlpd1ZsV0lNS01IbVhEdUZmaG5hbWNIcmgwTDNqWG5tYW95MW8yODZidmtaTFlERVgya0twUQ?oc=5
+
+> Shara Bullet’s Coach Unveils Real Reason Behind Withdrawal From Israel Adesanya’s UFC Fight With Medical Update EssentiallySports
+
+Status: needs verification
+
+## Devin Haney vs. Liam Paro staredown video, weigh in results from San Francisco
+
+Source: MMA Mania | Published: 2026-12-19T04:00:00+00:00
+
+https://www.mmamania.com/boxing/493053/devin-haney-vs-liam-paro-staredown-video-weigh-in-results-from-san-francisco
+
+> Devin Haney and Liam Paro came face-to-face one last time at the conclusion of their weigh ins earlier today (Fri., Dec, 18, 2026) ahead of their highly-anticipated IBF welterweight title fight tomorrow night (Sat., Dec. 19) inside Chase Center in San Francisco, California. Haney — the current WBO welterweight champion — and Paro — the […]
+
+Status: needs verification
+
+## VIDEO: Matt Riddle scores brutal knockout in Misfits Boxing debut
+
+Source: MMA Fighting | Published: 2026-12-19T03:09:17+00:00
+
+https://www.mmafighting.com/boxing/527063/video-matt-riddle-scores-brutal-knockout-in-misfits-boxing-debut
+
+> Matt Riddle’s return to unscripted fighting went well. On Friday night, Riddle returned to combat sports for the first time in over a decade, taking on Ena at the latest Misfits Boxing event at Municipal Stadium in Nashville, Tenn. And after getting his legs underneath him in the first round, Riddle delivered a brutal knockout […]
+
+Status: needs verification
+
+## Not-bankrupt Floyd Mayweather bets $1 million on Cedric Doumbe to upset Jake Paul: ‘It’s 50-50’
+
+Source: MMA Mania | Published: 2026-12-19T03:00:00+00:00
+
+https://www.mmamania.com/boxing/493035/not-bankrupt-floyd-mayweather-bets-1-million-on-cedric-doumbe-to-upset-jake-paul-its-50-50
+
+> Maybe Floyd Mayweather isn’t broke after all? There are lots of rumors swirling around the semi-retired boxing legend, stories of getting ripped off and managing to spend his entire fortune from his undefeated career. Allegedly, Mayweather is $15 million in debt despite earning almost $1 billion in his overall career. Trouble with the IRS isn’t […]
+
+Status: needs verification
+
+## Merab Dvalishvili hopes Sean O'Malley beats UFC champion Petr Yan in rematch - Yahoo
+
+Source: Google News MMA discovery | Published: 2026-12-19T02:30:00+00:00
+
+https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmswSUVUT2xsYTJWRVN2VTRPdTJ2eU5VeklJXzdYOFlvWndXQnNNdEhxNHBWOXBZdEZkNjEzR1JRMHdvT0VTbUFRSXByRVN6MUpXNlJJbk1PZDRXX1FxdXFYVk1Fc0dSN0F4Ykt0Rmp3dTh1bEsta19peXJUV1Q3X05NLUVORXA3MEVXcA?oc=5
+
+> Merab Dvalishvili hopes Sean O'Malley beats UFC champion Petr Yan in rematch Yahoo
+
+Status: needs verification
+
+## Huh?!? Joe Rogan defends Israel Adesanya’s UFC Saudi Arabia performance: ‘As good as he’s ever looked’
+
+Source: MMA Mania | Published: 2026-12-19T01:30:00+00:00
+
+https://www.mmamania.com/latest-news/493030/huh-joe-rogan-defends-israel-adesanyas-ufc-saudi-arabia-performance-as-good-as-hes-ever-looked
+
+> UFC color commentator Joe Rogan was not in attendance for UFC Saudi Arabia two weeks ago. In the main event, former UFC champion Israel Adesanya suffered his fifth-straight defeat at the hands of Roman Kopylov, who accepted the fight just a couple days beforehand as a replacement for Shara Magomedov. While competitive at times, “Stylebender” […]
+
+Status: needs verification
+
+## Real Dagestani Freestyle? UFC champion Islam Makhachev signs with RAF - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-18T19:32:41+00:00
+
+https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnM4ZHdhTnd2MUFSZlE0bUcxaFpDalpwLTc0VllidTJvc0ktN1puX29iSzluSHplblFHeTNIRS1TSldXcGhnTWltZHBxMWpFWkZVZjUyRVFSc3pfRzUwcThJbVRERXhVdjNUWVYwZ0kxSi1TYmw1Y1lXNXFNclRUYkJzSFE5VVl0TW9YZzYtXzY3bHZB?oc=5
+
+> Real Dagestani Freestyle? UFC champion Islam Makhachev signs with RAF Yahoo Sports
+
+Status: needs verification
+
+## Best of UFC 2026: Alexa Grasso earns Knockout of the Year honors for frightening finish of Maycee Barber - CBS Sports
+
+Source: Google News MMA discovery | Published: 2026-12-18T16:52:08+00:00
+
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUQ4aXVnU2wzbjNPaEpQUTA3V0pzS2NKSnB1ekFCdWtFVDhzWXlTdGF0bDg4MDA5WmlZZVB4LTBoS2NOMnhtM2J0bW1UMTRRTWgwZWh1cDNmcmNBX1NmMTF5aHk2UFdqXzVkemphejlGSVBUd2ZKNXVVdlBnOThWZDlDT2o4SllWdXRUNDVhWFZ0U2s?oc=5
+
+> Best of UFC 2026: Alexa Grasso earns Knockout of the Year honors for frightening finish of Maycee Barber CBS Sports
+
+Status: needs verification
+
+## Undefeated UFC Star Nears Return From Injury That Derailed Title Fight Plans - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-18T14:34:19+00:00
+
+https://news.google.com/rss/articles/CBMijgFBVV95cUxNQy1CRTdNZ1N2cUYxM2hxX3dhdF82Ylhpb2FPTWVzS3JpbUpoSW9zVDMtYWFJc3oxZ3BKRXRycGVoYWpPVGV1OGtUUHZZUC1RMHY5d3dLQUZqZ0hyWDdndGNqNDA5dDFZTkpvTXBzU2lWMnJiMmV2OXVRRHljMS1JelZTS3NYd05zbzYzbmZR?oc=5
+
+> Undefeated UFC Star Nears Return From Injury That Derailed Title Fight Plans Yahoo Sports
 
 Status: needs verification
