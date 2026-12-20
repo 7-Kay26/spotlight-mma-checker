@@ -1,85 +1,105 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-19T22:16:25.285199+00:00
+Checked: 2026-12-20T01:10:11.795027+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC announcer Justin Bernard explains decision to work Saudi Arabia event during conflict - Bloody Elbow
+## 10 Welterweight Prospects the UFC Should Sign in 2027 - Page 2 of 12 - MMA Prospect Vault - Howl.link
 
-Source: Google News MMA discovery | Published: 2026-12-19T22:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-20T00:56:52+00:00
 
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajFyZmdrdkVYLXk0SU9lemE1dUoxTVdpRGJOLTl4R3kxYjRVWTdrUzRzMGNORzNVOXllUnN6bkktd0ZJR3o1b21pakFsY3paSmpPcG1GUEtPa1RDNlh5QTFUX1FuejVIQmN4QzV6RG43SnFNd1dUeWhlcnA3Z2pZZXRwUHczVFNHcWk0UklrMG9CRzJTZlF0Yy1SaDBzYWRCNkNCQ3NESXlGako3OXNnQUlHU0VQcm90ME5kNGxuUFUyR0U4bWV3ZA?oc=5
+https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FUXJNYThSUDhmbWRjZGJSTmpacE5rb3NDeTlFcllWSE5aT2NiUm5OMGdBX0xCSWNzb25V?oc=5
 
-> UFC announcer Justin Bernard explains decision to work Saudi Arabia event during conflict Bloody Elbow
-
-Status: needs verification
-
-## PFL Lyon results: Taylor Lapilus melts Mitch McKee in 16 seconds to win title
-
-Source: MMA Fighting | Published: 2026-12-19T21:49:05+00:00
-
-https://www.mmafighting.com/pfl/527174/pfl-lyon-results-taylor-lapilus-melts-mitch-mckee-in-16-seconds-to-win-title
-
-> The French crowd had a lot to celebrate in the main event of PFL Lyon after Taylor Lapilus destroyed Mitch McKee to win the inaugural bantamweight title in just 16 seconds in the final fight ever in promotion history Saturday. The fight started and McKee missed a head kick early, slipping and eating a kick […]
+> 10 Welterweight Prospects the UFC Should Sign in 2027 - Page 2 of 12 - MMA Prospect Vault Howl.link
 
 Status: needs verification
 
-## Dana White buries the hatchet with Ian Machado Garry: ‘I’m happy for him’
+## Devin Haney vs. Liam Paro live streaming results, DAZN PPV video highlights
 
-Source: MMA Mania | Published: 2026-12-19T21:30:00+00:00
+Source: MMA Mania | Published: 2026-12-20T00:53:14+00:00
 
-https://www.mmamania.com/latest-news/493166/dana-white-buries-the-hatchet-with-ian-machado-garry-im-happy-for-him
+https://www.mmamania.com/boxing/492981/devin-haney-vs-liam-paro-live-streaming-results-dazn-ppv-video-highlights
 
-> Ian Machado Garry returned to the win column at UFC Saudi Arabia earlier this month (Sat., Dec. 5, 2026), outlasting Yaroslav Amosov’s endless takedowns before stopping the former Bellator kingpin with a body kick and punches midway through the fourth round (watch highlights). It was precisely the performance Garry needed after his UFC 330 title […]
-
-Status: needs verification
-
-## Daniel Cormier explains the magnitude of UFC star Islam Makhachev signing with RAF - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-19T21:08:46+00:00
-
-https://news.google.com/rss/articles/CBMirgFBVV95cUxNckcyNGQwZHFORDkxMkJfMEdUcGQ4ZG16WmM3cldhcGJjTU1adndnNWxvU1ZvN2RJVGc0WVZmaGk5SnZULUJ4ZlRrZldEdHM1NDdTWnJXTlBHWEtwZ09lVmN4OEhWUUZLek5CMmFuZkEyaDBKMkQzRUdRS3d1My1kZ091Q1JrcHBxZHY3aXZLU0FTVW96SnhmdjJDY3hzdEJMWUtYWm0tWnZ5TXczYkE?oc=5
-
-> Daniel Cormier explains the magnitude of UFC star Islam Makhachev signing with RAF MMA Sucka
+> WBO welterweight champion, Devin Haney, continues his quest to become the undisputed welterweight champion later TONIGHT (Sat., Dec. 19, 2026) as he takes on Liam Paro, who currently holds the IBF strap, live inside Chase Center in San Francisco California on DAZN PPV. Many readers check in before, during and after the fights to share […]
 
 Status: needs verification
 
-## Former UFC fighter Jack Shore explains decision to make competition return two years on from retirement - Bloody Elbow
+## RAF 16 live stream results, discussion and video highlights | Khamzat vs. Evans
 
-Source: Google News MMA discovery | Published: 2026-12-19T20:00:00+00:00
+Source: MMA Mania | Published: 2026-12-19T23:45:00+00:00
 
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDVIQkpuWWVERjFsWnVvNW0xZk9ycWpuV0RDUWY2dGIxNkZDdXJqSTNpd2JnU2pKWWowS1VjQTlPNHFYVFdWdjF5ZngxaUVfckVSLXNBTGdlc0NzWWgxUS0xT2ZfUEQzUGxNT2tuR1NsajVGVWFoOHM2VkJuUDhGakwxNGNhQkRGWDhoanNMcjYxNjl3SF9UMldFekdob0pDVHV0clhGWTFqVTF3OGtEaWZpRFV2X0FQSkp3cTBESWRHU0N5MzJkWE5DWUM0bmExVi1JZzVn?oc=5
+https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/492899/raf-16-results-highlights-khamzat-chimaev-vs-rashad-evans-sean-omalley
 
-> Former UFC fighter Jack Shore explains decision to make competition return two years on from retirement Bloody Elbow
-
-Status: needs verification
-
-## Video: Watch Devin Haney vs. Liam Paro ‘Prelims’ fights LIVE and FREE tonight!
-
-Source: MMA Mania | Published: 2026-12-19T19:30:00+00:00
-
-https://www.mmamania.com/boxing/493162/video-watch-devin-haney-vs-liam-paro-prelims-fights-live-and-free-tonight
-
-> WBO welterweight champion Devin Haney will return to action later TONIGHT (Sat., Dec. 19, 2026) when he challenges current IBF welterweight champion, Liam Paro, from inside Chase Center in San Francisco, California live on DAZN PPV. Before tonight’s main card gets underway, the promotion will stream three of its preliminary fights LIVE and FREE at […]
+> Real American Freestyle (RAF) returns TODAY (Sat., Dec. 19 2026) for its final wrestling event of the year with RAF 16, streaming live on FOX Nation from Nassau Coliseum in Uniondale, New York. In the main event, former Ultimate Fighting Championship (UFC) Middleweight champion Khamzat Chimaev takes on former UFC Light Heavyweight champion Rashad Evans. […]
 
 Status: needs verification
 
-## Bafode Gassama faceplants Coby Bradford in 8 seconds for fastest knockout in PFL history
+## RAF 16 live stream results, discussion and video highlights | Khamzat vs. Evans - MMA Mania
 
-Source: MMA Fighting | Published: 2026-12-19T19:17:46+00:00
+Source: Google News MMA discovery | Published: 2026-12-19T23:45:00+00:00
 
-https://www.mmafighting.com/pfl/527154/bafode-gassama-faceplants-coby-bradford-in-8-seconds-for-fastest-knockout-in-pfl-history
+https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOXZnekRGUWFSSjFQcmpsSm5UMDVla2JDS2lpRi1fMWx3OGFSVm50ZDFyR0NETF93UkllRzFUcGRkZGpxWHMwVkk2V0cwaTlxajgyRGR5Zk5hVEZKeElJbmQzUzR1Wlp6ME1ITTBkR0dNZEhWRGtnQ1R0cnNRQ0w1U3FQSm1TNkFacm1PdXRkVmpHZW96Y2Y3M19uQ09zd3FHcER6dmlKRERSdTJ0Z0V4N1BwOF80M08xYXBPeU9sX2tBYnJKMkNuNDZxbHpQcWpCLWZNY1hvZ3FQV0Q5?oc=5
 
-> Bafode Gassama made history Friday in Lyon, France, with the fastest knockout in company history over Coby Bradford. The former Hexagone MMA champion made his PFL debut on the final card in promotion history and only needed eight seconds to fold Bradford. Bradford shot for a superman punch ,but ate a right cross instead, falling […]
+> RAF 16 live stream results, discussion and video highlights | Khamzat vs. Evans MMA Mania
 
 Status: needs verification
 
-## Highlights! Themba Gorimbo knocked out cold in first fight after UFC release | LFA 248
+## PFL Lyon results, recap, and highlights: Taylor Lapilus ends PFL era with 16-second main event KO
 
-Source: MMA Mania | Published: 2026-12-19T18:00:00+00:00
+Source: MMA Mania | Published: 2026-12-19T23:00:00+00:00
 
-https://www.mmamania.com/regional-mma-news-results/493159/highlights-themba-gorimbo-knocked-out-cold-in-first-fight-after-ufc-release-lfa-248
+https://www.mmamania.com/professional-fighters-league-pfl/493177/pfl-lyon-results-recap-and-highlights-taylor-lapilus-ends-pfl-era-with-16-second-main-event-ko
 
-> Themba Gorimbo’s post-UFC career is not off to a great start. The 35-year-old Zimbabwean had a bit of a moment back 2024. Ahead of his third UFC fight versus Pete Rodriguez, Gorimbo revealed he had only $7 in his back account and then went on to win via knockout in 30 seconds with a thudding […]
+> PFL Lyon just went down on Saturday (Dec. 19, 2026) inside LDLC Arena in Lyon, France. Not only is this the final PFL event of 2026, it’s sort of the final PFL event period. Moving forward, PFL will operate under the MVP banner. Fortunately, PFL ended this era with an absolute BANG, as they were […]
+
+Status: needs verification
+
+## Ex-UFC Champion Ilia Topuria Uncovers Uncomfortable Invincibility Truth - Sports Illustrated
+
+Source: Google News MMA discovery | Published: 2026-12-19T22:57:39+00:00
+
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQUktodl9kYzlRdmNXUEMwVkZ4alJWV2NOamphRF9XSGZ2UzNWSXA5cS01X1RmUFBCX3lRdmUxbzF0OUxxTF9HU29MRkNWd19SdkhLX3hOZjhWZzVYVnA5S2V0M3p0bHppM0YzdWgzc1V2ZDhYWlJreWJEa0gwUXBydTI2LVMwZzdNaHc2ejF6dlFfZnY5WWhXUnZEV1VWWXhJWW1CNlIyT25Nc2p5TVE?oc=5
+
+> Ex-UFC Champion Ilia Topuria Uncovers Uncomfortable Invincibility Truth Sports Illustrated
+
+Status: needs verification
+
+## Mike Malott Plans on Being Backup for UFC 336 Title Fight - Heavy.com
+
+Source: Google News MMA discovery | Published: 2026-12-19T22:46:17+00:00
+
+https://news.google.com/rss/articles/CBMickFVX3lxTE13OXB1SUc2Yk9lNXJhS0ttYjg3a19vMDVOSWZaUjMtUENvZTY3MVJGd0cxREprYXhVWk5FVTd3aHRrNkh6VE9HNWNlQURKZjZQMWhVb29qSHRhcElEZHpVRmlIS2J6LWpmNjhsUkU4MGZ4dw?oc=5
+
+> Mike Malott Plans on Being Backup for UFC 336 Title Fight Heavy.com
+
+Status: needs verification
+
+## Gable Steveson Targets UFC Comeback After 12-Second Knockout - Limapagi
+
+Source: Google News MMA discovery | Published: 2026-12-19T22:28:00+00:00
+
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYMER3alkzWE5lRzZBOHpCcnpkYm5mbDBzZ1BMVlV6Y0JFU0xGa1J5aFJKZnpfellhaVpucjNfSmJITHRLODQydmpZaUhsV2MxRmgtN0NWMmRIV0J5WVNWb3VZeGc?oc=5
+
+> Gable Steveson Targets UFC Comeback After 12-Second Knockout Limapagi
+
+Status: needs verification
+
+## Gable Steveson Targets UFC 336 Comeback After Knockout Loss - cwibc.co.id
+
+Source: Google News MMA discovery | Published: 2026-12-19T22:23:00+00:00
+
+https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UQ3JzYVpCRi1qVmMzVl9lMF84d0hGRnZQMVl1OEpVaHNORkVWUVJBbzYtSUJvQS16SXVHLXRIWVU4Y0NXVzBVQ0pYbXlkM3B4a3pZZnlDNER6VzR5ZjVnQWhB?oc=5
+
+> Gable Steveson Targets UFC 336 Comeback After Knockout Loss cwibc.co.id
+
+Status: needs verification
+
+## Henry Cejudo Stumps for Diego Lopes UFC Lightweight Title Shot - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-19T04:08:00+00:00
+
+https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWM4UE50cC11RkZyTEpnaTktLUwwc2tnbjhzUVg0RXFQVkpvZWJtTHpsY3Z0N1hLTDlnZ2xLT0JQX1p4UHRkQ3luT0NRZUlDT2E0aUNwaVVnczlGRlNhazFLVXJkMmY1UkZHdXJWb201cjVINll2anY1U2tnMWRTYS1zWm56VVNySUJnLQ?oc=5
+
+> Henry Cejudo Stumps for Diego Lopes UFC Lightweight Title Shot Yahoo Sports
 
 Status: needs verification
