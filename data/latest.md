@@ -1,115 +1,95 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-20T18:34:22.714719+00:00
+Checked: 2026-12-20T22:32:10.744985+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## RIZIN boss fires warning shot at UFC with rival event threat: ‘We won’t lose to UFC’
+## Anatoly Malykhin ekes out split decision win over Alexander Volkov at ACBJJ 24
 
-Source: MMA Mania | Published: 2026-12-20T18:00:00+00:00
+Source: MMA Fighting | Published: 2026-12-20T21:00:00+00:00
 
-https://www.mmamania.com/international-mma-news-results/493370/rizin-boss-fires-warning-shot-at-ufc-with-rival-event-threat-we-wont-lose-to-ufc
+https://www.mmafighting.com/latest-news/527354/anatoly-malykhin-ekes-out-split-decision-win-over-alexander-volkov-at-acbjj-24
 
-> RIZIN president Nobuyuki Sakakibara vows that he won’t lose to the UFC as the American fight promotion prepares for a two-night run of events in Nagoya, Japan. The UFC’s announcement of a Road to UFC event on March 27th and UFC Fight Night on March 28th led to a lot of excitement from Japanese fans. […]
-
-Status: needs verification
-
-## UFC Future Bets: Who Will Be UFC Champion at the end of 2027? - DraftKings Network
-
-Source: Google News MMA discovery | Published: 2026-12-20T18:00:00+00:00
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2lIYnlrUTBKcE1DZzk1NEthMzkzb1IzMlNBZXNxNTJrczFyS0wySWdzMWVlMTZoLVozNFNPdjhlTF9sdjUyUWwtR1VVTXhYaFJXU1JfdDhVcG5XVk4tTlVuZjdQaXJkRGFpZkN3TTVjX201RHFVdXFjeFk4UlAtNURYeU5BZjRTN2VzNjhhSl9QRXNEUmNHMmNzcW4waU9WaElMZ2hNcw?oc=5
-
-> UFC Future Bets: Who Will Be UFC Champion at the end of 2027? DraftKings Network
+> Anatoly Malykhin added some hardware to his mantle. On Sunday, Malykhin took on top UFC heavyweight contender Alexander Volkov for the all-stars title at ACBJJ 24 in Dubai. And in the matchup of two 38-year-old heavyweight staples, Malykhin reigned supreme, eking out a split decision after a competitive nine-minute match. A former three-division champion in […]
 
 Status: needs verification
 
-## Paddy Pimblett taps out in 'King of the Mat' tournament won by new UFC signing - SPORTbible
+## Jake Paul eyeing ‘massive MMA fight’ with Nate Diaz in 2027: ‘I want it, he wants it’
 
-Source: Google News MMA discovery | Published: 2026-12-20T17:01:51+00:00
+Source: MMA Mania | Published: 2026-12-20T20:00:00+00:00
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWtjLXA1V1hqbjJGaVBVV0gyVFUwUlRianNlVlRFbC1HQzVsTXl3aEg5bXhRVGs3S1M3YlpmMTlVNExYakh3amhnX1RMVGZoUUVweVJ6TURDWHZMaUxnS0NUWEN6bWEzREdIRXhLTDZtSVdnajBiY1BLaXczZXlkWnB4TklWdGQ3bXlBUlZsanBSUW5CUWc?oc=5
+https://www.mmamania.com/latest-news/493377/jake-paul-eyeing-massive-mma-fight-with-nate-diaz-in-2027-i-want-it-he-wants-it
 
-> Paddy Pimblett taps out in 'King of the Mat' tournament won by new UFC signing SPORTbible
-
-Status: needs verification
-
-## Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje
-
-Source: MMA Fighting | Published: 2026-12-20T17:00:00+00:00
-
-https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje
-
-> Arman Tsarukyan thinks a fight with Paddy Pimblett would be a box office smash for the UFC. Maybe even more so than a fight with lightweight champion Justin Gaethje. During an appearance on The Joe Rogan Experience, host Rogan suggested to Tsarukyan that if Gaethje decides to book a superfight with featherweight champion Alexander Volkanovski […]
+> PFL is officially dead and now set to be replaced by MVP MMA in 2027. But there’s not a whole lot of information on what MVP MMA will look like next year, and who they might book to approach the wide mainstream appeal they achieved with 2026’s Ronda Rousey vs. Gina Carano event on Netflix. […]
 
 Status: needs verification
 
-## Video: Bodybuilder breaks down in tears after scoring vicious knockout
+## Muhammad Mokaev Turns Page, Signs Pact with New Company - MMA Sucka
 
-Source: MMA Fighting | Published: 2026-12-20T16:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-20T19:53:29+00:00
 
-https://www.mmafighting.com/boxing/527196/video-bodybuilder-breaks-down-in-tears-after-scoring-vicious-knockout
+https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFc2aF9HLVBndXZyMXExbmRNRmVPNEh5VmlxZnVqLVZQZUM1NVRuTS1vMG4yOU9pY1JxcllSOURhek9SSWtJZzlyakhoX3VWNEExVGNjVWxyUjN0NUJDMzlSR1c5bVBSZ09leVNNdGFyc29NdEZKVi1sMGRqQng5MUtBZ1BRZ29QNU1HNVhPb0FxcnhzaVdnT0xyUDZpR1NEMllDSGlHVQ?oc=5
 
-> Andoni’s opponent never knew what hit him, and the man himself didn’t expect the violent outcome either. A popular bodybuilder who hails from Spain, Andoni put on the gloves for a boxing match against fellow influencer “Shelao,” and he went on to quickly decimate his Chilean foe. Andoni landed a hellacious left hand that sent […]
-
-Status: needs verification
-
-## UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-20T15:05:17+00:00
-
-https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3hsTlluYmFZTU85YVFrNnNXZDZWZnFtMmpEUThYNndNbGVkSUI3Z3A4V1RRX0lHdDFTdmo0ckt1YjlxV2dXQVNNck1kWko2U2M2MmpEMFlwY3FwT1hPQXh3SERRVW1GUlR5TG9xUjhIQ3NfQ0ZleGUwZDlVcUJCU3dMTk9WRHh0WG5uOHNKaGo?oc=5
-
-> UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions Yahoo Sports
+> Muhammad Mokaev Turns Page, Signs Pact with New Company MMA Sucka
 
 Status: needs verification
 
-## Aljamain Sterling shares update on RAF 16 groin injury
+## Alexander Volkov loses vacant title clash via split decision to former three-weight MMA champion Anatoly Malykhin - Bloody Elbow
 
-Source: MMA Mania | Published: 2026-12-20T14:29:23+00:00
+Source: Google News MMA discovery | Published: 2026-12-20T19:18:53+00:00
 
-https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/493352/aljamain-sterling-shares-update-on-raf-16-groin-injury
+https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWdwUTFEZXNPYU42TzlvN21lRnctOFgxbHdpZ2ZnQlVQOXA0SXBRTHUwNDB1RlRxQ0gwZmhidVp6UWRqLXJzM1R3WVRlNjhCV2lWS1lGcUg4ZWpwamxhcXVucERGNFp4QXFhby1Oa2xBN2xKLTNkVkZocExWVVkzNHZhWDMxd1UtSnBENF9YN2d5dVdPenJjcFIyNDkxWU45djUyUUFtNl9iR3JZTU9mbGJMTmw3eGR2R3ZmLW1Ec2JLalJsNVBKUy1GMDVVbnFlWE5reEZ3QzhjT2JUd0liN05kZw?oc=5
 
-> Aljamain Sterling believes he tore his groing during his Real American Freestyle (RAF) 16 freestyle wrestling match against Juan Archuleta on Saturday night (Dec. 19th, 2026). Sterling injured his groin on the first shot of the match and was left writhing in agony for 30 seconds as Archuleta bodied him en route to a first […]
-
-Status: needs verification
-
-## Jake Paul reveals he was ‘hooked’ on pills after suffering broken jaw in Anthony Joshua fight
-
-Source: MMA Fighting | Published: 2026-12-20T14:00:00+00:00
-
-https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight
-
-> Jake Paul is just days away from returning to the ring almost one year after he suffered a broken jaw in a fight against Anthony Joshua, but it turns out the recovery was actually worse than the injury. As he prepares for a showdown against Cedric Doumbe on Christmas Eve in Dubai, Paul revealed that […]
+> Alexander Volkov loses vacant title clash via split decision to former three-weight MMA champion Anatoly Malykhin Bloody Elbow
 
 Status: needs verification
 
-## Aljamain Sterling reveals extent of RAF 16 injury
+## Former UFC Champ Aljamain Sterling Shares Concerning Injury Update After RAF Long Island - NY Fights
 
-Source: MMA Fighting | Published: 2026-12-20T13:49:17+00:00
+Source: Google News MMA discovery | Published: 2026-12-20T19:03:22+00:00
 
-https://www.mmafighting.com/raf-wrestling/527303/aljamain-sterling-reveals-extent-of-raf-16-injury
+https://news.google.com/rss/articles/CBMifEFVX3lxTE5YYTl3MVFGcVllX3dFejdQcmlXcTNRNnd0WEdfa3BnR0RkcUoydzZqa2lMTTNpbmlIRTBNMDU1V2MwSVdaTUtNb2dJekQ1WnlJZEhtM1BwaDFsUU9VT1Z2dEhoX0RpTU5wMmhCZDdVRW1FTVVIUVdrOFBtb0Y?oc=5
 
-> Aljamain Sterling suffered an ugly injury at RAF 16 and it’s unclear how long the former UFC champion will be on the mend. In the opening bout of Saturday’s event in Uniondale, N.Y., Sterling lost a quick tech fall to Juan Archuleta and was in visible discomfort early in the match, to the point that […]
-
-Status: needs verification
-
-## Former UFC champion could miss time due to RAF 16 injury - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-20T13:49:17+00:00
-
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQkdpUEwzRERJc0Jtb1VRSmlYb0VDU1FLQ0NIbVl1Qy1XSGI0T2ZxbUtUckdlanRvNnFjazBlYTBWbGF4clR0dnphZm5JQzlRU3VQV2FzRktPMFFOTW00blVMd2RJTHlFT0xMajI3d2JBdVRYMFBrb0FpRHVIV2N3bEU4WjVuem4xaHFr?oc=5
-
-> Former UFC champion could miss time due to RAF 16 injury Yahoo Sports
+> Former UFC Champ Aljamain Sterling Shares Concerning Injury Update After RAF Long Island NY Fights
 
 Status: needs verification
 
-## UFC champion Makhachev signs for RAF amid welterweight title limbo - MSN
+## Five Heavyweight Prospects the UFC Should Sign in 2027 - Combat Press
 
-Source: Google News MMA discovery | Published: 2026-12-20T07:33:02+00:00
+Source: Google News MMA discovery | Published: 2026-12-20T18:59:00+00:00
 
-https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0hFTmlJZW5adnFWNmozWjNUTHJyZXYzSE9OM09KZWlGS0hTeGlOZ1FFRGx6b01UZnlLSERxRGs1R2VyMHpKREo2c0xrOVdxNFJaSDl4Q3ozV2lHamlFWjZhTk9fSFR4S0NydDFmSGwydFNtWElvMElZb0g2QmlGQ2s4Y2xHMWRRVkM2MjlTOVhWUnFpUmVPY1NCcGxzUTQ1OFBHcjJHRVJLOWV2RVpvdDRRZng?oc=5
+https://news.google.com/rss/articles/CBMikAFBVV95cUxNOElueE4tYS1MRHVkUXBXRUZxb0Q5WnRQQkh6UWJMTjJ2R0N6R01Ic3FpNE9NeV93NnBkU3p0ZWRFc1ctb1dCYzhUdEJiNVdnNWV0WnNYTG0weUZMYnM3ZjZEWmZ4LWJQSnQtbERINlhLWFNaQ1M2MDJyajg4Zl8xMk5ld2F3SlNuZmJRQVpIakg?oc=5
 
-> UFC champion Makhachev signs for RAF amid welterweight title limbo MSN
+> Five Heavyweight Prospects the UFC Should Sign in 2027 Combat Press
+
+Status: needs verification
+
+## UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions - Yardbarker
+
+Source: Google News MMA discovery | Published: 2026-12-20T15:07:38+00:00
+
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR1hZNjA1aEVmOTc5Q0piTE9YRXZ6QmVjeW9pZGJKM3lIZVZBLXQwMG11SmhEWlhIYmFxdlR1Z0xhdE5yR3ZJQnpHY1d4S3VEQjdYQ1JhOGhlM0VZSG1iRW1pWlc0T3RJcHpsNmtnUlNNRy1qdG1SVzVCY2gzclk5cXRQSGszWHpLWU5MVENpWm1zdVpJaGFSRWlaYThrNE5GYWw2TFQwOG1PRzZ0Q1RFaENzRTREWjd1TTVpczlPRzkyNi1fUUdFWQ?oc=5
+
+> UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions Yardbarker
+
+Status: needs verification
+
+## UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions - NewsBreak: Local News & Alerts
+
+Source: Google News MMA discovery | Published: 2026-12-20T14:39:14+00:00
+
+https://news.google.com/rss/articles/CBMizAFBVV95cUxQTzBJc2t5QzhnNGxvV2NRMXJvR2tiUlkzMGhyODV6WncxLWw2R2VJRlEyMklVLVlTeVRmVXI2M0VNQW5ZbnRrNDlkWHdZVmZPbXl2c2pBV1RFQXY1N25YenNsNlJ6TElMdzNUaHVURTZJbGlwUWRVOURDeWhVU3pOWmVaYW5hS0VGSjJoRk5nRUxIZXo5MWdrZEM4X3ZTcmdZck5EVXpnaXBiUnJlUjlRMVFZUV96WEVpa21pRVRrQ1hoOWRERGRCVVE3b1U?oc=5
+
+> UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions NewsBreak: Local News & Alerts
+
+Status: needs verification
+
+## Former UFC champion could miss time due to RAF 16 injury - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-20T13:49:50+00:00
+
+https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2hzTXZhc1hDN3VUdUhqX0VuYWJSSEt4ZXlFNUdBMVppdnF4bmM0cE9HNWhsTllOaUdobzFfWEtMeGlvbFRqV2J4bFVQOVdnTnJ4N2pkRXZqU3lDXzVaMVdKWC1CcUY4NUhNLXgwNk02elVHRjZtTVRZbGJzaHlIZFQ0ZEtRck5MdDRhbFNDaXhsU2V6SS0xYzJqMEhLb0E?oc=5
+
+> Former UFC champion could miss time due to RAF 16 injury MMA Fighting
 
 Status: needs verification
