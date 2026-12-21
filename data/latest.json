@@ -1,60 +1,188 @@
 {
-  "checked_at": "2026-12-21T10:50:01.124747+00:00",
-  "new_count": 7,
+  "checked_at": "2026-12-21T20:18:34.697011+00:00",
+  "new_count": 23,
   "stories": [
     {
-      "title": "Sean O\u2019Malley Reveals 3 Ex UFC Champions Who Could Potentially Face Him After RAF Debut - EssentiallySports",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWF9sUlBnVjB1WExLdm5UNjRRRnM5WnFpRnZaeDZ4Ul9SN3k3UFlvc2Nwek5uM3lXTkhqMHFNS0NCb0wzbU9pWUVBcmcwdklQd0syY2VVbjNrcW94YUdBUk1KLTU1d2RTV2lJcGZFV3hmeDhEcUlsTFhsM3hfTnhNLWNkNGQtLVdnOC1qZUVqZFZJZE5Zb29PdVJnR2FMeVZuQmJzMk5Wano5eEh2YmdNTXlKa000R1MyMjg0WjhZVWpXeVlxNlJDaHFGNmR6enVwX29SUFN3?oc=5",
-      "published": "2026-12-21T10:28:00+00:00",
-      "summary": "Sean O\u2019Malley Reveals 3 Ex UFC Champions Who Could Potentially Face Him After RAF Debut EssentiallySports",
+      "title": "UFC Champion Alexander Volkanovski Gets Harsh Ultimatum for UFC Future - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnQzb3ZJNjJBM0duRTRYZzFKeHVmUW1QcFhPUE1OdVJ3U1BLSU9rdVhBYWFPS0pFWnY0OUZ6TTNleklIMnNqN2pJSndwdUlXYWllenVBT0ZlTkFsWFFLbjU2NnByQlZmaS1WYkUzdTFIMVRNRHRrbnhSQk8wajRkNjVEbWRKeDVzNkFXM2I3WUc5cWhqVjdGYU9sMnJmaVU0YW1rbjBTWQ?oc=5",
+      "published": "2026-12-21T20:00:01+00:00",
+      "summary": "UFC Champion Alexander Volkanovski Gets Harsh Ultimatum for UFC Future Sports Illustrated",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "UFC 337 Books Ex-Female Champion Against TUF Champion to the Card - EssentiallySports",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdDlQcU5rYUpzVWstd0pEcU9JR3Q4ckxRdVE5RFVpR2tPNkdodWdwaXYtU21yY25BdjRtUEFpQUxQOVpaMmpPM0E0Y3JBWXpHX3pfMzNmUk9zTG5SeENUMnJqU19obUE4b05KekRYcm03c0Y2MHg1Ukx0TUp2WWpHV29OdGVyOHBycmpLSktTUDdyNEZhTFd2REVRU29ubkpVajRyWVBjaUpiczM1dnlac2R4aw?oc=5",
-      "published": "2026-12-21T09:03:00+00:00",
-      "summary": "UFC 337 Books Ex-Female Champion Against TUF Champion to the Card EssentiallySports",
+      "title": "Paddy Pimblett has no plans to stay in shape after retirement: \u2018I\u2019m going to be like Fat Bastard\u2019",
+      "url": "https://www.mmafighting.com/ufc/527453/paddy-pimblett-has-no-plans-to-stay-in-shape-after-retirement-im-going-to-be-like-fat-bastard",
+      "published": "2026-12-21T20:00:00+00:00",
+      "summary": "Paddy Pimblett knows his between-fights weight will always be a topic of conversation, and he wants everyone to know it\u2019s only going to get worse when his fighting career is over. For years, fans have marveled at Pimblett\u2019s ability to proudly balloon up in weight when he\u2019s not fighting and yet inevitably hit the 155-pound [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Ex-UFC champion calls out Sergei Pavlovich\u2019s \u2018bone-head mistake\u2019 against Alex Pereira - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONVZZZ3hEMXJtYTIxemtyUXp3MW4yQ0ZXWEhCNlBrUWMyOVIwLUZEbl9ocEdaRVFoOHZQOUZyLTY3bnlUempnVHUwcVdwRTJMVE01WFRFMWVIOXc1UDR1eExqSEE4SFo4UkNzSUNQZ2M0ZFYzT1p0ODhtbG1oWDFVdmJMc3gtNHBIVmtaZVlONDZfU0RzdERCRHdfRGt1c3dHUU1PMDZ1VjZVZ3p3?oc=5",
+      "published": "2026-12-21T19:23:52+00:00",
+      "summary": "Ex-UFC champion calls out Sergei Pavlovich\u2019s \u2018bone-head mistake\u2019 against Alex Pereira MMA Sucka",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Kashmiri Fighter Owais Yaqoob Defeats Former UFC Fighter Ali Alqaisi in Dubai - Kashmir Life",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkpLRmoxM3pueE9Ra25iaWlVZzY5VkdGckV1LVhlaFp5NDd4dm0yQWY3bkpQc08yOWpJM1NVVWRUNFRzcXhVd19TRmU5Z3NkZ2VoVWNPWUNMejkzTUwzVlltNldxSkQwY3dzSzl4a2RvbTNQOFZIQlFNemVFZEtCY3RVMUljOGNRTTVlSEVSdzFQSGRCQ2NTS3ZPdDdFemtkczdlS2EzOFkxQkw1dmc?oc=5",
-      "published": "2026-12-21T05:29:40+00:00",
-      "summary": "Kashmiri Fighter Owais Yaqoob Defeats Former UFC Fighter Ali Alqaisi in Dubai Kashmir Life",
+      "title": "Paddy Pimblett opens up about how his \"ego\" cost him UFC title against Justin Gaethje - MMA Sucka",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUZhS21BV2JyOTZsTThvUHR2MThxSFVDU2EzcnRtNWoyS2UyeElOTHlhSFFIYWdaMVRMWnQyNGhFcVNTbjI0WWt6dXI1REM3V2E5RUFrYmNtOWNLY2ZRWFhwSzlLeUpaZU5ScklMUVlvQVFyMHp3UFZmU1I0TmtZd1h4dkVkYnZ3cm94bDZGU2xVc2Z2WUtFWGhRRWVHVW5qOU5BR005TjRWeDl0NktR?oc=5",
+      "published": "2026-12-21T19:18:53+00:00",
+      "summary": "Paddy Pimblett opens up about how his \"ego\" cost him UFC title against Justin Gaethje MMA Sucka",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Ex-UFC Champion Issues Statement After Groin Injury That Cost Him a Bout - EssentiallySports",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVRsS19zdHNUSnZjN0lnN19adU5WdVVMbk0xZEg3OTJTcmQ4R2pYOURVcjVpVm5RZU9pczhFTGJJSFFlaTNkdnZELUZMZVlaZTJJaVFKY2U2T2lZY2J5Q0EzVGo5cm1xOEJaWXF1dmdRZUwxUTNBczdMZkNzbnFlV1VLMjRsVFhQQUhQWGhGZGhFc1Y1MnpwdzZsaUdqUll3U04tTnZObDd5NWw1NTZDalR2dWxQUU1JVUFZdw?oc=5",
-      "published": "2026-12-21T04:29:00+00:00",
-      "summary": "Ex-UFC Champion Issues Statement After Groin Injury That Cost Him a Bout EssentiallySports",
+      "title": "Makhachev Confirms RAF Debut Despite UFC 336 Snub - Yardbarker",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHNtWW9hMTNlanpka1RWVVg5bUE1MVExTTJ6eHZTYzg5TFktWTRIb2FyUXotQWdlZWg1c1d1ZlpPUWlJcmpaUUV3ZHpJc0hsbnV4R25rdFV6M01wTzBsUGRVSFJJaGQyNU9MLURDVHJDalVnbXhud00wdnJjbnJSSldjQ3d0ZDJoVFRUNm9rY3pFZjFpYVFxYjZQRDVjaXktN0ZyVmRObE1zdHM?oc=5",
+      "published": "2026-12-21T19:14:24+00:00",
+      "summary": "Makhachev Confirms RAF Debut Despite UFC 336 Snub Yardbarker",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Rosas Jr. Reveals He Wants O'Malley To Win UFC Title - Yardbarker",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObV9lY1dob05tM3NEZGRzeWVHOXJzYlRjVVYzaFpfSXJGMlhoeWNXTHBvaEdsV3hWMlU3VFRINmNxTkxibERmY1pGdGxSTUlWU284NElJVWwzNEx5ODBlQlN3eTIyaWZKY0MyRnNTUElTZlhuMGJnZkt2NTQ1eUpwR0FaZ01VMk9yVVJDX2tsMDZMTzVyX0ZQZC1LeVhOenJReHd2ZGF3RDRQdFFm?oc=5",
-      "published": "2026-12-21T02:37:07+00:00",
-      "summary": "Rosas Jr. Reveals He Wants O'Malley To Win UFC Title Yardbarker",
+      "title": "UFC fighter calls Paddy Pimblett fight \u2018bigger than\u2019 title match with Justin Gaethje - F4W/WON",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpMdG9PS1ItWVROUUxwbVNadGdmOFJIV1JJMjJCS1RNUUVlSzljUVhXYXJxLWtKUHBvUEpIcVRkbzVwbURyZzhJR2J0aWZudXlNZ0R0YTJYSl9TdXRseUFmYlhtLV9NQWQ2UUVVR2R6UkJSdjNRZDJIZExKclZ4QXdFWmp4eUMtSUdic3A1VmtaMnBldkkyVkZLekhQZUl0ZENMM2dB?oc=5",
+      "published": "2026-12-21T18:14:37+00:00",
+      "summary": "UFC fighter calls Paddy Pimblett fight \u2018bigger than\u2019 title match with Justin Gaethje F4W/WON",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "Khamzat Chimaev Reveals Attendance for Sean Strickland's UFC Title Defense - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeUcwQTRiUFhJdlBpTXVCb3RUb1RaazJ0VkxwNHItRTEzaTNSZmQ0WXR4Y1dsUW1nbjBaZjZueGw5T3lEN01ZTVExcVVuOTUzY3BfeExkTFdIOVcteVJQYmN3NE53LVQ2QVJvbFNqZXc2V2pVMUJhOVYtM0FjTmF2LTd2RE5YUzNzWWJmRDZIUUdFVVQ5Ry04?oc=5",
-      "published": "2026-12-20T22:56:13+00:00",
-      "summary": "Khamzat Chimaev Reveals Attendance for Sean Strickland's UFC Title Defense Yahoo Sports",
+      "title": "UFC Star Paddy Pimblett Identifies Costly Mistake From Justin Gaethje Title Fight - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeTc0Szd5OWQyS0JseWNsUUo4SDh4ck92T1R5TnJrQVhHMEFZTUFUb1NHRk1lbWhwV2ZSZ05sUk1QZGpKTTAyVHF4bTNOMDdvX3lRazJJQnZfVnVnWXhhNTlJanQ2NVVZd3RSN3BVN09yUzdZZXhKbm5oYVdvRmRUSVZ0Z3RUR3l5VTNkakRGU0p0MWdFMU8yTnFxaTVoX3dUUXJLQ1Z6MHNiUHRJUng1aW1UVFM?oc=5",
+      "published": "2026-12-21T17:49:41+00:00",
+      "summary": "UFC Star Paddy Pimblett Identifies Costly Mistake From Justin Gaethje Title Fight Sports Illustrated",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     },
     {
-      "title": "UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions - Stadium Rant",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PUDNxS1JvelRPeFRRMDJmLVhJTHQwc2ZfZWFRdndLV25kRmVVbW8wVS1RbFJlZVRrUGliMnBNb1B6ZC1adHVtMzlnZFlDZkJqLUY2aWpTdUlESlJZN3NlOXBHX2hBMkg3M2J0WVdqdU1kOENKc3M1Nw?oc=5",
-      "published": "2026-12-20T14:35:17+00:00",
-      "summary": "UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions Stadium Rant",
+      "title": "Jessica Andrade vs. Tina Black Officially Confirmed for UFC 337 - Cageside Press",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3N3NFJaYWMxZXZZMTVXS1Z6aVIzRElxMW5uY0VZNzNzcHpRbHhpUHdpVXNRMGFRMmFyakxsNE5qSk5uZkpSZE1uX2NEUlNsZl9CVUlJbFFhOVIwLW1MYU5zcUVUU1JDS0p5RmJFMmQ4UkFZUEJ6T3QwVDhuOG14NFg3U0x5V2lVWXFGLW9ENVQ2dWhwYU54RQ?oc=5",
+      "published": "2026-12-21T17:27:42+00:00",
+      "summary": "Jessica Andrade vs. Tina Black Officially Confirmed for UFC 337 Cageside Press",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Georges St-Pierre Names Former UFC Champion as Perfect Final Opponent for Justin Gaethje - NY Fights",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUNLclhzdzFSVG9ka1JWWXpNbFRTQWNmSFlSd1FfRVZ3elFrTEtlZXhfQ0M4djRodlRGbFRwb0RLNm5EbGI0SVlPSkxJcjRpQ3hhd0Vmd0hobFRwZHZRaEI1NDNSLU9RcC16ZVliZy1SclVYSlRmak1yODBuZzZaaEdZOHdvc2pDMDRhanpGUUJPeTl5UUk4?oc=5",
+      "published": "2026-12-21T16:24:17+00:00",
+      "summary": "Georges St-Pierre Names Former UFC Champion as Perfect Final Opponent for Justin Gaethje NY Fights",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Live: Watch Jake Paul vs. Cedric Doumbe open workout video",
+      "url": "https://www.mmamania.com/boxing/493465/live-watch-jake-paul-vs-cedric-doumbe-open-workout-video",
+      "published": "2026-12-21T16:12:31+00:00",
+      "summary": "Jake Paul and Cedric Doumbe are kicking off fight week with today\u2019s open workouts in Dubai, held just a couple of days in advance of their boxing showdown from nearby Coca-Cola Arena on Christmas Eve. The entire fight card (see it here) will stream on Amazon Prime Video and DAZN PPV and also feature the super welterweight title fight [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Video: Jahmyr Gibbs channels Alex Pereira for touchdown celebration",
+      "url": "https://www.mmafighting.com/ufc/527434/video-jahmyr-gibbs-channels-alex-pereira-for-touchdown-celebration",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "Alex Pereira\u2019s popularity knows no bounds, including crossing over into the NFL. Lions running back Jahmyr Gibbs paid homage to \u201cPoatan\u201d during Sunday\u2019s game against the Vikings, hitting the former two-division champion\u2019s signature post-fight dance after a speedy run into the end zone for a touchdown. Watch the moment below. The three-time Pro Bowler was [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "RAF exec: Retired UFC legend \u2018definitely coming\u2019 to wrestle for promotion - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmJTaUZ2WDgxSmJTeHh4cGFwNkF1QjZIZGpoQUpEMnJBN05DemlXd1F3RlJfYzZ6MEQ5WE5aSnZqSmRYNS1na3ZkUTk3cjNRU1ByLXVNY2tDclZ0Ri1DNlBoaks5dVFfLXpRNm5uM0czTnFhOXM2TFlSZ2VTNjlyd08yV2dJOXRfOXVYUHFnVQ?oc=5",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "RAF exec: Retired UFC legend \u2018definitely coming\u2019 to wrestle for promotion Yahoo Sports",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Pill-popping Jake Paul reveals post-Joshua drug addiction \u2014 \u2018I got hooked\u2019",
+      "url": "https://www.mmamania.com/boxing/493429/pill-popping-jake-paul-reveals-post-joshua-drug-addiction-got-hooked",
+      "published": "2026-12-21T14:42:32+00:00",
+      "summary": "Jake Paul, by his own admission, \u201cgot his ass beat in front of the whole world.\u201d Following last December\u2019s knockout loss to Anthony Joshua in Miami, which left Paul with a severely broken jaw, \u201cEl Gallo\u201d was facing an uncertain future and had no guarantees from the medical community that he would be able to [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "The Daily Mania: Monday",
+      "url": "https://www.mmamania.com/daily_mania_ufc_mma/493411/the-daily-mania-monday",
+      "published": "2026-12-21T14:05:00+00:00",
+      "summary": "Here\u2019s your open thread for Monday. Also, we got an app! MMA ADJACENT Sumo Championship League\u2019s last show, from Friday \u2014 for free! A twist on the \u2018building stuff in Japan\u2019 genre. TOTALLY OFF TOPIC I watched the first few seasons of The Office maybe twenty times. It was my go-to go-to-sleep show, back when [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Brandon Moreno candid about UFC title chances: 'I have one last shot' - MMA Junkie",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDN2cmZNR0dvUzU3S29kdFNheW9uSkp5Vi1MaE14SXJsZDBHQnhLREJKYng2SWVOZTdYaWpLaElhdE9KVFZiNWZHNWJvbEpXRE5Oa3dOWERXVVpXVFNCWmJ6aGJkc3VubkxrZzQzRUZxS3RSZzRyS2NqeXVLYy1lb0JRX3Z4aVgxUnplRlBJcENicVRVemFfTHBwSGRDV19jVndLTFR4OFZyQ3ppSEFKMjBIMENOU2xRRlBFTzdXRG5rU2hXWDVuQnQycXFRenZl?oc=5",
+      "published": "2026-12-21T14:01:00+00:00",
+      "summary": "Brandon Moreno candid about UFC title chances: 'I have one last shot' MMA Junkie",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Mailbag: A new proposal for what the BMF belt should be",
+      "url": "https://www.mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "IIIIIIIIIIIt\u2019s time! To answer your questions about MMA. Each week, I put up a prompt for questions in The Feed, which I then split into two separate but equally important parts: the ones I answer in the responses, and the ones I answer in the mailbag. These are those answers. The BMF title Should the [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "CJI 3: Ruotolo, Jaworski among first 5 BJJ stars confirmed for $1 million tournament",
+      "url": "https://www.mmamania.com/bjj-news/493397/cji-3-ruotolo-jaworski-among-first-5-bjj-stars-confirmed-for-1-million-tournament",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "Craig Jones recently announced that the third Craig Jones Invitational (CJI 3) will host another million dollar tournament on April 24-25, 2027 in Miami, Florida. The first five Brazilian jiu-jitsu (BJJ) stars that are joining have since been confirmed to MMA Mania. After hosting a team event at CJI 2, their third offering will be [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UFC legend wants this Conor McGregor fight before his retirement - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRU5zYTBYQjUzenRlNU01dnEzNnFzalhWbFFjYVRObWVrcnJEQW96QWZZa0tXYlpXRzBCelNaRHFRMndGWXJrUGlGTVplWTNmTEtQSHdpSHFqcUtrcWtjM1J0VzR4NnRCX0EzdVNwN29xd3ZCVEYwN1FZUDFKNUV3VkRQajFybDZ6YlA0Yw?oc=5",
+      "published": "2026-12-21T13:41:23+00:00",
+      "summary": "UFC legend wants this Conor McGregor fight before his retirement Yahoo Sports",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "\u2018Can\u2019t stop this!\u2018 Floyd Mayweather announces January Bangkok fight amidst legal issues",
+      "url": "https://www.mmamania.com/boxing/493413/cant-stop-this-floyd-mayweather-announces-january-bangkok-fight-amidst-legal-issues",
+      "published": "2026-12-21T13:38:24+00:00",
+      "summary": "Floyd Mayweather has announced he\u2019ll return to the boxing ring for an exhibition fight against Matty \u201cThe Jedi\u201d Floyd on January 2nd in Bangkok, Thailand \u2026 but will the fight actually go ahead, given all the legal issues Mayweather is enmeshed in? Mayweather announced the fight late Sunday night (Dec. 20, 2026) and included a [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Morning Report: Georges St-Pierre says Islam Makhachev is already in the GOAT discussion",
+      "url": "https://www.mmafighting.com/ufc/526383/morning-report-georges-st-pierre-says-islam-makhachev-is-already-in-the-goat-discussion",
+      "published": "2026-12-21T13:00:00+00:00",
+      "summary": "Georges St-Pierre has high praise for Islam Makhachev. St-Pierre is widely considered to be one of, if not the, greatest fighters to ever live. The former welterweight champion is among the most accomplished fighters in UFC history, and though he\u2019s been retired for almost a decade, \u201cGSP\u201d still keeps up with the sport. And in [\u2026]",
+      "source": "MMA Fighting",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Jean Silva: Alexander Volkanovski needs to fight me or retire",
+      "url": "https://www.mmamania.com/ufc-news/493405/jean-silva-alexander-volkanovski-needs-to-fight-me-or-retire",
+      "published": "2026-12-21T12:44:57+00:00",
+      "summary": "What\u2019s next for Jean Silva? According to \u201cLord,\u201d it\u2019s a title shot or bust. Silva is 2-0 since losing via second round KO to Diego Lopes, and the Fighting Nerds standout believes that\u2019s enough to secure next-in-line honors at featherweight against champion Alexander Volkanovski. He shared his thoughts with MMA Junkie over the weekend at [\u2026]",
+      "source": "MMA Mania",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Jean Silva: Alexander Volkanovski needs to fight me or retire - MMA Mania",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0drc1JSZ1JyeWVUbTR5T085anhfTkhjc3lsNUpqUUJtTUpmR1FyRm96OVRXUTdZTVV0dGJnWnpYWS1UWjZaMlRGTV8zMGJydm1LN1B4RC1QMU5feGJseFJSRGc0WTNVVVVsWTc3czFLMUV0WXlLR0FBd2NNdF81dFpQMEtzckFRZ1dSYy1jSktPM0tOaEpPeEZFRm1ySGdFd0pr?oc=5",
+      "published": "2026-12-21T12:44:57+00:00",
+      "summary": "Jean Silva: Alexander Volkanovski needs to fight me or retire MMA Mania",
+      "source": "Google News MMA discovery",
+      "status": "needs_verification"
+    },
+    {
+      "title": "The UFC Heavyweight Title: A Championship Lineage Like No Other - Fighters Only",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0UDNfZEtSOFlWcV9vUzhXY1NLZnZobEExbG0yTElRZzJ5VUJlbFozYzFFYVcyUmpFakdsQnN1QmpmYWdDTS03SHFxLXNqRGc2dmMtRg?oc=5",
+      "published": "2026-12-21T11:59:04+00:00",
+      "summary": "The UFC Heavyweight Title: A Championship Lineage Like No Other Fighters Only",
       "source": "Google News MMA discovery",
       "status": "needs_verification"
     }
