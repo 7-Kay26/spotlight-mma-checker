@@ -1,75 +1,75 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-21T02:17:53.527452+00:00
+Checked: 2026-12-21T10:50:01.124747+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Sean O’Malley Gets RAF Win, Targets UFC Title Return in 2027 - MyMMANews
+## Sean O’Malley Reveals 3 Ex UFC Champions Who Could Potentially Face Him After RAF Debut - EssentiallySports
 
-Source: Google News MMA discovery | Published: 2026-12-21T02:00:02+00:00
+Source: Google News MMA discovery | Published: 2026-12-21T10:28:00+00:00
 
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRjBJU3ZWbm1sVHFHR2JfQXgzejkwcEw4bWRkT2dEd1dLSms1Sk1fOFdhYnRjem9RVm94UmtMMEtKUzNuTUFQTVV5UlVpcVZBWHhqRWNGdXgyV1hWNlRvNUlZZjJIZDhmUXRTektnZ292bzBOVW94Y2FTcnNHQjl4WUFqX3Y4cDdQ?oc=5
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWF9sUlBnVjB1WExLdm5UNjRRRnM5WnFpRnZaeDZ4Ul9SN3k3UFlvc2Nwek5uM3lXTkhqMHFNS0NCb0wzbU9pWUVBcmcwdklQd0syY2VVbjNrcW94YUdBUk1KLTU1d2RTV2lJcGZFV3hmeDhEcUlsTFhsM3hfTnhNLWNkNGQtLVdnOC1qZUVqZFZJZE5Zb29PdVJnR2FMeVZuQmJzMk5Wano5eEh2YmdNTXlKa000R1MyMjg0WjhZVWpXeVlxNlJDaHFGNmR6enVwX29SUFN3?oc=5
 
-> Sean O’Malley Gets RAF Win, Targets UFC Title Return in 2027 MyMMANews
-
-Status: needs verification
-
-## Indian Fighter Owais Yaqoob Defeats Former UFC Fighter Ali Alqaisi at ACBJJ 24 in Dubai - The Chenab Times
-
-Source: Google News MMA discovery | Published: 2026-12-21T01:32:22+00:00
-
-https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjBFRVRXcmtubzIwWEZIVlMyTTVsak02YVkxR0ltZWJob2tsMTNlbFBNNHpYVF9xWEtyOGJoSWtFSmlwdGJRNnhUWVNoTjZPbl9vQVp6UmJCbHA4eWhpcF8zeTJnenlPRTRsMGR5XzNpY3l1RGQyUFlRYlJnVGV5NE95akJYdWJLazhuMXdQWDRlRnRCdEwtTVhXVTlQbzkybGtMMFVlcEJjLTFKYXNabUl2M2pWZFNYaTVPTmhGT2Y5cmI0?oc=5
-
-> Indian Fighter Owais Yaqoob Defeats Former UFC Fighter Ali Alqaisi at ACBJJ 24 in Dubai The Chenab Times
+> Sean O’Malley Reveals 3 Ex UFC Champions Who Could Potentially Face Him After RAF Debut EssentiallySports
 
 Status: needs verification
 
-## UFC Fans Rip TKO for Exuberant Sean Strickland Title Fight Ticket Prices - Sports Illustrated
+## UFC 337 Books Ex-Female Champion Against TUF Champion to the Card - EssentiallySports
 
-Source: Google News MMA discovery | Published: 2026-12-20T23:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-21T09:03:00+00:00
 
-https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnQ5VjN3Zi1OOEc2d1ZhU3MwR2VuWjdweDZneVJOS3lGbEVxczJaMk9HZl9GSkhaQWw1T1lQR0VtSVhwV1hJZ1ZfN3BMYlAxZ3Y5Wjd0ZFhSbVloWENjT0g5Nnh2dHVtNjQxOEZZTUwwMmsxaFl3THNPeTBWZXVBVno2SkJIcU9mRGxCRzJ4S0JTRUY2SlBocC1ydDl4WHoxR1dLTGdsMU4xcldXMGgw?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxNdDlQcU5rYUpzVWstd0pEcU9JR3Q4ckxRdVE5RFVpR2tPNkdodWdwaXYtU21yY25BdjRtUEFpQUxQOVpaMmpPM0E0Y3JBWXpHX3pfMzNmUk9zTG5SeENUMnJqU19obUE4b05KekRYcm03c0Y2MHg1Ukx0TUp2WWpHV29OdGVyOHBycmpLSktTUDdyNEZhTFd2REVRU29ubkpVajRyWVBjaUpiczM1dnlac2R4aw?oc=5
 
-> UFC Fans Rip TKO for Exuberant Sean Strickland Title Fight Ticket Prices Sports Illustrated
-
-Status: needs verification
-
-## UFC 337: Strickland vs. Imavov 2 adds former strawweight champion to lineup
-
-Source: MMA Fighting | Published: 2026-12-20T23:00:00+00:00
-
-https://www.mmafighting.com/ufc/527205/ufc-337-strickland-vs-imavov-2-adds-former-strawweight-champion-to-lineup
-
-> Jessica Andrade returns at UFC 337. The former UFC strawweight champion takes on The Ultimate Fighter 34 winner Tina Black in a 115-pound bout at the Feb. 20 event in Orlando, Fla. Ag. Fight was first to report the matchup. See the announcement below. A middleweight bout between Ryan Gandra (11-1) and Brunno Ferreira (15-5) […]
+> UFC 337 Books Ex-Female Champion Against TUF Champion to the Card EssentiallySports
 
 Status: needs verification
 
-## UFC 337: Strickland vs. Imavov 2 adds former strawweight champion to lineup - MMA Fighting
+## Kashmiri Fighter Owais Yaqoob Defeats Former UFC Fighter Ali Alqaisi in Dubai - Kashmir Life
 
-Source: Google News MMA discovery | Published: 2026-12-20T23:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-21T05:29:40+00:00
 
-https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnRtM2llWmtNWThYWWE1NnJSalhnTTlRT0lhTE1GaUE3OWNXN0gwVlItNkc3QjdGRW5jckZ6NVB2NHcwMmNOY2FSM1JWeDRhR1pRMWNjMkY4ejZFa19waWQ5TzlnZHl0dmhpMUJSOVN6TjdTcWo1WkZaWEFkclYtQ09HMjhhbDk3SWltNzZRelY1Nm1JQWJ3SVlrTER0UkptUC1iRmVhbndDOG9xWlhvaXln?oc=5
+https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkpLRmoxM3pueE9Ra25iaWlVZzY5VkdGckV1LVhlaFp5NDd4dm0yQWY3bkpQc08yOWpJM1NVVWRUNFRzcXhVd19TRmU5Z3NkZ2VoVWNPWUNMejkzTUwzVlltNldxSkQwY3dzSzl4a2RvbTNQOFZIQlFNemVFZEtCY3RVMUljOGNRTTVlSEVSdzFQSGRCQ2NTS3ZPdDdFemtkczdlS2EzOFkxQkw1dmc?oc=5
 
-> UFC 337: Strickland vs. Imavov 2 adds former strawweight champion to lineup MMA Fighting
-
-Status: needs verification
-
-## Khamzat Chimaev Reveals Attendance for Sean Strickland's UFC Title Defense - Sports Illustrated
-
-Source: Google News MMA discovery | Published: 2026-12-20T22:56:12+00:00
-
-https://news.google.com/rss/articles/CBMirwFBVV95cUxORXdNV0x0YXZyeGZScXd3ZHNnOVJGb2JTSG5HMDVDTUtVVXl5ZGhWWDc1aE4wNDVsYUFVNVBFdWp5ZVRUcUsyWTZCWlpwUzFYMFk4NllXbzVLaGMzWlAyejJtLV94ZlhHaEdfNGpvYjY2VGtBcHFSTFFSVmprYmZDZEFxZFFkUmc1dXhyX3gxMmtCNDllMGd5bzlmclFWNjZ1bVo5cUl2VzBhRWZ5LWxR?oc=5
-
-> Khamzat Chimaev Reveals Attendance for Sean Strickland's UFC Title Defense Sports Illustrated
+> Kashmiri Fighter Owais Yaqoob Defeats Former UFC Fighter Ali Alqaisi in Dubai Kashmir Life
 
 Status: needs verification
 
-## Devin Haney targets Ryan Garcia rematch after unifying titles – ‘It’s the biggest fight in boxing’
+## Ex-UFC Champion Issues Statement After Groin Injury That Cost Him a Bout - EssentiallySports
 
-Source: MMA Mania | Published: 2026-12-20T22:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-21T04:29:00+00:00
 
-https://www.mmamania.com/boxing/493382/devin-haney-targets-ryan-garcia-rematch-after-unifying-titles-its-the-biggest-fight-in-boxing
+https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVRsS19zdHNUSnZjN0lnN19adU5WdVVMbk0xZEg3OTJTcmQ4R2pYOURVcjVpVm5RZU9pczhFTGJJSFFlaTNkdnZELUZMZVlaZTJJaVFKY2U2T2lZY2J5Q0EzVGo5cm1xOEJaWXF1dmdRZUwxUTNBczdMZkNzbnFlV1VLMjRsVFhQQUhQWGhGZGhFc1Y1MnpwdzZsaUdqUll3U04tTnZObDd5NWw1NTZDalR2dWxQUU1JVUFZdw?oc=5
 
-> Devin Haney unified the WBO and IBF welterweight titles last night (Sat., Dec. 19, 2026) by defeating Liam Paro rather handily in San Francisco, California (full results here). Haney improves to 34-0-1 and gets one step closer to unifying the welterweight titles, though he has a couple of tough tasks ahead of him if he […]
+> Ex-UFC Champion Issues Statement After Groin Injury That Cost Him a Bout EssentiallySports
+
+Status: needs verification
+
+## Rosas Jr. Reveals He Wants O'Malley To Win UFC Title - Yardbarker
+
+Source: Google News MMA discovery | Published: 2026-12-21T02:37:07+00:00
+
+https://news.google.com/rss/articles/CBMirAFBVV95cUxObV9lY1dob05tM3NEZGRzeWVHOXJzYlRjVVYzaFpfSXJGMlhoeWNXTHBvaEdsV3hWMlU3VFRINmNxTkxibERmY1pGdGxSTUlWU284NElJVWwzNEx5ODBlQlN3eTIyaWZKY0MyRnNTUElTZlhuMGJnZkt2NTQ1eUpwR0FaZ01VMk9yVVJDX2tsMDZMTzVyX0ZQZC1LeVhOenJReHd2ZGF3RDRQdFFm?oc=5
+
+> Rosas Jr. Reveals He Wants O'Malley To Win UFC Title Yardbarker
+
+Status: needs verification
+
+## Khamzat Chimaev Reveals Attendance for Sean Strickland's UFC Title Defense - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-20T22:56:13+00:00
+
+https://news.google.com/rss/articles/CBMilwFBVV95cUxNeUcwQTRiUFhJdlBpTXVCb3RUb1RaazJ0VkxwNHItRTEzaTNSZmQ0WXR4Y1dsUW1nbjBaZjZueGw5T3lEN01ZTVExcVVuOTUzY3BfeExkTFdIOVcteVJQYmN3NE53LVQ2QVJvbFNqZXc2V2pVMUJhOVYtM0FjTmF2LTd2RE5YUzNzWWJmRDZIUUdFVVQ5Ry04?oc=5
+
+> Khamzat Chimaev Reveals Attendance for Sean Strickland's UFC Title Defense Yahoo Sports
+
+Status: needs verification
+
+## UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions - Stadium Rant
+
+Source: Google News MMA discovery | Published: 2026-12-20T14:35:17+00:00
+
+https://news.google.com/rss/articles/CBMieEFVX3lxTE1PUDNxS1JvelRPeFRRMDJmLVhJTHQwc2ZfZWFRdndLV25kRmVVbW8wVS1RbFJlZVRrUGliMnBNb1B6ZC1adHVtMzlnZFlDZkJqLUY2aWpTdUlESlJZN3NlOXBHX2hBMkg3M2J0WVdqdU1kOENKc3M1Nw?oc=5
+
+> UFC Schedule 2027: Confirmed Events, Title Fights, And 3 Burning Questions Stadium Rant
 
 Status: needs verification
