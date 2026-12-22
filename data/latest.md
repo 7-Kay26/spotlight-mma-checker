@@ -1,155 +1,95 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-22T02:43:16.402091+00:00
+Checked: 2026-12-22T10:26:42.436629+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Paulo Costa Confirms March Return On Final UFC Deal - Yardbarker
+## Predicting the UFC Champions at the end of 2027 - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-22T01:12:51+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T10:23:13+00:00
 
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkV4VjJCRzhGWVN4T1FVeG1YcTFxTUN4aVpZYk1zWmhRV1lMMlhjQTJHdU00cV85bnpjNEJZTFp4T3JwdXpHVHJCRjAtc09QREtTNXZnTkQtNmxZTXd5NFV1QjNFWGNWY2VtV2FYTFlFYWlVS2V1REVwY2hBalIzb0FGSlZmUTBFVWhJbmFWMy1zV0IteWR6U19tYWdsaVFxNGUxVFhJY1dfSzR0aFE?oc=5
+https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2hEVmpvUnQxMEZmZEdVOFMwMGFkbGtDSFI3dHRDRGN0WXR0NWJNWFp1YzlSTEdSWk5HaGtKUm5iWUgybGtXY1dhWnFDbm5nYTVIS21OSlk2WUhJU1hRMmtmYlZoM2pvWXdxeWZjTVhoeGJYN3BOZlNSMU80S1gwZ3duTQ?oc=5
 
-> Paulo Costa Confirms March Return On Final UFC Deal Yardbarker
-
-Status: needs verification
-
-## Brandon Moreno Gunning for UFC Flyweight Title Again - Heavy.com
-
-Source: Google News MMA discovery | Published: 2026-12-22T01:02:00+00:00
-
-https://news.google.com/rss/articles/CBMid0FVX3lxTE4tcmJYQ2JxdUhjUlg2dThEWkJaTXJoa0U4c0JBcnZ4S3VLMG16LUlTMWdaakIzRVBUX1Fvc01PQWxMRjZwSmVDQ1NwSUNnLUVORGM2Ukt0T2JNNnI5dDVJa0xBazc1N3Zpdm1BbFNPdXFvWDZYRjVR?oc=5
-
-> Brandon Moreno Gunning for UFC Flyweight Title Again Heavy.com
+> Predicting the UFC Champions at the end of 2027 MMA Sucka
 
 Status: needs verification
 
-## Highlights! Moroccan prospect obliterates opponent with 35 second disgusting flying knee
+## GSP Names Conor McGregor as Justin Gaethje's Ideal Retirement Opponent - MMA Sucka
 
-Source: MMA Mania | Published: 2026-12-22T01:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T09:33:53+00:00
 
-https://www.mmamania.com/regional-mma-news-results/493505/highlights-moroccan-prospect-obliterates-opponent-with-35-second-disgusting-flying-knee
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbE16LW9DQTdYOTdWUUhrRDJISi1PUkJsWmhKNkpGXzN6VXhSNXljN0xPNGc5MU5vMHNuMmxOM2ZDbjBxOXdCQy1kcVVtZnpRVzluMUFDRHB5MWFKaEpzclpBbUIzc0pmeEJLSEpFN0lFU1FBVUdRc0lvQWRKdWdORkdrR3g3Ukh2UzRhOTBfZWhsb29sYk0yM2RSS01HYkk3ZXlLRTBUU3k?oc=5
 
-> Turn your volume up for this one. Moroccan Featherweight prospect Imran Chelhani delivered one of the nastiest knockouts of the weekend this past Saturday (Dec. 19, 2026), obliterating Douglas Silva with a flying knee just 35 seconds into their fight at FightStar Championship 39 inside Indigo at The O2 in London, England. Check out the […]
-
-Status: needs verification
-
-## Deiveson Figueiredo announces unprecedented fifth meeting with Brandon Moreno at UFC BJJ 15 - Bloody Elbow
-
-Source: Google News MMA discovery | Published: 2026-12-22T00:53:56+00:00
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUxPbUt2T3NLSUZCZG5QVTdNM1BYRjBweVN0aHc3ZzQ4UmxURUtZUWFTekQtWVhLYVBwMGxHQTJxUzR3VDVRZmFIZXlSNzVvVGNiQVZvMnZBU2g0dEhNNERqOHJwS1cxRF8yODRwajkxY212cDBFLV9uS05Vc284Ul9TWFkzT1BzM2kwV05wNlh6UFFTQ2owWEJWcG5mcEc3OElXWVU0OXg3ZzR6RWhXY2k4bEhEazlUQUhWNl9PZEVvNmdlTmc?oc=5
-
-> Deiveson Figueiredo announces unprecedented fifth meeting with Brandon Moreno at UFC BJJ 15 Bloody Elbow
+> GSP Names Conor McGregor as Justin Gaethje's Ideal Retirement Opponent MMA Sucka
 
 Status: needs verification
 
-## 10 Lightweight Prospects the UFC Should Sign in 2027 - Howl.link
+## After Four Classic UFC Title Wars, Brandon Moreno and Deiveson Figueiredo Are Running It Back in a New Arena - Athlon Sports
 
-Source: Google News MMA discovery | Published: 2026-12-22T00:40:32+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T08:18:35+00:00
 
-https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNNHk3ZjJNZllib0J6RHR0R3lqR05jOVZtU2syWUVXRWltSVYxSjl4S0Y2eHlwZGVKOUdR?oc=5
+https://news.google.com/rss/articles/CBMinwFBVV95cUxObjNFMFdUVS1DVEh3NUtTNHpjc1pTZHhGM3VtdHB0Q1otMmg0NTRwY0ZwalJfTnpsSExURlByMmg2V3VLNGZRbEx2Zk5fbXlYOUd6MmYwQnlnRGFjbUt2R3kzWUZteFhTLTk2c1FVU0YwVjM5a3JwR3lzZUl5ckNzeXFsSm9iTTU2YV93WWxUbzRzd3F6YjBTbWhsZGU0c28?oc=5
 
-> 10 Lightweight Prospects the UFC Should Sign in 2027 Howl.link
-
-Status: needs verification
-
-## UFC vet Tom Breese wins FNC title with head-kick KO - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-22T00:03:00+00:00
-
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDVra1NEOXZSczlGZzdOVG55S1k5TWZMNU1xTlZIUC1jVE5fNlM1bUlFU3VtVW0yMXF2QkFmV0dGUmstYm8xZzdIcFRfVmt6ekphWk11N3V1U2RGbk9naUxIYUcyOTVFNWpueUcxX1VxczFabWk3YTd4Q1Vva0wwWTEtSXc4cXVSLWdXSUdpejJnNDcyejVDZ0pRNnAtVHBxaThENWppNUkzQ1p0S1Blc0RhZm9RYmdUR2w0WEk3TDg?oc=5
-
-> UFC vet Tom Breese wins FNC title with head-kick KO MMA Junkie
+> After Four Classic UFC Title Wars, Brandon Moreno and Deiveson Figueiredo Are Running It Back in a New Arena Athlon Sports
 
 Status: needs verification
 
-## UFC vet Tom Breese wins FNC title with head-kick KO - Yahoo
+## Georges St. Pierre might have been abducted by aliens? ‘I have traumatic experiences’
 
-Source: Google News MMA discovery | Published: 2026-12-22T00:03:00+00:00
+Source: MMA Mania | Published: 2026-12-22T08:00:00+00:00
 
-https://news.google.com/rss/articles/CBMie0FVX3lxTE5PV2NsczdZeWltSmV1R0h3SnBIYWw5MzBKaGZaaWp2VmRNZTRrNk9CR2d0RHJOMnMxZEkzbHR4X3dTUS1TYUc5TTVlSlZQS1F2ZEtkOXpsODJhWTFpeU9oWF9iUDVLSi1NLTVOVWM5S3JrajFuUFlnSWhmQQ?oc=5
+https://www.mmamania.com/latest-news/493520/georges-st-pierre-might-have-been-abducted-by-aliens-i-have-traumatic-experiences
 
-> UFC vet Tom Breese wins FNC title with head-kick KO Yahoo
-
-Status: needs verification
-
-## Face off! Ryan Garcia, Teofimo Lopez stare down for first time ahead of Welterweight unification bout (Video)
-
-Source: MMA Mania | Published: 2026-12-22T00:00:00+00:00
-
-https://www.mmamania.com/boxing/493502/face-off-ryan-garcia-teofimo-lopez-stare-down-for-first-time-ahead-of-welterweight-unification-bout-video
-
-> “King Ry” vs. “The Takeover” is officially underway. WBC Welterweight champion Ryan Garcia and WBA Welterweight champion Teofimo Lopez came face-to-face for the first time earlier today (Mon., Dec. 21, 2026) at the conclusion of their kickoff press conference inside Avalon Hollywood in Los Angeles, California. The two boxing superstars will collide in a highly […]
+> Every good fight fan knows Georges St. Pierre loves dinosaurs and fears aliens. “GSP” is one of the greatest fighters of all time, a two-division UFC champion with a bevy of title defenses against world-class competition. One of the premier role models in MMA, St Pierre is also known for his respectful and professional nature. […]
 
 Status: needs verification
 
-## Paddy Pimblett lambasts Ilia Topuria, explains why he hates the former two-division UFC champion - MMA Sucka
+## “We’ll Even Things Up”: Ex-UFC Champion Eyes Submission Against Former Rival at BJJ 15 - EssentiallySports
 
-Source: Google News MMA discovery | Published: 2026-12-21T23:01:23+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T07:43:00+00:00
 
-https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkVTaEd4ZGxMNXNGcEdmeDMwMUJSbS1PV2xkVGxxT21UMHhOVEl4ekk0Ql9tQU9YbmxRT05ybXprTmw1VWxKQ2xFa1c0MV9ibGQ1TkpGN2tQdm1RZU5SZ1R5S2VaWDZEcnNCS1NxLWJ5dUpwOW4yVE95VEpvQ2lVbDFRNmJiSU42OWx0NVZpOWd1eFFIVXdhRXFmVEZieUVpcFphZGkzRW03ck9Ma2dNU19rbWZSblVaS2QtNFBjYw?oc=5
+https://news.google.com/rss/articles/CBMiygFBVV95cUxQTFFiOF9vcDhxRk13NUdVb0NoTG80Z3FETzAxVFFOMThZcnlJa0N1dVZWcXRTbzg1cWg0bVdueTE4WnVDRW1NWDhNTGZGUThvVTVxV1NZWVNoWTVreTdJazRZZkpnWkNzMERRYzlqd3FqWklGRmstaVVHckRLdUhoTkxMRW5GRkx4Q1lITEJFTEU0OTZuQUw1dndPeDFiYllMTkpiSDZRRXctZVZWN1dBZGh2ZTlUMFI2QWRncEpPN29NZGFCR2lVM0lB?oc=5
 
-> Paddy Pimblett lambasts Ilia Topuria, explains why he hates the former two-division UFC champion MMA Sucka
-
-Status: needs verification
-
-## $40 Million?! Dana White claims Fedor Emelianenko laughed at historic UFC offer to fight Brock Lesnar (video)
-
-Source: MMA Mania | Published: 2026-12-21T23:00:00+00:00
-
-https://www.mmamania.com/latest-news/493493/40-million-dana-white-claims-fedor-emelianenko-laughed-at-historic-ufc-offer-to-fight-brock-lesnar-video
-
-> I’ll take things I’d love to see the paperwork for, for $500, Alex. One of the biggest “what ifs” in mixed martial arts (MMA) history is what would have happened had former PRIDE Heavyweight champion Fedor Emelianenko signed with Ultimate Fighting Championship (UFC) to fight Brock Lesnar. Well, apparently, UFC was willing to absolutely break […]
+> “We’ll Even Things Up”: Ex-UFC Champion Eyes Submission Against Former Rival at BJJ 15 EssentiallySports
 
 Status: needs verification
 
-## UFC star Ailin Perez twerks after opponent suffers sudden match-ending injury - Bloody Elbow
+## Jean Silva Wants Alexander Volkanovski Next as UFC Featherweight Title Race Heats Up - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2026-12-21T23:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T07:08:00+00:00
 
-https://news.google.com/rss/articles/CBMiswFBVV95cUxNWF94Q0k2ZDBlNUsxNWppbmVMUkU4UG5tZFI0ZWV4TGxIVW8wZTdBTFNENGVZZWtTVEhfWWJHeXA1S20wX2xTSkNKWUQyMjV0U2ozX3pZaWlMcnhhcVJsTHEtTnRwRXpRU2dZbU84Z3JOemlQR1ZDeWxHT21ndVdkNXZweWl2UDhld3VjX19XaktaWDAyRnR2NDBaRS1QdTZJNDVsNjJwd1BzV190MF9kN01zZw?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxOTW5icWpKVUZ3Rk5aYV83NGoxX2RJN2o1R1BaVzd4N3UwQm5ZOEw2ZklGYW1FTHlCUGNnMEoyZGFWMGNfOHlYOE1lU0JnM054M3IxcTZIZDdhekhjcjdjb3ZQM0tzYjE5ZUJEZG5CRnRxYlQ3VV81UkVtWXFtX3JSZTJVTUd6bmg5MzdKYk1sb05PS1hTVHc?oc=5
 
-> UFC star Ailin Perez twerks after opponent suffers sudden match-ending injury Bloody Elbow
-
-Status: needs verification
-
-## Jake Paul responds to Floyd Mayweather’s massive bet against him: ‘He clearly doesn’t know what’s he’s doing’
-
-Source: MMA Fighting | Published: 2026-12-21T21:46:02+00:00
-
-https://www.mmafighting.com/boxing/527197/jake-paul-responds-to-floyd-mayweathers-massive-bet-against-him-he-clearly-doesnt-know-whats-he-doing
-
-> Floyd Mayweather Jr. thinks Jake Paul is about to get upset. This Thursday on Christmas Eve in Dubai, Paul returns to the boxing ring to face PFL fighter and kickboxer Cedric Doumbe in an eight-round cruiserweight boxing match. It’s Paul’s first fight since his brutal knockout loss to Anthony Joshua last year, but despite a […]
+> Jean Silva Wants Alexander Volkanovski Next as UFC Featherweight Title Race Heats Up Yahoo Sports
 
 Status: needs verification
 
-## Andrei Arlovski erupts after ‘corrupt’ Misfits loss to Chase DeMoor — ‘What the hell were you watching?’
+## ‘American Wolf’ Josh Hokit calls out Khamzat for Light Heavyweight collision
 
-Source: MMA Mania | Published: 2026-12-21T21:07:00+00:00
+Source: MMA Mania | Published: 2026-12-22T04:59:00+00:00
 
-https://www.mmamania.com/boxing/493486/andrei-arlovski-erupts-corrupt-misfits-loss-chase-demoor-what-hell-were-you-watching
+https://www.mmamania.com/ufc-news/493498/american-wolf-josh-hokit-calls-out-khamzat-for-light-heavyweight-collision
 
-> Andrei Arlovski thought he was leaving the ring as new Misfits Boxing heavyweight champion last weekend in Nashville. Instead, “The Pitbull” watched in disbelief as the scores were read in favor of Chase DeMoor — despite a fairly one-sided fight from the former UFC heavyweight titleholder. “WHAT THE F*CK WERE YOU WATCHING??!!” Arlovski wrote on […]
-
-Status: needs verification
-
-## Paddy Pimblett has no plans to stay in shape after retirement: ‘I’m going to be like Fat Bastard’ - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-21T20:00:00+00:00
-
-https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDhTN3ZzM1hacDBmZmdWOWhUUG5qRXY1WEdXOEV5cnNMOEh0NERqbFphUWliMTZ4bmtmSUhiZ0N5Ty10dGwzOXpWZG5pRkdndXRNLWl4N25oRTJ3NDdyOXRqYjhydTFvQTNYS25rQW5OZF85STFZeEEtVWVuV19vYkdUcnlhdnBaaThpLWVFQzlLUFpldUlIOWVnUGVMX1JURHFDWVJXRmRvRUZhTU5PbkhDbU5ROXYwTGxNTTFTMVVFSWpHMGUweVpiVU0?oc=5
-
-> Paddy Pimblett has no plans to stay in shape after retirement: ‘I’m going to be like Fat Bastard’ MMA Fighting
+> Welcome to Midnight Mania! Let’s start the night off by taking a look back over the three biggest stories of Monday, Dec. 21, 2026. Insomnia Barring an early knockout, Josh Hokit’s combination of size, wrestling, and cardio feel like a nightmare combo for Khamzat. Paulo Costa is beefing with Caio Borralho and The Fighting Nerds: […]
 
 Status: needs verification
 
-## Islam Makhachev says he's ready to make his RAF debut despite turning down UFC 336 title defense - Bloody Elbow
+## Jarred Brooks Snaps Losing Skid With Hard-Fought Victory Over Tatsumitsu Wada At ONE SAMURAI 5 - ONE Championship
 
-Source: Google News MMA discovery | Published: 2026-12-21T19:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T03:00:12+00:00
 
-https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJmbnBvcU5rRWQ5Qklsanh5MVhJNV9mV1lnNkdwQjY5SWNicWRFRTJhZ1BxSWdFbU11RmFoVTBhYkhBeUEwUXNKcDJSTWxYbnFBYTJLazJZMWpCTnlTYXRTbnVnNFNyWnhfRXpZV2ZzTUQtc1E1bmNGY2VPbUpKMkJVZF9Eam5PRjl3SHZkc2VpN29hN1ZRMVA3cERLZzU2bFhCRERkV0ktUWo1M1otYXdjWEJXZzUxWTJRbnliWnA0SUNyNG51M0dYNA?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnpmNVZNcU92ZTNYeVhZR2RwZEk2aW5kUnp2dTE4NkIxaE1BVUN0amlzc00tN1RneWxEZVcyMHRfRmZObS1kYmxCa3NidV8wbFdKdlotX19jekFLMDgwNVBtcy01WXdoV3dNYTEzcUQ1RzhzYW42XzJOTmxpR0tHaXJUbFB4TEdXeGl2aUxweHp2WmJObG5rWHpBOEFRZHgtSS1RWnBTRjZOUFdOWFFycnVvTQ?oc=5
 
-> Islam Makhachev says he's ready to make his RAF debut despite turning down UFC 336 title defense Bloody Elbow
+> Jarred Brooks Snaps Losing Skid With Hard-Fought Victory Over Tatsumitsu Wada At ONE SAMURAI 5 ONE Championship
+
+Status: needs verification
+
+## Jarred Brooks Dominates Lito Adiwang In ONE Debut At ONE: NEXTGEN III - ONE Championship
+
+Source: Google News MMA discovery | Published: 2026-12-22T03:00:10+00:00
+
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0NIYVBkZThlME10VVd6aXpiQTUyMElnNkNMUUpXU1pnME9FMHVmblhZVXJyQkd4dHNwNm9EZFB1VnNfaFZMa2UtaG5ySzZySjVvOURNY2xkQ3RxZExtZUhMSGZ6SDhmdFlwRXVORl8ycTJWdThJbVRxallIN3p4dHZIOG91dlo5OGNKY2EtdE5nUzBwajdsVnBLWU40Rkg2Rk94N0ljSVY0YlllbDZrbW4xcVpSaThyaURXd1NaZGdfQjJ2amFWclAxOGR4bkFNa013Uw?oc=5
+
+> Jarred Brooks Dominates Lito Adiwang In ONE Debut At ONE: NEXTGEN III ONE Championship
 
 Status: needs verification
