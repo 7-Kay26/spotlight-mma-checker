@@ -1,235 +1,155 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-21T20:18:34.697011+00:00
+Checked: 2026-12-22T02:43:16.402091+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC Champion Alexander Volkanovski Gets Harsh Ultimatum for UFC Future - Sports Illustrated
+## Paulo Costa Confirms March Return On Final UFC Deal - Yardbarker
 
-Source: Google News MMA discovery | Published: 2026-12-21T20:00:01+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T01:12:51+00:00
 
-https://news.google.com/rss/articles/CBMipwFBVV95cUxONnQzb3ZJNjJBM0duRTRYZzFKeHVmUW1QcFhPUE1OdVJ3U1BLSU9rdVhBYWFPS0pFWnY0OUZ6TTNleklIMnNqN2pJSndwdUlXYWllenVBT0ZlTkFsWFFLbjU2NnByQlZmaS1WYkUzdTFIMVRNRHRrbnhSQk8wajRkNjVEbWRKeDVzNkFXM2I3WUc5cWhqVjdGYU9sMnJmaVU0YW1rbjBTWQ?oc=5
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkV4VjJCRzhGWVN4T1FVeG1YcTFxTUN4aVpZYk1zWmhRV1lMMlhjQTJHdU00cV85bnpjNEJZTFp4T3JwdXpHVHJCRjAtc09QREtTNXZnTkQtNmxZTXd5NFV1QjNFWGNWY2VtV2FYTFlFYWlVS2V1REVwY2hBalIzb0FGSlZmUTBFVWhJbmFWMy1zV0IteWR6U19tYWdsaVFxNGUxVFhJY1dfSzR0aFE?oc=5
 
-> UFC Champion Alexander Volkanovski Gets Harsh Ultimatum for UFC Future Sports Illustrated
-
-Status: needs verification
-
-## Paddy Pimblett has no plans to stay in shape after retirement: ‘I’m going to be like Fat Bastard’
-
-Source: MMA Fighting | Published: 2026-12-21T20:00:00+00:00
-
-https://www.mmafighting.com/ufc/527453/paddy-pimblett-has-no-plans-to-stay-in-shape-after-retirement-im-going-to-be-like-fat-bastard
-
-> Paddy Pimblett knows his between-fights weight will always be a topic of conversation, and he wants everyone to know it’s only going to get worse when his fighting career is over. For years, fans have marveled at Pimblett’s ability to proudly balloon up in weight when he’s not fighting and yet inevitably hit the 155-pound […]
+> Paulo Costa Confirms March Return On Final UFC Deal Yardbarker
 
 Status: needs verification
 
-## Ex-UFC champion calls out Sergei Pavlovich’s ‘bone-head mistake’ against Alex Pereira - MMA Sucka
+## Brandon Moreno Gunning for UFC Flyweight Title Again - Heavy.com
 
-Source: Google News MMA discovery | Published: 2026-12-21T19:23:52+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T01:02:00+00:00
 
-https://news.google.com/rss/articles/CBMirAFBVV95cUxONVZZZ3hEMXJtYTIxemtyUXp3MW4yQ0ZXWEhCNlBrUWMyOVIwLUZEbl9ocEdaRVFoOHZQOUZyLTY3bnlUempnVHUwcVdwRTJMVE01WFRFMWVIOXc1UDR1eExqSEE4SFo4UkNzSUNQZ2M0ZFYzT1p0ODhtbG1oWDFVdmJMc3gtNHBIVmtaZVlONDZfU0RzdERCRHdfRGt1c3dHUU1PMDZ1VjZVZ3p3?oc=5
+https://news.google.com/rss/articles/CBMid0FVX3lxTE4tcmJYQ2JxdUhjUlg2dThEWkJaTXJoa0U4c0JBcnZ4S3VLMG16LUlTMWdaakIzRVBUX1Fvc01PQWxMRjZwSmVDQ1NwSUNnLUVORGM2Ukt0T2JNNnI5dDVJa0xBazc1N3Zpdm1BbFNPdXFvWDZYRjVR?oc=5
 
-> Ex-UFC champion calls out Sergei Pavlovich’s ‘bone-head mistake’ against Alex Pereira MMA Sucka
-
-Status: needs verification
-
-## Paddy Pimblett opens up about how his "ego" cost him UFC title against Justin Gaethje - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-21T19:18:53+00:00
-
-https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUZhS21BV2JyOTZsTThvUHR2MThxSFVDU2EzcnRtNWoyS2UyeElOTHlhSFFIYWdaMVRMWnQyNGhFcVNTbjI0WWt6dXI1REM3V2E5RUFrYmNtOWNLY2ZRWFhwSzlLeUpaZU5ScklMUVlvQVFyMHp3UFZmU1I0TmtZd1h4dkVkYnZ3cm94bDZGU2xVc2Z2WUtFWGhRRWVHVW5qOU5BR005TjRWeDl0NktR?oc=5
-
-> Paddy Pimblett opens up about how his "ego" cost him UFC title against Justin Gaethje MMA Sucka
+> Brandon Moreno Gunning for UFC Flyweight Title Again Heavy.com
 
 Status: needs verification
 
-## Makhachev Confirms RAF Debut Despite UFC 336 Snub - Yardbarker
+## Highlights! Moroccan prospect obliterates opponent with 35 second disgusting flying knee
 
-Source: Google News MMA discovery | Published: 2026-12-21T19:14:24+00:00
+Source: MMA Mania | Published: 2026-12-22T01:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHNtWW9hMTNlanpka1RWVVg5bUE1MVExTTJ6eHZTYzg5TFktWTRIb2FyUXotQWdlZWg1c1d1ZlpPUWlJcmpaUUV3ZHpJc0hsbnV4R25rdFV6M01wTzBsUGRVSFJJaGQyNU9MLURDVHJDalVnbXhud00wdnJjbnJSSldjQ3d0ZDJoVFRUNm9rY3pFZjFpYVFxYjZQRDVjaXktN0ZyVmRObE1zdHM?oc=5
+https://www.mmamania.com/regional-mma-news-results/493505/highlights-moroccan-prospect-obliterates-opponent-with-35-second-disgusting-flying-knee
 
-> Makhachev Confirms RAF Debut Despite UFC 336 Snub Yardbarker
-
-Status: needs verification
-
-## UFC fighter calls Paddy Pimblett fight ‘bigger than’ title match with Justin Gaethje - F4W/WON
-
-Source: Google News MMA discovery | Published: 2026-12-21T18:14:37+00:00
-
-https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpMdG9PS1ItWVROUUxwbVNadGdmOFJIV1JJMjJCS1RNUUVlSzljUVhXYXJxLWtKUHBvUEpIcVRkbzVwbURyZzhJR2J0aWZudXlNZ0R0YTJYSl9TdXRseUFmYlhtLV9NQWQ2UUVVR2R6UkJSdjNRZDJIZExKclZ4QXdFWmp4eUMtSUdic3A1VmtaMnBldkkyVkZLekhQZUl0ZENMM2dB?oc=5
-
-> UFC fighter calls Paddy Pimblett fight ‘bigger than’ title match with Justin Gaethje F4W/WON
+> Turn your volume up for this one. Moroccan Featherweight prospect Imran Chelhani delivered one of the nastiest knockouts of the weekend this past Saturday (Dec. 19, 2026), obliterating Douglas Silva with a flying knee just 35 seconds into their fight at FightStar Championship 39 inside Indigo at The O2 in London, England. Check out the […]
 
 Status: needs verification
 
-## UFC Star Paddy Pimblett Identifies Costly Mistake From Justin Gaethje Title Fight - Sports Illustrated
+## Deiveson Figueiredo announces unprecedented fifth meeting with Brandon Moreno at UFC BJJ 15 - Bloody Elbow
 
-Source: Google News MMA discovery | Published: 2026-12-21T17:49:41+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T00:53:56+00:00
 
-https://news.google.com/rss/articles/CBMitAFBVV95cUxOeTc0Szd5OWQyS0JseWNsUUo4SDh4ck92T1R5TnJrQVhHMEFZTUFUb1NHRk1lbWhwV2ZSZ05sUk1QZGpKTTAyVHF4bTNOMDdvX3lRazJJQnZfVnVnWXhhNTlJanQ2NVVZd3RSN3BVN09yUzdZZXhKbm5oYVdvRmRUSVZ0Z3RUR3l5VTNkakRGU0p0MWdFMU8yTnFxaTVoX3dUUXJLQ1Z6MHNiUHRJUng1aW1UVFM?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUxPbUt2T3NLSUZCZG5QVTdNM1BYRjBweVN0aHc3ZzQ4UmxURUtZUWFTekQtWVhLYVBwMGxHQTJxUzR3VDVRZmFIZXlSNzVvVGNiQVZvMnZBU2g0dEhNNERqOHJwS1cxRF8yODRwajkxY212cDBFLV9uS05Vc284Ul9TWFkzT1BzM2kwV05wNlh6UFFTQ2owWEJWcG5mcEc3OElXWVU0OXg3ZzR6RWhXY2k4bEhEazlUQUhWNl9PZEVvNmdlTmc?oc=5
 
-> UFC Star Paddy Pimblett Identifies Costly Mistake From Justin Gaethje Title Fight Sports Illustrated
-
-Status: needs verification
-
-## Jessica Andrade vs. Tina Black Officially Confirmed for UFC 337 - Cageside Press
-
-Source: Google News MMA discovery | Published: 2026-12-21T17:27:42+00:00
-
-https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3N3NFJaYWMxZXZZMTVXS1Z6aVIzRElxMW5uY0VZNzNzcHpRbHhpUHdpVXNRMGFRMmFyakxsNE5qSk5uZkpSZE1uX2NEUlNsZl9CVUlJbFFhOVIwLW1MYU5zcUVUU1JDS0p5RmJFMmQ4UkFZUEJ6T3QwVDhuOG14NFg3U0x5V2lVWXFGLW9ENVQ2dWhwYU54RQ?oc=5
-
-> Jessica Andrade vs. Tina Black Officially Confirmed for UFC 337 Cageside Press
+> Deiveson Figueiredo announces unprecedented fifth meeting with Brandon Moreno at UFC BJJ 15 Bloody Elbow
 
 Status: needs verification
 
-## Georges St-Pierre Names Former UFC Champion as Perfect Final Opponent for Justin Gaethje - NY Fights
+## 10 Lightweight Prospects the UFC Should Sign in 2027 - Howl.link
 
-Source: Google News MMA discovery | Published: 2026-12-21T16:24:17+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T00:40:32+00:00
 
-https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUNLclhzdzFSVG9ka1JWWXpNbFRTQWNmSFlSd1FfRVZ3elFrTEtlZXhfQ0M4djRodlRGbFRwb0RLNm5EbGI0SVlPSkxJcjRpQ3hhd0Vmd0hobFRwZHZRaEI1NDNSLU9RcC16ZVliZy1SclVYSlRmak1yODBuZzZaaEdZOHdvc2pDMDRhanpGUUJPeTl5UUk4?oc=5
+https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNNHk3ZjJNZllib0J6RHR0R3lqR05jOVZtU2syWUVXRWltSVYxSjl4S0Y2eHlwZGVKOUdR?oc=5
 
-> Georges St-Pierre Names Former UFC Champion as Perfect Final Opponent for Justin Gaethje NY Fights
-
-Status: needs verification
-
-## Live: Watch Jake Paul vs. Cedric Doumbe open workout video
-
-Source: MMA Mania | Published: 2026-12-21T16:12:31+00:00
-
-https://www.mmamania.com/boxing/493465/live-watch-jake-paul-vs-cedric-doumbe-open-workout-video
-
-> Jake Paul and Cedric Doumbe are kicking off fight week with today’s open workouts in Dubai, held just a couple of days in advance of their boxing showdown from nearby Coca-Cola Arena on Christmas Eve. The entire fight card (see it here) will stream on Amazon Prime Video and DAZN PPV and also feature the super welterweight title fight […]
+> 10 Lightweight Prospects the UFC Should Sign in 2027 Howl.link
 
 Status: needs verification
 
-## Video: Jahmyr Gibbs channels Alex Pereira for touchdown celebration
+## UFC vet Tom Breese wins FNC title with head-kick KO - MMA Junkie
 
-Source: MMA Fighting | Published: 2026-12-21T16:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T00:03:00+00:00
 
-https://www.mmafighting.com/ufc/527434/video-jahmyr-gibbs-channels-alex-pereira-for-touchdown-celebration
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDVra1NEOXZSczlGZzdOVG55S1k5TWZMNU1xTlZIUC1jVE5fNlM1bUlFU3VtVW0yMXF2QkFmV0dGUmstYm8xZzdIcFRfVmt6ekphWk11N3V1U2RGbk9naUxIYUcyOTVFNWpueUcxX1VxczFabWk3YTd4Q1Vva0wwWTEtSXc4cXVSLWdXSUdpejJnNDcyejVDZ0pRNnAtVHBxaThENWppNUkzQ1p0S1Blc0RhZm9RYmdUR2w0WEk3TDg?oc=5
 
-> Alex Pereira’s popularity knows no bounds, including crossing over into the NFL. Lions running back Jahmyr Gibbs paid homage to “Poatan” during Sunday’s game against the Vikings, hitting the former two-division champion’s signature post-fight dance after a speedy run into the end zone for a touchdown. Watch the moment below. The three-time Pro Bowler was […]
-
-Status: needs verification
-
-## RAF exec: Retired UFC legend ‘definitely coming’ to wrestle for promotion - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-21T15:00:00+00:00
-
-https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmJTaUZ2WDgxSmJTeHh4cGFwNkF1QjZIZGpoQUpEMnJBN05DemlXd1F3RlJfYzZ6MEQ5WE5aSnZqSmRYNS1na3ZkUTk3cjNRU1ByLXVNY2tDclZ0Ri1DNlBoaks5dVFfLXpRNm5uM0czTnFhOXM2TFlSZ2VTNjlyd08yV2dJOXRfOXVYUHFnVQ?oc=5
-
-> RAF exec: Retired UFC legend ‘definitely coming’ to wrestle for promotion Yahoo Sports
+> UFC vet Tom Breese wins FNC title with head-kick KO MMA Junkie
 
 Status: needs verification
 
-## Pill-popping Jake Paul reveals post-Joshua drug addiction — ‘I got hooked’
+## UFC vet Tom Breese wins FNC title with head-kick KO - Yahoo
 
-Source: MMA Mania | Published: 2026-12-21T14:42:32+00:00
+Source: Google News MMA discovery | Published: 2026-12-22T00:03:00+00:00
 
-https://www.mmamania.com/boxing/493429/pill-popping-jake-paul-reveals-post-joshua-drug-addiction-got-hooked
+https://news.google.com/rss/articles/CBMie0FVX3lxTE5PV2NsczdZeWltSmV1R0h3SnBIYWw5MzBKaGZaaWp2VmRNZTRrNk9CR2d0RHJOMnMxZEkzbHR4X3dTUS1TYUc5TTVlSlZQS1F2ZEtkOXpsODJhWTFpeU9oWF9iUDVLSi1NLTVOVWM5S3JrajFuUFlnSWhmQQ?oc=5
 
-> Jake Paul, by his own admission, “got his ass beat in front of the whole world.” Following last December’s knockout loss to Anthony Joshua in Miami, which left Paul with a severely broken jaw, “El Gallo” was facing an uncertain future and had no guarantees from the medical community that he would be able to […]
-
-Status: needs verification
-
-## The Daily Mania: Monday
-
-Source: MMA Mania | Published: 2026-12-21T14:05:00+00:00
-
-https://www.mmamania.com/daily_mania_ufc_mma/493411/the-daily-mania-monday
-
-> Here’s your open thread for Monday. Also, we got an app! MMA ADJACENT Sumo Championship League’s last show, from Friday — for free! A twist on the ‘building stuff in Japan’ genre. TOTALLY OFF TOPIC I watched the first few seasons of The Office maybe twenty times. It was my go-to go-to-sleep show, back when […]
+> UFC vet Tom Breese wins FNC title with head-kick KO Yahoo
 
 Status: needs verification
 
-## Brandon Moreno candid about UFC title chances: 'I have one last shot' - MMA Junkie
+## Face off! Ryan Garcia, Teofimo Lopez stare down for first time ahead of Welterweight unification bout (Video)
 
-Source: Google News MMA discovery | Published: 2026-12-21T14:01:00+00:00
+Source: MMA Mania | Published: 2026-12-22T00:00:00+00:00
 
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDN2cmZNR0dvUzU3S29kdFNheW9uSkp5Vi1MaE14SXJsZDBHQnhLREJKYng2SWVOZTdYaWpLaElhdE9KVFZiNWZHNWJvbEpXRE5Oa3dOWERXVVpXVFNCWmJ6aGJkc3VubkxrZzQzRUZxS3RSZzRyS2NqeXVLYy1lb0JRX3Z4aVgxUnplRlBJcENicVRVemFfTHBwSGRDV19jVndLTFR4OFZyQ3ppSEFKMjBIMENOU2xRRlBFTzdXRG5rU2hXWDVuQnQycXFRenZl?oc=5
+https://www.mmamania.com/boxing/493502/face-off-ryan-garcia-teofimo-lopez-stare-down-for-first-time-ahead-of-welterweight-unification-bout-video
 
-> Brandon Moreno candid about UFC title chances: 'I have one last shot' MMA Junkie
-
-Status: needs verification
-
-## Mailbag: A new proposal for what the BMF belt should be
-
-Source: MMA Fighting | Published: 2026-12-21T14:00:00+00:00
-
-https://www.mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be
-
-> IIIIIIIIIIIt’s time! To answer your questions about MMA. Each week, I put up a prompt for questions in The Feed, which I then split into two separate but equally important parts: the ones I answer in the responses, and the ones I answer in the mailbag. These are those answers. The BMF title Should the […]
+> “King Ry” vs. “The Takeover” is officially underway. WBC Welterweight champion Ryan Garcia and WBA Welterweight champion Teofimo Lopez came face-to-face for the first time earlier today (Mon., Dec. 21, 2026) at the conclusion of their kickoff press conference inside Avalon Hollywood in Los Angeles, California. The two boxing superstars will collide in a highly […]
 
 Status: needs verification
 
-## CJI 3: Ruotolo, Jaworski among first 5 BJJ stars confirmed for $1 million tournament
+## Paddy Pimblett lambasts Ilia Topuria, explains why he hates the former two-division UFC champion - MMA Sucka
 
-Source: MMA Mania | Published: 2026-12-21T14:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-21T23:01:23+00:00
 
-https://www.mmamania.com/bjj-news/493397/cji-3-ruotolo-jaworski-among-first-5-bjj-stars-confirmed-for-1-million-tournament
+https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkVTaEd4ZGxMNXNGcEdmeDMwMUJSbS1PV2xkVGxxT21UMHhOVEl4ekk0Ql9tQU9YbmxRT05ybXprTmw1VWxKQ2xFa1c0MV9ibGQ1TkpGN2tQdm1RZU5SZ1R5S2VaWDZEcnNCS1NxLWJ5dUpwOW4yVE95VEpvQ2lVbDFRNmJiSU42OWx0NVZpOWd1eFFIVXdhRXFmVEZieUVpcFphZGkzRW03ck9Ma2dNU19rbWZSblVaS2QtNFBjYw?oc=5
 
-> Craig Jones recently announced that the third Craig Jones Invitational (CJI 3) will host another million dollar tournament on April 24-25, 2027 in Miami, Florida. The first five Brazilian jiu-jitsu (BJJ) stars that are joining have since been confirmed to MMA Mania. After hosting a team event at CJI 2, their third offering will be […]
-
-Status: needs verification
-
-## UFC legend wants this Conor McGregor fight before his retirement - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-21T13:41:23+00:00
-
-https://news.google.com/rss/articles/CBMijAFBVV95cUxPRU5zYTBYQjUzenRlNU01dnEzNnFzalhWbFFjYVRObWVrcnJEQW96QWZZa0tXYlpXRzBCelNaRHFRMndGWXJrUGlGTVplWTNmTEtQSHdpSHFqcUtrcWtjM1J0VzR4NnRCX0EzdVNwN29xd3ZCVEYwN1FZUDFKNUV3VkRQajFybDZ6YlA0Yw?oc=5
-
-> UFC legend wants this Conor McGregor fight before his retirement Yahoo Sports
+> Paddy Pimblett lambasts Ilia Topuria, explains why he hates the former two-division UFC champion MMA Sucka
 
 Status: needs verification
 
-## ‘Can’t stop this!‘ Floyd Mayweather announces January Bangkok fight amidst legal issues
+## $40 Million?! Dana White claims Fedor Emelianenko laughed at historic UFC offer to fight Brock Lesnar (video)
 
-Source: MMA Mania | Published: 2026-12-21T13:38:24+00:00
+Source: MMA Mania | Published: 2026-12-21T23:00:00+00:00
 
-https://www.mmamania.com/boxing/493413/cant-stop-this-floyd-mayweather-announces-january-bangkok-fight-amidst-legal-issues
+https://www.mmamania.com/latest-news/493493/40-million-dana-white-claims-fedor-emelianenko-laughed-at-historic-ufc-offer-to-fight-brock-lesnar-video
 
-> Floyd Mayweather has announced he’ll return to the boxing ring for an exhibition fight against Matty “The Jedi” Floyd on January 2nd in Bangkok, Thailand … but will the fight actually go ahead, given all the legal issues Mayweather is enmeshed in? Mayweather announced the fight late Sunday night (Dec. 20, 2026) and included a […]
-
-Status: needs verification
-
-## Morning Report: Georges St-Pierre says Islam Makhachev is already in the GOAT discussion
-
-Source: MMA Fighting | Published: 2026-12-21T13:00:00+00:00
-
-https://www.mmafighting.com/ufc/526383/morning-report-georges-st-pierre-says-islam-makhachev-is-already-in-the-goat-discussion
-
-> Georges St-Pierre has high praise for Islam Makhachev. St-Pierre is widely considered to be one of, if not the, greatest fighters to ever live. The former welterweight champion is among the most accomplished fighters in UFC history, and though he’s been retired for almost a decade, “GSP” still keeps up with the sport. And in […]
+> I’ll take things I’d love to see the paperwork for, for $500, Alex. One of the biggest “what ifs” in mixed martial arts (MMA) history is what would have happened had former PRIDE Heavyweight champion Fedor Emelianenko signed with Ultimate Fighting Championship (UFC) to fight Brock Lesnar. Well, apparently, UFC was willing to absolutely break […]
 
 Status: needs verification
 
-## Jean Silva: Alexander Volkanovski needs to fight me or retire
+## UFC star Ailin Perez twerks after opponent suffers sudden match-ending injury - Bloody Elbow
 
-Source: MMA Mania | Published: 2026-12-21T12:44:57+00:00
+Source: Google News MMA discovery | Published: 2026-12-21T23:00:00+00:00
 
-https://www.mmamania.com/ufc-news/493405/jean-silva-alexander-volkanovski-needs-to-fight-me-or-retire
+https://news.google.com/rss/articles/CBMiswFBVV95cUxNWF94Q0k2ZDBlNUsxNWppbmVMUkU4UG5tZFI0ZWV4TGxIVW8wZTdBTFNENGVZZWtTVEhfWWJHeXA1S20wX2xTSkNKWUQyMjV0U2ozX3pZaWlMcnhhcVJsTHEtTnRwRXpRU2dZbU84Z3JOemlQR1ZDeWxHT21ndVdkNXZweWl2UDhld3VjX19XaktaWDAyRnR2NDBaRS1QdTZJNDVsNjJwd1BzV190MF9kN01zZw?oc=5
 
-> What’s next for Jean Silva? According to “Lord,” it’s a title shot or bust. Silva is 2-0 since losing via second round KO to Diego Lopes, and the Fighting Nerds standout believes that’s enough to secure next-in-line honors at featherweight against champion Alexander Volkanovski. He shared his thoughts with MMA Junkie over the weekend at […]
-
-Status: needs verification
-
-## Jean Silva: Alexander Volkanovski needs to fight me or retire - MMA Mania
-
-Source: Google News MMA discovery | Published: 2026-12-21T12:44:57+00:00
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0drc1JSZ1JyeWVUbTR5T085anhfTkhjc3lsNUpqUUJtTUpmR1FyRm96OVRXUTdZTVV0dGJnWnpYWS1UWjZaMlRGTV8zMGJydm1LN1B4RC1QMU5feGJseFJSRGc0WTNVVVVsWTc3czFLMUV0WXlLR0FBd2NNdF81dFpQMEtzckFRZ1dSYy1jSktPM0tOaEpPeEZFRm1ySGdFd0pr?oc=5
-
-> Jean Silva: Alexander Volkanovski needs to fight me or retire MMA Mania
+> UFC star Ailin Perez twerks after opponent suffers sudden match-ending injury Bloody Elbow
 
 Status: needs verification
 
-## The UFC Heavyweight Title: A Championship Lineage Like No Other - Fighters Only
+## Jake Paul responds to Floyd Mayweather’s massive bet against him: ‘He clearly doesn’t know what’s he’s doing’
 
-Source: Google News MMA discovery | Published: 2026-12-21T11:59:04+00:00
+Source: MMA Fighting | Published: 2026-12-21T21:46:02+00:00
 
-https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0UDNfZEtSOFlWcV9vUzhXY1NLZnZobEExbG0yTElRZzJ5VUJlbFozYzFFYVcyUmpFakdsQnN1QmpmYWdDTS03SHFxLXNqRGc2dmMtRg?oc=5
+https://www.mmafighting.com/boxing/527197/jake-paul-responds-to-floyd-mayweathers-massive-bet-against-him-he-clearly-doesnt-know-whats-he-doing
 
-> The UFC Heavyweight Title: A Championship Lineage Like No Other Fighters Only
+> Floyd Mayweather Jr. thinks Jake Paul is about to get upset. This Thursday on Christmas Eve in Dubai, Paul returns to the boxing ring to face PFL fighter and kickboxer Cedric Doumbe in an eight-round cruiserweight boxing match. It’s Paul’s first fight since his brutal knockout loss to Anthony Joshua last year, but despite a […]
+
+Status: needs verification
+
+## Andrei Arlovski erupts after ‘corrupt’ Misfits loss to Chase DeMoor — ‘What the hell were you watching?’
+
+Source: MMA Mania | Published: 2026-12-21T21:07:00+00:00
+
+https://www.mmamania.com/boxing/493486/andrei-arlovski-erupts-corrupt-misfits-loss-chase-demoor-what-hell-were-you-watching
+
+> Andrei Arlovski thought he was leaving the ring as new Misfits Boxing heavyweight champion last weekend in Nashville. Instead, “The Pitbull” watched in disbelief as the scores were read in favor of Chase DeMoor — despite a fairly one-sided fight from the former UFC heavyweight titleholder. “WHAT THE F*CK WERE YOU WATCHING??!!” Arlovski wrote on […]
+
+Status: needs verification
+
+## Paddy Pimblett has no plans to stay in shape after retirement: ‘I’m going to be like Fat Bastard’ - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-21T20:00:00+00:00
+
+https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDhTN3ZzM1hacDBmZmdWOWhUUG5qRXY1WEdXOEV5cnNMOEh0NERqbFphUWliMTZ4bmtmSUhiZ0N5Ty10dGwzOXpWZG5pRkdndXRNLWl4N25oRTJ3NDdyOXRqYjhydTFvQTNYS25rQW5OZF85STFZeEEtVWVuV19vYkdUcnlhdnBaaThpLWVFQzlLUFpldUlIOWVnUGVMX1JURHFDWVJXRmRvRUZhTU5PbkhDbU5ROXYwTGxNTTFTMVVFSWpHMGUweVpiVU0?oc=5
+
+> Paddy Pimblett has no plans to stay in shape after retirement: ‘I’m going to be like Fat Bastard’ MMA Fighting
+
+Status: needs verification
+
+## Islam Makhachev says he's ready to make his RAF debut despite turning down UFC 336 title defense - Bloody Elbow
+
+Source: Google News MMA discovery | Published: 2026-12-21T19:00:00+00:00
+
+https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJmbnBvcU5rRWQ5Qklsanh5MVhJNV9mV1lnNkdwQjY5SWNicWRFRTJhZ1BxSWdFbU11RmFoVTBhYkhBeUEwUXNKcDJSTWxYbnFBYTJLazJZMWpCTnlTYXRTbnVnNFNyWnhfRXpZV2ZzTUQtc1E1bmNGY2VPbUpKMkJVZF9Eam5PRjl3SHZkc2VpN29hN1ZRMVA3cERLZzU2bFhCRERkV0ktUWo1M1otYXdjWEJXZzUxWTJRbnliWnA0SUNyNG51M0dYNA?oc=5
+
+> Islam Makhachev says he's ready to make his RAF debut despite turning down UFC 336 title defense Bloody Elbow
 
 Status: needs verification
