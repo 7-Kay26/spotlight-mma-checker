@@ -1,155 +1,195 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-24T06:19:46.123761+00:00
+Checked: 2026-12-24T14:54:34.568060+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Jake Paul vs. Cedric Doumbe: Live round-by-round updates
+## Jake Paul vs. Cedric Duombe live streaming results, DAZN PPV video highlights
 
-Source: MMA Fighting | Published: 2026-12-24T05:30:00+00:00
+Source: MMA Mania | Published: 2026-12-24T14:34:38+00:00
 
-https://www.mmafighting.com/boxing/527805/jake-paul-vs-cedric-doumbe-live-round-by-round-updates-boxing
+https://www.mmamania.com/boxing/493694/jake-paul-vs-cedric-duombe-live-streaming-results-dazn-ppv-video-highlights
 
-> MMA Fighting has Jake Paul vs. Cedric Doumbe live round-by-round updates for one of the most anticipated boxing fights of the year at Coca-Cola Arena in Dubai, United Arab Emirates, on Thursday afternoon. The main event is expected to begin around 5 p.m. ET on DAZN pay-per-view. Check out our Paul vs. Doumbe results page […]
-
-Status: needs verification
-
-## Dustin Poirier Makes Heartbreaking Confession About Irreversible Brain Damage After UFC Retirement - NDTV Sports
-
-Source: Google News MMA discovery | Published: 2026-12-24T05:07:25+00:00
-
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbVAyVFNVd2dieFFZYkFQdjJWRUpNSEZMYjV4ZGgzQVBBRndTMHptbE9oampaZ0RHcEgzczBvdGpmSzhnYWdGUGlqOFhKbVNlZkl5RnVjbFRLVjlzZnlMQzN6ZVNPcENZQWM1VFpzejI5cFJlYU4tRkxneTBKX2NyNHBJZVc1NDRIMnVvRXdOQzRWa1NtYmYycnliMHBZaWxXV3dHbElUZlMyQmlHd3VzUF9PNEhfWERHbzg5TGlBdWs0M0hyYU1iNjdrSndPMkZEeU1kaA?oc=5
-
-> Dustin Poirier Makes Heartbreaking Confession About Irreversible Brain Damage After UFC Retirement NDTV Sports
+> Jake Paul will make his long-awaited return to boxing TODAY (Thurs., Dec. 24, 2026) event to face off against former Bellator and PFL contender, Cedric Doumbe, in an eight-round cruiserweight fight inside Coca-Cola Arena in Dubai, United Arab Emirates (UAE). The fight — which will be streaming live on Amazon Prime Video & DAZN PPV […]
 
 Status: needs verification
 
-## Paul vs. Doumbe Results: Live updates of the undercard and main event
+## Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement - Bloody Elbow
 
-Source: MMA Fighting | Published: 2026-12-24T05:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T14:00:00+00:00
 
-https://www.mmafighting.com/boxing/527791/paul-vs-doumbe-results-live-updates-of-the-undercard-and-main-event-boxing
+https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTlJteU0yNW00VElVaVhZRjJrZ2o1ZGdmOUdIc2RMeFpYbXhPOFo1RVJZdm1LX1ZYUFBwY2NZOG90SXRCS2ZqN1Q3S2d2UzZTOENpamFoRnp3M1UzNmV2MGp4eGctQkJLVlY1V2QtS3hPcVZBTjl1ZFh0YUVDMzVPdFVnMUhpaE5KRDJZN0YwZHE5eFlDTTVkbWFDc1pUTUR1V2hUVTZJTUxYeWY0S3VYZDA3d3VkTXVaVE42UUR2TGMxd1o4VmNlaHFQeTdPQXhVN3hCOUdB?oc=5
 
-> MMA Fighting has Paul vs. Doumbe results live for the Jake Paul vs. Cedric Doumbe fight card at Coca-Cola Arena in Dubai, United Arab Emirates, on Thursday afternoon. When the main event begins around 5 p.m. ET, check out our Paul vs. Doumbe live round-by-round updates for our live blog of the main event. Jake […]
-
-Status: needs verification
-
-## UFC 337 to Stage Orlando's First Numbered Event With Title Fight - 스타뉴스
-
-Source: Google News MMA discovery | Published: 2026-12-24T04:20:57+00:00
-
-https://news.google.com/rss/articles/CBMiekFVX3lxTE1SdlVNc3o3Z25qT09jU0ZYdk5tdTZFU3NWdXh1NlI4R3pvMERqTHdjTEVpQTF4bmlGX3VaT21XanRIMl9NQm9YZF80R19zLXcwVDMzTjM0bGMzWkoyM2pxM3pKUUswLUo4VEZEdVg5MVYyT0FpRjNoYXVR?oc=5
-
-> UFC 337 to Stage Orlando's First Numbered Event With Title Fight 스타뉴스
+> Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement Bloody Elbow
 
 Status: needs verification
 
-## Sean Strickland's coach reacts to lack of motivation for UFC 337 title rematch - MMA Junkie
+## Fake out? Sean Strickland’s coach claims checked out champ is training hard for UFC 337
 
-Source: Google News MMA discovery | Published: 2026-12-24T03:00:00+00:00
+Source: MMA Mania | Published: 2026-12-24T13:12:57+00:00
 
-https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXBhZUl0STMzTEpQWUNvay1uVFNqYi1UV0VtVHdvamhzeHVhYVhUZXo5Y1MyVTZYTk5ZUmlSZmh4RmNDQW5nT0taQWJVWWpYakRXLTRmMWtvM1cyd2gzTlZPVzEzaVFYeUhIVGJaZEJva3lrWGIwbjNTbmF3aHVJa2NGNWVGYXdhRFBMZUJvdmpwMXNFdVBMSnlSQkc2RE1GcFZ3c0h2YkNUaVFDdkZGRWlQWHJPZFBfbTlGb2xjSmFGeHFOeTRtMkFBWGp3NWRxNnhXSGdjbHdOaGNJVFVMOXNnaw?oc=5
+https://www.mmamania.com/ufc-news/493808/fake-out-sean-stricklands-coach-claims-checked-out-champ-is-training-hard-for-ufc-337
 
-> Sean Strickland's coach reacts to lack of motivation for UFC 337 title rematch MMA Junkie
-
-Status: needs verification
-
-## Jan Blanchowicz rips ‘very weird’ Jiri Prochakza for turning him down – ‘Maybe he’s afraid’
-
-Source: MMA Mania | Published: 2026-12-24T01:00:00+00:00
-
-https://www.mmamania.com/latest-news/493735/jan-blanchowicz-rips-very-weird-jiri-prochakza-for-turning-him-down-maybe-hes-afraid
-
-> Apparently, “Polish Power” isn’t good enough for “BJP.” Last month, former Ultimate Fighting Championship (UFC) Light Heavyweight champion Jan Blachowicz called out fellow former champion Jiri Prochazka following his devastating knockout loss to Navajo Stirling at UFC Qatar (watch highlights). However, Prochazka politely declined the invitation, claiming he deserves to fight the best fighters in […]
+> Is Sean Strickland pulling another fast one over on fans (and his opponent) by claiming he’s unmotivated coming into his UFC 337 title fight against Nassourdine Imavov? That’s the question we have right now following Strickland’s unusual declaration on Wednesday (Dec. 23, 2026) that he’s just “punching the clock on this one” and “just can’t […]
 
 Status: needs verification
 
-## Surviving mobs, joy, and celebration: Diego Lopes recounts insane return to Brazil after BMF title win - MMA Junkie
+## Sean Strickland told to vacate UFC title after he claims he’s ’burnt out’ and wants to fight Jake Paul - Bloody Elbow
 
-Source: Google News MMA discovery | Published: 2026-12-24T01:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T13:00:00+00:00
 
-https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTjRPR296MS1VWHM5Z3ZEakkzQXJpRE1KVUV5OUJvLUtxeWVrbURDQVJfYXgza0hNN0c1bWpONEJBR1BZLVNNZFpYMmVjV09xeU54MUY2UEhjLVFxRzJCYW0xeW90VXVsdVZCUDlYRVRTeXJkRkdYSWZLd1MwLWl6Z1B5VW9kSTg1NEhYaGZQZjUwUGNLOHhCa0ZLMTFoSGszNkhGMzlfa1J5NVlxUTdFZDMwM2JBOVhNcXpuQ2lzeUJTT3I2WTBSc1JTQzU1aFgzbGJFel9xZ1BqdHU4NzVR?oc=5
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUVCNWd6Z1Vrbk52RHdxeUVmYmk2bFVtaXVMenJtVEwteWs1WDU1U2JqRXlsUEVnUDNUTFZpY2hiVTVya3h3S1c3c0lKSjROX2VXLVBCcXZ5Y3VwMDJJXy1MUy1sS3dOSG5lZlF4NHFrV0JTV0NFR3Zkcnp1all2VVhibzYwUlRrU1NrQ01ORlBkU1FsNXdjVTlocVgta0w3cGduS1Z0UHE2eXJXTTEzdUU1VTlWOU1MU3gtNFVBc0RtSXVlenIzblNjbnlqTi1i?oc=5
 
-> Surviving mobs, joy, and celebration: Diego Lopes recounts insane return to Brazil after BMF title win MMA Junkie
-
-Status: needs verification
-
-## Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage - ABC News & Headlines – Australian Broadcasting Corporation
-
-Source: Google News MMA discovery | Published: 2026-12-24T00:41:04+00:00
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0NLOGZtSGpiMjlxZzFNSlgxSlNZWnhKektXSHVwbXhtQWcwQS1UQTJ4akpFRUhmV09TUHpfZnBMZ295Z3ZIcUZvYkdXNXlubTVPOWg4bjlVTjNNNmtySW1VQUJlb05CUFdKdWpHMmVSbU9xdmxaSThEZEhsOWp5eS1XSU9oMVZZQWphTFFFVzVSUXVzTm5hbFJ0elZjQXhISTRz?oc=5
-
-> Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage ABC News & Headlines – Australian Broadcasting Corporation
+> Sean Strickland told to vacate UFC title after he claims he’s ’burnt out’ and wants to fight Jake Paul Bloody Elbow
 
 Status: needs verification
 
-## MVP MMA champion Taylor Lapilus wonders if Jake Paul’s jaw has recovered enough to eat a punch from Cedric Doumbe
+## Joe Rogan Drops Update on Usman Nurmagomedov’s UFC Future Amid Lightweight Title Picture - EssentiallySports
 
-Source: MMA Fighting | Published: 2026-12-24T00:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T12:37:00+00:00
 
-https://www.mmafighting.com/boxing/527595/mvp-mma-champion-taylor-lapilus-wonder-if-jake-pauls-jaw-has-recovered-enough-to-eat-a-punch-from-cedric-doumbe
+https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOGpETk5NMlRXd2J1X0o4cmtZNEFKcHp5YjUyY1AyVUlDNDBiaFlYQnllYnVPUFhpSVgxV1pRb1laeGR2UktzLXlDOEQ0cHQtYXY4X1pnbWJIcFoyeHd5eC16eERDdmllUXdwdVpWYkh3SDJ3VDVMVDltVGN3bUNFdWZydjNpRHFXZ2t0VHh4SkZhc2JDcEFPSHhITVhtS0FKNlR3R2hSN3ByWUdTSXZYWWdGc2FIenpsY2pnOERuRkhOTXRwSzFTWmdlQVpzTURUaXc?oc=5
 
-> PFL and MVP MMA bantamweight champion Taylor Lapilus expects fellow French striker Cedric Doumbe to get the job done and stop Jake Paul in a boxing match Dec. 24 in Dubai. Lapilus, who will be crowned MVP MMA 135-pound king in 2027 once the promotion moves on under that brand, wonders if the MVP co-founder […]
-
-Status: needs verification
-
-## Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting - Fox News
-
-Source: Google News MMA discovery | Published: 2026-12-23T23:41:44+00:00
-
-https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWxQWVhxVGhaaHBoUzdTZ2pqWFcyUnB0ZXpxMG95em14MWNqRkhWUXRmNGlONWRNQ3NNU0p5RENuUXhoSVV0VThJZ1NGS2VDdFRreEd6VFdPQ2Z3a25vWmR4WEZqSlhGMnhhaEdHQWZZS0QxU19DOWlfOWZIUk8xNWt1SlN6dXd1SXNtWU5iVGNSS2NYbjRUVEk1ekw2VW52ZEdqOEs0XzdMS2k3QlV0bEhleFg?oc=5
-
-> Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting Fox News
+> Joe Rogan Drops Update on Usman Nurmagomedov’s UFC Future Amid Lightweight Title Picture EssentiallySports
 
 Status: needs verification
 
-## Retired UFC star Dustin Poirier reveals ‘irreversible’ brain damage - The Daily News | Texas' Oldest Newspaper
+## Henry Cejudo Predicts Whether Alex Pereira Would Become UFC Heavyweight Champion By End Of 2027 - LowKickMMA.com
 
-Source: Google News MMA discovery | Published: 2026-12-23T23:10:01+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T12:06:32+00:00
 
-https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTnBBOXBDWWdtdkpxSFdLbFo3SWdTSXdmejRFejJ6MFFkbkUxckhaR0pua2w3bHU4Ty1HODZzdF9aRkxpZE16cVpQaXpoejFlbFBaeXY2eHBrWk5fVi1POV9xZmp4TmJhOUM5Zk5Pc2twWWw0QlFjWlI3V0Z2UWRPNXRWUFJaZmd5MFJOaVVqaUZ1ek1MeEY5WmhJSjJZWXhkZEJlOVhHMEpmM1p4N2dvMGh6WVdXOE5DS2tjZHBnWE9uZVlsOGswYmxveTI5cElhaE9NYzJOSnFkUGRBWWJOaDYyVGQ0NDNoZVhTenViMXRQdw?oc=5
+https://news.google.com/rss/articles/CBMifkFVX3lxTFBtV2o5LURYSjdYbW81YU5feWZ1SHdXXzZxRDUwTFk2eEtSblU2ZnlTWktzV0tzckFUSUNvcDktWkY3NTRNQzVjQ2JRbUQ5b2FRNDVFM3RuWVYyWFVqRGVfME9uUmNJa24tQXkxdVdpYWpjZWUxS2dsdVJPZVdZQQ?oc=5
 
-> Retired UFC star Dustin Poirier reveals ‘irreversible’ brain damage The Daily News | Texas' Oldest Newspaper
-
-Status: needs verification
-
-## UFC 337’s Sean Strickland ‘can’t muster a f—k’ to train for upcoming title fight – ‘I feel guilty’
-
-Source: MMA Mania | Published: 2026-12-23T23:00:00+00:00
-
-https://www.mmamania.com/latest-news/493730/ufc-337s-sean-strickland-cant-muster-a-f-k-to-train-for-upcoming-title-fight-i-feel-guilty
-
-> Well, that’s certainly one way to sell a championship fight. Ultimate Fighting Championship (UFC) Middleweight kingpin Sean Strickland will defend his 185-pound title against Nassourdine Imavov in the main event of UFC 337 early next year (Sat., Feb. 20, 2027) inside Kia Center in Orlando, Florida. Unfortunately, the two-time champion couldn’t care less. Earlier today […]
+> Henry Cejudo Predicts Whether Alex Pereira Would Become UFC Heavyweight Champion By End Of 2027 LowKickMMA.com
 
 Status: needs verification
 
-## Sean Strickland Sends Alarming Apology to Fans Ahead of UFC 337 Title Fight - Yahoo Sports
+## Ex-UFC Title Challenger Reveals Reality of His Physical Condition at 46 Ahead of Boxing Debut - EssentiallySports
 
-Source: Google News MMA discovery | Published: 2026-12-23T21:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T11:47:00+00:00
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWFlbHk5SlhZUm1xUndUcjRtdVJOeWtMa0IwMC14R3g5RS1NcEJjSWNnZEtpTXZxdjUzYU1hMzVvV1l1R1JJTG9IbWktSlVNampMeEZza0hha1lYaFp6LWc0WnhZa0hrM3BpbUliR3ZBRjdIVklDZ2MxVTFsNVRLcEliaFhTeWZ0LTdxOFVSZm10RThwd3c?oc=5
+https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTE9DZlFORF9CMFpMX2FMcmVmeGRtSjUyRFFzN0w4MkN0UG9EX0stU0Q1a1FUVHBHMUZDUnVyTWVtVlppUFNhSjdHQk1HQUpaVDJnWjRiY2UzQVpURF82MF9KZFVGenQzbjRJanAwRk1zMFJsTVJIODRQdTNhUkRuLXdJSGh3ME1zblExVFBqNzd0N3V6VjF1My1JaXd3UmxxM3d6Y2lEcHdaRFRxOWJtYUp6NDVORm1VSFpNNFFUUXNDNkZvWG95MndrMHhTSTZBTXY3YnRneU9SVWN3czdFV2V3?oc=5
 
-> Sean Strickland Sends Alarming Apology to Fans Ahead of UFC 337 Title Fight Yahoo Sports
-
-Status: needs verification
-
-## Sean Strickland says he ‘can’t muster the f***s to give’ ahead of UFC 337 title defense - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-23T21:00:00+00:00
-
-https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkE3b2VmWDFiQVlqOWhKWFEtWm1rTUVYc1NZY3pZeGpOOWNjZG1yeDVBM2pGVXJVUkd3aFVsQ2drZXB5eWhMNEtxT2lRN0FfQnNPdlRvOFpiRlZvSGVCVElFdjZmX2djdk9HTFh4Vi1felNZYTlpM05lZ0J4Qm1jemRPY0JMMTEtYl9ncWhnOUdqekRPdXR1RThsX2xDVnRwdXlyLUxLYzFlNDNldFNRNDB6Um12aGJ6V0k3Rg?oc=5
-
-> Sean Strickland says he ‘can’t muster the f***s to give’ ahead of UFC 337 title defense MMA Fighting
+> Ex-UFC Title Challenger Reveals Reality of His Physical Condition at 46 Ahead of Boxing Debut EssentiallySports
 
 Status: needs verification
 
-## UFC Champion Islam Makhachev Teases Potential Return News With Cryptic Update - Yahoo Sports
+## Retired UFC fighter Dustin Poirier says he suffered permanent brain damage - inkl
 
-Source: Google News MMA discovery | Published: 2026-12-23T19:43:04+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T11:24:25+00:00
 
-https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEN2OWFWemF4VmlkQWtKN1Vuek5URjdCUTRGeUJEcFR6LS1CS3Q4Y1JxM2lvbEFpdW1MX3Z4UkJNaE9fazlfaDBYY2pqaDN5VFZtZEthUWhZVGxiZ1U1emxOZzg3TzN2NjdEZ3p4RWN3X0xhanVoT1U4N2QwSUw5SWp5azJBVDlWUVotNGMxOGVndw?oc=5
+https://news.google.com/rss/articles/CBMiogFBVV95cUxQa3RmcVlvTWI5ZGxJeUNXRkJ4MTBsdGpvMjBxNEp0cHBHM3haMjBPb19FMmx3bFlHTWVNNmw4SnFUSlZnSldJZEtraWdaeGRpRUZsT3dDWnI4eHNHeS1WWnA5Ym9lVjl0MGtsQm1qZFJabTFFNWd4UjlibW5CcFFMajl2eWhfZGlBdWpOWFJYdE9lS053Vm40MTFyVDFCQ1ZTNkE?oc=5
 
-> UFC Champion Islam Makhachev Teases Potential Return News With Cryptic Update Yahoo Sports
+> Retired UFC fighter Dustin Poirier says he suffered permanent brain damage inkl
+
+Status: needs verification
+
+## Retired UFC fighter Dustin Poirier says he suffered permanent brain damage - The Independent
+
+Source: Google News MMA discovery | Published: 2026-12-24T11:24:00+00:00
+
+https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGw1WFp2V0RRb3BhcW90cmNCeEV1TXNGSm1VOFdDMU5TUG5kZnA0RmVSemcyOXZaUDRWd1JnaGZpeVp0MHA4Y3BkLU5wRllSUkl5cTZxdWJueFBqbUF4cmJfM3pTbDFGUnllVnFUaC1CN1pScWE2QXZMTEE5d05VRUV5cWZ1T1BEdUtqRVo4cTdoQ050cmkyUjJfbVZEUXgzTFJB?oc=5
+
+> Retired UFC fighter Dustin Poirier says he suffered permanent brain damage The Independent
+
+Status: needs verification
+
+## Retired UFC fighter Dustin Poirier says he suffered ‘irreversible damage’ to his brain - The New York Times
+
+Source: Google News MMA discovery | Published: 2026-12-24T11:00:15+00:00
+
+https://news.google.com/rss/articles/CBMijAFBVV95cUxQajNVWEtWMS1UZXNOOFVKZE55SDZOMmRkSThKTG9YUW95Tml3S2ZBek80QjdIcUlhY25YLUtqNzliNWV5bHFoNWU0cXJQazVjekFnNVBfZFI4dXMzeUNUb0dya2dOZ0w0V2tkZkRGbm9POS1jZDczM3o1UTBlWEpFLWhHU25PM0hnVElhVg?oc=5
+
+> Retired UFC fighter Dustin Poirier says he suffered ‘irreversible damage’ to his brain The New York Times
+
+Status: needs verification
+
+## Ex UFC Heavyweight Title Challenger Breaks Down in Tears After Visiting Missile Impacted School - EssentiallySports
+
+Source: Google News MMA discovery | Published: 2026-12-24T10:52:00+00:00
+
+https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYUFnQWZ2Ykp5THpLRm96ZG42a21GU2REMDlhM3NHVWs1a2hURndLWGlOVlBnS09jLWN2RlV6alRwbFZnYWo1YzNEN3NBSmNBRGNPdWRmWUhueXNSb2hzVkxKX3FCV1hBRkhRREhTM09CWEw2MHNKLVlsTDE3eWQxaWdOMXJiRHFBaVlFR3h3aEUwdXJneTduVk5STS1aMHVuNFdNNTUwUHd1ZDJBNHlBd3dKWlBtSGFEcnd1WFNEY0JDaS1UWUtmdmxGV2lNTGVTY1RtWEx0dlRQZGM?oc=5
+
+> Ex UFC Heavyweight Title Challenger Breaks Down in Tears After Visiting Missile Impacted School EssentiallySports
+
+Status: needs verification
+
+## Former UFC champion Dustin Poirier says he has suffered irreversible brain damage - DAZN
+
+Source: Google News MMA discovery | Published: 2026-12-24T09:53:52+00:00
+
+https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHFGaGdEWVYwaHVYdXlKRkdBWi14MUhMQTk0UmEyQlhxRjhxYTNGcDRVT1ljV0Q2TVVGSGpRSDBGTlVvS19RWE9oSXhTWkJ6YWR0M1hWU0p6U0ZJLS1Dd3lqbU5jZFhWWWVhbVU4Y0NIUXZZQ0VEQVQ1Tjl6Yk1qUW1rZktDc2R2VmQ2UmYzcEo1T2xPajZrNFgwdFVxc3B0M1k2S2kwbEJhMndlMFFNVVByRkhHX1hvem1yZWo5dkgzVnAwWkhfLUE5aw?oc=5
+
+> Former UFC champion Dustin Poirier says he has suffered irreversible brain damage DAZN
+
+Status: needs verification
+
+## UFC 336’s Michael Morales talks imminent Middleweight move: ‘I really don’t know how I make Welterweight’
+
+Source: MMA Mania | Published: 2026-12-24T08:00:00+00:00
+
+https://www.mmamania.com/latest-news/493785/ufc-336s-michael-morales-talks-imminent-middleweight-move-i-really-dont-know-how-i-make-welterweight
+
+> Michael Morales isn’t going to be a Welterweight forever. The 27-year-old standout from Ecuador is known for his significant weight cuts. He routinely holds a size advantage over his opponents, and his raw physicality helps him deny takedowns and land massive power shots against grapplers like Sean Brady and Gilbert Burns (watch here). Though there […]
+
+Status: needs verification
+
+## Sean Strickland Confesses Lack of Motivation for UFC 337 Title Defense Over Ryan Garcia’s $30M Payday - EssentiallySports
+
+Source: Google News MMA discovery | Published: 2026-12-24T07:19:00+00:00
+
+https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVW44eXVHTFdGb1Fqc19STnRfRm9qWkZQTzFnYXF3c21BVGpVbFA1QzAzWVRLZkJUNklLcTc2MGI0TVJReU5oS2FmN0h3TS1lVC1LUnBPZENHWG5KajlaWGRjaEdURG5HSHZLcl9nWUI0dVY2bW5uLWdleHBVaHd5T0p0VmtOMHVkeENPQTBRZEoxRm9KOGtVQ0pMYW93RHRNc183Z3c3N0tPNktQWkJaQmVfeVVSODZ0Mi1WNXF2aVRDME01bXdSbE9uVl9YdVNBcUt2Rld1UmlBM0dXWW5jUjl5aVQyd080ZHNIamluVDc3LVBHcndKWjJB?oc=5
+
+> Sean Strickland Confesses Lack of Motivation for UFC 337 Title Defense Over Ryan Garcia’s $30M Payday EssentiallySports
+
+Status: needs verification
+
+## Retired UFC star reveals ‘irreversible’ brain damage - Nine.com.au
+
+Source: Google News MMA discovery | Published: 2026-12-24T06:30:24+00:00
+
+https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMXRESVRfOGYwR2I5SDA4MkxKT25IeVZRLUNqUjNzd05YaHRpV2Z0RkpNOXliQk5DSUE4Rnk5U1BITlc2R3NJSU5RVVF5YzlyVDZ5enFmdEU0TFZZQXFoVjlBYVQycS1adUFwcFRYU1FtVzlXNlJiSk5BWEZ3WkhNS2ZzQUFacjJtUlV3Rzk5dVoxVTRHT3lQR0JxaGgzY1BmdGNBSWNOanBNVkhETWhObWlwbGZIc2w4QmRGcjBtVFp3NWM5LUNaWVJsVGNCdWZuSWFSZGR2YUJRSl9lbjZFTU1yZw?oc=5
+
+> Retired UFC star reveals ‘irreversible’ brain damage Nine.com.au
+
+Status: needs verification
+
+## UFC heads to Orlando in February for Strickland-Imavov title rematch - 헤럴드경제
+
+Source: Google News MMA discovery | Published: 2026-12-24T05:02:14+00:00
+
+https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iclEyYl84ZWpfeGZlYjZQS2djdkxwcC05MHBlMHBPMWlHS0s0alFXQVU0alV2bm12aUNqSVlTM01ZNll6ck01NU9QbVZzd0E3QmpLeWNXNA?oc=5
+
+> UFC heads to Orlando in February for Strickland-Imavov title rematch 헤럴드경제
+
+Status: needs verification
+
+## Michael Bisping Slams Khamzat Chimaev for Expecting Another UFC Title Shot while Competing in RAF Matches - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-24T02:32:16+00:00
+
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRnBDU2ItcGRoV3Y2NU5iSGtld09oc2gwYk1HRmk3cUlhU0FtaWxKY3RIV011cGZWMlMtZDlGZEVfaFVSNjNhZGxzVmVOOTdHLUFKZVFZNnhYZUI2ZEkyX2FlMDNEdi00a09jbFpfMHBpNmFfdWhKR1ctTGdCcjBtd045TzRDSEZiMHFtZTJwX2N5NVQyRXVZUTVwT3BZWVR4MUdTdktkcmhiQWRPT0FNR0NFc3NPWEYzQjRrOWVxdzBOdw?oc=5
+
+> Michael Bisping Slams Khamzat Chimaev for Expecting Another UFC Title Shot while Competing in RAF Matches MMA Sucka
+
+Status: needs verification
+
+## UFC champion was once MAGA. Here’s why he now wants Trump impeached - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-23T19:46:33+00:00
+
+https://news.google.com/rss/articles/CBMihgFBVV95cUxOdUJyUkFBVWNVcGZQY2toS1lFTGxaTlhHUmo0OXh5YkpuMU9hWlVYWENTLVFaZjJkV1hjaF9tdldITzIzQXF1ODJzMmQybjJXSWFPemZOSm9QQ3dJbGQ1TkpnbndnRVNzNEQ5XzVNU1AwaVEtcUpTdmdxaERHdzhOVE9idFlidw?oc=5
+
+> UFC champion was once MAGA. Here’s why he now wants Trump impeached Yahoo Sports
+
+Status: needs verification
+
+## Dustin Poirier Reveals Moment He Needed to Retire From UFC - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-23T17:33:52+00:00
+
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQMkFqMTZSNHpkU0hMQWRtN3lKYURZejFEMUhDR1Y0NTUyM2E2Qm5TeGJ5elA3UUV6alVBVWM3Rmo4VDFCdVNLZFIwZzJvdmdrX0dmaFhQc0JneE44SWFTclhpRlc0eTdEZ09sYnNNSFRrMHJrV1Nmc2xqSU10WWlnZFJIUTVwemRWcWt4RU5NVm5zQW8?oc=5
+
+> Dustin Poirier Reveals Moment He Needed to Retire From UFC Yahoo Sports
 
 Status: needs verification
