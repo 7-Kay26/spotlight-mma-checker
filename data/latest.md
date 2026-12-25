@@ -1,125 +1,145 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-24T20:42:00.666677+00:00
+Checked: 2026-12-25T01:25:34.338830+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Former UFC Signee Ahmad Hassanzada Found Guilty Dec. 22 - MMA Sucka
+## UFC 2026 rewind: One memorable (or forgotten) moment from every event | McGregor’s disastrous return, Pt. 3
 
-Source: Google News MMA discovery | Published: 2026-12-24T20:34:10+00:00
+Source: MMA Mania | Published: 2026-12-25T01:00:00+00:00
 
-https://news.google.com/rss/articles/CBMixgFBVV95cUxOVTZmd1ZCa0tZbWxEWVViQ1dxeUprUVk1RzhCcXE2VmZPdjU2cTBGZXdOaDdKVlNIU0pydUVRM3I3a2dsS2NEdnkwS3VUTnAzVmhQYTdyVGFLaTltZmhpZlozV25mdGVBZmtOTjNlbTRhblpiNXlSekdLbTRyQkNmWi1ldnFYeEluTzJsV0N0eGF4SkNlbVdkQXJjbEtMNEJxNzZzMDRHcGpta2otWHJaVDV0NVpLbjltdmlHVl9qcEljNjY5Q2c?oc=5
+https://www.mmamania.com/latest-news/493621/ufc-2026-rewind-one-memorable-or-forgotten-moment-from-every-event-mcgregors-disastrous-return-pt-3
 
-> Former UFC Signee Ahmad Hassanzada Found Guilty Dec. 22 MMA Sucka
-
-Status: needs verification
-
-## Henry Cejudo Calls Out UFC Champions Over Lack of Fights in 2026 - Sports Illustrated
-
-Source: Google News MMA discovery | Published: 2026-12-24T20:26:28+00:00
-
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2VGcXMwWlllTHZ2eEU4cXFDTWtQeWdYZWJtUFdFT3VpYUJfb2xfQnJPWkFOQ1RHNWNDdmNCaXFUYjdIeGZua1pSMUFiTGJrZFJGYU5Na0xtbnNzZS1PTHdjc0lyanhLMm1wNnN5di1KaVlwTWgtVG1oOUlUZ3RBajYxS1loSWVGVnBfbEhHdUVXRVNZdnBkYndsM2k2Ry1mbnBpVA?oc=5
-
-> Henry Cejudo Calls Out UFC Champions Over Lack of Fights in 2026 Sports Illustrated
+> With 43 total Ultimate Fighting Championship (UFC) events throughout 2026 — on top of all the other promotions such as Professional Fighters League (PFL), Real American Freestyle (RAF), and Bare Knuckle Fighting Championship (BKFC) — combat sports fans have probably forgotten about a handful of the wild moments that took place throughout the action-packed year. […]
 
 Status: needs verification
 
-## 'They Scare Him': Michael Morales Questions Islam Makhachev’s Championship Mentality Ahead of UFC 336 - MMA Sucka
+## Opinion: Five MMA wishes for 2027, from UFC title fights to new stars - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2026-12-24T19:39:55+00:00
+Source: Google News MMA discovery | Published: 2026-12-25T00:57:12+00:00
 
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEQ3NnNoQmtxUVFwNFRKUGM0S2dBbTZWM2JhNGo0WEdTWUZ3RVF0VFFSSW5QRFNzbUFvOWdMa2JRd2VNWC1pTkQ3dTVaWWtHNWRXaUVrdHhPU0pBNWxaNlUzV0YtRFFONm9Gemk3VC1XMHpFNGp0Q1BfV0ZMZnAwMUgtb2lTT05vaWJQVGVMaTVCMjdVOVNBVFBES0pDLTRjbDhhYnB5ZWRwOFJUM0lyUnhHcnRUaXRpdDV5SXcyaHYxZw?oc=5
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpSMW15MjVGRE94M1JpbGNzZTVFV0hMbFNEZnppTmRBZTVjX1Etb0xjaFRYS21ySlNlV0E5TUotSnFJYkJqMl8wTTJENTFHLWxRUXFZd3ppdFNxYlJhcjFhTW44Y0dQVkFLRnQwYTFPdzFwLVFzN2NPZEZTdnhpZ0Jxdi1TR3NU?oc=5
 
-> 'They Scare Him': Michael Morales Questions Islam Makhachev’s Championship Mentality Ahead of UFC 336 MMA Sucka
-
-Status: needs verification
-
-## Conor McGregor Makes His Stance on UFC Retirement Crystal Clear - Sports Illustrated
-
-Source: Google News MMA discovery | Published: 2026-12-24T19:15:18+00:00
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDNhd25hSXVZRjdFVHdVV1NGenEwdG5ETXA2M29FZDR5cENyQ0NVSGtIbDBHSGhoRzZHejFXS0U1eHdWSmhfdHphU0ROT3FfaEYtb2txT0huYm15bTlnVDVtUjdjMGg5MGl5VVFFcGZMZzAzNTY0MXlhZHpZUWNSNnZiMy1jT1N3a2tGRlVodnZTSWczNUFPM2J6RFdEcGFhcXpV?oc=5
-
-> Conor McGregor Makes His Stance on UFC Retirement Crystal Clear Sports Illustrated
+> Opinion: Five MMA wishes for 2027, from UFC title fights to new stars Yahoo Sports
 
 Status: needs verification
 
-## Damian Pinas Accuses Baisangur Susurkaev of Faking Injury Ahead of UFC 335 - MMA Sucka
+## Jake Paul releases hilarious first statement after crushing knockout loss to Cedric Doumbe
 
-Source: Google News MMA discovery | Published: 2026-12-24T17:54:09+00:00
+Source: MMA Fighting | Published: 2026-12-25T00:34:26+00:00
 
-https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkYxZW9lUm5CNmNpQkdqTjBjSlpMWkpKUWZWTGxiNE5zNHFob0QtV0JJTUp5OVZVZHdPZGRBcXE5Zzdob1I4M1gxQl9FcTVXbFkxakpUb0NmOWw4cUNhNURRVVEwRVZKWDNtTGphRTVPNEFhYllWckQ2RERJcHZ1T1lXVjkyeWI2Ul9QbjRUblpBRzVaMkZMX1g3bG1uVTlKMERv?oc=5
+https://www.mmafighting.com/boxing/528193/jake-paul-releases-hilarious-first-statement-after-crushing-knockout-loss-to-cedric-doumbe
 
-> Damian Pinas Accuses Baisangur Susurkaev of Faking Injury Ahead of UFC 335 MMA Sucka
-
-Status: needs verification
-
-## Joe Rogan wants Justin Gaethje to retire after title win - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-24T17:49:09+00:00
-
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPajFhUXY4NEN0UXZYT1JJbFN5LXNKajlXb0lsc1J5aUx1dWNaVVlqMHptR1BoYnBNTnZqM2JCUGRRMV9IWk0zaktQQm0wR3VoQmZxQV9VWURPYlFiUkFLalYxZFV6Zm44ZFlEU1M2NExVblU3YmtkdWJJd1R3M2ZTS21lNUhsZjl6YVFWYVhSSFRvNWx4alVfSlVBYl9MbWJiaVR4cmRPTW96WnJXa0VBY1RoUXF1ZE02SlU3cWtn?oc=5
-
-> Joe Rogan wants Justin Gaethje to retire after title win MMA Sucka
+> Jake Paul is a hilariously good sport, if anything else. Paul stepped in the Coca-Cola Arena as a near four-to-one favorite against GLORY Kickboxing and PFL veteran Cedric Doumbe in the main event of the Paul vs. Doumbe boxing event in Dubai. Doumbe delivered a wild year-end moment with a vicious knockout punch in the […]
 
 Status: needs verification
 
-## Dustin Poirier Reveals When He Knew His UFC Title Dream Was Over - MMA Sucka
+## Daniel Cormier Says Arman Tsarukyan Must Beat Justin Gaethje to Be Seen as a True Champion - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-24T17:24:10+00:00
+Source: Google News MMA discovery | Published: 2026-12-25T00:19:17+00:00
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXFBQ01uY1hjOTVWdlFONjNFdi02ODh3Y2N3QldkaEw4U0Y3bWZGN0RFT2k1aFNmRlk0SS1mRWtTdnB5N1lTV29qbVloOVVVSDJtSE9SUW0yQ3Z2a0t2R01xdG1WQ1JWLWdGNG1qNDZKWWdfb0c3WkhicTRLVW1DdjZSeXp1UWVOM0NLTExWMDA5dUt0a3c?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUVBSVhVVGZhUG5sSWtLOG1yeWctSTBkOGUxMTFBN09ITk9hZFJja2RTV2lUbWFYUDVCbkt4VFZpb0lQdm01UDdKMjZfUUdjOUNWQmJyenlFUVE5aDNxUnJJM3FJNkRpTnIxdmEwRWdvdWlyZ19kZU43V2VoMFVoUjlMTDM3MEhNV3RuTzNjM1BUREVhMTl4Vkt2cldtVmJKeUpLdlJiZUNMRnZDbXl5Smt4SDAwNnRM?oc=5
 
-> Dustin Poirier Reveals When He Knew His UFC Title Dream Was Over MMA Sucka
-
-Status: needs verification
-
-## Michael Morales: Islam Makhachev not fighting at UFC 336 isn't 'a championship mentality' - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-24T15:45:00+00:00
-
-https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeHdyZmdoRWFFd3FsSlkxLVRVMERZckpFd1gtNGNfaFdqYjRrbFU1azVhSFZxV0lOeVVFanVXV0VjNmZJUHZMdjUtQzgxTkpuX1R3c2x6WjlOeW0wNHR3MGQ3Y2VTVXZaRjRHN211QmlvT3ZOaDZwb3FuY1RWcno0WFlCcDFjV0hLOTY3dk1RaTZudWROV3Y0U1BoWWhxS05rZGFGX21XSnF4aEs3ZXlKN1lwaWtudWJuLVpLWml0d2x5Q3lIdV9yWE90a3M0VzhwUS1IcWVrSXdJMHFFaTNkZnNUYjNWbHMtZTNZQWs2U0djenZrVmwzUg?oc=5
-
-> Michael Morales: Islam Makhachev not fighting at UFC 336 isn't 'a championship mentality' MMA Junkie
+> Daniel Cormier Says Arman Tsarukyan Must Beat Justin Gaethje to Be Seen as a True Champion MMA Sucka
 
 Status: needs verification
 
-## Face off! Watch Khamzat make weight, stare down Michael Page for Alf League showdown on Christmas
+## Opinion: Five MMA wishes for 2027, from UFC title fights to new stars - Sherdog
 
-Source: MMA Mania | Published: 2026-12-24T15:15:30+00:00
+Source: Google News MMA discovery | Published: 2026-12-25T00:08:38+00:00
 
-https://www.mmamania.com/ufc-news/493838/face-off-watch-khamzat-make-weight-stare-down-michael-page-alf-league-showdown-christmas
+https://news.google.com/rss/articles/CBMisgFBVV95cUxPSm81aWpmNnlIWTJWT0ZPZF9meDU0YU40cFAzQ2Jla1ZIbU1hNFRRZEppUlRSZkdmWVJvN21BZkhzS0UyQ0hPVXBMR3lnWFNGR0R3N0dSTWQ0eHl1cmcwUlBvaW5tZHFIWkZtc0F5TTdmNjFqT1l0NW4tSmpxWXVfcHN1TWtaTnVvb1BBY0w5LTRJNXhQb3BIeHY1UWhnWW5qbGtQQV9XekpvMVJfZjJVTnVn0gG3AUFVX3lxTFByZ3ZzbkQ2czRzY2NkY1J4dUJIMTEzY21uTHJncUtOVHo3cmpxT3pNUG9DMXFsWGIwWk85QUFMc2JHMG5mSTMyaWZhZmdWZ2c2aEVzVFY4dEVITFRPYW53WTVfckxLY3lmWTVpSzVLSWgwbVljUGRIbWdSS3pNdU5lbjZwYkoteEtIQllaS2NBREVQeVdkRUk5VHM4QXdnUm9ZXzU3UDBZYVdySGRNa2dBaV82ekpOZw?oc=5
 
-> Former UFC middleweight champion, Khamzat Chimaev, is set to grapple former UFC 185-pound striker, Michael Page, under the Alf League banner on Dec. 25 at Tbilisi Arena in Georgia. Both combatants came face-to-face earlier today at the official weigh ins, where Chimaev tipped the scale at 203.5 against 205.2 for Page. Page up first: Followed […]
-
-Status: needs verification
-
-## Dustin Poirier retired from the UFC in 2025, but has now claimed he has ‘irreversible’ brain damage from his MMA career - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-24T15:00:00+00:00
-
-https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWJ6U1IyZGdRYXVPcGpfVHEtX0pta2o0X1JfYmNRSVJQUW85a1hBemRzRzQ1dnJDR2g4UE5mRzZFRkJCRHBPT1ZZOTZ0aWJlclFsZW5BNS1qVnhvbEZXdU5ZUU1ubDY2dXVSdm9STUMxR05UMGlTZ2czYUw2b1hyVnRRcmJIVllLeUdTVw?oc=5
-
-> Dustin Poirier retired from the UFC in 2025, but has now claimed he has ‘irreversible’ brain damage from his MMA career Yahoo Sports
+> Opinion: Five MMA wishes for 2027, from UFC title fights to new stars Sherdog
 
 Status: needs verification
 
-## Michael Morales Maps Out His Route From UFC Welterweight Champion to Middleweight - MMA Sucka
+## 2 UFC Champions Who Could Suffer Devastating Losses In 2027 - Stadium Rant
 
-Source: Google News MMA discovery | Published: 2026-12-24T14:59:11+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T23:51:16+00:00
 
-https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUo3cHNtWDMwRWhpeHlhQU85R1hpd0dpaHBnTHNDUTY0cUdzekhLSW9VaU5uclJ6UlZreURzbXhCZERLSlhwVk1maFVKOC1TTlUzU3lZVDhaWUR5WXpOOTc2aWVlVVdvcUdxM0hxQzFHRzlYQnFtTjN1cVo1eHBOX0szWDE1MVZ1Qm44b2JOdVRjOXI3aEoxQ3MwUXE5QVQzelF2YnN6cHZHM1ds?oc=5
+https://news.google.com/rss/articles/CBMigAFBVV95cUxQcG5IU2RkQnduaEhLbm9SbzIxamwzaDZXWXNrdnZYMTBfbzJ4cmRRbEU5ekFBUHl0Rmh4REh2S0g2b3poeDNremZOTG9WaDlPSUJya3BWM0JoejhNUHJ2S0ZjRDY0d2swUnE1ekdrRGdyTy1aaGhtVXpuZC11MW13OQ?oc=5
 
-> Michael Morales Maps Out His Route From UFC Welterweight Champion to Middleweight MMA Sucka
+> 2 UFC Champions Who Could Suffer Devastating Losses In 2027 Stadium Rant
 
 Status: needs verification
 
-## Ex UFC Heavyweight Title Challenger Breaks Down in Tears After Visiting Missile Impacted School - Yardbarker
+## Highlights! Jake Paul gets KTFO by Cedric Doumbe, attacked by KSI in post-KO shoving match | Video
 
-Source: Google News MMA discovery | Published: 2026-12-24T11:31:52+00:00
+Source: MMA Mania | Published: 2026-12-24T23:47:41+00:00
 
-https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSlJXaHhfWl9uVGVlbHFtNU83QzVUX2RvWDM0cUxWRUlnUDc3UVZHMFhZREZ3eTRoVkR3VGJXOGN4S09JS2ZUdzE5VndISTdmdmZwWG1RbTM2eGdMUmh3MWlxNmZzekFXajR3cFpfNDY0ZGdqcjBoM3poSWlTVEdMbUJxTEtHVjVyTGFWZzFhZERZVnJJeVhkNlVyZ0d0bTBKX0RrcFY0TkNUeHdsWm55cWx1Z1FnQWlXQmdUZGFVSFprdjZvYlgtMlktMGtfS3M3czBDY3JHdE43SURrbGJpWmZFZ2NTcDBt?oc=5
+https://www.mmamania.com/boxing/494003/highlights-jake-paul-gets-ktfo-by-cedric-doumbe-attacked-by-ksi-in-post-ko-shoving-match-video
 
-> Ex UFC Heavyweight Title Challenger Breaks Down in Tears After Visiting Missile Impacted School Yardbarker
+> Jake Paul returned to the boxing ring earlier today (Thurs., Dec. 24, 2026) a year after having his jaw-jacked by Anthony Joshua to face mixed martial arts (MMA) star, Cedric Doumbe, in an eight-round cruiserweight fight in Dubai, UAE live on DAZN PPV (full results here). From the jump, Paul looked to be the one […]
+
+Status: needs verification
+
+## ‘Time to hang them up’: Pros rip Jake Paul after he’s brutally knocked out by Cedric Doumbe
+
+Source: MMA Fighting | Published: 2026-12-24T23:16:57+00:00
+
+https://www.mmafighting.com/boxing/528137/time-to-hang-them-up-pros-rip-jake-paul-after-hes-brutally-knocked-out-by-cedric-doumbe
+
+> Cedric Doumbe united the combat sports fan base, it appears, as he pulled off a shocking knockout win as a massive underdog, and about two weight classes undersized. Doumbe and Paul battled in the main event of Friday’s boxing card in Dubai. Paul was cruising through the first few round of the fight, but clearly […]
+
+Status: needs verification
+
+## Cedric Doumbe destroys Jake Paul with devastating 6th-round knockout; Paul nearly brawls with KSI after fight
+
+Source: MMA Fighting | Published: 2026-12-24T23:05:23+00:00
+
+https://www.mmafighting.com/boxing/528060/cedric-doumbe-destroys-jake-paul-with-devastating-6th-round-knockout-paul-nearly-brawls-with-ksi-after-fight
+
+> Jake Paul didn’t retire, but he did suffer a second straight knockout loss after Cedric Doumbe put him down and out in the sixth round in their boxing match in Dubai. Returning from a broken jaw in his Anthony Joshua fight, Paul looked good early but then faded late with Doumbe connecting with a brutal […]
+
+Status: needs verification
+
+## UFC 2026 rewind: One memorable (or forgotten) moment from every event | Gaethje shocks the world, Pt. 2
+
+Source: MMA Mania | Published: 2026-12-24T23:00:00+00:00
+
+https://www.mmamania.com/latest-news/493615/ufc-2026-rewind-one-memorable-or-forgotten-moment-from-every-event-pt-2
+
+> With 43 total Ultimate Fighting Championship (UFC) events throughout 2026 — on top of all the other promotions such as Professional Fighters League (PFL), Real American Freestyle (RAF), and Bare Knuckle Fighting Championship (BKFC) — combat sports fans have probably forgotten about a handful of the wild moments that took place throughout the action-packed year. […]
+
+Status: needs verification
+
+## Paul vs. Doumbe results: Chantelle Cameron outlands Mikaela Mayer to win rematch in co-main event
+
+Source: MMA Fighting | Published: 2026-12-24T22:00:59+00:00
+
+https://www.mmafighting.com/boxing/528023/paul-vs-doumbe-results-chantelle-cameron-outlands-mikaela-mayer-to-win-rematch-in-co-main-event
+
+> Chantelle Cameron had no desire to see Mikaela Mayer as she put on an even stronger performance in their rematch in the co-main event on the Jake Paul vs. Cedric Doumbe card. Landing the better shots across the 10 round fight, Cameron had to endure a lot of activity from Mayer but she was just […]
+
+Status: needs verification
+
+## Highlights! 46-year-old Alistair Overeem demolishes Errol Zimmerman in pro boxing debut
+
+Source: MMA Mania | Published: 2026-12-24T21:35:14+00:00
+
+https://www.mmamania.com/boxing/493924/highlights-46-year-old-alistair-overeem-demolishes-errol-zimmerman-in-pro-boxing-debut
+
+> The Reem is back! Former Ultimate Fighting Championship (UFC) Heavyweight title challenger Alistair Overeem made a successful professional boxing debut today (Thurs., Dec. 24, 2026), knocking out fellow kickboxing veteran Errol Zimmerman in the fifth round on the undercard of Jake Paul vs. Cedric Doumbe, which went down inside Coca-Cola Arena in Dubai, United Arab […]
+
+Status: needs verification
+
+## UFC 2026 rewind: One memorable (or forgotten) moment from every event | Josh Hokit arrives, Pt. 1
+
+Source: MMA Mania | Published: 2026-12-24T21:30:00+00:00
+
+https://www.mmamania.com/latest-news/493511/ufc-2026-rewind-one-memorable-or-forgotten-moment-from-every-event-josh-hokit-arrives-pt-1
+
+> With 43 total Ultimate Fighting Championship (UFC) events throughout 2026 — on top of all the other promotions such as Professional Fighters League (PFL), Real American Freestyle (RAF), and Bare Knuckle Fighting Championship (BKFC) — combat sports fans have probably forgotten about a handful of the wild moments that took place throughout the action-packed year. […]
+
+Status: needs verification
+
+## Paul vs. Doumbe video: Alistair Overeem demolishes Errol Zimmerman with brutal 5th round knockout
+
+Source: MMA Fighting | Published: 2026-12-24T21:03:26+00:00
+
+https://www.mmafighting.com/boxing/527988/paul-vs-doumbe-video-alistair-overeem-demolishes-errol-zimmerman-with-brutal-5th-round-knockout
+
+> Alistair Overeem dominated and then demolished Errol Zimmerman in his pro boxing debut as part of the Jake Paul vs. Cedric Doumbe card on Thursday. Returning from retirement, Overeem was originally schedule to face fellow UFC veteran Jimi Manuwa but injury led to Zimmerman stepping up on short notice. Overeem didn’t skip a beat, however, […]
 
 Status: needs verification
