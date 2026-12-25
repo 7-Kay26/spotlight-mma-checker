@@ -1,135 +1,135 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-25T16:39:56.582912+00:00
+Checked: 2026-12-25T21:58:36.057825+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## LIVE! ALF League Results: Khamzat vs. MVP
+## Former UFC Champion Khamzat Chimaev Shuts Out Michael 'Venom' Page In Grappling Match - MMANews.com
 
-Source: MMA Fighting | Published: 2026-12-25T16:30:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-25T21:46:35+00:00
 
-https://www.mmafighting.com/ufc/528219/live-alf-league-results-khamzat-vs-mvp
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTFiekExaGJXWkpqc2hSV0JfaGN0eFpodEtrU2dXempnN1J6N2VuOGJYU1RidnZFa0RCRXl5NHQ5SUVjX3pNVmxlY1JyRjlfbEptOHVEU3VEYUh6RmpYZndOei1Db01PWnB6Z2EwNVEtRlBHOGFOZi1QWnEwRjRZaTZ0VDV5YWxCRm1RWlU3Z2xHZEU?oc=5
 
-> MMA Fighting has ALF League results for the Khamzat vs. MVP fight card and more from the Tbilisi Arena in Tbilisi, Georgia, on Friday afternoon. Watch a live YouTube stream of the event above. In the main event, former UFC champion Khamzat Chimaev faces former UFC fighter Michael Page. UFC veteran Muhammad Mokaev squares off […]
-
-Status: needs verification
-
-## Jake Paul releases defiant statement after 2nd straight knockout loss: ‘I didn’t come this far to let one night define me’
-
-Source: MMA Fighting | Published: 2026-12-25T15:36:27+00:00
-
-https://www.mmafighting.com/boxing/528244/jake-paul-releases-defiant-statement-after-2nd-straight-knockout-loss-i-didnt-come-this-far-to-let-one-night-define-me
-
-> Jake Paul continues to take his latest loss in stride. It was a rough night for “The Problem Child” on Thursday in Dubai, as his Christmas Eve fight turned into a nightmare when Cedric Doumbe floored him with a crushing knockout punch in the sixth round. Despite the defeat, it didn’t take long for Paul […]
+> Former UFC Champion Khamzat Chimaev Shuts Out Michael 'Venom' Page In Grappling Match MMANews.com
 
 Status: needs verification
 
-## UFC/MMA best ‘Submissions of the Year’ 2026 – Top 5 List
+## UFC legend highlights ridiculousness of Jake Paul-KSI faceoff after knockout loss - MMA Junkie
 
-Source: MMA Mania | Published: 2026-12-25T15:15:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-25T21:45:00+00:00
 
-https://www.mmamania.com/ufc-news/493171/ufc-mma-best-submissions-of-the-year-2026-top-5-list
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWkEwVlpVMDhnOWxxV1FDSkExNEd3NVNrSzZnWG1tcGxBWUpQczcxd2NRaVJaeEt2Y1oxQ0tMQzBRamNLQTlkWGN0Y3U4a2xIeXdCemw1WXltYjJkbVUwSGktR21FV0tKRjZWNEstSG1iYlNldlVPYWQ1V1dUMXo4WU9OU3l3SThCZ3NVME1WTzBDRXVsaDlKcUFSOGNUZVZVd0dpckROZWhwTVB0V3FtN3NIbm0xd0dtTUYtekNHUTB5eTYtTHRyalZ4NW1pOHR1RWhXYUpnWjl3dnNEWlE?oc=5
 
-> Merry Christmas everyone! As the year winds down and the UFC layoff continues, it’s a perfect time to look back over the most eventful moments of 2026. Specifically, we’ll be talking about the best tapout wins of the year, although we didn’t have any title fights decided by submission this year. It’s especially subjective to […]
-
-Status: needs verification
-
-## Jake Paul promoter slams KSI for ‘bullsh*t’ antics after near brawl in ring after knockout loss
-
-Source: MMA Fighting | Published: 2026-12-25T15:00:00+00:00
-
-https://www.mmafighting.com/boxing/528181/jake-paul-promoter-slams-ksi-for-bullsht-antics-after-near-brawl-in-ring-after-knockout-loss
-
-> Jake Paul suffered a brutal knockout loss on Thursday to Cedric Doumbe, but he barely had time to realize what happened before he came face-to-face with KSI to set up a potential future fight. The longtime rivals immediately started chirping at each other with KSI eventually shoving Paul before security leapt between them to prevent […]
+> UFC legend highlights ridiculousness of Jake Paul-KSI faceoff after knockout loss MMA Junkie
 
 Status: needs verification
 
-## Michael Morales Says He Doesn't Admire Carlos Prates, Promises Quick Knockout in Interim Title Fight - MMA Sucka
+## UFC Could Sign Khabib’s Cousin Usman Nurmagomedov After Joe Rogan Update - Yardbarker
 
-Source: Google News MMA discovery | Published: 2026-12-25T14:29:18+00:00
+Source: Google News MMA discovery | Published: 2026-12-25T21:23:35+00:00
 
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlNYQXRqamFFN0padVA4c3VIUEkyQkFXeFJIa1ROcGgtb0tKWXA1ODVzaHBNbHlyazF4UFlkR2JwUmdRdUhPN0N5QmxsVkN3ZmZGdl8zUlBfSFEybGhadWw0Y3NXa0FqSVd2Z1AwdktEMG1USUlhT1FzNnplSXV5eE1ra2VDUWRBZ3ltLUtkRl9POE9LMXlXWjVWeHItQ1F6RG9TT0F5NW85WndGU0I2UVZWaXF0N25BNzlCX1BWUGdteUk?oc=5
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVR3S0lHQ21xaUJGWVRwaUNIamtscWNSbGpCRTNTVXlyMENZdFNCcThULW1tY0h4aC1CeC1PMW45ajIxMWNTZHVleGtwQlQ0Z0lCM2VVbXVTOVR4QXVDa0ZGRVpLM25FRGNrWU5tdjJlSzlKTTE3UFFfTGZCSXdBT0JmSXo2Zzdid1U0b1ZJU3FIZmdiSUNudnNYbDlvREU2bTQyWHViTjVQSUU2Ti13VEZIREtOTjdJNDBDbnNSSUwtQUxFY1MwNQ?oc=5
 
-> Michael Morales Says He Doesn't Admire Carlos Prates, Promises Quick Knockout in Interim Title Fight MMA Sucka
-
-Status: needs verification
-
-## MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber
-
-Source: MMA Fighting | Published: 2026-12-25T14:00:00+00:00
-
-https://www.mmafighting.com/ufc/527514/mma-fightings-2026-knockout-of-the-year-alexa-grasso-vs-maycee-barber
-
-> Ladies and gentlemen, as much as we love all aspects of MMA, a sensational knockout sticks in our memories more than anything else. Of course, 2026 brought us some wild fights, submissions, buggy chokes, and even multiple Scottish twisters, but seeing a picture-perfect punch or kick land that shuts the lights out on the opposition […]
+> UFC Could Sign Khabib’s Cousin Usman Nurmagomedov After Joe Rogan Update Yardbarker
 
 Status: needs verification
 
-## MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber - Yahoo Sports
+## KSI claims Jake Paul fight already signed, calls knockout loss a reality check: ‘You are not going to be a world champion’
+
+Source: MMA Fighting | Published: 2026-12-25T21:00:00+00:00
+
+https://www.mmafighting.com/boxing/528231/ksi-claims-jake-paul-fight-already-signed-calls-knockout-loss-a-reality-check-you-are-not-going-to-be-a-world-champion
+
+> KSI is wasting no time stoking the flames of his long-running feud with Jake Paul. Christmas Eve turned into a nightmare for Paul as he was knocked out cold by Cedric Doumbe on Thursday in Dubai. It was the second straight knockout loss for Paul, following a devastating punch from heavyweight boxer Anthony Joshua in […]
+
+Status: needs verification
+
+## UFC/MMA best ‘Knockouts of the Year’ 2026 – Top 5 List
+
+Source: MMA Mania | Published: 2026-12-25T21:00:00+00:00
+
+https://www.mmamania.com/ufc-news/493596/ufc-mma-best-knockouts-of-the-year-2026-top-5-list
+
+> Merry Christmas everyone! As the year winds down and the UFC layoff continues, it’s a perfect time to look back over the most eventful moments of 2025. Specifically, we’ll be talking here about the best knockout wins of the year, the jaw-dropping head kicks and overhands heard ‘round the MMA world. Similar to submissions, this […]
+
+Status: needs verification
+
+## Justin Gaethje Reflects On First Christmas As UFC Champion After Dethroning Ilia Topuria - LowKickMMA.com
+
+Source: Google News MMA discovery | Published: 2026-12-25T20:50:20+00:00
+
+https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVN5THF1VTZwaXB3ekJfOFNickVyYXAzYlhLQXNhNWNDN1QwenM2MFlVSXhqMnp3N19iaXFsMWYzbDJfcXdOTC1tTzM0QWVfNy1jQ0JVaWhtNUdwWURXbmVtczBDNFg0RHlweGJjUDBpaHE0MDJWOUVMRUdmV2w3ZVVJVFBRZVYtOTB2Mjc1b0VzNXh1WThhZkV2REhwRnhvc0E0cExCYUt2Wi1XWHpEcUJYUFl1bW8?oc=5
+
+> Justin Gaethje Reflects On First Christmas As UFC Champion After Dethroning Ilia Topuria LowKickMMA.com
+
+Status: needs verification
+
+## Aljamain Sterling Shares Latest Update After RAF 16 Groin Injury - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-25T20:44:17+00:00
+
+https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmJrNk1tSVpyZkNqTUJZbUhuUVZac2ZLVFJPYldreGlaaFhEcHZMQVFmTzVLT3UxRGFKS0lMblpTc2FRbFpvNnRDRmhXVldxMmhlQ19ZT2JBcHlsVFpwU240ajZTSUdtbURyTDlRaE1SZjdLRTVybUItZ2ltdHhGMmV0dW5veU8zb1hRU1FSTmI5S2xVZ1E?oc=5
+
+> Aljamain Sterling Shares Latest Update After RAF 16 Groin Injury MMA Sucka
+
+Status: needs verification
+
+## ALF League results: Khamzat Chimaev shuts out savvy Michael Page in main event
+
+Source: MMA Fighting | Published: 2026-12-25T20:14:14+00:00
+
+https://www.mmafighting.com/ufc/528317/alf-league-results-khamzat-chimaev-shuts-out-savvy-michael-page-in-main-event
+
+> Khamzat Chimaev got the victory in the main event of Friday’s ALF League inaugural grappling event, but Michael Page showed off his grappling chops in defeat. The former UFC middleweight champ took on the ex-UFC and Bellator fighter in the headliner of the card in Georgia. Chimaev used some impressive takedowns early in the contest […]
+
+Status: needs verification
+
+## ALF League results: Khamzat Chimaev shuts out savvy Michael Page in main event - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-25T20:14:14+00:00
+
+https://news.google.com/rss/articles/CBMitwFBVV95cUxOdklDcTRIdFpDc3FkZ1dFQ0cwUVhFeGtuZUFSUWtsZE1qNWI2S2pPMk1hdXkxRXpmUms0WDFZOEtKNmpiaFhpMTFoQkQwSThoR0dBRC15WTJLcVo2QVpOY0tuNE1PNWlBN184SGF0eHEySS0ydGdVS0QzcnhqN0EtQnMzaXRJMFc0MUxpellIalBRZnRWY284OXNJRFpfUDU3UnJCSF9LOUhjbmpDcC1zX0x2aklwdTA?oc=5
+
+> ALF League results: Khamzat Chimaev shuts out savvy Michael Page in main event MMA Fighting
+
+Status: needs verification
+
+## Ali Abdelaziz's Cryptic Message Fuels Usman Nurmagomedov UFC Signing Buzz - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-25T19:19:22+00:00
+
+https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVBKajUwd1BqQTZMSTdqSEs0bU1Qb2dfTWdHMVIwNFdqaWJNTVpqSFNweTFjdWJZVDc0LU53VWdMaGZfSmdJR3Rfa05JWDNBdGdvUjJMd2p0UUpCWmxOOVlRQjVRckZXVjdKZFNuZEhualpFRmxueHV2RWtxMGgwVDAwakdNZC1tM2Y1ZTU3T0o?oc=5
+
+> Ali Abdelaziz's Cryptic Message Fuels Usman Nurmagomedov UFC Signing Buzz MMA Sucka
+
+Status: needs verification
+
+## Dustin Poirier details how he beat ‘God’s gift’ Conor McGregor in rematch, DM drama with wife
+
+Source: MMA Fighting | Published: 2026-12-25T19:00:00+00:00
+
+https://www.mmafighting.com/ufc/527845/dustin-poirier-details-how-he-beat-gods-gift-conor-mcgregor-in-rematch-dm-drama-with-wife
+
+> Dustin Poirier had to wait over six years to get revenge on Conor McGregor, but once he got him, he knew he had him. As it stands, Poirier holds a 2-1 series lead in his trilogy against McGregor, with “The Notorious” first defeating Poirier when they were up-and-coming featherweight contenders in 2014, and then Poirier […]
+
+Status: needs verification
+
+## MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber - MMA Fighting
 
 Source: Google News MMA discovery | Published: 2026-12-25T14:00:00+00:00
 
-https://news.google.com/rss/articles/CBMijgFBVV95cUxOTW4zcE9HUExVbV9IeVZhRmRUTTk1dVZoM0tsVlptdFlVVERXQ3ZVNE00cXdDTDNrelczZFhqbDFKZ3FNTmQ3VjdDNE1qRlZsSU9zNVdHNzVhUktETXhVVHRuZVNGcWVpREIzVElFXzdBYU5vQ1JXSzhpenFTWUxDaXE0RjY2MTZJMWFlc2hB?oc=5
+https://news.google.com/rss/articles/CBMirAFBVV95cUxONzJzTGJST3NZWFZldkR3dlBjRkVuSlBEeHp3THA5VWY4TVJLTWwtZjBjaGFHc2lmVEM5cmJwWXg1aVcyRk9kM1NCZnNKR1RwUVVPcDVybHZ1Z3BESWtncmVlTEZKcG1ndktZOW54OXJHYlZCY0pvTF95OG40YzFyOHdZUTlyYk5IMzlndjVhTXg4cTBkVFhXNTVieDg2Y1VjeGxFMV9qTkRKZzIt?oc=5
 
-> MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber Yahoo Sports
-
-Status: needs verification
-
-## Jake Paul releases statement following Christmas KO loss: ‘One chapter, not the book’
-
-Source: MMA Mania | Published: 2026-12-25T13:09:56+00:00
-
-https://www.mmamania.com/boxing/494094/jake-paul-releases-statement-following-christmas-ko-loss-one-chapter-not-the-book
-
-> Jake Paul has released a statement following his sixth round KO loss to Cedric Doumbe on Christmas Eve. Paul was younger and much bigger than Doumbe, and more experienced of a professional boxer. That didn’t stop Doumbe from catching Paul with a massive left hand that put the Influencer-turned-boxer out cold on the canvas. It […]
+> MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber MMA Fighting
 
 Status: needs verification
 
-## 2026 UFC Honors Fan Choice nominees announced across five categories - Central Oregon Daily
+## Henry Cejudo Calls Out UFC Champions Over Lack of Fights in 2026 - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2026-12-25T13:01:45+00:00
+Source: Google News MMA discovery | Published: 2026-12-24T23:55:07+00:00
 
-https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOXYxX29oUEpMNWZPR1BfYTFXVWVBUmRxNGRId0ZtSXZkTldiT0M2NzBHazMxQmVaYy1IdEd4QklIamdReDRCMnFzTmpDa0txd1NlZ1Bld0Z6YkZZMnMteFFqazBGMU40VmlnNnZEUmxBLTMzUXVtMXpqaXEydzhmd0ZGQjJXTzdrUW5iVWc4YW14YTBaMHg1NU5LdWZNRE9wNzdrY0FEOFEySlh1NTJNM3lvOVNkTDc2LUZESWZ0WjlMT2VlZXNmd1AycHlRMEl0UVpHQkNyYlJyRlFRUmtrMXJXSHdRVl9yM0NEQzdUQld2Zw?oc=5
+https://news.google.com/rss/articles/CBMijgFBVV95cUxPTHM3ek8zbTVZSTdYQjI4YW9zcFhBXzJWVmV2djBrZXVnYnB2WTByZ092Ml9tTmgxNFJUNGNQOXFOOTNVOHhDZnVONTc0bXFyZVJOS2tXckE3NXVUOFhEcjk5OU9BT2V4b0FLM3RuTVVqTDV3QUxXQ3JqVC0xblRPbGc0X3hCNGNOUVozcUtB?oc=5
 
-> 2026 UFC Honors Fan Choice nominees announced across five categories Central Oregon Daily
-
-Status: needs verification
-
-## 2026 UFC Honors Fan Choice nominees announced across five categories - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-25T13:01:00+00:00
-
-https://news.google.com/rss/articles/CBMigAJBVV95cUxOWTU4Ympyb2hUSGtRMWg0SkJBSWJuV2hRbldfOG5vckdCakszbENUaVlzY05RbW80SWtNcTNOcGptWnRtZmg3UzhOS01YMTFtbXlXM1Jsb0VMeGhiVDVXWm5Vb01wWVUzMHhJajRocFVWVzNjeC1wbnh6T1FlV2RKc1c0MER5MkFxNnpyUjUzQzFYRHgwRjBuUU50eVlsdEE3V2I0Q1o1dmhwTjNwME14aXdrVzRocW5xRnA3b09pM204V3hmR1FGaTNRUHlRNjFZVmZ1bkZ3ZDVVM2FrMGhWZ3FiczI4ckxadWQ2MDBKZUQ3SDRHZ0o1TkhuNGlIT0RG?oc=5
-
-> 2026 UFC Honors Fan Choice nominees announced across five categories MMA Junkie
-
-Status: needs verification
-
-## MMA what? MVP will let Cedric Doumbe decide which sport he wants to fight in next
-
-Source: MMA Mania | Published: 2026-12-25T12:29:27+00:00
-
-https://www.mmamania.com/latest-news/494090/mma-what-mvp-will-let-cedric-doumbe-decide-which-sport-he-wants-to-fight-in-next
-
-> The future of Most Valuable Promotions’ MMA operation remains unclear following MVP’s big Jake Paul vs. Cedric Doumbe event on Christmas Eve. MVP and PFL announced a merger back in July, set to go into effect at the start of 2027. We’re now less than a week away from the new year, and there’s still […]
-
-Status: needs verification
-
-## Ex-UFC Champion Shares MRI Update Following Groin Injury During Wrestling Matchup - EssentiallySports
-
-Source: Google News MMA discovery | Published: 2026-12-25T12:18:00+00:00
-
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEg1STlpVDB1TUozSzh0ZjJZVXI5SlU5LTkxczdZT0JjNWNiNTlPaFBsNEpkU3NuLUp5Y1FJOU9venhScnI0eXlrUmE1S0xFYXNiOGc1YTJxT3F2ZnZOMXhOck0yTnNrWkhMMEZEYlA0QzFPQk96TFNIc3RZdTRqNGloQnFQZ0wxRFNoNTBDTGNJeVpsbnNjT3dXcGVGV0VXampHWjE1Xy1JOU9yUnNzbHBib2l4RDB6Q1NkVzNjWHRVVV9NemFXYQ?oc=5
-
-> Ex-UFC Champion Shares MRI Update Following Groin Injury During Wrestling Matchup EssentiallySports
-
-Status: needs verification
-
-## Michael Morales Outlines Potential Middleweight Move Ahead of UFC 336 Interim Welterweight Title Clash Against Prates - EssentiallySports
-
-Source: Google News MMA discovery | Published: 2026-12-25T09:21:00+00:00
-
-https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ2FaNmZfYVQ5TzBiQzhGeUxCdHVSUWhpemxQUzFzVU14bDJsbkNial9YVEM0eEhsTnlfdzFxbjdGVFR0M3dWVGpjREg1cmdRMHUxdVRTZDBMV2F0NnFXYzlxU0FjY3pjd3hFdmZfazljZjJkcVZ0UWFlZThkVVpsTGZEOHZFTUlDYjNZdTE2Rk9yTHhKUmtBTTc4YU9lQ21oRXhDN1l4alozaHBpNENOZUoxbDRUVmE1WkF4WDVsQUFPYVY0RE5PR0xYSXJ1TDE3X3lQRWRCU0ZwaGFMTExISEoteUdOSnlHLURMd1JYeHNzQms5QXg1Yw?oc=5
-
-> Michael Morales Outlines Potential Middleweight Move Ahead of UFC 336 Interim Welterweight Title Clash Against Prates EssentiallySports
+> Henry Cejudo Calls Out UFC Champions Over Lack of Fights in 2026 Yahoo Sports
 
 Status: needs verification
