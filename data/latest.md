@@ -1,85 +1,85 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-26T16:29:28.749130+00:00
+Checked: 2026-12-26T20:57:21.077682+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Injury Pulls Fighter From Year-Opening UFC Dallas Card - Sports Illustrated
+## Video: Undefeated prospect scores 3-second knockout on Boxing Day
 
-Source: Google News MMA discovery | Published: 2026-12-26T16:06:26+00:00
+Source: MMA Fighting | Published: 2026-12-26T18:00:00+00:00
 
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPenhNYnVnU25fVzhyN2V1SS1pZWZGWEpOQkgybm5pMndqdHBSQmpGV24yY2tBV0ZWbzVZZ2xEcmpXeUxaSDZ0SDBreGozXzdrUGZaNjF3bzlRSmFmZExuWEZTR2dpcHU1bGo2cTVsTGZWTUs1ZGNjZS05b1lacjBkZ21IQjlwSzVEaVNOdjVORXZSVGNGZm5r?oc=5
+https://www.mmafighting.com/videos/528360/video-undefeated-prospect-scores-3-second-knockout-on-boxing-day
 
-> Injury Pulls Fighter From Year-Opening UFC Dallas Card Sports Illustrated
-
-Status: needs verification
-
-## ‘This would never happen in any other sport’: Demetrious Johnson rips Jake Paul’s faceoff with KSI after brutal knockout loss
-
-Source: MMA Fighting | Published: 2026-12-26T16:00:00+00:00
-
-https://www.mmafighting.com/boxing/528355/this-would-never-happen-in-any-other-sport-demetrious-johnson-rips-jake-pauls-faceoff-with-ksi-after-brutal-knockout-loss
-
-> Demetrious Johnson, one of the all-time greats in MMA was left just as confused as the rest of the rest of the world after Jake Paul and KSI faced off, had a pro-wrestling style pull-apart, and apparently booked their grudge match moments after the former was brutally knocked out. Following Cedric Doumbe’s incredible upset knockout […]
+> Boxing Day indeed. On Saturday morning, undefeated prospect Masashi Osawa had his fourth professional MMA fight, taking on Yudai Tanaka at DEEP Osaka Impact 2026 7th Round at the Sumiyoshi Center in Sumiyoshi, Osaka, Japan. The 25-year-old prospect was 3-0 in his MMA career before then and it barely took him any time to add […]
 
 Status: needs verification
 
-## UFC Honors 2026: 20 Fan Choice nominees announced - KarloBag.eu
+## Carlos Prates truly believes Michael Morales becomes champion – just not at UFC 336 - MMA Junkie
 
-Source: Google News MMA discovery | Published: 2026-12-26T15:32:53+00:00
+Source: Google News MMA discovery | Published: 2026-12-26T18:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHpUeU5RSGkzRHpIbFpQM050RWZoV0dWak5Valk0cl93MXhsUTFlZEItTlBCM1FZWkh1THhpS0U3SGNyOE1kVXRoYmRIOVJvZXhXbllpVUNOOVJXVDVpTGR4aTg4ckFxbFhlV0hIUTRfRWJIVDg0VlhyZkRJMkUtTktPVzQ5WHJIeW9la1pMY3I2LXV2Sm1RNVVHR00zYk1KaW1QYk1SM19DcktYVjVKOXh2S292eDZZ?oc=5
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcmlQaUN0N2ZHUzNSdUtrLXRqVm94LTNDUy00eS1Ici0wcVp6Rjk1NWZCX3ZiZ0pCOVBEZmltSDZDS0VRS1V4Q0hpSzhKZGRtR0NJT1gxZDMzSEpFSTFjelhMTXE4aXdhalhoQXVTTVB2U3VYOHEtYk00RjhOTnhWaDEzWmd3dDFtTmEzcTk3bTNCWGpDWnVXREhlMVJ6SnJDUkxDRVpRM01YZlRERExHSUdEYTNVbmtEMkozUDdhVkEyN1BaeEsxX0E2OFZ2OVZ4?oc=5
 
-> UFC Honors 2026: 20 Fan Choice nominees announced KarloBag.eu
-
-Status: needs verification
-
-## Changing of the guard: Every new UFC champion crowned in 2026 - Central Oregon Daily
-
-Source: Google News MMA discovery | Published: 2026-12-26T14:15:20+00:00
-
-https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU02QWExVHJZdFppUDlGVVBtVXJrN21PRndmVk5xbzRoeG1tRExyb1J6YWVrSVRNQlQxT0hwT1ZZTkpUSUdzbVotZFF4Rm52eG1HTTdpaVNpZ0N1eVlJZEJMb1o3UkR2LXZrNmlsQVZZSUNudkpjQkZMN3dDVkY5RERnNGx5SDBtMDBmODNacC11ellaMkM3aFBYa04xTnRjT01ELWR6WGQ5dmVPb2VLRVpncF9FdUFHcGRGdFRVNlBSQTVxNzBodm1BdHlqVXJGZXhza2d6SXduTDQtMEdrSFFKNGkxUHM?oc=5
-
-> Changing of the guard: Every new UFC champion crowned in 2026 Central Oregon Daily
+> Carlos Prates truly believes Michael Morales becomes champion – just not at UFC 336 MMA Junkie
 
 Status: needs verification
 
-## Changing of the guard: Every new UFC champion crowned in 2026 - MMA Junkie
+## Michael Morales reveals middleweight plan just weeks out from 170lb title fight at UFC 336 - Bloody Elbow
 
-Source: Google News MMA discovery | Published: 2026-12-26T14:15:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-26T18:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFVVRlpOUE9ydk8zSldFRTIwVGtBeEUyNmktNTB6dFZoQXFQWDk0VXhySmZmZHo0ZFRFR2NXWXVmTHJiSVpJa2s0dzVEQVpSbl9kSk9kTG5EeVRwbEJiaWVDQXg5VzVMMGNYSUlLRmFWMDMzdFRyWUFFXy1WZnRlWU5oRnpacl81TmxOa1lNYXVCT0V2RUZuSmE2emVzSk1iU1UxS2JMT0JadW90blJpNDZGUFRuV05taFcwOThpdThWOC1fUjVNNg?oc=5
+https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjROR0hNaVFLdUpnQUw4YUJUM2RZaFpYLUtIRmVDeGZzMkdjNHVlTlhzeGFlaG0wRFhaVVI5bzlZS2l3QW85dVlLbUZvZDV5cHNicHY4WGd3a21zTTZ5clNxQUZtM3pIdWZWRHY5cFpUTkpIWmt4by01Q040S1JkZzI5MThHQnl6Y0ZocjhDUkMzWFZBX3lQbm9GVHJ5Yy1zVG9wMVUtVlVyVGN1YmVvd1c2Qlo3S0xpeC1OVmpaQUh1Z3dn?oc=5
 
-> Changing of the guard: Every new UFC champion crowned in 2026 MMA Junkie
-
-Status: needs verification
-
-## First UFC card of 2027 loses a fight as TUF veteran reveals bad grappling injury - Bloody Elbow
-
-Source: Google News MMA discovery | Published: 2026-12-26T13:30:00+00:00
-
-https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0pRVHZta2prRXI3VnNMcnZKdHZxbDVEalc1aEpHV0ZpcldrcGhpZWJuX1ltSmxhbkplNlYwWTVUTkZYMGZzVVJtUEt6LXYtbjBLcVR3LTJnX1BFcTRqZ2FOUG5QOEFrRmtOWXhnTGxFNFNaTi1wVm5SNnpnemVZX0dsbzFqTDhzTk9ISnZJNUhxQXFsZEZEeE8tamJ2UENrOGFFN2hoYjE3S3U0LVI4N1JLQjFXM00?oc=5
-
-> First UFC card of 2027 loses a fight as TUF veteran reveals bad grappling injury Bloody Elbow
+> Michael Morales reveals middleweight plan just weeks out from 170lb title fight at UFC 336 Bloody Elbow
 
 Status: needs verification
 
-## Arman Tsarukyan vs Giga Chikadze confirmed as UFC star's final match of 2026 following 13-1 run - Yahoo Sports
+## UFC Star Paulo Costa Announces Nickname Change After Nearly 10-Year UFC Run - Sports Illustrated
 
-Source: Google News MMA discovery | Published: 2026-12-26T11:19:10+00:00
+Source: Google News MMA discovery | Published: 2026-12-26T17:34:03+00:00
 
-https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzNHQnd5UEI2bHFLRUJyaGZ1MU1rSEduSFRnRWE1YkRSeW12Zy1FSEZZNTFvdnpuQVFFaU5PYVdsT2JhT3VCS0JRczE3WV96RnRzeXN0LUJPMk5FNG5ueGZuR1lWem11SExlREY1V1BwcTNNcVE2UGZpaml3aHQwQjJCanRuaXJ0VjRteGZ3?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxQbm5GYmwwVVhtTk1HcXl5ejFuSWNMX0RjNGlQNlE0T1RCdUxoMndZU0s3QWpNR2ZiX3BNNWszcWZmVnJCbzlmNHN6SmhHbGhwLTh1aGk1SmVSRTZNNVRoZW44T2tHSW81T1VYdUN0dHBCazRtMFdOc19zQzh2LUNfTFF0V0JfQl8wdnVscm8tdmtmNkl6ZWk3Y3I5b2lLeUlpLWNKTjZCY2JxVlRCOU1FeW9BYw?oc=5
 
-> Arman Tsarukyan vs Giga Chikadze confirmed as UFC star's final match of 2026 following 13-1 run Yahoo Sports
+> UFC Star Paulo Costa Announces Nickname Change After Nearly 10-Year UFC Run Sports Illustrated
 
 Status: needs verification
 
-## UFC 335 Double Upset: Lopes & Pereira KO Results 2026 - NGSC Sports -
+## Ali Abdelaziz Fires Back at Michael Morales for Questioning Islam Makhachev's Championship Mentality - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-26T10:53:49+00:00
+Source: Google News MMA discovery | Published: 2026-12-26T17:09:24+00:00
 
-https://news.google.com/rss/articles/CBMiakFVX3lxTE9XY09lcTd3QzhkSkhMYkRtdjgteU5nUnhZSG5EVGJNZmh4N3lubGFDMnNDZ0dPVXhWd3JVc0c5elc4RHg4SVNBX0JOY2s5MWZUb3ZlQjliRnNVSXN6VUszNXhwdnFlUVg0TXc?oc=5
+https://news.google.com/rss/articles/CBMixAFBVV95cUxPT0RNdklaTFJzRWk1c3lPb3ByV1FCVzdrVy1JRXplZjlESkxpQU56SUs2OFdZQVhMQ3Zvd3Z4bWhzb2l3NndGLXJCbmgwNGhuejVRY3pOdG13QWstTUhJY1VoZ0xuOW1QV2dja09TVklUMFB5dXFTNFVYNnQwUEJJZjRuVTUtdk1fNDd0ZU54N09uRE9UT3JITnJEczByTzhESXgyN2VwTkVPS21taFkwbTBWZTRaaTJTd0RVMEVZWjhDbHhp?oc=5
 
-> UFC 335 Double Upset: Lopes & Pereira KO Results 2026 NGSC Sports -
+> Ali Abdelaziz Fires Back at Michael Morales for Questioning Islam Makhachev's Championship Mentality MMA Sucka
+
+Status: needs verification
+
+## UFC Dallas fighter withdraws due to injury - AOL.co.uk
+
+Source: Google News MMA discovery | Published: 2026-12-26T17:01:04+00:00
+
+https://news.google.com/rss/articles/CBMihAFBVV95cUxOMUQwS2tER1FOR1pSSWpMeDd3ajRuTzNvemMxVTRBS1ZQWno0LWp6YndhRHFJUlM4UHlXb0pkNlozdS1HM2V6WExKbHlvalUyOTNMbndNTUpVYnd4MDF3M2J3b0tRaUM1SFpzZS1HYm1oOGI5SjUzRFdRWXdHSi1sRVE5YXU?oc=5
+
+> UFC Dallas fighter withdraws due to injury AOL.co.uk
+
+Status: needs verification
+
+## UFC Dallas fighter withdraws due to injury - MMA Junkie
+
+Source: Google News MMA discovery | Published: 2026-12-26T17:01:00+00:00
+
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUVlsaENKbkQ2LVdpbDlrQk1YQllOVkoxbkdyaVVzODE3cFpDcnJETVE5U2hZTXZRZXZ0eWdIVHpWUGszaENOVnl1bDNsbmVtT3EzU1kySXNZMTZkRGFraERObDRKUDQwV2I0ZVdHNG5yNjBGZ0g3dnJIcG9nNHo3Q2xNTlY0UVNfR3RUZjU5THZrblA4c3VzM3lwaTgyb0pRbWdJOF9YYXAzSTZEN0duRUwxS0I5MFd5aHBrcVdOWGtvYWc?oc=5
+
+> UFC Dallas fighter withdraws due to injury MMA Junkie
+
+Status: needs verification
+
+## Diego Lopes Breaks Down His UFC 335 Knockout of Charles Oliveira - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-26T16:44:24+00:00
+
+https://news.google.com/rss/articles/CBMilgFBVV95cUxNYXV4bEV1VGJ5Ti1PNkRsUVY3RGpBY2NueFYwbkM3V3h0bnViRmlJT1hzWDBJbm1ZTkJDeUdfVkkxck4zaFNqUkhYR0xsS1o3cll5RTlJWWpCMlVLQlhRcFVZejZreTVPQ2lud3BTcXFuNW5ibklSWFNKNnhmWm93QU5nMG1jdEZrU3pDV0JFd2x6czI1dUE?oc=5
+
+> Diego Lopes Breaks Down His UFC 335 Knockout of Charles Oliveira MMA Sucka
 
 Status: needs verification
