@@ -1,255 +1,255 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-30T17:44:21.971999+00:00
+Checked: 2026-12-30T23:43:57.704556+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Arman Tsarukyan withdraws from RAF 17 citing ‘upcoming UFC commitments’ - MMA Fighting
+## Farewell, Shinya Aoki: Remembering the brilliant, bizarre and controversial career of a Japanese MMA legend
 
-Source: Google News MMA discovery | Published: 2026-12-30T17:35:16+00:00
+Source: MMA Mania | Published: 2026-12-30T23:06:06+00:00
 
-https://news.google.com/rss/articles/CBMirAFBVV95cUxPRzIyVkRTNS1IRmI5em82R2pYZ3h1S2xiN3l6RzhsV19UeExOWl8wejB2cktodkxtWWtkVkRfUUhuMUl3emw0TUQ1eTdabmRndzU5cFlYUHhzNWtsYzUxaE9zemJTbFRjeWhtcXEyOTBqejVZSmt2Y25kWWVnQnBLcmhLRmRMbGhMelZ0MUhmWDd6TkY5Rk5ENGVyOHdnb1NacldHVjEtbjlMQ2Ft?oc=5
+https://www.mmamania.com/latest-news/494663/farewell-shinya-aoki-remembering-the-brilliant-bizarre-and-controversial-career-of-a-japanese-mma-legend
 
-> Arman Tsarukyan withdraws from RAF 17 citing ‘upcoming UFC commitments’ MMA Fighting
-
-Status: needs verification
-
-## Arman Tsarukyan Pulls Out Of RAF, Cites Upcoming UFC Commitments - Possible UFC 338 Title Fight - LowKickMMA.com
-
-Source: Google News MMA discovery | Published: 2026-12-30T17:28:36+00:00
-
-https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3FIMXNuV0l5X2t1akVIRmhZamxpaGdScFlLanJCRk4waXc0TGU3Xy13LS1qOERtMzdyUU9yX3ZZeFFPVF9zNXRaYmFQUWE3cG1yNzkyZmhCSzZ6aVRXV2NpQjBpZGpyRU5NcGJUaS1rYjQ5bkt2M1dmZmVzcVFSd1hR?oc=5
-
-> Arman Tsarukyan Pulls Out Of RAF, Cites Upcoming UFC Commitments - Possible UFC 338 Title Fight LowKickMMA.com
+> Twenty years ago, Shinya Aoki spent New Year’s Eve choking a man unconscious with his shin while wearing rainbow-colored tights. Tonight, he rides off into the sunset against the son of a man he retired. You really can’t make this stuff up. One of the most accomplished and polarizing fighters in mixed martial arts (MMA) […]
 
 Status: needs verification
 
-## Arman targets Diego Lopes for vacant UFC title fight, but ‘BMF’ champ more interested in Max Holloway - Yahoo Sports
+## Carlos Prates Predicts Shavkat Rakhmonov Will Become UFC Champion Despite Brutal 2026 - LowKickMMA.com
+
+Source: Google News MMA discovery | Published: 2026-12-30T22:51:40+00:00
+
+https://news.google.com/rss/articles/CBMiswFBVV95cUxQNThZcTd6RHVRSFZUeGxpV1JDbDNTUUJqMUJhVHdZalVXaW4taHc3MEp5em1lcEJjclk3T2N0T2FsR2FIRFc0b1VobEJjSVNkNW9DVkw0dUxmTldCbUJfaFBJWXROZEg1ampTdy1iZFMxeEtfQnQ3eTRzV3hLQk1odjd2eWtvYnlEalA3NG5mMlZ1cUlGbTVjMUpkSzJIUnl1Vkw5Q2d0MENZWVRtM0Z5N2NjWQ?oc=5
+
+> Carlos Prates Predicts Shavkat Rakhmonov Will Become UFC Champion Despite Brutal 2026 LowKickMMA.com
+
+Status: needs verification
+
+## Damian Pinas Could Become UFC Champion By 2028, But One Challenge Stands In His Way - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-30T22:18:18+00:00
+
+https://news.google.com/rss/articles/CBMiigFBVV95cUxQVEFSSWRLSTdDYlZ3ZUVIUmdPSG5OVzBLcnFfS3RxZXJhN1owMXExdVI1ek4zR0E4LVZKd0Q1cDgxVm15eEdFSE83ZjZhRWpCOEE3WHVmdTIxbFpJcTVTN19xaTdHaW9FT1lVZkwwWDlCQUlTWUpvNHpUS0Z0dXlybkRkLTFJTC1vT3c?oc=5
+
+> Damian Pinas Could Become UFC Champion By 2028, But One Challenge Stands In His Way Yahoo Sports
+
+Status: needs verification
+
+## Highlights! Shara Bullet puts former Bellator champion Gegard Mousasi to sleep in less than 30 seconds at Hype Armenia
+
+Source: MMA Mania | Published: 2026-12-30T22:10:34+00:00
+
+https://www.mmamania.com/bjj-news/494658/highlights-shara-bullet-puts-former-bellator-champion-gegard-mousasi-to-sleep-in-less-than-30-seconds-at-hype-armenia
+
+> Apparently, Shara Bullet is a submission specialist now. Ultimate Fighting Championship (UFC) Middleweight striker Shara Magomedov made ridiculously quick work of former Bellator and Strikeforce Middleweight champion Gegard Mousasi earlier today (Wed., Dec. 30, 2026), putting the mixed martial arts (MMA) legend to sleep in their submission-only grappling match in the main event of Hype […]
+
+Status: needs verification
+
+## Former UFC champion Ronda Rousey pregnant with 3rd child - Yahoo
+
+Source: Google News MMA discovery | Published: 2026-12-30T21:59:24+00:00
+
+https://news.google.com/rss/articles/CBMipAFBVV95cUxQbDZpNFFQLWozQjM0MVg1TnNwWXJURHJ4eEJxaEZxSmlHLXVOSDY4ekNwc2FmU1N3RmlTd28tb05jTzdlX2tkN0l2ZC1VTlBQU3NoRGVHS2w0ZVZIWFNYNlRCcExtZW45b043YVBIcF9pYmF0Q0t6TTZQcmNMNVVGQkctdFJuTS1xQ2xfVDZiQU9zMVBUa2NxeGJoYU9vRmhoMUJ0NQ?oc=5
+
+> Former UFC champion Ronda Rousey pregnant with 3rd child Yahoo
+
+Status: needs verification
+
+## Fatima Kline identifies weakness in UFC champion Mackenzie Dern’s game - Sherdog
+
+Source: Google News MMA discovery | Published: 2026-12-30T20:30:54+00:00
+
+https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1pJMnVNaUlGVDZHT1AyX0d4eS10bURHTXpLR09aT0FKWTc2R2pCME83X2dGdkJqOVp5Y0RwckczTVNiOG16OEJnRDY4TFBGWXpGLVp6Y2JOWUw0RlZzc2FxLXFVUTdIUHg2VTVpTHFoU3U1VjY5MUxwbjl1aHNvQVhpRU9tdF9ZSkdZeHROSTBBUE1vb0RUb3dQRmR1Mk5pcUs0ZFczcFNJSjVLUExV0gG0AUFVX3lxTE1RTDhtV2kzd09HNVBJQ1RxRzBpUnhpamQxTzhPYjJDMjV4cnBTZk5BSkFpeDdHSFRtMTB5cUV5Y2lwOTd5Sk5EVkJtVldfZmNSMkdGNGptdmdKUzQtN3RPUUU2OFFkZldSS1FqVl9xNnp4MVJfWkZyNVIyVjltZzVjQ3BfLWlCeFFTcnFyRFdnc1NvVFRsbmpmYVNUN0p6TEVWZllsd2NSZmh1LTJnVTQtMk5aWA?oc=5
+
+> Fatima Kline identifies weakness in UFC champion Mackenzie Dern’s game Sherdog
+
+Status: needs verification
+
+## Hype Armenia cancels Arman main event after last second withdrawal — ‘I don’t know what happened to him’
+
+Source: MMA Mania | Published: 2026-12-30T20:28:32+00:00
+
+https://www.mmamania.com/ufc-news/494644/hype-armenia-cancels-arman-main-event-last-second-withdrawal
+
+> Arman Tsarukyan just suffered his second cancelation today; but unlike his RAF 17 headliner, he can’t blame this one on UFC commitments. Tsarukyan was scheduled to grapple UFC veteran Giga Chikadze in the Hype Armenia co-main event today, but “Ninja” withdrew from their contest shortly before they were scheduled to throw down. No official explanation […]
+
+Status: needs verification
+
+## Hype Armenia cancels Arman main event after last second withdrawal — ‘I don’t know what happened to him’ - MMA Mania
+
+Source: Google News MMA discovery | Published: 2026-12-30T20:28:32+00:00
+
+https://news.google.com/rss/articles/CBMiowFBVV95cUxPb0FuYkF4MXMxNnVFb0pPbnJhV3NRYjRtZm9KaTRpUk1HR1dqM0V3cGYwZ29IaWNEX3o4azlOU2lXbGg5LTc5Sk5FcFJ2bEN1MFA2eXdDSFFZVThCQ3lSM3p2Y3JZY0huWlNOaFFacHR0Slh3dmttODZ2ZUNITWVISWhFd192UEtuY0FkNnUzYjUxZ1laTFBrSWY4TVZxR1BzNk9F?oc=5
+
+> Hype Armenia cancels Arman main event after last second withdrawal — ‘I don’t know what happened to him’ MMA Mania
+
+Status: needs verification
+
+## UFC Champion Joshua Van Is Still a Mama’s Boy at Heart - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-30T20:17:52+00:00
+
+https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0xnYW9acGtxbWttVEF3eTdpbkJ5czJ6eWJYSDlheDg1VUNxOGcwU3FWdmVVZUl3MzB3aU5jd0laVk81bVYtRU5RQ1pDaXlPbHNSRE45dHRrU1R0d3o2eHhHQWNhSlY1TW1OOE1aeThzeXNMTjljTXVINU90RzY3eGJ4TXk4VnBFLUJ6N1llR3BzYlgxSFpUUmc2SVpwNzJVdDJzV3hYRkZYckd0SndvcEVn?oc=5
+
+> UFC Champion Joshua Van Is Still a Mama’s Boy at Heart MMA Sucka
+
+Status: needs verification
+
+## Hype Armenia Results: Bullet vs. Mousasi - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-30T20:01:03+00:00
+
+https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmZjQzUzM2IyaDRZXzN5UnlaZ0dsbW1ZZ0gwcTlBNUtiY2ZqRmVYdWFNQUVIOGJaNkhYY1ZfZk4wYThfZnRSQmV5Y1dIT3AwLVhwTzNIQUpHN3hRRVNxRDZ5cjVUM1dGdTlLOUtXcS1kUktvNThNY3dIMG1NS2dNQXF0NDFEczRoUXc?oc=5
+
+> Hype Armenia Results: Bullet vs. Mousasi MMA Fighting
+
+Status: needs verification
+
+## Islam Makhachev Will Compete A Week Before UFC 336, Just Not For His Title - MMANews.com
+
+Source: Google News MMA discovery | Published: 2026-12-30T19:59:05+00:00
+
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlFOS3JFRjdmRDVJM1g0ZnlSdEpncHlYQkliVi1SbklYUWdOWDNJN0s2UDM0QmlHcTBSYlVkNEpGbUg2cldZNFNQUWkyTk5zYzA5NUZlZnUxLVZaUERNVUlaOWZTc1ZoOWRyeklqR25qQkFNYXZhRTlYSnJ5MW9LUzd3MTZjMjBKbFl6bkItRnBIQkE?oc=5
+
+> Islam Makhachev Will Compete A Week Before UFC 336, Just Not For His Title MMANews.com
+
+Status: needs verification
+
+## The UFC Has No Excuse Not To Give Arman Tsarukyan A Title Fight After This Latest Development - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-30T19:41:03+00:00
+
+https://news.google.com/rss/articles/CBMiggFBVV95cUxOQThSZklFLTFsUnF3ZUtpaGJ3OV9nSW1CcUZweEJPY2twT3RHd05ZUl9kOWhoTDN3QzU2eld3bHROV3Q3STJuc2ZDMjBCTWdsUkJiTGtWd3p6SWFNTUFseHlsSE5iMVhwcWxpRlEtQnNiWkdGVTFVLU5wbGx1UnhDV1dB?oc=5
+
+> The UFC Has No Excuse Not To Give Arman Tsarukyan A Title Fight After This Latest Development Yahoo Sports
+
+Status: needs verification
+
+## UFC champion Islam Makhachev’s next fight confirmed after Arman Tsarukyan bout postponed - The Independent
+
+Source: Google News MMA discovery | Published: 2026-12-30T19:38:00+00:00
+
+https://news.google.com/rss/articles/CBMipwFBVV95cUxORTZGaW5ZcllVeFd5R1hOdFZnZXplWnNiUlJBTlZ1aGZGQzV2dzVQRUxVYjdlY0wzT3dnNWowTUdwbGZucFZZV1AtTTI0UEk3OEl3RjdTUkE5eU9CSmhkbjJlMWNmaTRjSWtubDZUMzdmOEVtcTZwd2pCNndDc0JScm9CbVVNdVpfWG4tM1pQOTdBNDk5RGxacWF2eEFidVVhUmZUY0Rscw?oc=5
+
+> UFC champion Islam Makhachev’s next fight confirmed after Arman Tsarukyan bout postponed The Independent
+
+Status: needs verification
+
+## Arman vs. Cejudo postponed, Islam Makhachev vs. Jason Jackson now headlines RAF 17 in Charlotte
+
+Source: MMA Mania | Published: 2026-12-30T18:39:25+00:00
+
+https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/494634/arman-vs-cejudo-postponed-islam-makhachev-vs-jason-jackson-headlines-raf-17-charlotte
+
+> Arman Tsarukyan vs. Henry Cejudo will no longer headline the upcoming RAF 17 wrestling event on Jan. 23 at Bojangles Coliseum in Charlotte, North Carolina. While no specific reason was given for the postponement, I can’t help but wonder if this previously mentioned timeline is about to become official. Tsarukyan certainly made it sound that […]
+
+Status: needs verification
+
+## UFC champion Islam Makhachev’s next fight confirmed after Arman Tsarukyan bout postponed - Newswav
+
+Source: Google News MMA discovery | Published: 2026-12-30T18:37:05+00:00
+
+https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGpvQlhCeklNQm9tbkdPQTJpMkNPODRVZEU2d0E0WGNtMVk2Vm1XbkNxTVYzeG50b0FHR1FhWmxtY0ZuNXBlYklCRl9wN2hycXk3VkpWcGUxcDc3Nk5IU0MwWDE1MkFqU3BfR1NjZUFWeTZaUUNIaHJtcVVKWGZrRmlCX0E3UXlYWVR4MG5fSXU1SXRzSUhTMFlWemY5ZDNlVmg1U1M0Z2ZhUE9BWkoyWDdRUnRSSUE?oc=5
+
+> UFC champion Islam Makhachev’s next fight confirmed after Arman Tsarukyan bout postponed Newswav
+
+Status: needs verification
+
+## 2026 UFC Knockout of the Year: Carlos Ulberg def. Jiri Prochazka - MMA Junkie
+
+Source: Google News MMA discovery | Published: 2026-12-30T18:30:00+00:00
+
+https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU0RfZTBfWW1UbTJhUFZvWjZlekJ6NUtRbUwyWEFuYV9iS2FPb1R6cTNSLUhRd3poUm9vUE1SMXRTaDA2MTY5Q2pnYWpmdVAwOWVKeUMwdjduRXRfTFpENGZSZ0FsSzhMV0s5cWxNbGJTbkZlY296SWdSWTh6a29kN1Atams4SXVFVW5peXhSaEF0djJZS1hrRlVXTDh5RmgtdE96TGVoUnZqMjBvdmN2SmJCd2oybVVvVnpmc2xJZDZoa3h0THpPQXQtb1Z5dXIxbHZwdlBQc2p0MUJyWXBNWGNiNA?oc=5
+
+> 2026 UFC Knockout of the Year: Carlos Ulberg def. Jiri Prochazka MMA Junkie
+
+Status: needs verification
+
+## Arman Tsarukyan cites 'upcoming UFC commitments' for RAF 17 withdrawal - MMA Junkie
+
+Source: Google News MMA discovery | Published: 2026-12-30T18:17:00+00:00
+
+https://news.google.com/rss/articles/CBMizgFBVV95cUxNYW5zNW1rdEFVdUdoQjBBN3JJT1dHbHlSLXJXRGhoMjhhTGl5bXpoVVowTDd4aS05eXNFMWltWHJoRjY5RWFvSG9yTmVWLVZseVA1Y2NCNXhib1lHQmtjYkUwaVdWZDlOb1VWSUlCWms4bHh1RlNMOFpadUdCR1lmbEV4WThERDNuZUE2ZjBhUS1POVIwR1dJYzRQb2pEeWs3NEJuRVBoV1JHcWd1QURnMnNBM3JwN0FEWGJHUTR6aXR6UjJsQTlTTlZYd2ZQZw?oc=5
+
+> Arman Tsarukyan cites 'upcoming UFC commitments' for RAF 17 withdrawal MMA Junkie
+
+Status: needs verification
+
+## Arman Tsarukyan Withdraws From RAF Amid UFC 338 Title Rumors - BVM Sports
+
+Source: Google News MMA discovery | Published: 2026-12-30T18:04:51+00:00
+
+https://news.google.com/rss/articles/CBMimgFBVV95cUxPM3FJMktvSEdtbl84RzR2UC0tTzJRLWoxLVZkc2ZxdUNPdmxlMHFMNV9TVGk2YUkwZ3VpLTdjQVZRLUUtMFJqNzh4ME9FMUs3dVpLdTRjSE1rLTZZVU1pc3E0VG1YVnl1S210SDlDOFhvamw2eVhUdWRmeWprOHJDeHFMajVORno3c194NU5xNTNoQ1hEeTZfcXV3?oc=5
+
+> Arman Tsarukyan Withdraws From RAF Amid UFC 338 Title Rumors BVM Sports
+
+Status: needs verification
+
+## Islam Makhachev debut headlines RAF 17, opponent revealed
+
+Source: MMA Fighting | Published: 2026-12-30T18:00:41+00:00
+
+https://www.mmafighting.com/raf-wrestling/528743/islam-makhachev-debut-headlines-raf-17-opponent-revealed
+
+> Islam Makhachev has his first assignment for RAF. On Wednesday, the promotion announced that the reigning UFC welterweight champion is set to make his debut when he wrestles former Bellator champion Jason Jackson in the main event of RAF 17 on Jan. 23 in Charlotte, N.C. See the announcement below. UFC lightweight contender Arman Tsarukyan […]
+
+Status: needs verification
+
+## UFC champion’s debut headlines RAF 17, opponent revealed - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-30T18:00:41+00:00
+
+https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmVnWGFhWEhaZEFjUWJ1cEw0bXFPZjRiZ3piX25GOTdIUmJTdFBfRHlpdmY0WHcyM1Z0Tm9ESWJyaEF1Tk1EQVdUTENhOTI4MUJGdkZ3YkRZYlZadEU0aEk4NGV3UmtNWFFkSHZSQVhkRlZ1enRXYkh4OHdveGFkZk10WXNKRTc0S1RQVjR3?oc=5
+
+> UFC champion’s debut headlines RAF 17, opponent revealed Yahoo Sports
+
+Status: needs verification
+
+## Dana White confirms UFC in talks to join AEW on TBS and TNT - Cageside Seats
+
+Source: Google News MMA discovery | Published: 2026-12-30T18:00:00+00:00
+
+https://news.google.com/rss/articles/CBMipAFBVV95cUxOZktoVjFBZ1FVWXZxSkcxRXp4V2RlcVg5T0RvWFFwNUZfVUtEbjZKc0dneUx4S3lENzRKV0FOVkl0blJDR08zaDczSUEzYVhpS3NFZGRhXzlqVVV2cnBjM1g0OW9EazhhY1ByWUtZNTFqWmxBc3BGaXZuOGRJT1Y1eU13d3I4Zk1Tc3QwX0lvVV9yR2lTanVCbUhfcTJORHBrLV9FYQ?oc=5
+
+> Dana White confirms UFC in talks to join AEW on TBS and TNT Cageside Seats
+
+Status: needs verification
+
+## Arman Tsarukyan cites 'upcoming UFC commitments' for RAF 17 withdrawal - Yahoo Sports
+
+Source: Google News MMA discovery | Published: 2026-12-30T17:42:10+00:00
+
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGQ0eWcycnBrVHVwTm5VYzVNTDQyTTVOTlk5alNPeHZyWkFLcUZJMWdOeWF3X0ZkRzFyM1VnX1JZUURuLVFtTTNnSWU5ZHpCcU5MdkRkeS1rYnBzclZDZXUzbndsSkhNY09UTTN2dXVIZmZ3alBDeEFxeTE1TzlnVERjQk9oR2xl?oc=5
+
+> Arman Tsarukyan cites 'upcoming UFC commitments' for RAF 17 withdrawal Yahoo Sports
+
+Status: needs verification
+
+## Arman Tsarukyan withdraws from RAF 17 citing ‘upcoming UFC commitments’
+
+Source: MMA Fighting | Published: 2026-12-30T17:35:16+00:00
+
+https://www.mmafighting.com/ufc/528759/arman-tsarukyan-withdraws-from-raf-17-citing-upcoming-ufc-commitments
+
+> Arman Tsarukyan is out of his next RAF match, but a UFC fight is just around the corner. The top lightweight contender broke the news Wednesday that he has withdrawn from his wrestling match against Henry Cejudo, which was set to headline RAF 17 on Jan. 23 in Charlotte, N.C. Tsarukyan cited “upcoming UFC commitments” […]
+
+Status: needs verification
+
+## Arman targets Diego Lopes for vacant UFC title fight, but ‘BMF’ champ more interested in Max Holloway
+
+Source: MMA Mania | Published: 2026-12-30T17:22:36+00:00
+
+https://www.mmamania.com/ufc-news/494629/arman-targets-diego-lopes-vacant-ufc-title-fight-bmf-champ-more-interested-max-holloway
+
+> The UFC lightweight title may soon be up for grabs. That all depends on whether or not Justin Gaethje retires following his destruction of Ilia Topuria at UFC White House last June. “The Highlight” has yet to make any sort of announcement regarding his fighting future, creating a logjam at 155 pounds. His longtime coach, […]
+
+Status: needs verification
+
+## Arman targets Diego Lopes for vacant UFC title fight, but ‘BMF’ champ more interested in Max Holloway - MMA Mania
 
 Source: Google News MMA discovery | Published: 2026-12-30T17:22:36+00:00
 
-https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjI3ZzdrZVhQZjRNSXhNMkxSaU1hdXRBRUllaW9IaFpaVkYtU0I5cjhMcVNSekJISHJlb3VqYXpJUWJGZm9TTmVCcENPclV4aXpyV1FPUUtDS3FvdjRmM2MwYzRhNzZURVFRWTJxTmtDTVdQMWoyNFkwS2o4ajZyTGxoYl9kWXZQQVRaT09R?oc=5
+https://news.google.com/rss/articles/CBMixwFBVV95cUxQUEE0c0M3bFIyejd1alZlNF85WU1tcmhxTnhaVGdGOUFUWmNkWG5wcjliSW1weEs2eS1jdThpcE9qRDRwSktXcUtjU00xTXNnWkJMb21BZjhWQTM1N2cxdmFiZmZPeGp4bHF6Q0gzOUNkVHNoUDRtalZvRUQxWXJUZ3dKQ1FibnV4WUpCVmFGdkhFTzZuZ3VTLUNoT21tY2RHWlk4c25GcEEwQUNYakdoS0ZadEpLVHZ3a2VuVXNFUUplQl9Ld000?oc=5
 
-> Arman targets Diego Lopes for vacant UFC title fight, but ‘BMF’ champ more interested in Max Holloway Yahoo Sports
-
-Status: needs verification
-
-## Paddy Pimblett Says Charles Oliveira Should Retire - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-30T17:07:57+00:00
-
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOUlGVHp0ajVKRkprMjVnYjNIZm5ZcDJQQXpDb3RJS3pra0ZLdWhXQlU1bXhEOEsxSHJOVWZ2RHpCaFQzb3NTS2U0Y3VfOFlMRHhfX2MzRU13NVJTRFQ2V3lKZnV6M3k3QWY4SFdTOGdfcHgzSktFMDcwTUcyc3ZJUk1FLU5lYThjTUpVZ3kyWk5kT3ZfZGFUWGdISzBBRW1VVFh1LWh5MkRkeENVQzIxRk9PYzViVlppajI4?oc=5
-
-> Paddy Pimblett Says Charles Oliveira Should Retire MMA Sucka
-
-Status: needs verification
-
-## Arman Tsarukyan says he already has an opponent lined up for UFC title fight - Boxing Social
-
-Source: Google News MMA discovery | Published: 2026-12-30T17:07:45+00:00
-
-https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGpTZC1PUkdrdFpmT2xBcklsZjJWSXBETVc1cVlUQ19BcGxrQmdtcEVYemdBVm9VMHRsZUZHY1M3WkdHOVJ0NmQ5dmRHblRtb0tMSzk5VThZUUpWdXhjR2MyZkQ0ZGJXa0tIZl9NaGhieTZnLWRLQlcwQnd2c3ZOU3lEZHlqVmhqQUFHRU13aTRSMU9CZ3ByQm8zbFZrVUdxR3pIU3B6bUEzV3daamJfb0ln?oc=5
-
-> Arman Tsarukyan says he already has an opponent lined up for UFC title fight Boxing Social
-
-Status: needs verification
-
-## Video: Jiri Prochazka walks across hot embers in firewalking ritual
-
-Source: MMA Fighting | Published: 2026-12-30T17:00:00+00:00
-
-https://www.mmafighting.com/ufc/528724/video-jiri-prochazka-walks-across-hot-embers-in-firewalking-ritual
-
-> Jiri Prochazka is heading into a new year with the same energy. Known for his unorthodox training and preparation methods, the former UFC light heavyweight champion is at it again, posting a video to social media in which he took part in a firewalking ritual that saw him take a brisk stroll over some burning […]
-
-Status: needs verification
-
-## UFC Journalist Wants More Championship Fights From Company - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-30T16:57:44+00:00
-
-https://news.google.com/rss/articles/CBMikAFBVV95cUxQTG9QcnRxNm5mbGhWeV9KVHYxekdyVWJERkhSWFNEZVd2UFUyRnh6ai1oaGU4aVdzWS1kRmlQX29NaUp2ZGR4bG13YktBeGU4RmJjYUI0NE1SX2d1WHZqRWRsS1JCTm0wQS04UDdZZmk3RVZyZGN6OTZScXlYN3VlU2tvM1pGZGVvUHI3THRaeC0?oc=5
-
-> UFC Journalist Wants More Championship Fights From Company MMA Sucka
-
-Status: needs verification
-
-## Tom Aspinall must regain UFC heavyweight title in 2027 - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-30T16:47:51+00:00
-
-https://news.google.com/rss/articles/CBMilAFBVV95cUxQNG00SHpiaG11T0xQUjloc1lEMUh6S2lkSTJpcjNUTUFmZm5mVWVyNDZfZ0Z1NlRWZDlNYjlObjlZemJna0s3QVc1a1A2TllsS1QxN1JNclh2UXluVVI0dVFvQi1hUndkdjY1Z2Q3RDU5ZlZsWDFTYlltQ3JYclJWMWJ5c2FQSlR1eExOOEdETURYbmot?oc=5
-
-> Tom Aspinall must regain UFC heavyweight title in 2027 MMA Sucka
-
-Status: needs verification
-
-## UFC Hall of Famer Ronda Rousey announces she's pregnant with 3rd baby - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-30T16:45:00+00:00
-
-https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVdmWnJ4VXc5RzNBYVh5OVo4Rk9pMjRLWk1mU2VoSGNad05hek9GdEVpVy1SQTZHTkJnRklQZThISHB6Z2ZOajhhVGppUjh3dGN2UVhreXdtRE5sZENKWFl5bTYxM1M0NHp6MnZaU1FOalZnNmtWVmM1N0tzZTBHeF9QVVpMUmdGa0JCTUh1NWJOMFdKbWJmNnZ1cFZoLUhNNXpvRGx1eVE1S2dfczlkd1Y4ZW5jLTZ4X25hbGJuRQ?oc=5
-
-> UFC Hall of Famer Ronda Rousey announces she's pregnant with 3rd baby MMA Junkie
-
-Status: needs verification
-
-## Manel Kape Roasts Joshua Van Ahead of UFC 336 Title Fight - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-30T16:35:45+00:00
-
-https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDI5cW8yUkk1SnlGZjFOTG1acHNvbjgtdDNwUDFhbU5tTHVDMTFvYjcyYWIwYU9Ma3c1U2txQW5vTGlHNFlCWWU3Q1NYdUxfLUt3ejJ6czRNU3BnR0h0bk1hQ3dKRmNaSy02SlpzUnNnSzhBQktrZUQxWFlTN2F2VFVWRzJFV2dYMkJPZzJwWXRUa1A5Z3ozclJaWGs5VDF3ZGxUczhkSjQ?oc=5
-
-> Manel Kape Roasts Joshua Van Ahead of UFC 336 Title Fight MMA Sucka
-
-Status: needs verification
-
-## Trevor Wittman to Justin Gaethje on retirement: 'The story is written as good as can be' - MMA Junkie
-
-Source: Google News MMA discovery | Published: 2026-12-30T16:30:00+00:00
-
-https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0s1cmMtQW13Ni11QUhzNGxpNzhfWWJLUlNsVzRaMC1HSV96VEV5VGxraWl5UGVWd3RtanAyQlg2Q05PcEtUbUI0VVZTLWkxMzc4Y1dzY3oxbzI2QkdwMnFUQks5eVZZRWU4RU81TTlVaFotM1Z6LWlhXzJxTTdGNjc4aU53S2ZlVGhHTlAyNVdWZGtTaUtlZmw3cUd2UGM0ajJGUGNhd2NXb2JaRmYxMURvSkxyeHBhWVQ2Vmh3?oc=5
-
-> Trevor Wittman to Justin Gaethje on retirement: 'The story is written as good as can be' MMA Junkie
-
-Status: needs verification
-
-## Former WWE, UFC Star Ronda Rousey Announces Pregnancy with New IG Photo - Bleacher Report
-
-Source: Google News MMA discovery | Published: 2026-12-30T16:17:42+00:00
-
-https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2RFT3F1dXhzTHVQVGZSbkdsVV82XzMxeTdDeDEtOEo3Sm4wWk9JREhBclA3UUowamN0RzhFOXBOT1dpSE92M2pLTGJ1OEliV29xNDRfSmpPSDRZYl9OQUs1TXJwLWFDVzR6bE1NYkRfSEdWdWoyN2JyQUNwZjRLdmhfMkFqa1M5UHdWLUY1T2RLbXFWUmF5a0RSRlc0b09mN2hHc1hwWVloQVI3aXVV?oc=5
-
-> Former WWE, UFC Star Ronda Rousey Announces Pregnancy with New IG Photo Bleacher Report
-
-Status: needs verification
-
-## Paddy Pimblett reveals expected 2027 return date
-
-Source: MMA Fighting | Published: 2026-12-30T16:00:00+00:00
-
-https://www.mmafighting.com/ufc/528635/paddy-pimblett-reveals-expected-2027-return-date
-
-> Paddy Pimblett had an eventful 2026 and doesn’t think fans will have to wait much longer to see how he follows up on his recent win. While “The Baddy” fell short of capturing an interim lightweight title in January when he lost an entertaining fight to Justin Gaethje, he bounced back in impressive fashion the […]
-
-Status: needs verification
-
-## Army, UFC Announce Partnership Featuring Soldier Walkouts and Brazilian Jiu-Jitsu Events - Military.com
-
-Source: Google News MMA discovery | Published: 2026-12-30T15:48:36+00:00
-
-https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkx0ZFBaY3ZHRlFVRHF1UklCUm91OWN0enNoam5rcF9iei1kRnhFY1Z1MkVlSWlmSWtNeVg4dVVoZ1FVRUM1TnNWOG5JNlZjVXBfc21CVWxrRWZkV3FYYnU4T1JYaWRxUnJaQzNOa3lWVFhraVNoaUhaTjh0TjBwZlRfQ2dkLWRxYWxzQlJnSlBDa2p6YkctUzZnb0Eyd1l2YUFSSV9kWXBTN1JMaWY0Q2hn?oc=5
-
-> Army, UFC Announce Partnership Featuring Soldier Walkouts and Brazilian Jiu-Jitsu Events Military.com
-
-Status: needs verification
-
-## Face off! Watch Floyd Mayweather stare down Matty Floyd in Bangkok (Video)
-
-Source: MMA Mania | Published: 2026-12-30T15:11:09+00:00
-
-https://www.mmamania.com/boxing/494621/face-off-watch-floyd-mayweather-stare-down-matty-floyd-bangkok-video
-
-> Undefeated boxing icon Floyd Mayweather Jr. came face-to-face with Misfits light heavyweight champion Matty Floyd ahead of their exhibition boxing match this Sat. night (Jan. 2, 2027) at UOB LIVE in Bangkok, Thailand. The bout remains in jeopardy because of Mayweather’s ongoing lawsuit with CSI Sports but it appears “Money” is prepared to make the […]
-
-Status: needs verification
-
-## Former UFC Champion Procházka Walks Barefoot on Hot Coals - Telecom Asia Sport
-
-Source: Google News MMA discovery | Published: 2026-12-30T14:22:52+00:00
-
-https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXYxUzhCWjVrNWxkNlJEd3FUdGRaSHV3eTBYeW9JR19aR3VMOXR1UUlRWjZmVDBvRzlqVTZEUVR4ZXljSFdhWHRUN2lSNDBGcHctUUxmVWNTWFFMa2Q1akF6VWNPSF9fNDVKRHNxR21xQWpHX2lCcGNYMEZxS2lSTW1vd25xSExoUnAzZlVxa0czeTRteXlQaEhlZw?oc=5
-
-> Former UFC Champion Procházka Walks Barefoot on Hot Coals Telecom Asia Sport
-
-Status: needs verification
-
-## BMF champ Diego Lopes lays out ideal scenarios for next fight after quick knockout over Charles Oliveira
-
-Source: MMA Fighting | Published: 2026-12-30T14:00:00+00:00
-
-https://www.mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira
-
-> Diego Lopes slept Charles Oliveira in 58 seconds at UFC 335, the fastest someone has ever finished “do Bronx” in MMA, to claim the BMF belt and make history on Dec. 12. And he has no plans slowing down after that. Days removed from an epic finish, and feeling refreshed after partying in his native […]
-
-Status: needs verification
-
-## BMF champ Diego Lopes lays out ideal scenarios for next fight after quick knockout over Charles Oliveira - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-30T14:00:00+00:00
-
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdmtPbEdLQzZZVDFqc3FSeGJ3TE14dkdWMG1XOGZSWXZfOC1wT1ptOHQ3ZFlvbmJKUDVBQ3NJU2lzRF9lMFRVM3FtNG5ENldMLW8tOE1PZDkxaU9jWUhBRHJONDNZQXFuTG1ZYU1IME1URFp6MXNPM0sxNldvTjBCcTZaZ3dLQ3NZLTJsaEYtUVhpM1FJNWVrbmxSTkQtMjlUV0RJT3pPYWp3Z2s4aHVtYjI4SzcyZmhCTkxUMl9xSFI1aWRDakNyYVQ3M0Y5YTFqX0ZZamhGTWk?oc=5
-
-> BMF champ Diego Lopes lays out ideal scenarios for next fight after quick knockout over Charles Oliveira MMA Fighting
-
-Status: needs verification
-
-## It’s a boy! Ronda Rousey announces pregnancy to end her big 2027 comeback year
-
-Source: MMA Mania | Published: 2026-12-30T13:37:11+00:00
-
-https://www.mmamania.com/latest-news/494607/its-a-boy-ronda-rousey-announces-pregnancy-to-end-her-big-2027-comeback-year
-
-> Ronda Rousey is pregnant with her third child. The women’s MMA pioneer revealed that news during a red carpet walk for IRONCREW Season III live showcase in Los Angeles on Tuesday night (Dec. 29, 2026) where she proudly showed off a baby bump alongside her mother and World Judo Championship gold medalist Dr. AnnMaria De […]
-
-Status: needs verification
-
-## 20-0 double champion Razhabali Shaydullaev explains why he chose Jake Paul's MVP over the UFC - Bloody Elbow
-
-Source: Google News MMA discovery | Published: 2026-12-30T13:30:00+00:00
-
-https://news.google.com/rss/articles/CBMixwFBVV95cUxNdVJHODgtRHZpaEd2NlU5bnlmVThvZS1RR2lxdGU1QkhpYWFFT01KcFJNY1praWs2M3hBakpGdnNQb04ybms3YTVOd2NiOHdIaHExd2xEUEkybEhBY2JkZDJmY0JfQzdZMmNsb2JmeWM4dXIyZ0k1YmxIckFoaVJaMVhCbmFfc2p2SWM0LWhGbGZyWGxMUlVtUGVDc3lEQjg3SUltcjd4aE5xVlZiY1ZSM0hJNU5VbUh4d2k5eV85RXNVcElrQTNj?oc=5
-
-> 20-0 double champion Razhabali Shaydullaev explains why he chose Jake Paul's MVP over the UFC Bloody Elbow
-
-Status: needs verification
-
-## Which fighters will hold the 11 UFC championships at the end of 2027? - ESPN
-
-Source: Google News MMA discovery | Published: 2026-12-30T13:14:00+00:00
-
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVlaT1B6WmpKOF90MWdZSko5SmV0S2tJenhvNTJ3ckV1RTZ6YWxtVE9yYVJ4VUJVWGhuTUxKZGJsS2pqZ0tPOGlLX2hpQS1NYUtSRzBIQ2tnb2J0TFVzbHV2c0YzUXQzMDdLUm5TMFcxc3dOaUNhN2NkQ2I3STMxMER6SjFkbEo5?oc=5
-
-> Which fighters will hold the 11 UFC championships at the end of 2027? ESPN
-
-Status: needs verification
-
-## Morning Report | Logan Paul reacts to Jake Paul’s brutal knockout loss: ‘Turns out, the guy could swing’
-
-Source: MMA Fighting | Published: 2026-12-30T13:00:00+00:00
-
-https://www.mmafighting.com/boxing/528607/morning-report-logan-paul-reacts-to-jake-pauls-brutal-knockout-loss-turns-out-the-guy-could-swing
-
-> Logan Paul had a rough Christmas Eve. Not as bad as his brother’s, but still rough. On Christmas Eve, Jake Paul returned to the boxing ring, taking on Cédric Doumbé in an eight-round cruiserweight bout; it did not go well. After some early success, Paul gassed badly and then was brutally knocked out in the […]
-
-Status: needs verification
-
-## UFC Newcomer Booked for Debut Fight After Winning UFC Contract With Historic Upset - Sports Illustrated
-
-Source: Google News MMA discovery | Published: 2026-12-30T13:00:00+00:00
-
-https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmk0SlRXQWd2UXBGSjZYVzNEclZ6LVBZZm4tdUtoam55MUZzNm84dnQyblVRNUpNX2ZXYmRtVjk2SEIwT2l4WW9KUkpEOEFDd19YSm9oYU5yM3ByR253czJMa3ZXZ3p2Z0M3NXNNdnBEUU5uMDNhN0h4Um9nMjllZ2h3UWZIckpERGU2RkNydHR1U0NaNTR5LUZCWHV2NDk0elNkV081cGlWQzBJc2k5bg?oc=5
-
-> UFC Newcomer Booked for Debut Fight After Winning UFC Contract With Historic Upset Sports Illustrated
-
-Status: needs verification
-
-## Predicting 2027 UFC Champions: Gane-Pereira 2? Carlos Ulberg Stripped, Plus More - Sports Illustrated
-
-Source: Google News MMA discovery | Published: 2026-12-30T12:00:03+00:00
-
-https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnplWFZ4enFRWHJsanJ4M1VRLUVKX2swbkVXaV9UbnFIVlkyaEc1QlJOWFdtVTg5RHc2dnpmTWhVVVd2N3JIbFFNNzZfZUh1Y1l5RkhSX3d6OUppbHdjdFQ2YXNMMWp3Qm1Yd2NJQzVMbHNZNzU1TTc4TTFkX0hnNXl1N2N4dkdjU1lzTXZ4YzRWQjdYaEptTEdjbldMMDEzVDJFak9SN2p6UmpxWmlsMWo4dnFoQQ?oc=5
-
-> Predicting 2027 UFC Champions: Gane-Pereira 2? Carlos Ulberg Stripped, Plus More Sports Illustrated
-
-Status: needs verification
-
-## Ronda Rousey is pregnant again! Former UFC champion announces she's expecting third child, reveals baby's - The Economic Times
-
-Source: Google News MMA discovery | Published: 2026-12-30T09:45:26+00:00
-
-https://news.google.com/rss/articles/CBMihgJBVV95cUxPUHpLVF9Zb2RNWXBrLUViU05XZS1YYl9IWWZUQUt1UkdxTThzOEdUS3ZFY2JTbHZMNkZOLVZNVXZfRnRpSHZHV0pjS3NMTEZZRTl0dGtNeTkzOEFoSHhtWU5SX0hkNFVmaXd2clBtOHRsT0gyQ3BUZFdwZG1jZXp5aVJsWlE5M1ppVzFPanAxOGdLU0ZiUFA4dXphellodHBwZE85cGp1TDBUQ3hzMjVjSXJrNk5qSFVDZ2oyNUxURVppdE11VVFuVDBkY0NYTHdSRzNDRFFYQUp2QzgwWklQTTdpeFhib3Q2ZDJsUmtLMUVaR0w3VDJsNmJweUcxZE92Y1FmNkN30gGLAkFVX3lxTE9RdFdlZjdlZmJ1UjR2MVpPeHAzTFpYeE9UUGdKdjBYaXFib2RYU0V2WVlEdmdPS3NIVVpVZkM4RUZuRHljZHdNRnY4SmNVTHotc2UtWEtzZ3k4eDhNSW8zRlJRekNjNzJxRmhraGxvR25QRmlGd0p5QWdKWE42cm5GYkFma3lSTFl6ZllQT0YyZ25PN2x2V2V4d1djNnc2b24zSTJwY09idGY3TUFMcE1XdTVZRVM0MXhIMlBIZHNsb1N1eTM0OERqVGdqX0EyYzNlV1pHS3REMzA0c1NVR3k5MnVyc3R1RGJjSENnNnNKR1pyMHZoS25uNDFFbmUzdkJ2ek1Bd2QwLURPVQ?oc=5
-
-> Ronda Rousey is pregnant again! Former UFC champion announces she's expecting third child, reveals baby's The Economic Times
+> Arman targets Diego Lopes for vacant UFC title fight, but ‘BMF’ champ more interested in Max Holloway MMA Mania
 
 Status: needs verification
