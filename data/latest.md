@@ -1,155 +1,195 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-31T06:43:45.706772+00:00
+Checked: 2026-12-31T15:25:27.646868+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## Umar Nurmagomedov defends brother Usman storming the cage at UFC Shanghai: ‘I would have run out too’
+## The Great Divide: Did the UFC hit new highs or reach new lows in 2026?
 
-Source: MMA Mania | Published: 2026-12-31T06:00:00+00:00
+Source: MMA Fighting | Published: 2026-12-31T14:00:00+00:00
 
-https://www.mmamania.com/latest-news/494706/umar-nurmagomedov-defends-brother-usman-storming-the-cage-at-ufc-shanghai-i-would-have-run-out-too
+https://www.mmafighting.com/ufc/528510/the-great-divide-did-the-ufc-hit-new-highs-or-reach-new-lows-in-2026
 
-> Four months ago, Umar Nurmagomedov found himself on the wrong end of a highlight reel knockout at UFC Shanghai. Fighting in the main event versus Song Yadong, Nurmagomedov was able to find some success in round one with a takedown and some control time. However, Yadong was able to scramble up and begin to find […]
-
-Status: needs verification
-
-## Lerryan Douglas outlines recovery from scary injury in 2026, plans for 2027 - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-31T05:17:57+00:00
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlI0UGJweHRMX2Qwa1ppSk9rZDRsMFlxQU1PaXBsbnNOR1ZQT2JITnY0U2kzY3hVRXdrbmd0dWtHQ3p0anp2Uk5sTFdISlc0c0pUWkFJUzVmLVloMTk1UnBHVE5QQjhGbU9aamxyMVlJbkx5UkszU3VJbDRLdUZYdGhaNTFPRkVMeFFyZU5ZcmxJU2hqSld2ZExyQVkxSGlTNzlR?oc=5
-
-> Lerryan Douglas outlines recovery from scary injury in 2026, plans for 2027 MMA Sucka
+> The UFC is still the undisputed champion of the MMA world. But is it by domination or default? It was another rollicking year for Dana White and company, including a surreal trip to the White House, and few would argue that the UFC machine is as successful as ever. That said, as happy as the […]
 
 Status: needs verification
 
-## Title shot confirmed? Henry Cejudo reacts to Arman Tsarukyan’s RAF pullout: ‘And new’
+## Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
 
-Source: MMA Mania | Published: 2026-12-31T04:59:00+00:00
+Source: MMA Mania | Published: 2026-12-31T13:57:11+00:00
 
-https://www.mmamania.com/ufc-news/494682/title-shot-confirmed-henry-cejudo-reacts-to-arman-tsarukyans-raf-pullout-and-new
+https://www.mmamania.com/international-mma-news-results/494761/video-shinya-aoki-stomps-sakurabas-son-in-retirement-bout-super-rizin-6-nye-results
 
-> Welcome to Midnight Mania! Let’s start the night off by taking a look back over the three biggest stories of Wednesday, Dec. 30, 2026. Insomnia It sure sounds like Arman Tsarukyan is fighting for UFC gold in his next appearance … right as Paddy Pimblett is teasing fight news … Michael Chandler has struggled in […]
-
-Status: needs verification
-
-## Justin Gaethje’s Coach Advises Him to Retire Without Defending UFC LW Title - EssentiallySports
-
-Source: Google News MMA discovery | Published: 2026-12-31T04:55:00+00:00
-
-https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHFXNFpwQTUzV3ZlUXpJeWt1OEt0M0RnTEhNaVlLampUUzk0QXVMTnVudWZfNHROdHBsd09RUlRQX2NlNzFTZThTTWFpcHNrcEJqZnBIUVBZRENlaXE1UjVyOTMtakh6NHlac0thYlM1V04xV0JKazJyRXpyMW9CcnRLcS15dDRkcEk1MG80LWVpSk1INzI4bGtUUFB1R0dfbnUzSzl4X3QtV2pLY3NyZW9zNGtrVlJ5a0JkMndHYw?oc=5
-
-> Justin Gaethje’s Coach Advises Him to Retire Without Defending UFC LW Title EssentiallySports
+> In 2015, Shinya Aoki defeated and retired PRIDE legend Kazushi Sakuraba as part of Japan’s New Year’s Eve tradition of hosting massive MMA events. Exactly 11 years later, Aoki had his retirement fight against Saku’s son, Taisei Sakuraba at Super RIZIN.6. The second-generation fighter took a worse beating. The 43-year-old Aoki showed that he still […]
 
 Status: needs verification
 
-## Arman Tsarukyan’s UFC Obligations Force RAF 17 Withdrawal Against Henry Cejudo as Giga Chikadze Matchup Also Falls Off - EssentiallySports
+## Can’t stop this? CSI files Bangkok lawsuit to block Floyd Mayweather fight on January 2nd
 
-Source: Google News MMA discovery | Published: 2026-12-31T04:33:00+00:00
+Source: MMA Mania | Published: 2026-12-31T13:55:22+00:00
 
-https://news.google.com/rss/articles/CBMi-gFBVV95cUxOb1JzZ2VicWVTVkNuZkJaejZhZ2FhbUUxOTFYZVBiMlZPMF8xRGdYZ1NxR1pOSmx1eGdZLXRpU3NodkRjR0VSaWRJcDFpUzlJSkx6N1d2RWxmajc4YWVkeHd2WDFtc2hQZ09OUHNFTjQ5WHMzZ0ZHVTJRNERMVkhmbTlyUUpkRk1sbWl1Q25jN2taRHVFSG1KUHg5b0lXZ2c3aG1zY0wySXFkTWdKdnF4Uk02dXQ5ajVoR1NybldlMnpSUWpyd1lYZHBVQTN3RnY3d1R1MXBXOS1la0duOXk3RGg2TVFPQlZ4M2lrY0lVcXducTUwczd4c3dR?oc=5
+https://www.mmamania.com/boxing/494774/cant-stop-this-csi-files-bangkok-lawsuit-to-block-floyd-mayweather-fight-on-january-2nd
 
-> Arman Tsarukyan’s UFC Obligations Force RAF 17 Withdrawal Against Henry Cejudo as Giga Chikadze Matchup Also Falls Off EssentiallySports
-
-Status: needs verification
-
-## Arman Tsarukyan Withdraws From RAF 17 Clash on Jan. 23 - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-31T02:12:49+00:00
-
-https://news.google.com/rss/articles/CBMikgFBVV95cUxOODY2aEJJb2lqd1ItcVpWOWhWNXE0Nmp6b1hndG51Y3NmN0c2WngxQ1R5THJQMEhOczVqOE1MNDlWQWFSUlZha29yRFN0UTNMUUhEYmxQTmhjMFM0aDNsdnZNT3VIYWtPUlJENG13M0tieko3Y3F1RDRfazJvQm9rNG1jV1E4WmtCZUUyazJJQ0JTZw?oc=5
-
-> Arman Tsarukyan Withdraws From RAF 17 Clash on Jan. 23 MMA Sucka
+> Floyd Mayweather’s fight with Matty Floyd in Bangkok is still scheduled to go ahead on Saturday, January 2nd, but we wouldn’t shell out your hard-earned money on tickets or the pay-per-view just yet until we find out what happens with the latest round of lawsuits launched by Mayweather’s burned business partners CSI. CSI signed Mayweather […]
 
 Status: needs verification
 
-## Trevor Wittman implores Justin Gaethje to retire after breaking Ilia Topuria — ‘What else is there?’
+## Paddy Pimblett's next opponents ranked as UFC star confirms comeback date - SPORTbible
 
-Source: MMA Mania | Published: 2026-12-31T01:36:45+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T13:46:44+00:00
 
-https://www.mmamania.com/latest-news/494677/trevor-wittman-implores-justin-gaethje-to-retire-after-breaking-ilia-topuria-what-else-is-there
+https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0pEV0wyUmc1T1RQQ3IzbE81RTVaZTJqUmhhaHVXVGVkcG0xLUtTdzNzYmNGek5UbUxQUGwzYVN6M19xakxCOGRwNTJhMElpdmtBX2xBMEtQSGFrZlgzMXkyZHZmRFlSbW9OaXVwanY2R21UMnRJZkxnMm1wZWtjT05zSVhSbWRpTHJ1V0FJZ09TLTZfMWY2RkRvaGVYRk9JQ0U0WEkyZw?oc=5
 
-> Sometimes, the fairy tale ending is right in front of you. Ultimate Fighting Championship (UFC) Lightweight champion Justin Gaethje put together arguably the greatest year of his mixed martial arts (MMA) career in 2026, beating the absolute piss out of Paddy Pimblett before shocking the world against Ilia Topuria on the South Lawn of the […]
-
-Status: needs verification
-
-## Trevor Wittman implores Justin Gaethje to retire after breaking Ilia Topuria — ‘What else is there?’ - MMA Mania
-
-Source: Google News MMA discovery | Published: 2026-12-31T01:36:00+00:00
-
-https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUmZ3ZW1wS3dYS1hzT1VabE1vdVgzSGJPNnZHSzZKMUx1OGpEWjJNR2VSdkQtazF0OFJqTkhXaUpPcUJkOG52ZlBNU0tOZHR0UVIxOGlpTmxzU2tPbkY3Z1BLNnZQbnJuNG50VEk1TzMtZVVZT2NzTk5CRF9pcmtvNmIxYTdMUHY4WEFjamNua1YyWEJ1eTZXN3N4bkxMUWFlcDdOei1HYkNyUGwwUE1ndnppdzRZa3FMY0VLVklyN1YwUlFSdjZlSjRMNG1oVlU5eGlOeXJ3?oc=5
-
-> Trevor Wittman implores Justin Gaethje to retire after breaking Ilia Topuria — ‘What else is there?’ MMA Mania
+> Paddy Pimblett's next opponents ranked as UFC star confirms comeback date SPORTbible
 
 Status: needs verification
 
-## Rampage Jackson rips son Raja for blowing UFC opportunity — ‘My son would’ve been a f—king millionaire’
+## RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’
 
-Source: MMA Mania | Published: 2026-12-31T00:13:27+00:00
+Source: MMA Mania | Published: 2026-12-31T13:15:28+00:00
 
-https://www.mmamania.com/latest-news/494673/rampage-jackson-rips-son-raja-for-blowing-ufc-opportunity-my-son-wouldve-been-a-f-king-millionaire
+https://www.mmamania.com/international-mma-news-results/494763/rizin-confirms-hawaii-event-on-same-day-as-ufc-japan-see-which-one-captures-your-hearts
 
-> Apparently, becoming a millionaire in Ultimate Fighting Championship (UFC) is as simple as listening to your father. Well, assuming your father is Quinton “Rampage” Jackson. The former UFC Light Heavyweight champion recently aired his frustrations with his son, Raja Jackson, claiming the 26-year-old would already be competing inside the Octagon — and rolling in dough […]
-
-Status: needs verification
-
-## Trevor Wittman Urges UFC Champion Justin Gaethje to Retire - BVM Sports
-
-Source: Google News MMA discovery | Published: 2026-12-30T23:48:32+00:00
-
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHJ3Qzk0cnY0UjdXMVhsWDJkRXlOck9wX05jNkFzS3BXSTkxMTk3Z2tLM2hHcGZDQzJ2LXJ5SVhpbEtZSXgtaWtPaElNZkRMTG5xakR3R1J5SDZEOUhOWUFRNC1TY00wbVgzb3c0TC01YXM5blN2M3JKTlFTZ2o3cUZBajJtNWRjeENRT1RVZkZPSHlob1Bj?oc=5
-
-> Trevor Wittman Urges UFC Champion Justin Gaethje to Retire BVM Sports
+> RIZIN founder and president Nobuyuki Sakakibara has announced the Japanese MMA promotion’s schedule for the first half of 2027, and it includes a Hawaii event on the same day as UFC Nagoya. The UFC recently announced it would be returning to Japan for the first time since 2017, when a crowd of 8500 fans at […]
 
 Status: needs verification
 
-## Former UFC champion Ronda Rousey pregnant with 3rd child - The Big Lead
+## RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2026-12-30T21:59:52+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T13:15:28+00:00
 
-https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlpUWjRHczhCTTltSkE1dEpmanp0TDhyNGdEMDlfMTY2YlFhejNfZTRjNGtUS2JXTXN0TVFqeHR5V08zbjZPbG1uQmVxNE13MjZuNDVWUkxod2hIbWhYVTZMQlhKcmtGcVVTMHZwb3h3cnZIU21Kb0RadzJodmJMam8yN2J5Y0tYNEFZZw?oc=5
+https://news.google.com/rss/articles/CBMijgFBVV95cUxQck9uTkk0MDVzWlk0blV4V0s2VDFoUWxya09acUtRZklkQlJQaFlxX0JraXpEU1hYLWE3SkloMlNpYk1vaHA0alJfZzc2ZlQwbFBHTm1NSlotYmVmcFU3UWNZYnFLS1pHVk4xNU45ZlVLWU12akJfN21ld1doMUNkdUJ1bThBOXd2U0lITS13?oc=5
 
-> Former UFC champion Ronda Rousey pregnant with 3rd child The Big Lead
-
-Status: needs verification
-
-## Hype Armenia video: Sulambek Aliy Zver sends opponent crashing through ropes with one-punch knockout
-
-Source: MMA Fighting | Published: 2026-12-30T20:11:33+00:00
-
-https://www.mmafighting.com/latest-news/528792/hype-armenia-video-sulambek-aliy-zver-sends-opponent-crashing-through-ropes-with-one-punch-knockout
-
-> Sulambek Aliy Zver made a statement at Hype Armenia. The bare-knuckle boxing specialist showed off his power at Wednesday’s event at Karen Demirchyan Sports and Concerts Complex in Yerevan, Armenia, capping off the opening round of his fight against Amirkhan Oev with a nasty right hand knockout that nearly nocked Oev out of the ring. […]
+> RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ Yahoo Sports
 
 Status: needs verification
 
-## Hype Armenia Results: Bullet vs. Mousasi
+## RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ - MMA Mania
 
-Source: MMA Fighting | Published: 2026-12-30T20:01:03+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T13:15:28+00:00
 
-https://www.mmafighting.com/ufc/528584/live-hype-armenia-results-bullet-vs-mousasi
+https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSmRkMnc4c0U1UUFBQnhmNkZqZk9iY3F4LVJpc0hsVXNLTDM3Q2NRR1g4NlVsVjA3Wk5HWFlyZE53dFJTMER0Rlhmal9heEV4X1pVTXcxWmlkSTgtV0JfVmE1U2VRRmJaaHFfSlRMaWFpVC1xNElqOGd3RjBHLTJDVFo3QnA2QU5sQmpwQmZNaEZqVE1raWpuVDZKZDRKMjVmYUJENHBZdUxHSlB5ekZua2d5MzJjN3JPOHRWNHlOM3dudXgzWF9famhwVkdOalFwRWx6My1pb0p0RDg2Qkc3VVZMRko?oc=5
 
-> MMA Fighting has Hype Armenia results for the Bullet vs. Mousasi fight card from Karen Demirchyan Sports and Concerts Complex in Yerevan, Armenia, on Wednesday. UFC middleweight contender Shara “Bullet” Magomedov faces longtime MMA veteran Gegard Mousasi in the new main event. Magomedov has already made headlines for the wrong reason this week after brawling […]
-
-Status: needs verification
-
-## Justin Gaethje coach tells him why he should retire
-
-Source: MMA Fighting | Published: 2026-12-30T20:00:00+00:00
-
-https://www.mmafighting.com/ufc/528750/justin-gaethje-coach-tells-him-why-he-should-retire
-
-> Justin Gaethje is still undecided on whether he will fight again, but longtime coach and friend Trevor Wittman knows where he stands on the matter. With his stunning UFC White House triumph over Ilia Topuria in June, Gaethje became the promotion’s undisputed lightweight champion, the crowning achievement of what has been a legendary career up […]
+> RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ MMA Mania
 
 Status: needs verification
 
-## Justin Gaethje coach tells him why he should retire - MMA Fighting
+## Super RIZIN 6 results: Razhabali Shaidulloev demolishes Kyoma Akimoto, joins MVP MMA as 21-0 featherweight champion
 
-Source: Google News MMA discovery | Published: 2026-12-30T20:00:00+00:00
+Source: MMA Fighting | Published: 2026-12-31T13:03:01+00:00
 
-https://news.google.com/rss/articles/CBMilAFBVV95cUxPdElKbjZkNlNKOXhkRzhxdHlKeGZsYmQxU2E1bXE0UDN6YzZyUHR2cThjOHYxWVJ3LV9lTXZ4aG41bEJsc1Qybkw3VzMzZWsxUkpCWGs3NVo1cVJ5THkza19ieW5Eb2hIRzB3aTdFS2FKTEYzbW9ubThlWklXUUFqa1lkbFZRUGszb3p6VjJJdHpQUlYt?oc=5
+https://www.mmafighting.com/rizin/528866/super-rizin-6-results-razhabali-shaidulloev-demolishes-kyoma-akimoto-joins-mvp-mma-as-21-0-featherweight-champion
 
-> Justin Gaethje coach tells him why he should retire MMA Fighting
+> Razhabali Shaidulloev will join MVP MMA in 2027 as the reigning RIZIN and PFL featherweight champion, and soon-to-be officially crowned MVP MMA titleholder, after a dominating victory over Kyoma Akimoto in the main event of Super RIZIN 6 on Dec. 31. Shaidulloev put his RIZIN title on the line in his final appearance on the […]
+
+Status: needs verification
+
+## Morning Report | Dominick Cruz says coach shouldn’t interfere with Ulberg vs. Stirling fight: ‘Get the f*ck out of my way, I’m trying to win a title’
+
+Source: MMA Fighting | Published: 2026-12-31T13:00:00+00:00
+
+https://www.mmafighting.com/ufc/528772/morning-report-dominick-cruz-says-coach-shouldnt-interfere-with-ulberg-vs-stirling-fight-get-the-fck-out-of-my-way-im-trying-to-win-a-title
+
+> Dominick Cruz believes Carlos Ulberg and Navajo Stirling should control their destinies, not their coach. Ulberg currently holds the UFC light heavyweight title and Stirling emerged as a top contender this year with four knockout victories in nine months, including wins over former champions Jiri Prochazka and Jan Blachowicz. With Ulberg set to return from […]
+
+Status: needs verification
+
+## Nassourdine Imavov Makes Major ALF Announcement Before UFC 337 Championship Clash Against Sean Strickland - NDTV Sports
+
+Source: Google News MMA discovery | Published: 2026-12-31T11:45:03+00:00
+
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTWJkSDJfaVNJOE80bVFyMDNwX0c1QmktYmJXZngwNDUyUjFMYUYtM1ZlU1pZYzZHNUY1ODZTZGl6TllTZlRIN2dJOXBBcXhFYlJfbEp6dFdDem1vM0RkeHZocmkxbzV0aUxPejVVUEJGSGdkYWtIVnFGQVZGTUVvb25UdVB2TldHQkpOVkllVHpSSUFnZWVyMUFRV2xYQVNIaGZ1dmllSE9xbnJjOGhDSDdmWGV1SGdoR1FpcGdMUkI2bk9ZY21OTG56SC0zMjhSaUwzc1lXM2pEbG5JdFE?oc=5
+
+> Nassourdine Imavov Makes Major ALF Announcement Before UFC 337 Championship Clash Against Sean Strickland NDTV Sports
+
+Status: needs verification
+
+## Paddy Pimblett reveals date for next UFC fight ahead of 2027 title charge - talkSPORT
+
+Source: Google News MMA discovery | Published: 2026-12-31T11:23:48+00:00
+
+https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2U4WjhaMl8weWpsZFQ2RG5aMEJ0STJpbGduX1JjV0hJdVNhelQ3elJmYjZvdnRHSzVPdWpuWEthZDBfM256bE1jTWxvSEswMmdCejg0STE0SEtKWDdUT1J3NFBuRTl2Ukszc2Jha0FOdmJ1UTctdFlMNm5xUTRXNlVTSFljM1E?oc=5
+
+> Paddy Pimblett reveals date for next UFC fight ahead of 2027 title charge talkSPORT
+
+Status: needs verification
+
+## Bia Mesquita Looking at UFC Title in 2027, Lines up Next Opponent - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-31T11:14:09+00:00
+
+https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZVlpYk1UYkQybTFGMlc5RjlxeFZ4eUJjVUlvRV9OVThlQ29SWjk2STRzQWZjcFcyU2pETlRJRHNGZU9iN25ETk82WUdMeWd4SlMtaW1lNlY2TUU5UVE?oc=5
+
+> Bia Mesquita Looking at UFC Title in 2027, Lines up Next Opponent MMA Sucka
+
+Status: needs verification
+
+## Super RIZIN 6 results: Shinya Aoki retires from MMA with dominant victory over Taisei Sakuraba
+
+Source: MMA Fighting | Published: 2026-12-31T11:06:39+00:00
+
+https://www.mmafighting.com/rizin/528853/super-rizin-6-results-shinya-aoki-retires-from-mma-with-dominant-victory-over-taisei-sakuraba
+
+> Shinya Aoki closed his career with a dominant victory over a much younger Taisei Sakuraba at Super RIZIN 6 in Nagoya, Japan, on Dec. 31. Aoki, who retired Taisei’s father Kazushi Sakuraba on the very first RIZIN card back in 2015, entered a ring for the final time to meet “Saku Jr.” at RIZIN’s traditional […]
+
+Status: needs verification
+
+## UFC schedule: Every upcoming fight in 2027 and full results - talkSPORT
+
+Source: Google News MMA discovery | Published: 2026-12-31T10:30:22+00:00
+
+https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0Z5c1pJcXdJOEpCbVFOc2lKU3RRSDh5NzNIMlBCN2RsQWw2ajg0Qjk2Tm1UR2hCYUlyZWx1dW9MbHlsRnR1Y2NuRV9OZ0o2aUNTVVhIcjBwSWIyYVNUUDFSVHNvU0Y5cnpVVWpmdTdsNjVqb0RUV3ZMTEVyaUd0UXZ1VGxhQVlBOE1IUi1nRThCLXAtWGFJeFgwTkEtMTZQTlpEVGc0aXRhU3ZWa3c?oc=5
+
+> UFC schedule: Every upcoming fight in 2027 and full results talkSPORT
+
+Status: needs verification
+
+## Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight - The Independent
+
+Source: Google News MMA discovery | Published: 2026-12-31T09:50:00+00:00
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYlJVR3VNSXB1ekNQTkxLZEFZV3NYZWxlZHhaTmdQR21VZzZ4dWRlVnR0MXdOUWRycDVSNU4tQ2c2U3NyZUZsVHoweTJvYWV4czc3Vl9mcnczTWxfXzAtVWZwUUo1djZ3T1dwaUJJcXFIT3FHTkxoQ29jd3NuakR0NnQ5UU9SbkhyNElfd3FDR0JDZk5DU3M1MEdVYXlBa0s5eUdpLV9vQV9uYkU?oc=5
+
+> Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight The Independent
+
+Status: needs verification
+
+## Tim Welch outlines Arman Tsarukyan's path to UFC lightweight title in 2027 - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-31T09:42:58+00:00
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFBXTXJ5ak1heUQ0cTFlTmZWV3pabE91NW9OdEdPVzRlT0hnMTdVRDZEaWVKWktXUk1aTHJOVTlGZlh1aUdfZ2hfdWhUZFdoVVp1blU4VV9tOU1WZkg5WHVORmhINWNlQnZqZGpxR21oWlNfVnVmZUo3YS1FbjZ4ZFUzUWdralNMeGpjUlYzNHBpZndUc3NMRzdGQUp0c19lQUE?oc=5
+
+> Tim Welch outlines Arman Tsarukyan's path to UFC lightweight title in 2027 MMA Sucka
+
+Status: needs verification
+
+## Arman Tsarukyan Next Fight: What His RAF 17 Withdrawal Means For His UFC Future - NDTV Sports
+
+Source: Google News MMA discovery | Published: 2026-12-31T08:26:15+00:00
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxPdDVkXzdrekN2TjBfcnpDbVJ5MnRxdG50c2FxVEI3MGlCVk93VnVLZU1pZXdjLVAzM05uMWs1QXM4Z1g5c1JWSU8xOEpYU1BIbFFNZ1RITUhSTWRURjZGWG1yaXNiUm5PNEFMVzVtYmY4VU5VOGNjeGdjUnpMd1o3RjRWX19XVGNxeEhTWkRiVEFhUE9RM29ndDU4VVRHbk4ySjlDV2ZROVZBUnJ1cHpBVHVlM1ozT3VWb0E?oc=5
+
+> Arman Tsarukyan Next Fight: What His RAF 17 Withdrawal Means For His UFC Future NDTV Sports
+
+Status: needs verification
+
+## Nassourdine Imavov Confirms ALF Signing Before UFC 337 Title Fight Against Strickland - EssentiallySports
+
+Source: Google News MMA discovery | Published: 2026-12-31T07:10:00+00:00
+
+https://news.google.com/rss/articles/CBMizgFBVV95cUxON2xhYmc3dFNfY1ZWNk5HRk1aSmlPaHZ0bjdzWTd4dXRWVThWdC1SRnBTYlFUZ1FPY2ZZYS1GbzB0R0xBemktU1Q4d2kwVDgyTkJ6ZU5iSzdCa0RRTC00bzg0R3E0a29faEJfSWU0dEo1OExyQjBkUmdxWl9yUkVweUk4eXgzRUtrcTFtT2FvVTFPNmI4RnktZlo2Wmt0ZEN0WFNjRTNmSTI0VnhQVHhWVVlXT1JockowMUxZb0ltRXpCM1FudUJSQThzS1BKUQ?oc=5
+
+> Nassourdine Imavov Confirms ALF Signing Before UFC 337 Title Fight Against Strickland EssentiallySports
+
+Status: needs verification
+
+## Damian Pinas Could Become UFC Champion By 2028, But One Challenge Stands In His Way - Stadium Rant
+
+Source: Google News MMA discovery | Published: 2026-12-30T21:48:18+00:00
+
+https://news.google.com/rss/articles/CBMigAFBVV95cUxObkFoUC1fQUlTOGEyZlhSSnAwUzdUWDdyc0lLVnZrR2w0T0lqQkVTVjR0b3JwYW12cmU3eGhYdFJGcGRKX0pMU0RCcjBCa3lodzBoODBqUjBhR0trel9EYTYxQUdCaG5xcFFwVGk3SXlVM3BiVHVPVUt2WFdDRFhaVQ?oc=5
+
+> Damian Pinas Could Become UFC Champion By 2028, But One Challenge Stands In His Way Stadium Rant
 
 Status: needs verification
