@@ -1,195 +1,195 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-31T15:25:27.646868+00:00
+Checked: 2026-12-31T21:55:25.150440+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## The Great Divide: Did the UFC hit new highs or reach new lows in 2026?
+## There are several UFC fighters who should retire in 2027 - MMA Sucka
 
-Source: MMA Fighting | Published: 2026-12-31T14:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T21:33:34+00:00
 
-https://www.mmafighting.com/ufc/528510/the-great-divide-did-the-ufc-hit-new-highs-or-reach-new-lows-in-2026
+https://news.google.com/rss/articles/CBMid0FVX3lxTE5yTXFvaHJmV0dWTTEwaVZ1c011b1ZSbnhrcWxKZk9Bc3hwb0VJcDVQYVVqUl81OEhsM1duOVZ4WkJzNnhMa0RYOC0zUDFKMGdKdmNkNlRNdEMySkw3dXlfcWtfQlIwMTVpQU81UmR5ZFNmdVJvZ2p3?oc=5
 
-> The UFC is still the undisputed champion of the MMA world. But is it by domination or default? It was another rollicking year for Dana White and company, including a surreal trip to the White House, and few would argue that the UFC machine is as successful as ever. That said, as happy as the […]
-
-Status: needs verification
-
-## Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
-
-Source: MMA Mania | Published: 2026-12-31T13:57:11+00:00
-
-https://www.mmamania.com/international-mma-news-results/494761/video-shinya-aoki-stomps-sakurabas-son-in-retirement-bout-super-rizin-6-nye-results
-
-> In 2015, Shinya Aoki defeated and retired PRIDE legend Kazushi Sakuraba as part of Japan’s New Year’s Eve tradition of hosting massive MMA events. Exactly 11 years later, Aoki had his retirement fight against Saku’s son, Taisei Sakuraba at Super RIZIN.6. The second-generation fighter took a worse beating. The 43-year-old Aoki showed that he still […]
+> There are several UFC fighters who should retire in 2027 MMA Sucka
 
 Status: needs verification
 
-## Can’t stop this? CSI files Bangkok lawsuit to block Floyd Mayweather fight on January 2nd
+## Josh Hokit to debut against ex-UFC fighter at RAF 18, announced by Real American Freestyle wrestling - MMA Sucka
 
-Source: MMA Mania | Published: 2026-12-31T13:55:22+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T21:03:35+00:00
 
-https://www.mmamania.com/boxing/494774/cant-stop-this-csi-files-bangkok-lawsuit-to-block-floyd-mayweather-fight-on-january-2nd
+https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGJMZzBoRzBpMGthNEpTSGxPZVRzODhxZzlROFVDNXJ1b3R3RlhKdTdrQjlHMFNTdHBwTmRpaVdGbVJqUFFfTzBjb21kaHhLdlI2aDEyT3QtLUt5STlwN2tqUGdPZmNIalJGaFZvUVlsdm0teUNyZWVNTk9FaVpIQ1VnTGVzS0lJV01kbnZ1Qks1Z1Bza0Y0bHBOd3hIUGM1U1k4QXhoekxjc1BQV1g2Q2dQQnNGWV8xemRzbWdva1ozTWRH?oc=5
 
-> Floyd Mayweather’s fight with Matty Floyd in Bangkok is still scheduled to go ahead on Saturday, January 2nd, but we wouldn’t shell out your hard-earned money on tickets or the pay-per-view just yet until we find out what happens with the latest round of lawsuits launched by Mayweather’s burned business partners CSI. CSI signed Mayweather […]
-
-Status: needs verification
-
-## Paddy Pimblett's next opponents ranked as UFC star confirms comeback date - SPORTbible
-
-Source: Google News MMA discovery | Published: 2026-12-31T13:46:44+00:00
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0pEV0wyUmc1T1RQQ3IzbE81RTVaZTJqUmhhaHVXVGVkcG0xLUtTdzNzYmNGek5UbUxQUGwzYVN6M19xakxCOGRwNTJhMElpdmtBX2xBMEtQSGFrZlgzMXkyZHZmRFlSbW9OaXVwanY2R21UMnRJZkxnMm1wZWtjT05zSVhSbWRpTHJ1V0FJZ09TLTZfMWY2RkRvaGVYRk9JQ0U0WEkyZw?oc=5
-
-> Paddy Pimblett's next opponents ranked as UFC star confirms comeback date SPORTbible
+> Josh Hokit to debut against ex-UFC fighter at RAF 18, announced by Real American Freestyle wrestling MMA Sucka
 
 Status: needs verification
 
-## RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’
+## Josh Hokit makes his RAF debut against Corey Anderson at RAF 18
 
-Source: MMA Mania | Published: 2026-12-31T13:15:28+00:00
+Source: MMA Fighting | Published: 2026-12-31T21:00:00+00:00
 
-https://www.mmamania.com/international-mma-news-results/494763/rizin-confirms-hawaii-event-on-same-day-as-ufc-japan-see-which-one-captures-your-hearts
+https://www.mmafighting.com/raf-wrestling/528940/josh-hokit-makes-his-raf-debut-against-corey-anderson-at-raf-18
 
-> RIZIN founder and president Nobuyuki Sakakibara has announced the Japanese MMA promotion’s schedule for the first half of 2027, and it includes a Hawaii event on the same day as UFC Nagoya. The UFC recently announced it would be returning to Japan for the first time since 2017, when a crowd of 8500 fans at […]
-
-Status: needs verification
-
-## RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-31T13:15:28+00:00
-
-https://news.google.com/rss/articles/CBMijgFBVV95cUxQck9uTkk0MDVzWlk0blV4V0s2VDFoUWxya09acUtRZklkQlJQaFlxX0JraXpEU1hYLWE3SkloMlNpYk1vaHA0alJfZzc2ZlQwbFBHTm1NSlotYmVmcFU3UWNZYnFLS1pHVk4xNU45ZlVLWU12akJfN21ld1doMUNkdUJ1bThBOXd2U0lITS13?oc=5
-
-> RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ Yahoo Sports
+> Josh Hokit didn’t get his wish. Earlier this week, Hokit called out ex-NFL player and podcaster Will Compton for a wrestling match at Real American Freestyle. For the time being, that’s not happening, but on Thursday, RAF announced that MMA Fighting’s 2026 Breakthrough Fighter of the Year will make his promotional debut against PFL light […]
 
 Status: needs verification
 
-## RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ - MMA Mania
+## UFC legend calls for Eugene Bareman to let Navajo Stirling fight Carlos Ulberg for light heavyweight title - MMA Sucka
 
-Source: Google News MMA discovery | Published: 2026-12-31T13:15:28+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T20:43:06+00:00
 
-https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSmRkMnc4c0U1UUFBQnhmNkZqZk9iY3F4LVJpc0hsVXNLTDM3Q2NRR1g4NlVsVjA3Wk5HWFlyZE53dFJTMER0Rlhmal9heEV4X1pVTXcxWmlkSTgtV0JfVmE1U2VRRmJaaHFfSlRMaWFpVC1xNElqOGd3RjBHLTJDVFo3QnA2QU5sQmpwQmZNaEZqVE1raWpuVDZKZDRKMjVmYUJENHBZdUxHSlB5ekZua2d5MzJjN3JPOHRWNHlOM3dudXgzWF9famhwVkdOalFwRWx6My1pb0p0RDg2Qkc3VVZMRko?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzl1bFVNRmdQSGlMY0RTX1J3RG1tdmRnTHFLbUhWTEdXVkd6SjI3NXAzNVUyRWFNcjkzQl9MbGpaa095aHFsWU40cUZQSmhVa2ZGV0IxTUpvYVBsQzVIVEF6c1UxbV9pWVhGa19jeGlXbjk1V1pDanBoYXRkRnA5VDRkZ3A4YnZQMmJsRlNjVExKak1BS2Jxb1JjaDZtWnBsbnVlckczMTNyMmk5QXlMZ1VRTE5TUDhBR3V6TWhvYmdtcV9Qdnc?oc=5
 
-> RIZIN confirms Hawaii event on same day as UFC Japan: ‘See which one captures your hearts’ MMA Mania
-
-Status: needs verification
-
-## Super RIZIN 6 results: Razhabali Shaidulloev demolishes Kyoma Akimoto, joins MVP MMA as 21-0 featherweight champion
-
-Source: MMA Fighting | Published: 2026-12-31T13:03:01+00:00
-
-https://www.mmafighting.com/rizin/528866/super-rizin-6-results-razhabali-shaidulloev-demolishes-kyoma-akimoto-joins-mvp-mma-as-21-0-featherweight-champion
-
-> Razhabali Shaidulloev will join MVP MMA in 2027 as the reigning RIZIN and PFL featherweight champion, and soon-to-be officially crowned MVP MMA titleholder, after a dominating victory over Kyoma Akimoto in the main event of Super RIZIN 6 on Dec. 31. Shaidulloev put his RIZIN title on the line in his final appearance on the […]
+> UFC legend calls for Eugene Bareman to let Navajo Stirling fight Carlos Ulberg for light heavyweight title MMA Sucka
 
 Status: needs verification
 
-## Morning Report | Dominick Cruz says coach shouldn’t interfere with Ulberg vs. Stirling fight: ‘Get the f*ck out of my way, I’m trying to win a title’
+## UFC lightning rod Josh Hokit draws PFL champ for RAF crossover debut on Feb. 13 in Fresno
 
-Source: MMA Fighting | Published: 2026-12-31T13:00:00+00:00
+Source: MMA Mania | Published: 2026-12-31T20:42:30+00:00
 
-https://www.mmafighting.com/ufc/528772/morning-report-dominick-cruz-says-coach-shouldnt-interfere-with-ulberg-vs-stirling-fight-get-the-fck-out-of-my-way-im-trying-to-win-a-title
+https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/494811/ufc-lightning-rod-josh-hokit-pfl-champ-raf-crossover-debut-feb-13-fresno
 
-> Dominick Cruz believes Carlos Ulberg and Navajo Stirling should control their destinies, not their coach. Ulberg currently holds the UFC light heavyweight title and Stirling emerged as a top contender this year with four knockout victories in nine months, including wins over former champions Jiri Prochazka and Jan Blachowicz. With Ulberg set to return from […]
-
-Status: needs verification
-
-## Nassourdine Imavov Makes Major ALF Announcement Before UFC 337 Championship Clash Against Sean Strickland - NDTV Sports
-
-Source: Google News MMA discovery | Published: 2026-12-31T11:45:03+00:00
-
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTWJkSDJfaVNJOE80bVFyMDNwX0c1QmktYmJXZngwNDUyUjFMYUYtM1ZlU1pZYzZHNUY1ODZTZGl6TllTZlRIN2dJOXBBcXhFYlJfbEp6dFdDem1vM0RkeHZocmkxbzV0aUxPejVVUEJGSGdkYWtIVnFGQVZGTUVvb25UdVB2TldHQkpOVkllVHpSSUFnZWVyMUFRV2xYQVNIaGZ1dmllSE9xbnJjOGhDSDdmWGV1SGdoR1FpcGdMUkI2bk9ZY21OTG56SC0zMjhSaUwzc1lXM2pEbG5JdFE?oc=5
-
-> Nassourdine Imavov Makes Major ALF Announcement Before UFC 337 Championship Clash Against Sean Strickland NDTV Sports
+> I guess RAF stopped being “stingy” with its payouts. UFC heavyweight contender Josh Hokit will make his RAF debut against former UFC light heavyweight bruiser and Bellator/PFL champion Corey Anderson as part of the upcoming RAF 18 event on Feb. 13 at Save Mart Center in Fresno, California. RAF posted the announcement earlier today on […]
 
 Status: needs verification
 
-## Paddy Pimblett reveals date for next UFC fight ahead of 2027 title charge - talkSPORT
+## 20 Female Prospects the UFC should sign in 2027 - Howl.Link
 
-Source: Google News MMA discovery | Published: 2026-12-31T11:23:48+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T20:27:37+00:00
 
-https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2U4WjhaMl8weWpsZFQ2RG5aMEJ0STJpbGduX1JjV0hJdVNhelQ3elJmYjZvdnRHSzVPdWpuWEthZDBfM256bE1jTWxvSEswMmdCejg0STE0SEtKWDdUT1J3NFBuRTl2Ukszc2Jha0FOdmJ1UTctdFlMNm5xUTRXNlVTSFljM1E?oc=5
+https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUem9kN2xZenExY0Q5THZVOHRlV3o2NGxyMi1acVlvRWF0cndRbHhHbzZSd21nZUlDRktZ?oc=5
 
-> Paddy Pimblett reveals date for next UFC fight ahead of 2027 title charge talkSPORT
-
-Status: needs verification
-
-## Bia Mesquita Looking at UFC Title in 2027, Lines up Next Opponent - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-31T11:14:09+00:00
-
-https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZVlpYk1UYkQybTFGMlc5RjlxeFZ4eUJjVUlvRV9OVThlQ29SWjk2STRzQWZjcFcyU2pETlRJRHNGZU9iN25ETk82WUdMeWd4SlMtaW1lNlY2TUU5UVE?oc=5
-
-> Bia Mesquita Looking at UFC Title in 2027, Lines up Next Opponent MMA Sucka
+> 20 Female Prospects the UFC should sign in 2027 Howl.Link
 
 Status: needs verification
 
-## Super RIZIN 6 results: Shinya Aoki retires from MMA with dominant victory over Taisei Sakuraba
+## Josh Hokit set to make RAF debut on the same card as Ciryl Gane following their UFC title clash - Bloody Elbow
 
-Source: MMA Fighting | Published: 2026-12-31T11:06:39+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T20:07:14+00:00
 
-https://www.mmafighting.com/rizin/528853/super-rizin-6-results-shinya-aoki-retires-from-mma-with-dominant-victory-over-taisei-sakuraba
+https://news.google.com/rss/articles/CBMiywFBVV95cUxOMkQ1MnBTaVdZM3RVNC1CTGZVLUFXSlBrZTZINkFWdEJlT1pBLUxZMjJMdktkVkNBbWpHS1JCTlVfSENQYzBSb3hIMHhJeEIxNjE3czJxN2dPVDI3RWdFbUVYT0ZXd3RTcFo0ZGQ4cVBIbjhNN1NSRXlCS2U3cUhQSnM2YXludnpWTGtlcGVkcDVuOGxXa0ZkWkN0dVZpakF6TTU3dGpxZWlseWVXSWh3YVZJMEtaSTFHRTBxQjhWRXFMMkRLS21iWXJXRQ?oc=5
 
-> Shinya Aoki closed his career with a dominant victory over a much younger Taisei Sakuraba at Super RIZIN 6 in Nagoya, Japan, on Dec. 31. Aoki, who retired Taisei’s father Kazushi Sakuraba on the very first RIZIN card back in 2015, entered a ring for the final time to meet “Saku Jr.” at RIZIN’s traditional […]
-
-Status: needs verification
-
-## UFC schedule: Every upcoming fight in 2027 and full results - talkSPORT
-
-Source: Google News MMA discovery | Published: 2026-12-31T10:30:22+00:00
-
-https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0Z5c1pJcXdJOEpCbVFOc2lKU3RRSDh5NzNIMlBCN2RsQWw2ajg0Qjk2Tm1UR2hCYUlyZWx1dW9MbHlsRnR1Y2NuRV9OZ0o2aUNTVVhIcjBwSWIyYVNUUDFSVHNvU0Y5cnpVVWpmdTdsNjVqb0RUV3ZMTEVyaUd0UXZ1VGxhQVlBOE1IUi1nRThCLXAtWGFJeFgwTkEtMTZQTlpEVGc0aXRhU3ZWa3c?oc=5
-
-> UFC schedule: Every upcoming fight in 2027 and full results talkSPORT
+> Josh Hokit set to make RAF debut on the same card as Ciryl Gane following their UFC title clash Bloody Elbow
 
 Status: needs verification
 
-## Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight - The Independent
+## Trevor Wittman Urges Justin Gaethje to Retire, Believes He Already Has the Perfect UFC Farewell Story - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2026-12-31T09:50:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T20:03:51+00:00
 
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYlJVR3VNSXB1ekNQTkxLZEFZV3NYZWxlZHhaTmdQR21VZzZ4dWRlVnR0MXdOUWRycDVSNU4tQ2c2U3NyZUZsVHoweTJvYWV4czc3Vl9mcnczTWxfXzAtVWZwUUo1djZ3T1dwaUJJcXFIT3FHTkxoQ29jd3NuakR0NnQ5UU9SbkhyNElfd3FDR0JDZk5DU3M1MEdVYXlBa0s5eUdpLV9vQV9uYkU?oc=5
+https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWpMWmYzSWQ2X2pHdEpINnIzV19lTjRzMURYcUJjc2ZCU21rdWl3NXRDQ1drNTVvUXI5bEpXaGp0WnBhb2M0dDlWNVNheWhWVFBHYlhjdl9hajNXakFhMXg2eDZPVHNhWlNNdldvR3RUbVNBNXZHcWFtT1ktTHlDVkdnWXIzUUo3eTVHaEJtLWJpUQ?oc=5
 
-> Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight The Independent
-
-Status: needs verification
-
-## Tim Welch outlines Arman Tsarukyan's path to UFC lightweight title in 2027 - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-31T09:42:58+00:00
-
-https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFBXTXJ5ak1heUQ0cTFlTmZWV3pabE91NW9OdEdPVzRlT0hnMTdVRDZEaWVKWktXUk1aTHJOVTlGZlh1aUdfZ2hfdWhUZFdoVVp1blU4VV9tOU1WZkg5WHVORmhINWNlQnZqZGpxR21oWlNfVnVmZUo3YS1FbjZ4ZFUzUWdralNMeGpjUlYzNHBpZndUc3NMRzdGQUp0c19lQUE?oc=5
-
-> Tim Welch outlines Arman Tsarukyan's path to UFC lightweight title in 2027 MMA Sucka
+> Trevor Wittman Urges Justin Gaethje to Retire, Believes He Already Has the Perfect UFC Farewell Story Yahoo Sports
 
 Status: needs verification
 
-## Arman Tsarukyan Next Fight: What His RAF 17 Withdrawal Means For His UFC Future - NDTV Sports
+## MVP announces cuts as it is ‘reshaping the PFL roster’; heavyweight champion Sergei Bilostenniy let go
 
-Source: Google News MMA discovery | Published: 2026-12-31T08:26:15+00:00
+Source: MMA Fighting | Published: 2026-12-31T20:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxPdDVkXzdrekN2TjBfcnpDbVJ5MnRxdG50c2FxVEI3MGlCVk93VnVLZU1pZXdjLVAzM05uMWs1QXM4Z1g5c1JWSU8xOEpYU1BIbFFNZ1RITUhSTWRURjZGWG1yaXNiUm5PNEFMVzVtYmY4VU5VOGNjeGdjUnpMd1o3RjRWX19XVGNxeEhTWkRiVEFhUE9RM29ndDU4VVRHbk4ySjlDV2ZROVZBUnJ1cHpBVHVlM1ozT3VWb0E?oc=5
+https://www.mmafighting.com/mvp-mma/528933/mvp-announces-cuts-as-it-is-reshaping-the-pfl-roster-heavyweight-champion-sergei-bilostenniy-let-go
 
-> Arman Tsarukyan Next Fight: What His RAF 17 Withdrawal Means For His UFC Future NDTV Sports
-
-Status: needs verification
-
-## Nassourdine Imavov Confirms ALF Signing Before UFC 337 Title Fight Against Strickland - EssentiallySports
-
-Source: Google News MMA discovery | Published: 2026-12-31T07:10:00+00:00
-
-https://news.google.com/rss/articles/CBMizgFBVV95cUxON2xhYmc3dFNfY1ZWNk5HRk1aSmlPaHZ0bjdzWTd4dXRWVThWdC1SRnBTYlFUZ1FPY2ZZYS1GbzB0R0xBemktU1Q4d2kwVDgyTkJ6ZU5iSzdCa0RRTC00bzg0R3E0a29faEJfSWU0dEo1OExyQjBkUmdxWl9yUkVweUk4eXgzRUtrcTFtT2FvVTFPNmI4RnktZlo2Wmt0ZEN0WFNjRTNmSTI0VnhQVHhWVVlXT1JockowMUxZb0ltRXpCM1FudUJSQThzS1BKUQ?oc=5
-
-> Nassourdine Imavov Confirms ALF Signing Before UFC 337 Title Fight Against Strickland EssentiallySports
+> The Professional Fighters League is no more, and that apparently means some of its fighter contracts are, too. In July, the PFL and Jake Paul’s Most Valuable Promotions announced a merger where, starting in 2027, the two brands would fold under the MVP banner. The specifics of exactly what this will look like are still […]
 
 Status: needs verification
 
-## Damian Pinas Could Become UFC Champion By 2028, But One Challenge Stands In His Way - Stadium Rant
+## MVP MMA ‘cleaning house’ with post-PFL roster cuts — including heavyweight champ
 
-Source: Google News MMA discovery | Published: 2026-12-30T21:48:18+00:00
+Source: MMA Mania | Published: 2026-12-31T19:57:48+00:00
 
-https://news.google.com/rss/articles/CBMigAFBVV95cUxObkFoUC1fQUlTOGEyZlhSSnAwUzdUWDdyc0lLVnZrR2w0T0lqQkVTVjR0b3JwYW12cmU3eGhYdFJGcGRKX0pMU0RCcjBCa3lodzBoODBqUjBhR0trel9EYTYxQUdCaG5xcFFwVGk3SXlVM3BiVHVPVUt2WFdDRFhaVQ?oc=5
+https://www.mmamania.com/professional-fighters-league-pfl/494801/mvp-mma-cleaning-house-post-pfl-roster-cuts-heavyweight-champ
 
-> Damian Pinas Could Become UFC Champion By 2028, But One Challenge Stands In His Way Stadium Rant
+> Happy New Year! You’re fired. MVP MMA is rooting through the PFL scrapyard after its recent merger and it doesn’t appear as though everyone on the existing roster will be carried over into 2027. Not even champions are safe from the MVP doom hammer. Goodbye MVP … hello UFC? Fortunately for the 31-year-old Bilostenniy, who […]
+
+Status: needs verification
+
+## Why Justin Gaethje is glad he didn’t win the undisputed UFC title against Khabib Nurmagomedov - Bloody Elbow
+
+Source: Google News MMA discovery | Published: 2026-12-31T18:00:00+00:00
+
+https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDVhOVdzcEtVQ3ZOazdLdXIzZWYxbnRVM3lNRTZOOE1JM2J6cFVzNGI0SENsejk0bVpCMHljdk9JTkEwZzBVbHRES05tRjFSRkpwZngtQk4xbzFLdGw0dl9FMi0wN2JDMjBoa0J3d1dqcER2ekxuWi02b08talJtTUNMSzMtLXFlbWtXZ0ViM1pfQm1qTlNwS1E5a0NjS3J2RldPSlB2WkFweXR6M19ZLVhHUTFsTVQyWjUxQmxTR0ZvS2pLQllj?oc=5
+
+> Why Justin Gaethje is glad he didn’t win the undisputed UFC title against Khabib Nurmagomedov Bloody Elbow
+
+Status: needs verification
+
+## Former UFC Fighter Wins Second OKTAGON Title - MMANews.com
+
+Source: Google News MMA discovery | Published: 2026-12-31T17:53:12+00:00
+
+https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjNTMUNvRHJlZFl4QXhUSjd0ZjlQWHpsOVRlWk9mUS1JUEVibXl5SnZMWVhoZHlEb0VPWjlfS2pqb1M5SFhDcDE3cnRoMDd6TFZSSXVzbHBsd2dVSnFHb3V5Z193UkNhQ1g3TjJNVXBKaE5SbFRzODlYSGJFdTZjNloyMGMxWUNidkE?oc=5
+
+> Former UFC Fighter Wins Second OKTAGON Title MMANews.com
+
+Status: needs verification
+
+## Diego Lopes Wants Justin Gaethje In Title vs. Title Fight - MMA Sucka
+
+Source: Google News MMA discovery | Published: 2026-12-31T16:33:35+00:00
+
+https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFRqdk1XeHFjSy14UmtfYWhQWlJkZDNWM0tlbkFWUXhzN2Q0dndmbjhhbzcyT0paREZ2X3A4N08yOTNSZ09qbVZpcjAybVBrYWF3VURsNUE2X2xYdHV5MTVmVUstLU1iblpIbWtvN0ZvS3Y0UlR6YW5PcXowOFlzMm9JNUxNQVJ0aWszOWFrZzQwT3BmRXFrYUFkTnZzQllMb0Z3dkNUSjA2c3JJQ3ZzZWpDMy0tMmRuMXc?oc=5
+
+> Diego Lopes Wants Justin Gaethje In Title vs. Title Fight MMA Sucka
+
+Status: needs verification
+
+## Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Islam Makhachev’s debut
+
+Source: MMA Fighting | Published: 2026-12-31T16:30:00+00:00
+
+https://www.mmafighting.com/ufc/528876/between-the-links-looking-back-on-2026-awards-reaction-plus-raf-exec-chad-bronstein-reacts-to-islam-makhachevs-debut
+
+> The UFC took center stage in the combat sports world in 2026, and with Justin Gaethje’s spectacular year and undisputed title win leading the way, it was a memorable campaign. But other promotions had their moments as well, and we say goodbye to PFL and hello to MVP MMA in 2027. What are some of […]
+
+Status: needs verification
+
+## 2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more
+
+Source: MMA Fighting | Published: 2026-12-31T16:00:00+00:00
+
+https://www.mmafighting.com/ufc/527775/2026-best-of-the-rest-awards-event-of-the-year-retirement-of-the-year-bozo-of-the-year-and-more
+
+> We did it, everyone! Another year in the books! In just a few short hours (or right now, depending on where you are in the world when this gets published), 2026 will come to an end. It’s been a formative year in the world of combat sports — the UFC began its Paramount+ era, the […]
+
+Status: needs verification
+
+## 2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more - MMA Fighting
+
+Source: Google News MMA discovery | Published: 2026-12-31T16:00:00+00:00
+
+https://news.google.com/rss/articles/CBMizwFBVV95cUxQRW03TGY5NGtkd2Y5VnhSM0RCbFZiSklRMUxVOXI2cnFEZXBPSzdZcWxBc0tGN25UTm9CM0lBNWl0c1Yybk5GQ21YdFI3ZS1fU2xmZTd5OXRmbXdoVFA1c1U4NHpVNEE4V0wzOWZmZUxJSkZ4ZmN2aWg0SjFCNV9uUHVJbVduMGlTc3R4bFZZUERlMVZFUnVWMVB1dFpXdlByNnBTbnFJYTI3N1Z5QTdKS3YwWVJIU2d4ZHpuNG9NY21MSUdjT2JjSjBXX3c4NFU?oc=5
+
+> 2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more MMA Fighting
+
+Status: needs verification
+
+## Nassourdine Imavov makes major career announcement ahead of UFC 337 middleweight title showdown against Se - The Economic Times
+
+Source: Google News MMA discovery | Published: 2026-12-31T15:47:02+00:00
+
+https://news.google.com/rss/articles/CBMilAJBVV95cUxOaG1CSGczMVZtRWN5ZFhFc1RkMGZuVS10VGZVc191cWwtVEtVZjZSMkFrbm0yV2doTWxFZS05UFVaUHVLUGJGc1pFbzc3S3oySnhWQVhXVDBtOGE0V21MZGVTdE9HTGczYThBLVhURC12dFUzNVpNOUFyNzVoaUVBQm95Q1lQb3hOUEViZktlU1owMnVGdWxZZ3ZDT3hDTGFiX3Bna1VtcVpiRHpGVFRjcjkzQjFfaTRzdGRQTWw2S1hsWHZLS0s4OFplbnZmTWxRRDBfQi1QZ0JRcTh4MkRmZ3RTM3pHQXNYczFiOW9vN20wSWNQUnRtdTludEV1bTB2VUxzZTBPN2Z1N3hVbGpCYi1tSVDSAZoCQVVfeXFMUFB4V1JiUWtrX3p5U1F3WThGS1h5WlVMMnhVdHdmTmRhZ3hPQl8wcUJYLTZGWWt4S2tidlIxLTg1U192YkpoMi0tNmFHMDdEQ1RTT1c4U1hCSnBkVmYzNGxReW5JZGZSNUxlNVo5YUZ1RU0zZi1ZVTlUbFJvdEJSb2dSUGoxMXZoUGdIakd0VTU5akdBbGZxd1pBZU5XR1JNMDFyMldPSC1pdExHMkJUbEdKUnZCaEwzV2hickZFektEclpDTm1QZmxlNlJHcWRacy02SVItQ0VjSmxqbjIxSXRtNEVxNG1fdS1ZNS1zNFpyQkNXTGEybzB4ZkhQTnB0RlhCa0F6R1paNzlyRWNvelhpRlRTaHI2cnhB?oc=5
+
+> Nassourdine Imavov makes major career announcement ahead of UFC 337 middleweight title showdown against Se The Economic Times
+
+Status: needs verification
+
+## Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight - Yahoo News Singapore
+
+Source: Google News MMA discovery | Published: 2026-12-31T09:50:28+00:00
+
+https://news.google.com/rss/articles/CBMigAFBVV95cUxPSnBMU0Y5QUo1VWN3RzE3NjVlYk5iME1kME1fUGplQjA2alpqbFNHT0NmSUVRLWFvdjNkTW90RDFxWnlPWDBCdXo3U2ZVRFAzWkFkVFM5VmFBcTdqRmFIakY2TTktZFJ6OHFBeXB5OEJZbThjQU40S1kxOENVYm1tNw?oc=5
+
+> Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight Yahoo News Singapore
+
+Status: needs verification
+
+## Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight - AOL.com
+
+Source: Google News MMA discovery | Published: 2026-12-31T09:50:28+00:00
+
+https://news.google.com/rss/articles/CBMihAFBVV95cUxNV0FkeXl4MEFFMUZ0Zl9lTlZiQkdxMlZUMHBDbWJsZ2ZmNkMzbGJSZlFKTEpuQzlBYmJMSm5kMnFWOVQ4RXMwbFRzZzc5c0lCOF9ha1JkNTJnV2c1akctU1BHOTlqcThqcE1odndmMFJDZFQzNHpaSkppUDBYMnZzU3UySXk?oc=5
+
+> Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight AOL.com
 
 Status: needs verification
