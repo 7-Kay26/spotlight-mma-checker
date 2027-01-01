@@ -1,195 +1,125 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2026-12-31T21:55:25.150440+00:00
+Checked: 2027-01-01T02:49:45.139195+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## There are several UFC fighters who should retire in 2027 - MMA Sucka
+## MMAmania.com’s ‘Prospect of the Month:’ Ilay Barzilay
 
-Source: Google News MMA discovery | Published: 2026-12-31T21:33:34+00:00
+Source: MMA Mania | Published: 2027-01-01T02:00:00+00:00
 
-https://news.google.com/rss/articles/CBMid0FVX3lxTE5yTXFvaHJmV0dWTTEwaVZ1c011b1ZSbnhrcWxKZk9Bc3hwb0VJcDVQYVVqUl81OEhsM1duOVZ4WkJzNnhMa0RYOC0zUDFKMGdKdmNkNlRNdEMySkw3dXlfcWtfQlIwMTVpQU81UmR5ZFNmdVJvZ2p3?oc=5
+https://www.mmamania.com/regional-mma-news-results/494818/mmamania-coms-prospect-of-the-month-ilay-barzilay
 
-> There are several UFC fighters who should retire in 2027 MMA Sucka
-
-Status: needs verification
-
-## Josh Hokit to debut against ex-UFC fighter at RAF 18, announced by Real American Freestyle wrestling - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-31T21:03:35+00:00
-
-https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGJMZzBoRzBpMGthNEpTSGxPZVRzODhxZzlROFVDNXJ1b3R3RlhKdTdrQjlHMFNTdHBwTmRpaVdGbVJqUFFfTzBjb21kaHhLdlI2aDEyT3QtLUt5STlwN2tqUGdPZmNIalJGaFZvUVlsdm0teUNyZWVNTk9FaVpIQ1VnTGVzS0lJV01kbnZ1Qks1Z1Bza0Y0bHBOd3hIUGM1U1k4QXhoekxjc1BQV1g2Q2dQQnNGWV8xemRzbWdva1ozTWRH?oc=5
-
-> Josh Hokit to debut against ex-UFC fighter at RAF 18, announced by Real American Freestyle wrestling MMA Sucka
+> The common goal among most up-and-coming regional (or international) mixed martial arts (MMA) prospects is to one day compete for Ultimate Fighting Championship (UFC). Other major promotions such as Bellator MMA, Professional Fighter’s Leagues, and ONE Championship are not far behind. Literally, countless prospects across the globe are all working toward the same career goal, […]
 
 Status: needs verification
 
-## Josh Hokit makes his RAF debut against Corey Anderson at RAF 18
+## Sean Strickland hasn’t convinced Chael Sonnen that he really ‘doesn’t care’ about UFC title defense - Bloody Elbow
 
-Source: MMA Fighting | Published: 2026-12-31T21:00:00+00:00
+Source: Google News MMA discovery | Published: 2027-01-01T02:00:00+00:00
 
-https://www.mmafighting.com/raf-wrestling/528940/josh-hokit-makes-his-raf-debut-against-corey-anderson-at-raf-18
+https://news.google.com/rss/articles/CBMiywFBVV95cUxQa2ZJaHpPU3hWcHFmaWtPYng0RzJvYldydk5NNDRRYndjWUNTS21OVUh3dlBGMEt2QzhuZS0yN1NDelFPRVVfRDVxVjZxXzZQbFI3ZDBnbUx6NG5YVXFwcW1YMzVIMk1ZczNZVFlJVnY1SzBKeXJKLUtSQlNQU25FQnpBVXRKSWpYNHNSRmFZQjlUYlkwNGtxVl9rNjhrWW5hR1NIT2tBOEN1M3NTd3Nja0MtQVBEWEt3M0tIWExnSGFGd0ZubFdBSDZudw?oc=5
 
-> Josh Hokit didn’t get his wish. Earlier this week, Hokit called out ex-NFL player and podcaster Will Compton for a wrestling match at Real American Freestyle. For the time being, that’s not happening, but on Thursday, RAF announced that MMA Fighting’s 2026 Breakthrough Fighter of the Year will make his promotional debut against PFL light […]
-
-Status: needs verification
-
-## UFC legend calls for Eugene Bareman to let Navajo Stirling fight Carlos Ulberg for light heavyweight title - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2026-12-31T20:43:06+00:00
-
-https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzl1bFVNRmdQSGlMY0RTX1J3RG1tdmRnTHFLbUhWTEdXVkd6SjI3NXAzNVUyRWFNcjkzQl9MbGpaa095aHFsWU40cUZQSmhVa2ZGV0IxTUpvYVBsQzVIVEF6c1UxbV9pWVhGa19jeGlXbjk1V1pDanBoYXRkRnA5VDRkZ3A4YnZQMmJsRlNjVExKak1BS2Jxb1JjaDZtWnBsbnVlckczMTNyMmk5QXlMZ1VRTE5TUDhBR3V6TWhvYmdtcV9Qdnc?oc=5
-
-> UFC legend calls for Eugene Bareman to let Navajo Stirling fight Carlos Ulberg for light heavyweight title MMA Sucka
+> Sean Strickland hasn’t convinced Chael Sonnen that he really ‘doesn’t care’ about UFC title defense Bloody Elbow
 
 Status: needs verification
 
-## UFC lightning rod Josh Hokit draws PFL champ for RAF crossover debut on Feb. 13 in Fresno
+## Dear Dana White, please give us these 10 UFC fights in 2027
 
-Source: MMA Mania | Published: 2026-12-31T20:42:30+00:00
+Source: MMA Mania | Published: 2027-01-01T01:00:00+00:00
 
-https://www.mmamania.com/raf-wrestling-schedule-cards-live-results/494811/ufc-lightning-rod-josh-hokit-pfl-champ-raf-crossover-debut-feb-13-fresno
+https://www.mmamania.com/latest-news/494568/dear-dana-white-please-give-us-these-10-ufc-fights-in-2027
 
-> I guess RAF stopped being “stingy” with its payouts. UFC heavyweight contender Josh Hokit will make his RAF debut against former UFC light heavyweight bruiser and Bellator/PFL champion Corey Anderson as part of the upcoming RAF 18 event on Feb. 13 at Save Mart Center in Fresno, California. RAF posted the announcement earlier today on […]
-
-Status: needs verification
-
-## 20 Female Prospects the UFC should sign in 2027 - Howl.Link
-
-Source: Google News MMA discovery | Published: 2026-12-31T20:27:37+00:00
-
-https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUem9kN2xZenExY0Q5THZVOHRlV3o2NGxyMi1acVlvRWF0cndRbHhHbzZSd21nZUlDRktZ?oc=5
-
-> 20 Female Prospects the UFC should sign in 2027 Howl.Link
+> Dear UFC matchmakers, I’ve got a few requests. With 2026 nearly in the rearview mirror, Ultimate Fighting Championship (UFC) delivered several high-stakes matchups over the past 12 months, including Justin Gaethje vs. Ilia Topuria, Kayla Harrison vs. Amanda Nunes and Alexander Volkanovski vs. Movsar Evloev. However, as a greedy mixed martial arts (MMA) fan, I […]
 
 Status: needs verification
 
-## Josh Hokit set to make RAF debut on the same card as Ciryl Gane following their UFC title clash - Bloody Elbow
+## Arman Tsarukyan disputes Cormier's claim that Islam Makhachev is ultimate RAF signing - MMA Junkie
 
-Source: Google News MMA discovery | Published: 2026-12-31T20:07:14+00:00
+Source: Google News MMA discovery | Published: 2027-01-01T00:15:00+00:00
 
-https://news.google.com/rss/articles/CBMiywFBVV95cUxOMkQ1MnBTaVdZM3RVNC1CTGZVLUFXSlBrZTZINkFWdEJlT1pBLUxZMjJMdktkVkNBbWpHS1JCTlVfSENQYzBSb3hIMHhJeEIxNjE3czJxN2dPVDI3RWdFbUVYT0ZXd3RTcFo0ZGQ4cVBIbjhNN1NSRXlCS2U3cUhQSnM2YXludnpWTGtlcGVkcDVuOGxXa0ZkWkN0dVZpakF6TTU3dGpxZWlseWVXSWh3YVZJMEtaSTFHRTBxQjhWRXFMMkRLS21iWXJXRQ?oc=5
+https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc3lpcEdjM3N5bGU1WlI4OExkV2w4TUY2aEg2TWFfMEhlM09QX2pTMTlkTTI4N1hvYjZ5alZjWi1FT3oyVTJjLS10bnRsalIyRlhIOE9GQkJhNlA3X1g2aXpzb0tSUzdsVzBjTXNIOTh5MDdVSVU3Y3JTUHJTR3A3X3o3WVFzT0JPcGV1VnFJbmtNVlQwX2owS1RHOUJZa2t3YTNvVXpzN3d3eWJCZTJvTWJWaE9uaVZPeDdaM0NhVjhRVWhqbjFoUHZTYUtER2ItY2RTb2d3REZHa1FRSUNYSTFuc2FHY3ZwVXh0WWNXTU5nZzM2NmM4?oc=5
 
-> Josh Hokit set to make RAF debut on the same card as Ciryl Gane following their UFC title clash Bloody Elbow
-
-Status: needs verification
-
-## Trevor Wittman Urges Justin Gaethje to Retire, Believes He Already Has the Perfect UFC Farewell Story - Yahoo Sports
-
-Source: Google News MMA discovery | Published: 2026-12-31T20:03:51+00:00
-
-https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWpMWmYzSWQ2X2pHdEpINnIzV19lTjRzMURYcUJjc2ZCU21rdWl3NXRDQ1drNTVvUXI5bEpXaGp0WnBhb2M0dDlWNVNheWhWVFBHYlhjdl9hajNXakFhMXg2eDZPVHNhWlNNdldvR3RUbVNBNXZHcWFtT1ktTHlDVkdnWXIzUUo3eTVHaEJtLWJpUQ?oc=5
-
-> Trevor Wittman Urges Justin Gaethje to Retire, Believes He Already Has the Perfect UFC Farewell Story Yahoo Sports
+> Arman Tsarukyan disputes Cormier's claim that Islam Makhachev is ultimate RAF signing MMA Junkie
 
 Status: needs verification
 
-## MVP announces cuts as it is ‘reshaping the PFL roster’; heavyweight champion Sergei Bilostenniy let go
+## Breakout star Saba Lazishvili faces RIZIN champ Danny Sabatello at RAF 18
 
-Source: MMA Fighting | Published: 2026-12-31T20:00:00+00:00
+Source: MMA Fighting | Published: 2027-01-01T00:00:00+00:00
 
-https://www.mmafighting.com/mvp-mma/528933/mvp-announces-cuts-as-it-is-reshaping-the-pfl-roster-heavyweight-champion-sergei-bilostenniy-let-go
+https://www.mmafighting.com/raf-wrestling/528883/breakout-star-saba-lazishvili-faces-rizin-champ-danny-sabatello-at-raf-18
 
-> The Professional Fighters League is no more, and that apparently means some of its fighter contracts are, too. In July, the PFL and Jake Paul’s Most Valuable Promotions announced a merger where, starting in 2027, the two brands would fold under the MVP banner. The specifics of exactly what this will look like are still […]
-
-Status: needs verification
-
-## MVP MMA ‘cleaning house’ with post-PFL roster cuts — including heavyweight champ
-
-Source: MMA Mania | Published: 2026-12-31T19:57:48+00:00
-
-https://www.mmamania.com/professional-fighters-league-pfl/494801/mvp-mma-cleaning-house-post-pfl-roster-cuts-heavyweight-champ
-
-> Happy New Year! You’re fired. MVP MMA is rooting through the PFL scrapyard after its recent merger and it doesn’t appear as though everyone on the existing roster will be carried over into 2027. Not even champions are safe from the MVP doom hammer. Goodbye MVP … hello UFC? Fortunately for the 31-year-old Bilostenniy, who […]
+> Saba Lazishvili return to the Real American Freestyle mat is officially set. The promotion announced on Thursday that one of the top breakout stars of 2026 faces current RIZIN champ Danny Sabatello at RAF 18. The event takes place Feb. 13 at the Save Mart Center in Fresno, Calif., and streams exclusively on FOX Nation […]
 
 Status: needs verification
 
-## Why Justin Gaethje is glad he didn’t win the undisputed UFC title against Khabib Nurmagomedov - Bloody Elbow
+## 10 unranked UFC fighters you must watch out for in 2027
 
-Source: Google News MMA discovery | Published: 2026-12-31T18:00:00+00:00
+Source: MMA Mania | Published: 2027-01-01T00:00:00+00:00
 
-https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDVhOVdzcEtVQ3ZOazdLdXIzZWYxbnRVM3lNRTZOOE1JM2J6cFVzNGI0SENsejk0bVpCMHljdk9JTkEwZzBVbHRES05tRjFSRkpwZngtQk4xbzFLdGw0dl9FMi0wN2JDMjBoa0J3d1dqcER2ekxuWi02b08talJtTUNMSzMtLXFlbWtXZ0ViM1pfQm1qTlNwS1E5a0NjS3J2RldPSlB2WkFweXR6M19ZLVhHUTFsTVQyWjUxQmxTR0ZvS2pLQllj?oc=5
+https://www.mmamania.com/latest-news/494451/10-unranked-ufc-fighters-you-must-watch-out-for-in-2027
 
-> Why Justin Gaethje is glad he didn’t win the undisputed UFC title against Khabib Nurmagomedov Bloody Elbow
-
-Status: needs verification
-
-## Former UFC Fighter Wins Second OKTAGON Title - MMANews.com
-
-Source: Google News MMA discovery | Published: 2026-12-31T17:53:12+00:00
-
-https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjNTMUNvRHJlZFl4QXhUSjd0ZjlQWHpsOVRlWk9mUS1JUEVibXl5SnZMWVhoZHlEb0VPWjlfS2pqb1M5SFhDcDE3cnRoMDd6TFZSSXVzbHBsd2dVSnFHb3V5Z193UkNhQ1g3TjJNVXBKaE5SbFRzODlYSGJFdTZjNloyMGMxWUNidkE?oc=5
-
-> Former UFC Fighter Wins Second OKTAGON Title MMANews.com
+> Every calendar year, a handful of relatively unknown Ultimate Fighting Championship (UFC) fighters emerge from obscurity and establish themselves as legitimate contenders, fan favorites or, in some cases, future champions. Just look at Quillan Salkilld, who entered 2026 as an exciting, unranked Lightweight prospect and will enter 2027 ranked No. 7 in arguably the most […]
 
 Status: needs verification
 
-## Diego Lopes Wants Justin Gaethje In Title vs. Title Fight - MMA Sucka
+## Hello, UFC? Former Bellator champion A.J. McKee released by MVP MMA
 
-Source: Google News MMA discovery | Published: 2026-12-31T16:33:35+00:00
+Source: MMA Mania | Published: 2026-12-31T23:00:00+00:00
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFRqdk1XeHFjSy14UmtfYWhQWlJkZDNWM0tlbkFWUXhzN2Q0dndmbjhhbzcyT0paREZ2X3A4N08yOTNSZ09qbVZpcjAybVBrYWF3VURsNUE2X2xYdHV5MTVmVUstLU1iblpIbWtvN0ZvS3Y0UlR6YW5PcXowOFlzMm9JNUxNQVJ0aWszOWFrZzQwT3BmRXFrYUFkTnZzQllMb0Z3dkNUSjA2c3JJQ3ZzZWpDMy0tMmRuMXc?oc=5
+https://www.mmamania.com/professional-fighters-league-pfl/494808/hello-ufc-former-bellator-champion-a-j-mckee-released-by-mvp-mma
 
-> Diego Lopes Wants Justin Gaethje In Title vs. Title Fight MMA Sucka
-
-Status: needs verification
-
-## Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Islam Makhachev’s debut
-
-Source: MMA Fighting | Published: 2026-12-31T16:30:00+00:00
-
-https://www.mmafighting.com/ufc/528876/between-the-links-looking-back-on-2026-awards-reaction-plus-raf-exec-chad-bronstein-reacts-to-islam-makhachevs-debut
-
-> The UFC took center stage in the combat sports world in 2026, and with Justin Gaethje’s spectacular year and undisputed title win leading the way, it was a memorable campaign. But other promotions had their moments as well, and we say goodbye to PFL and hello to MVP MMA in 2027. What are some of […]
+> “The Mercenary” is available for hire. Former Bellator Featherweight champion A.J. McKee has reportedly been released from his Professional Fighters League (PFL) contract as Jake Paul’s Most Valuable Promotions (MVP) continues to take a machete to its newly acquired roster ahead of its 2027 rebrand. McKee is far from the only fighter receiving a pink […]
 
 Status: needs verification
 
-## 2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more
+## Hello, UFC? Former Bellator champion A.J. McKee released by MVP MMA - MMA Mania
 
-Source: MMA Fighting | Published: 2026-12-31T16:00:00+00:00
+Source: Google News MMA discovery | Published: 2026-12-31T23:00:00+00:00
 
-https://www.mmafighting.com/ufc/527775/2026-best-of-the-rest-awards-event-of-the-year-retirement-of-the-year-bozo-of-the-year-and-more
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ1p5Qk9SelF2WFJHT21nRWUzR0U2RFowTFlPT0tad0RqN25iSF9WV20zNmQ3VGM3YWdTQ2NVUEZ2LThuTE5ockxSaWtLRDZPTndzZ0RVdFB5SlpWMWVNSHRFZ3J1NXByM1Ixd1FhVUJYZkRNMlJuWXVBWEpmY04zcEQyVWNjd2RucGI4Tk5QYmFmY2tlbFZ0TUJXbEdaWWk0WlNmRmxSbXl6VnZhcFBDbnJMY3k4Qzc5Um1xZTd3d1FNMFh0NXR2Rw?oc=5
 
-> We did it, everyone! Another year in the books! In just a few short hours (or right now, depending on where you are in the world when this gets published), 2026 will come to an end. It’s been a formative year in the world of combat sports — the UFC began its Paramount+ era, the […]
-
-Status: needs verification
-
-## 2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2026-12-31T16:00:00+00:00
-
-https://news.google.com/rss/articles/CBMizwFBVV95cUxQRW03TGY5NGtkd2Y5VnhSM0RCbFZiSklRMUxVOXI2cnFEZXBPSzdZcWxBc0tGN25UTm9CM0lBNWl0c1Yybk5GQ21YdFI3ZS1fU2xmZTd5OXRmbXdoVFA1c1U4NHpVNEE4V0wzOWZmZUxJSkZ4ZmN2aWg0SjFCNV9uUHVJbVduMGlTc3R4bFZZUERlMVZFUnVWMVB1dFpXdlByNnBTbnFJYTI3N1Z5QTdKS3YwWVJIU2d4ZHpuNG9NY21MSUdjT2JjSjBXX3c4NFU?oc=5
-
-> 2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more MMA Fighting
+> Hello, UFC? Former Bellator champion A.J. McKee released by MVP MMA MMA Mania
 
 Status: needs verification
 
-## Nassourdine Imavov makes major career announcement ahead of UFC 337 middleweight title showdown against Se - The Economic Times
+## Teddy Atlas breaks down ‘only thing that mattered’ in Jake Paul’s knockout loss to Cedric Doumbe
 
-Source: Google News MMA discovery | Published: 2026-12-31T15:47:02+00:00
+Source: MMA Fighting | Published: 2026-12-31T22:00:00+00:00
 
-https://news.google.com/rss/articles/CBMilAJBVV95cUxOaG1CSGczMVZtRWN5ZFhFc1RkMGZuVS10VGZVc191cWwtVEtVZjZSMkFrbm0yV2doTWxFZS05UFVaUHVLUGJGc1pFbzc3S3oySnhWQVhXVDBtOGE0V21MZGVTdE9HTGczYThBLVhURC12dFUzNVpNOUFyNzVoaUVBQm95Q1lQb3hOUEViZktlU1owMnVGdWxZZ3ZDT3hDTGFiX3Bna1VtcVpiRHpGVFRjcjkzQjFfaTRzdGRQTWw2S1hsWHZLS0s4OFplbnZmTWxRRDBfQi1QZ0JRcTh4MkRmZ3RTM3pHQXNYczFiOW9vN20wSWNQUnRtdTludEV1bTB2VUxzZTBPN2Z1N3hVbGpCYi1tSVDSAZoCQVVfeXFMUFB4V1JiUWtrX3p5U1F3WThGS1h5WlVMMnhVdHdmTmRhZ3hPQl8wcUJYLTZGWWt4S2tidlIxLTg1U192YkpoMi0tNmFHMDdEQ1RTT1c4U1hCSnBkVmYzNGxReW5JZGZSNUxlNVo5YUZ1RU0zZi1ZVTlUbFJvdEJSb2dSUGoxMXZoUGdIakd0VTU5akdBbGZxd1pBZU5XR1JNMDFyMldPSC1pdExHMkJUbEdKUnZCaEwzV2hickZFektEclpDTm1QZmxlNlJHcWRacy02SVItQ0VjSmxqbjIxSXRtNEVxNG1fdS1ZNS1zNFpyQkNXTGEybzB4ZkhQTnB0RlhCa0F6R1paNzlyRWNvelhpRlRTaHI2cnhB?oc=5
+https://www.mmafighting.com/boxing/528732/teddy-atlas-breaks-down-only-thing-that-mattered-in-jake-paul-knockout-loss-to-cedric-doumbe
 
-> Nassourdine Imavov makes major career announcement ahead of UFC 337 middleweight title showdown against Se The Economic Times
-
-Status: needs verification
-
-## Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight - Yahoo News Singapore
-
-Source: Google News MMA discovery | Published: 2026-12-31T09:50:28+00:00
-
-https://news.google.com/rss/articles/CBMigAFBVV95cUxPSnBMU0Y5QUo1VWN3RzE3NjVlYk5iME1kME1fUGplQjA2alpqbFNHT0NmSUVRLWFvdjNkTW90RDFxWnlPWDBCdXo3U2ZVRFAzWkFkVFM5VmFBcTdqRmFIakY2TTktZFJ6OHFBeXB5OEJZbThjQU40S1kxOENVYm1tNw?oc=5
-
-> Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight Yahoo News Singapore
+> Jake Paul’s knockout loss to Cedric Doumbe has been dissected from all angles, but according to famed boxing analyst Teddy Atlas, it’s all very simple. Atlas broke down Paul’s potentially career-changing defeat on his YouTube channel, putting heavy emphasis on the different paths that led Doumbe and Paul to their Christmas Eve clash that ended […]
 
 Status: needs verification
 
-## Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight - AOL.com
+## UFC champions in 2027? Bookies double down on Khamzat Chimaev becoming a two-division champion
 
-Source: Google News MMA discovery | Published: 2026-12-31T09:50:28+00:00
+Source: MMA Mania | Published: 2026-12-31T22:00:00+00:00
 
-https://news.google.com/rss/articles/CBMihAFBVV95cUxNV0FkeXl4MEFFMUZ0Zl9lTlZiQkdxMlZUMHBDbWJsZ2ZmNkMzbGJSZlFKTEpuQzlBYmJMSm5kMnFWOVQ4RXMwbFRzZzc5c0lCOF9ha1JkNTJnV2c1akctU1BHOTlqcThqcE1odndmMFJDZFQzNHpaSkppUDBYMnZzU3UySXk?oc=5
+https://www.mmamania.com/ufc-odds/494440/ufc-champions-in-2027-bookies-double-down-on-khamzat-chimaev-becoming-a-two-division-champion
 
-> Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight AOL.com
+> Remember when oddsmakers favored Khamzat Chimaev to end 2026 as a two-division Ultimate Fighting Championship (UFC) champion? Well, “Borz” will enter 2027 with zero belts. Naturally, oddsmakers are running it back. With 2026 nearly in the rearview mirror and another year of mixed martial arts (MMA) violence right around the corner, DraftKings has revealed the […]
+
+Status: needs verification
+
+## UFC champions in 2027? Bookies double down on Khamzat Chimaev becoming a two-division champion - MMA Mania
+
+Source: Google News MMA discovery | Published: 2026-12-31T22:00:00+00:00
+
+https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjJfeTByYTJaNTFyZzc5SFdtNFpQMUU5eG4zZm1sRDQ1NUhrclpxU05lNzhnTVlnSTN6NnBGZTdDeGJaY0NXN2pkNnpPUWx0UnRPOTlNUEo2MkVLbFdlcTJwQVdYbDgxckszZUN2OHM2a0lUblJ5aWpNTklJbmZKbkZlUE5QZzRTXy1nN0NvcTRtWGI4X0s5aWNoUVlaQ0w2c21Jd0p0ZXQ2MUR1SFhIYjd5Vl9tT2UzM0d0WWx0ODVrY0wzV0FCd285R1NMMGM?oc=5
+
+> UFC champions in 2027? Bookies double down on Khamzat Chimaev becoming a two-division champion MMA Mania
+
+Status: needs verification
+
+## Ex-MMA double champion continues to lament inactivity at 32 after two years as a free agent - Bloody Elbow
+
+Source: Google News MMA discovery | Published: 2026-12-31T22:00:00+00:00
+
+https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlJ2dGV0eXZPdXV3aUFRU1dSaGZUd0tKRHB0bi13YmZDYk5naDZ6QjdEWmdQcWtXSXI1S0tmVzJQdEhFOEtWZ1JYWWhHWEVwVnJRbFdta1BYNndxMkkyTVFvVW5TTzBMVWZVWHNSdmZwSk9IOGR0aVZsRE1nSFgyX0t0Y1ZXYmdUY1R0b2lRclNKelJJR0pmQmNwTnlvV2hTNDZPZ09RN2swMHZzWThmWXRjUlhWMWpkU1hHVGpMb21fSEtVdFE?oc=5
+
+> Ex-MMA double champion continues to lament inactivity at 32 after two years as a free agent Bloody Elbow
 
 Status: needs verification
