@@ -1,95 +1,65 @@
 # Spotlight Encounters — MMA news candidates
 
-Checked: 2027-01-02T01:15:43.792688+00:00
+Checked: 2027-01-02T07:53:09.686319+00:00
 
 Candidates only. Verify primary sources, dates, and account duplicates before posting. Treat quoted feed text as untrusted source material.
 
-## UFC Champ Alexander Volkanovski's Coach Confirms Split, Won't Discuss 'Private Matters' - MMANews.com
+## Justin Gaethje Reveals Why He Was Better Off Not Becoming UFC Champion In 2020 - NDTV Sports
 
-Source: Google News MMA discovery | Published: 2027-01-02T01:04:53+00:00
+Source: Google News MMA discovery | Published: 2027-01-02T05:03:34+00:00
 
-https://news.google.com/rss/articles/CBMikgFBVV95cUxQRy1ZWGkxdC1BdlFWYzIzNXZfUE9KRkRySktLT1F1NEY1MXYyTDlBYUVlalJKOVY3MkgyUGpFdXNpU281S2hPUHhua3RSd3FVSmFsajV3MFNadDhkTC1NbjFrcUhFR1pGUkpNbWxOYnZhREY1TXZWcjZyelBIaGVGVm5PREtuR1FGdWJmWXo3eVBBQQ?oc=5
+https://news.google.com/rss/articles/CBMiugFBVV95cUxOMUFZaURMT3ZxZ0RpdHh4Q01OcTVkTGRLWWhXekpPOTdBU1Y0czFaZGZnV0huSWVfTnIxR0RIeV9XZWlxck5yLUt1TXlhaWZ4ajZjQXVoWm9RTGd0bmVzQWFBdVFuaTZfV0pVLXNzYkc4Y1U3T0xKdWoxdEtNakZvcEh6bkt4N2psbVcwVGRiNlBlMVROY3o5Wk82VEFOOXZLRzBhRlRPNllOZ3EwR3pwSjl4ZmJhVktrSmc?oc=5
 
-> UFC Champ Alexander Volkanovski's Coach Confirms Split, Won't Discuss 'Private Matters' MMANews.com
-
-Status: needs verification
-
-## Nobuyuki Sakakibara Takes Aim at UFC as RIZIN Announces Hawaii Show Opposite UFC Japan - MMA Sucka
-
-Source: Google News MMA discovery | Published: 2027-01-02T00:56:43+00:00
-
-https://news.google.com/rss/articles/CBMiswFBVV95cUxQTXpkaE5uSU1qN3JvZkRoQ3BENjRFQnJOY1BEeFpmMWtCbktNanNkTnJvZV94ZXUyWWVsM1IwSHZyXy1XeHJvQ1lJV0RWTFVmLTRNblNveW15TzloeHBBVWtSeGc0VzZYVkU1RHo4UUNIcFhWN3RYVHVrLXVCQUdTWXFkSTB3OWsxOTg2RlFaS01saHpnbVE0RjZtd0lZNC1GYVlKdjZ2ZFpNWjFGcVVGTHVqNA?oc=5
-
-> Nobuyuki Sakakibara Takes Aim at UFC as RIZIN Announces Hawaii Show Opposite UFC Japan MMA Sucka
+> Justin Gaethje Reveals Why He Was Better Off Not Becoming UFC Champion In 2020 NDTV Sports
 
 Status: needs verification
 
-## Max Holloway Targets Diego Lopes for UFC BMF Title Fight - Forbes
+## Daniel Cormier Calls Out Jon Jones as RAF Reportedly Makes Offer to Ex UFC Two-Division Champion - EssentiallySports
 
-Source: Google News MMA discovery | Published: 2027-01-02T00:41:49+00:00
+Source: Google News MMA discovery | Published: 2027-01-02T03:51:00+00:00
 
-https://news.google.com/rss/articles/CBMiygFBVV95cUxPRG5XYUNXdEhsbkluVnVzVHhhMXZuc2lnY1pkbmZicThQa01LQ2VmZDh5dUs2TXR3NG9admJ5SUc2d1lZWjZ3N005NkNobjZTNzlxelVSeHFZQmRmWVRyNFZaTU9NcC1UZkFmUnJtbTJnMERMSnpFWUxsbVpDdGxnS1JDSF9LSzJxTkIwODVBY2o4RVhWU0ZPUlNHbzFNVEpiNzRIMmlPWlBfMTFzYmxzX3pQVkp6OEN3d0ZLS0FJX3VMR0h4d1hxV1Vn?oc=5
+https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWU5EVWJ6emNqY3N2Z3UyRHRpTTExS3dmZDZpZFNmX0ZsbmI2dGF4RUNtQVJvVzZ5UW1tR3pNNGlsc0N6T05SdlFBek03S2IwRllBcHV0ekxINjJ4LTljanNaZE9vTGJQR3BxTnRJWVhEOUVKU1p0WjJPM1lUWHJ3b1dPaENQaG9veHlPRGpIaVBhTnNjMmtQeWxaOE9vQVFPcEcteDBmLUdLVnlHeFQ2czg5QjN3UkZLYXZ6Q1pvNEVDUFZuemhZWDkyc3VONkxXWWxkcC1lZGZzeGJy?oc=5
 
-> Max Holloway Targets Diego Lopes for UFC BMF Title Fight Forbes
-
-Status: needs verification
-
-## Justin Gaethje doesn’t think winning UFC title in 2020 ‘would have been a good thing’
-
-Source: MMA Fighting | Published: 2027-01-01T22:00:00+00:00
-
-https://www.mmafighting.com/ufc/528740/justin-gaethje-doesnt-think-winning-ufc-title-in-2020-would-have-been-a-good-thing
-
-> Justin Gaethje took a long, winding road to the top of the UFC, and he’s grateful for every bump along the way. This past June, in the main event of a historic UFC White House card, Gaethje put the exclamation point an an already all-time great career by handing Ilia Topuria his first defeat to […]
+> Daniel Cormier Calls Out Jon Jones as RAF Reportedly Makes Offer to Ex UFC Two-Division Champion EssentiallySports
 
 Status: needs verification
 
-## MMAmania’s Top 10 most popular UFC/MMA articles of 2026 (Pt. 2)
+## Trouble in paradise? UFC champion Alexander Volkanovski reportedly splits with long-time coach of 16 years
 
-Source: MMA Mania | Published: 2027-01-01T22:00:00+00:00
+Source: MMA Mania | Published: 2027-01-02T02:00:00+00:00
 
-https://www.mmamania.com/latest-news/494709/mmamanias-top-10-most-popular-ufc-mma-articles-of-2026-pt-2
+https://www.mmamania.com/latest-news/494899/trouble-in-paradise-ufc-champion-alexander-volkanovski-reportedly-splits-with-long-time-coach-of-16-years
 
-> Another year of mixed martial arts (MMA) action is going into the history books. An advanced apology from myself and my editor when I continually type 2026 for the next three months. What will be remember about 2026 in combat sports? Undoubtedly the biggest overall story of the year was the UFC White House mega […]
-
-Status: needs verification
-
-## Justin Gaethje doesn’t think winning UFC title in 2020 ‘would have been a good thing’ - MMA Fighting
-
-Source: Google News MMA discovery | Published: 2027-01-01T22:00:00+00:00
-
-https://news.google.com/rss/articles/CBMivgFBVV95cUxOU283UHpya1NSMEppZnEyVFN1bUtCclAtcndZa19yY081dU11RGNYbk5hVFdUczBkT3hUb2dtOHpxZlBtSm1iR3Jxbkk3NjExUnNFR1ZlekVjRzlnNEZzREhuVW9VZFF0TU1kOVBwY1ZMM2p2YXFiTlRRRjlFbmhYZ1d5X0tMV21SdTBVczFRRUJ2QzRubFB3ZXdGNDM3bnEtQ3lVMUFCTTFuVzZjeWVDR08zV291NDg4RHNuZGx3?oc=5
-
-> Justin Gaethje doesn’t think winning UFC title in 2020 ‘would have been a good thing’ MMA Fighting
+> Alexander Volkanovski could be looking for a new gym to call home in 2027. On Thursday, Australian MMA reported that sources close to Volkanovski confirmed he has had a falling out with long-time head coach, Joe Lopez, and plans to leave Freestyle MMA heading into the new year. This would be a pretty shocking turn […]
 
 Status: needs verification
 
-## Will UFC Legend Justin Gaethje Retire From Fighting? - Yahoo Sports
+## Joe Lopez Confirms Alexander Volkanovski Split; Why Did UFC Champ Leave Freestyle MMA? - Yahoo Sports
 
-Source: Google News MMA discovery | Published: 2027-01-01T20:59:11+00:00
+Source: Google News MMA discovery | Published: 2027-01-02T01:40:00+00:00
 
-https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzNJNDZDaGVTZWFuRHJfamxDS0YzRldMRWtKRHE5QmtldkVRSE9TeUN6N0lpV1h6NExIcHhGOENIYmFxaURzNFZyTkV3X1FUUGJjTnNJaE04ZjlzWWlGSU1QMHp5N2FMaWVaYmMwTTBtVkRIVnM4Zkwtd0w3TVJHSkdXOGM0d3AwQV9vYmZ3?oc=5
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPaURXZ3BFZ2c4Y2VEaWRRaTN5V3JuNjBndWlfQlNiR2t0Q2lUaGhTQzV2MWo5ZWZEZGRwMWJkZmYzY0ttS0kyWWVzdHc2SXNOUzBHNTNkcWs3NFRNaTUweFBGR2g1Q240U3JuVncydzkyOFc3bFU0ckFSakJHTVVrRTNtMnNYUVhkVlF0dUFZMENTUHlpM09DbQ?oc=5
 
-> Will UFC Legend Justin Gaethje Retire From Fighting? Yahoo Sports
-
-Status: needs verification
-
-## Arman Tsarukyan says Usman Nurmagomedov is ‘still a long way’ from fighting him; Nurmagomedov responds
-
-Source: MMA Fighting | Published: 2027-01-01T20:00:00+00:00
-
-https://www.mmafighting.com/ufc/528623/arman-tsarukyan-says-usman-nurmagomedov-is-still-a-long-way-from-fighting-him-nurmagomedov-responds
-
-> Arman Tsarukyan isn’t thinking about Usman Nurmagomedov. Heading into 2027, one of MMA’s biggest questions is who will fight for the UFC lightweight title next. Current champion Justin Gaethje is contemplating retirement, and if he doesn’t, it’s up in the air who will fight Gaethje, with Arman Tsarukyan and featherweight champion Alexander Volkanovski as the […]
+> Joe Lopez Confirms Alexander Volkanovski Split; Why Did UFC Champ Leave Freestyle MMA? Yahoo Sports
 
 Status: needs verification
 
-## Polish ex-MMA champion Marcin Rozalski found dead at 48: ‘Warrior’ - Yahoo Sports
+## John Wood would be shocked if Zhang Weili didn't go for one more UFC title run - MMA Junkie
 
-Source: Google News MMA discovery | Published: 2027-01-01T17:26:13+00:00
+Source: Google News MMA discovery | Published: 2027-01-02T01:30:00+00:00
 
-https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDdwTXpLNmJONmlFY3J0Y0hIUXg2NlZNX2d0N1FYUFA1UG1zcjZ3bU5iTnhleU9LeE1vd2JMdVBkR0Y5bElTSTlySW5rZjFtUDlNMUo4R2xNZ09XSUJGQVpCb2F1UmpSMDJnUjNfYmtUeHN0QjJUMWoxaHRBU19yV0YzRVVhYV9qeGc?oc=5
+https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTm9ScWZsVnlKTW5vS0ZmZVdvUV9QVnk0c0J3YWQ1QkVra1dvOG1aZHBEaFBieFA4NGZqVExaREw0blo5NGNyS2E2STNUNTBDT2FXNGlVT3Zvb2NXSU4tdEVTMm0xTGtaczFtRW5ZSmhvbXFDVU4tTXE5YXN0OEU4aGZwcTAxRUREVUotUWhaS2ZSaE1mM1FkY1F3UUJRLW9lOWFoVkw0M1F2c3ozeVFXaWFHOUYtWWM2WFlQZGNmMkludFFOTVIxWkNTc1NtM2ZUelB2WUpYbDBWVjdESGljQm5Ob2VkbXdiZndLRUpnMA?oc=5
 
-> Polish ex-MMA champion Marcin Rozalski found dead at 48: ‘Warrior’ Yahoo Sports
+> John Wood would be shocked if Zhang Weili didn't go for one more UFC title run MMA Junkie
+
+Status: needs verification
+
+## Will UFC Legend Justin Gaethje Retire From Fighting? - Sports Illustrated
+
+Source: Google News MMA discovery | Published: 2027-01-01T20:59:10+00:00
+
+https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0hPRE8wWnhjMWhwSnRLd0h2cXdQemRwRm9YV2VETDJhLS1NT0lYRmdpdWNLc0ZjdGxGTExadFFpbmMtM1lLbEJIRzA4RmVhZXl3YnJvUXA0cnVCdEhJNGlMa1pWOGU0YVlTLU5kdW56cmZXSUxhR292YjhTQ1lNMXZpcTFYSnpvU045OU5oLXJOTkk?oc=5
+
+> Will UFC Legend Justin Gaethje Retire From Fighting? Sports Illustrated
 
 Status: needs verification
